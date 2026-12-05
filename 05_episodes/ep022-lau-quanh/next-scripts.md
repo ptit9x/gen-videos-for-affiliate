@@ -57,3 +57,8 @@ Không cho Báo gõ máy, ngồi ghế như người hoặc cầm đồ. Màn h�
 ## Khi chuyển sang sản xuất
 
 Chốt slot tập và duyệt thoại/trang phục trước. Giọng My theo preset ThaoMy nếu native lệch giọng Bắc; Báo ưu tiên native nam trẻ miền Bắc theo quyết định hiện hành, không tự ghi có giọng cố định. Hard cut, Remotion BasicCaptions boxed và SRT; không nhạc nền. Chỉ gen khi từng frame đã được Richard xem và duyệt lại theo quy tắc hiện hành. Danh sách format/tỷ lệ trong link là đề xuất, không phải lịch đăng hoặc Schedule đã được cập nhật.
+
+
+## Đã gán slot theo yêu cầu tiếp theo — 05/12/2026
+
+Các nhãn chưa gán số phía trên là trạng thái lịch sử. Bản vận hành hiện tại: [Hàng Mới](../ep025-hang-moi/script.md), [Về Muộn](../ep026-ve-muon/script.md), [Nhân Chứng](../ep027-nhan-chung/script.md), [Tan Làm](../ep028-tan-lam/script.md). Sáu tập mới nối tiếp ep029–034.

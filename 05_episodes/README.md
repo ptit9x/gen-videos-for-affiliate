@@ -56,7 +56,7 @@ ep001 rev3 dùng mặt mới/body v003, chưa gen frame/clip mới; ID take rev2
 | ep013-chi-biet-de-thuong | Anh Nam | "Ồ... thì... phối kiểu... dễ thương." | Chỉ biết khen "dễ thương" |
 | ep014-day-doi | Anh "Dạy Đời" | "Em không cần thầy giáo" | Mansplaining |
 | ep015-lo-het | Anh "Lo Hết" | "Anh lo hết — trừ việc hỏi em muốn gì?" | Ga-lăng toxic |
-| ep032-gym | Anh Gym | "Em là người yêu hay là client?" | Gym bro date |
+| ep042-gym | Anh Gym | "Em là người yêu hay là client?" | Gym bro date |
 
 ## Cập nhật số tập 05/12/2026
 
@@ -87,3 +87,33 @@ Bốn bản tại ep022-lau-quanh/next-scripts.md vẫn chưa gán số. Không 
 | ep033 | Cướp Đẹp Trai | ep032 |
 
 Xem [bảng ánh xạ lần chèn ep024](../00_docs/renumber-ep024-2026-12-05.json). Trạng thái duyệt/nguồn/take các tập dịch số giữ nguyên; chưa đổi tên project Flow thực tế.
+
+
+## Lineup Báo ưu tiên — cập nhật tiếp 05/12/2026
+
+Richard yêu cầu gán số cho loạt Báo và lùi các tập với các anh trai. Bảng này ưu tiên hơn các bảng số trước; slot đã xếp, kịch bản mới vẫn chờ duyệt.
+
+| Tập | Tên | Trạng thái |
+|---|---|---|
+| [ep025-hang-moi](./ep025-hang-moi/script.md) | Hàng Mới | Nháp chờ duyệt |
+| [ep026-ve-muon](./ep026-ve-muon/script.md) | Về Muộn | Nháp chờ duyệt |
+| [ep027-nhan-chung](./ep027-nhan-chung/script.md) | Nhân Chứng | Nháp chờ duyệt |
+| [ep028-tan-lam](./ep028-tan-lam/script.md) | Tan Làm | Nháp chờ duyệt |
+| [ep029-nghe-chon-loc](./ep029-nghe-chon-loc/script.md) | Nghe Chọn Lọc | Nháp chờ duyệt |
+| [ep030-di-dao](./ep030-di-dao/script.md) | Đi Dạo | Nháp chờ duyệt |
+| [ep031-anh-tu-nhien](./ep031-anh-tu-nhien/script.md) | Ảnh Tự Nhiên | Nháp chờ duyệt |
+| [ep032-ai-goi](./ep032-ai-goi/script.md) | Ai Gọi? | Nháp chờ duyệt |
+| [ep033-choi-tron-tim](./ep033-choi-tron-tim/script.md) | Chơi Trốn Tìm | Nháp chờ duyệt |
+| [ep034-doi-vai](./ep034-doi-vai/script.md) | Đổi Vai | Nháp chờ duyệt |
+| [ep035-chi-noi-khong-lam](./ep035-chi-noi-khong-lam/script.md) | Trước là ep025-chi-noi-khong-lam | Giữ trạng thái duyệt hiện có |
+| [ep037-nguoi-mot-tay](./ep037-nguoi-mot-tay/script.md) | Trước là ep027-nguoi-mot-tay | Giữ trạng thái duyệt hiện có |
+| [ep043-cuop-dep-trai](./ep043-cuop-dep-trai/script.md) | Trước là ep033-cuop-dep-trai | Giữ trạng thái duyệt hiện có |
+| [ep036-ngu-khong-ngay](./ep036-ngu-khong-ngay/script.md) | Trước là ep026-ngu-khong-ngay | Giữ trạng thái duyệt hiện có |
+| [ep042-gym](./ep042-gym/script.md) | Trước là ep032-gym | Giữ trạng thái duyệt hiện có |
+
+Giữ khoảng trống số cũ giữa các tập lùi; không khôi phục tập đã xóa. Ánh xạ và hash trước đổi số: `00_docs/renumber-bao-2026-12-05.json`. Tên project/asset Flow thực tế giữ nguyên.
+
+
+## Phát triển kịch bản Báo r02 — 05/12/2026
+
+Sau khi pull origin/main tới `1951393`, đã phát triển ep025–034 theo yêu cầu Richard: tăng đối đáp, thêm phản đòn của My và chốt hài; mục tiêu khoảng 41–49 giây/tập tùy bản. Cả 10 bản r02 là nháp chờ duyệt, giữ slot; r01 lưu trong prep/before-r02 từng tập. Chưa gen media.
