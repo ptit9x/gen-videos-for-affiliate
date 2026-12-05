@@ -1,0 +1,29 @@
+schema_version: 2
+episode_id: ep019
+revision: 1
+locked_duration_seconds: null
+planned_source_duration_seconds: 27
+selected_takes: []
+build_commands: []
+audio_plan:
+  mute_veo_native: false
+  engine: Colab-TTS-clone
+  voice_preset: ThaoMy
+  voice_status: locked_by_user_2026_11_18
+  policy: >-
+    Thảo My (sh010, sh030): giữ tiếng gốc Veo nếu đúng giọng nữ miền Bắc; còn lại tắt hẳn tiếng gốc và lồng giọng clone ThaoMy (preset ThaoMy, Colab).
+    Thoại off-screen của My trước sh020 ("Thế Bắp? Mochi?") và trước sh050 ("Sếp cái đầu em!") tạo riêng bằng clone ThaoMy và ghép ở hậu kỳ.
+    Báo (sh020, sh040, sh050): để Veo tự sinh native voice (nam trẻ miền Bắc, tỉnh bơ) khi gen clip Flow; Richard đang tìm giọng cố định và sẽ để Muse chốt sau (nếu take Veo không đạt thì lồng fallback ở hậu kỳ). Riêng câu tail sh010 ("Em phản đối.") là thoại off-screen ở cuối shot của My nên tách ghép ở hậu kỳ theo nguồn giọng Báo mà Muse chốt.
+  note: >-
+    Hậu kỳ bằng Remotion (BasicCaptions boxed) + xuất .srt riêng + ffmpeg QC. Crop watermark Veo trước lớp phụ đề nếu có.
+    Nhạc nền mặc định không chèn theo chuẩn series; chỉ thêm SFX Freesound ở cú twist cuối sh050 + cắt đen (trừ khi Richard xác nhận giữ riêng nhạc nền vui ngắt nhịp ở sh010).
+  lip_sync_qc: not_run
+  sfx:
+    file: null
+    source: null
+    license: null
+    placement: at the final twist (sh050 punchline + black cut)
+transition_plan: hard_cuts_only
+qc:
+  status: not_run
+  report_file: null

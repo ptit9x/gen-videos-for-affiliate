@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-05",
+  "reason": "Richard yêu cầu đưa Phí Giữ Bí Mật vào ep023 và đánh số lại các tập khác",
+  "inserted": "ep023-phi-giu-bi-mat",
+  "directories": {
+    "ep024-ngu-khong-ngay": "ep025-ngu-khong-ngay",
+    "ep023-chi-noi-khong-lam": "ep024-chi-noi-khong-lam",
+    "ep030-gym": "ep031-gym",
+    "ep031-cuop-dep-trai": "ep032-cuop-dep-trai",
+    "ep025-nguoi-mot-tay": "ep026-nguoi-mot-tay"
+  },
+  "note": "Chỉ dịch các thư mục đang tồn tại từ ep023 lên 1; không khôi phục ep029-chon-tinh-yeu đang bị xóa trước tác vụ. Nguồn, lịch sử work-log và project Flow thực tế giữ số cũ."
+}

@@ -1,0 +1,122 @@
+schema_version: 2
+episode_id: ep020
+revision: 1
+title: Em Có Tên Rồi!
+editorial_status: script_approved
+flow_project: null
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: '9:16'
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 27
+shots:
+- shot_id: sh010
+  approved_for_generation: false
+  dialogue: Từ nay chị gọi em là Bơ nhé!
+  image_prompt:
+    path: input/prompts/sh010-image.txt
+    sha256: 5fd717068e945b9b3506b35ed7cc27a0c118ec025b9a951b138644e7ce05591d
+  motion_prompt:
+    path: input/prompts/sh010-motion.txt
+    sha256: 86b6d3643e91bcfeaec9e5363b6520bf7d7560b766de073a3c9877b6df6da784
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/um-red-dress-01-white-collar-pleated.jpg
+    sha256: d981e10ce18bd86f156496395c1fa6126a6f58aba7d017b5c06b7aaf26e046fc
+  - path: input/references/aff0009-01-post.jpg
+    sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
+  first_frame: null
+  frame_status: missing_local
+  flow_image_asset_id: null
+  takes: []
+- shot_id: sh020
+  approved_for_generation: false
+  dialogue: Chị đang đặt tên hay lên thực đơn đấy?
+  image_prompt:
+    path: input/prompts/sh020-image.txt
+    sha256: 56f38658b3969dee12f0c2c6f43f94d7481a3708dee027d00ecfd6a1d74c26bc
+  motion_prompt:
+    path: input/prompts/sh020-motion.txt
+    sha256: bced1851742393cb91b7f3bf664f2400db65a1144687f598a171afb1ff154298
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/aff0009-01-post.jpg
+    sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
+  first_frame: null
+  frame_status: missing_local
+  flow_image_asset_id: null
+  takes: []
+- shot_id: sh030
+  approved_for_generation: false
+  dialogue: Thế em muốn chị gọi em là gì?
+  image_prompt:
+    path: input/prompts/sh030-image.txt
+    sha256: 69a6aa8ae356817e0a27e7eb11cc84f7cc0e61035906cac13fe12c846c85cb0c
+  motion_prompt:
+    path: input/prompts/sh030-motion.txt
+    sha256: a80c85967d774c2aec47bfc6071f0f271ffd5517295d305e5e5b862e238a55e5
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/um-red-dress-01-white-collar-pleated.jpg
+    sha256: d981e10ce18bd86f156496395c1fa6126a6f58aba7d017b5c06b7aaf26e046fc
+  - path: input/references/aff0009-01-post.jpg
+    sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
+  first_frame: null
+  frame_status: missing_local
+  flow_image_asset_id: null
+  takes: []
+- shot_id: sh040
+  approved_for_generation: false
+  dialogue: Em tên Báo. Nhưng ở nhà, chị cứ gọi em là sếp.
+  image_prompt:
+    path: input/prompts/sh040-image.txt
+    sha256: 184e1f9e83855d4f8dd0368bceb4044f9d4ceaa8434a396f35283a1c2adc1f12
+  motion_prompt:
+    path: input/prompts/sh040-motion.txt
+    sha256: a726d07b402b548a4356faddf5c15a45f9cc31a8e9a0b604b1262e29568b9e9a
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/aff0009-01-post.jpg
+    sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
+  first_frame: null
+  frame_status: missing_local
+  flow_image_asset_id: null
+  takes: []
+- shot_id: sh050
+  approved_for_generation: false
+  dialogue: Thế nhân viên cho sếp xin bữa sáng.
+  image_prompt:
+    path: input/prompts/sh050-image.txt
+    sha256: e95ffce62963e17b43495a7bc235166f53790cdf526bb044eda86bf1fff9787a
+  motion_prompt:
+    path: input/prompts/sh050-motion.txt
+    sha256: 5312c998f916406cdce9617d24f174e995faa59edb5f73bf7d5b83be837441f0
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/aff0009-01-post.jpg
+    sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
+  first_frame: null
+  frame_status: missing_local
+  flow_image_asset_id: null
+  takes: []

@@ -1,0 +1,55 @@
+schema_version: 2
+episode_id: ep017
+revision: 1
+locked_duration_seconds: 25.1
+planned_source_duration_seconds: null
+selected_takes:
+  - shot_id: sh010
+    take_id: take001
+    file: generated/sh010-take001-dubbed.mp4
+    trim_seconds: 6.43
+    audio: clone ThaoMy wordalign (native muted)
+    crop: crop=594:1056:63:0
+  - shot_id: sh020
+    take_id: take002
+    file: generated/sh020-take002-dubbed.mp4
+    trim_seconds: 6.3
+    audio: clone ThaoMy wordalign (native muted)
+    crop: crop=594:1056:63:0
+  - shot_id: sh030
+    take_id: take001
+    file: generated/sh030-take001-dubbed.mp4
+    trim_seconds: 6.65
+    audio: clone ThaoMy wordalign (native muted)
+    crop: crop=594:1056:63:0
+  - shot_id: sh040
+    take_id: take001
+    file: generated/sh040-take001-dubbed.mp4
+    trim_seconds: 5.6
+    audio: clone ThaoMy wordalign (native muted)
+    crop: crop=594:1056:63:0
+build_commands:
+  - /home/hatch/MoneyPrinterTurbo/.venv/bin/python 05_episodes/ep017-bao-gio-lay-chong/edit/build_master_ep017.py
+  - ffmpeg -i <source-dubbed-720p> -vf "trim=0:<T>,setpts=PTS-STARTPTS,crop=594:1056:63:0,scale=1080:1920:flags=lanczos,fps=30" -af "atrim=0:<T>,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo" -c:v libx264 -crf 18 -preset medium -pix_fmt yuv420p -c:a aac -b:a 192k -t <T> edit/build1080p/seg-<shot>.mp4
+  - crop note: source 720x1280 -> crop 594x1056 at (63,0) -> scale 1080x1920 (x1.818, 9:16 exact); removes "Veo" text y~1255-1275, "AI" pill (sh020) y~1215-1260, Gemini star (highest top y~1120, sh030 sleeve); uniform crop all 4 shots; corner checks in edit/build1080p/corner-*.png
+audio_plan:
+  mute_veo_native: false
+  engine: Colab-TTS-clone
+  voice_preset: ThaoMy
+  voice_status: locked_by_user_2026_11_18
+  policy: "Giữ tiếng gốc Veo nếu đúng giọng nữ miền Bắc; còn không thì tắt hẳn tiếng gốc và lồng giọng clone ThaoMy (preset ThaoMy, clone trên Colab). Ghi rõ per-shot sau khi có take."
+  lip_sync_qc: not_run
+  note: 'Ca 4 shot deu long clone ThaoMy (Richard lenh long het 30/11: sh010 09:05, sh020 take002 14:30, sh030 + sh040 14:30). Native tat han hoan toan, khong ducking. Richard duyet ca 4 ban long 14:40 ("ok do").'
+  sfx:
+    file: ~/workspace/laugh-sfx/final/laugh-track-1-ccby.mp3
+    source: Freesound, LittleRainySeasons, Laugh Track 1 (2.10s)
+    license: CC BY (attribution required in descriptions)
+    placement: 'at the final twist (sh040 punchline)'
+transition_plan: hard_cuts_only
+captions:
+  style: Remotion BasicCaptions Boxed, accent '#F59E0B'
+  words: 48
+  srt: delivery/ep017-subtitles.srt
+qc:
+  status: passed
+  report_file: edit/build-report-ep017.md

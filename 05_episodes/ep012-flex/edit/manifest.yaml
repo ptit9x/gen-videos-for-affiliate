@@ -1,0 +1,54 @@
+schema_version: 2
+episode_id: ep012
+revision: 2
+locked_duration_seconds: 22.14
+planned_source_duration_seconds: 20.2
+selected_takes:
+  - shot_id: sh010
+    take_id: take001
+    clip_id: bb0ae194-f254-4ed9-9a73-31c94f13bc7f
+    file: generated/sh010-take001.mp4
+    sha256: c20255775d21990da150ea2e534b765d6b3e22562c3e6d1ae1ebade1c737ba21
+    audio: native Veo (Hùng — accepted by Richard 2026-11-25 17:32, no dub)
+  - shot_id: sh020
+    take_id: take005
+    clip_id: 6b1f178f-af02-4dae-bccb-6e124d998766
+    file: generated/sh020-take005.mp4
+    sha256: d5fb896ccf1b51cd2b42aad21964497657e81513ef03d5f9ebece849eb28423e
+    audio: clone ThaoMy wordalign (file generated/sh020-take005-dubbed.mp4, sha 60f66835…, QC passed 2026-11-26; re-gen for lip-sync, Richard approved take005 + dub 2026-11-26)
+  - shot_id: sh030
+    take_id: take002
+    clip_id: 70e75a4f-231e-4a64-9155-62df92ad7121
+    file: generated/sh030-take002.mp4
+    sha256: af30be88bbbe80c141e4a69cec7ba68ec1c07609083f30e6387e48bcbeeb5c28
+    audio: native Veo (Hùng — accepted by Richard 2026-11-25 17:32, no dub)
+  - shot_id: sh040
+    take_id: take003
+    clip_id: 5758d0ff-db2a-4499-9fd5-478d289ea1b0
+    file: generated/sh040-take003.mp4
+    sha256: 123ae9a2cc5ebe9f37c7e34679a31d1004961c2500ce6d761937b38ca2f68752
+    audio: 'clone ThaoMy wordalign (file generated/sh040-take003-dubbed.mp4, QC passed 2026-11-25; caveat: Whisper cannot verify limited, Richards ear is final judge)'
+build_commands:
+  - python3 edit/build_master_1k.py
+audio_plan:
+  mute_veo_native: false
+  engine: clone ThaoMy (Colab)
+  voice_preset: ThaoMy (clone VieNeu v3 Turbo) — only for My shots that are not Northern female; Hùng native
+  voice_by: mixed_clone_My_native_Hung
+  voice_status: decided_by_user
+  lip_sync_qc: passed
+  note: 'My: keep Veo native if Northern female, else mute + dub clone ThaoMy wordalign (as ep010/ep011). Hùng: keep Veo native always, no preset, never dub ThaoMy into Hùng (decided by Richard 2026-11-25). Takes accepted 2026-11-25 17:31 (Richard: dung tam): sh010 take001 + sh030 take002 native Hung (Richard 17:32: giong Nam khong phai long, 2 shot Nam deu ok); sh020 take004 + sh040 take003 dubbed clone ThaoMy wordalign (Richard: long ThaoMy cho ca hai sh). 2026-11-26: sh020 take004 superseded by take005 (re-gen for lip-sync with the r05 line; Richard approved take005 + clone dub 06:56).'
+  sfx:
+    file: ~/workspace/laugh-sfx/final/laugh-track-1-ccby.mp3
+    source: Freesound, LittleRainySeasons, Laugh Track 1 (2.10s)
+    license: CC BY (attribution required in descriptions)
+    placement: 'at the final twist (sh040 punchline); starts 20.68s, after 20.6s video; per-channel QC passed (L/R RMS ratio 1.00)'
+transition_plan: hard_cuts_only
+captions:
+  style: Remotion BasicCaptions Boxed, accent '#F59E0B'
+  words: 47
+  srt: delivery/ep012-subtitles.srt
+  note: 'Total dialogue words across 4 shots: 7 + 16 + 15 + 9 = 47 (r05: sh020 15 -> 16 words, Richard 2026-11-25 20:21). Master 1K r07: delivery/ep012-master-1k.mp4 (22.14s, -15.41 LUFS), trims sh010 0-3.4s / sh020 take005-dubbed 0-5.3s / sh030 0-4.7s / sh040 0-7.0s, crop Veo icon crop=640:1138:40:0. Title card FLEX (Remotion TitleCard, white caps + orange accent underline, 0-2s of sh010, style ep004/ep008) — approved by Richard 2026-11-26. Cover: delivery/ep012-cover-thaomy.jpg (sh020 take005 at 1.6s, cropped like master, no caption, no Veo icon).'
+qc:
+  status: passed
+  report_file: edit/build-report-1k-r07.md

@@ -1,0 +1,204 @@
+schema_version: 2
+episode_id: ep006
+revision: 1
+title: "Hẹn Hò Với Ai"
+editorial_status: published
+flow_project: https://flow.google.com/project/c9fd3958-630c-47e1-8020-6d1db947a4b1
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: "9:16"
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 32
+shots:
+  - shot_id: sh010
+    approved_for_generation: true
+    dialogue: "Mặc đẹp. Son đỏ. Đặt bàn cho một người. Mọi người lại hỏi."
+    image_prompt:
+      path: input/prompts/sh010-image.txt
+      sha256: 3a69e78ce5a9e873308a4601f5bab490048c84126383a9401acbfa0946a84ef1
+    motion_prompt:
+      path: input/prompts/sh010-motion.txt
+      sha256: 4965c55cb9a2e3903a961df9a4545c4dd6fd61605d78977e46478bcbe6716abd
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/restaurant-bg-wood.jpg
+        sha256: "c035ab8eac9afd1dcbdf8fc1e1f955c096a358f9f9ae26707405ab70c590bd9e"
+      - path: input/references/dress-sample-sanjoli-kem.webp
+        sha256: "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01"
+    first_frame:
+      path: input/frames/sh010-first-frame.jpg
+      sha256: 7ed61229515f2197a3b8a2c86f3a2178bce270aca7fef951c172955dd3fa95e1
+    frame_status: approved
+    flow_image_asset_id: 05ae1bd2-913e-45f8-a79c-d5f04867c194
+    takes:
+      - take_id: take001
+        clip_id: e8444ca2-1daa-4a06-8f5c-afba2b1b9f8b
+        status: needs_review
+        file:
+          path: generated/sh010-take001.mp4
+          sha256: e9cde7522483dac71b1aae307ee7b6ea0bbd91af69dd836010f2b214219be83c
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, huynhdn.developer@gmail.com. QC 19/11: 7.93s 720x1280, Whisper base nghe đủ thoại 0.00-6.90s, không phụ đề giả, không bóng ma đuôi. Giọng chờ Richard nghe.'
+      - take_id: take002
+        clip_id: d09e4bfd-36dd-4cc4-a8e8-befca0eccd62
+        status: rejected_editorial
+        file:
+          path: generated/sh010-take002.mp4
+          sha256: 71b3b181817d4caed959447614ebc983454d4b034ae00442d4d0cfff5e612555
+        note: 'take002, Frames-direct, Veo 3.1 Lite, 10cr, huynhdn.developer@gmail.com. QC 19/11: 7.93s 720x1280, Whisper base nghe đủ thoại 0.00-6.32s, không phụ đề giả, không bóng ma đuôi. Ghế gỗ tối + sáng 55.7 khớp cả 4. Giọng chờ Richard nghe. Richard 19/11: khăn ăn trùm lên đĩa (lỗi từ frame đầu: tay + khăn đã ở ngay trên đĩa) -> REJECTED, làm frame mới (khăn gấp gọn bên trái đĩa, tay đặt trên đùi) + gen lại take003.'
+      - take_id: take003
+        clip_id: f54cfebd-e50d-41ff-9521-c67dded09fe7
+        status: needs_review
+        file:
+          path: generated/sh010-take003.mp4
+          sha256: 3b7d82dc308dcbfc8f5421a8bfcc7252b5bb30077704323f44d34f6ffd27bd40
+        note: 'take003, Frames-direct, Veo 3.1 Lite, 10cr, huynhdn.developer@gmail.com. QC 19/11: đủ thoại 0.00-6.72s (Whisper nghe "đỏ" thành "đó", "Đặt" thành "lật" — lỗi thanh điệu quen thuộc của base). Son đỏ + cổ đổ khớp, sáng 56.2 khớp cả tập, không phụ đề giả, không bóng ma. NHƯNG khăn vẫn trùm lên đĩa ở t=4 và t=7.5 — motion mới không cứu được vì frame đầu đã vẽ tay + khăn ngay trên đĩa, Veo chỉ đặt khăn xuống đĩa. Cần frame mới (khăn bên trái đĩa) rồi gen lại. Giọng chờ Richard nghe.'
+      - take_id: take004
+        clip_id: fee00309-41d6-4a6a-813c-8cadd19f2852
+        status: accepted_editorial
+        file:
+          path: generated/sh010-take004.mp4
+          sha256: de18da76e3f669f2ef87e800e3b7ece6c2e9ad8af8f28d2ccfa4682ae21f697a
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, huynhdn.developer@gmail.com, số dư 750. Frame v6 crop (Flow ID 05ae1bd2). QC 19/11: 7.93s 720x1280, Whisper base nghe đủ 4 cụm 0.00-6.74s (lỗi thanh điệu đã biết: đỏ->đó, Đặt->Đặc), không phụ đề giả, không bóng ma đuôi. Khăn GẤP GỌN bên trái đĩa suốt clip (t=1/4/7.5), đĩa nhìn rõ — lỗi khăn ĐÃ HẾT. Son đỏ sáng, nốt ruồi, cổ đổ khớp. Sáng 60.0 (cao hơn các shot ~4-6 điểm, cân bằng lúc dựng). Giọng chờ Richard nghe. Richard 21:43: DUYỆT take, giữ tiếng Veo gốc.'
+  - shot_id: sh020
+    approved_for_generation: true
+    dialogue: "'Hẹn với ai vậy?' 'Đi một mình à?' 'Tội ghê.'"
+    image_prompt:
+      path: input/prompts/sh020-image.txt
+      sha256: 06acfa6027353ac025ee2f1b0a47733c356c8339a68b0b66c8c4b63bb80fc1be
+    motion_prompt:
+      path: input/prompts/sh020-motion.txt
+      sha256: 2e0d9abfcac1ec9034b73fd18514f8724ff41e945dde036efc9d240e1e9e2933
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/restaurant-bg-wood.jpg
+        sha256: "c035ab8eac9afd1dcbdf8fc1e1f955c096a358f9f9ae26707405ab70c590bd9e"
+      - path: input/references/dress-sample-sanjoli-kem.webp
+        sha256: "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01"
+    first_frame:
+      path: input/frames/sh020-first-frame.jpg
+      sha256: 08323f4f27694a6dea52ac0780afed68b37baccefc9d53232e219d72dc216ce1
+    frame_status: approved
+    flow_image_asset_id: 870638e7-e9ea-4554-bded-ab16ab9e96e5
+    takes:
+      - take_id: take001
+        clip_id: 739fdcf6-12df-4821-af2a-a4c123975ec0
+        status: needs_review
+        file:
+          path: generated/sh020-take001.mp4
+          sha256: ca93548f809baf7416d8e9fb683c29a82843905e92b091286deb28bec7cf858a
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, huynhdn.developer@gmail.com. QC 19/11: đủ 3 câu (0.58-1.56, 2.24-3.00, 4.50-5.22); "à" nằm trong span 2.4-3.0 theo năng lượng 48kHz. Đuôi 5.4-7.9s lặng, không phụ đề giả. Preview Flow từng báo "Không tải được video" nhưng file tải về decode bình thường.'
+      - take_id: take002
+        clip_id: 7db77728-d90c-45c2-8b71-ac7daacb6d18
+        status: needs_review
+        file:
+          path: generated/sh020-take002.mp4
+          sha256: 408d387a4fcc4890da7b3bde7e3d2a3eb3f4b7b9b24978cd07478e0880d827d5
+        note: 'take002, Frames-direct, Veo 3.1 Lite, 10cr, huynhdn.developer@gmail.com. QC 19/11: đủ 3 câu (0.00-1.60, 2.32-3.00, 4.44-5.36); "à" xác minh bằng năng lượng 48kHz (nói liền 3.0-3.3s, Whisper gộp mất). Đuôi 5.5-7.9s lặng, không phụ đề giả. Ghế gỗ tối + sáng 56.0 khớp cả 4. Ốp MagSafe rõ. Giọng chờ Richard nghe.'
+      - take_id: take003
+        clip_id: 7952ed40-2fea-4a34-bf95-1d84c5c5af05
+        status: accepted_editorial
+        file:
+          path: generated/sh020-take003.mp4
+          sha256: dca7b56cd1156a0ac6d7f5ff74dddeb4b2b5532391e77eb8c0ace04e5893d017
+        note: 'take003, Frames-direct, Veo 3.1 Lite, 10cr, huynhdn.developer@gmail.com. QC 19/11: đủ 3 câu (2.24-3.24, 4.1-4.8, 5.7-6.3); "à" xác minh bằng năng lượng 48kHz (nói liền 4.6-4.8s, Whisper gộp vào từ "tội"). Son đỏ giữ nguyên trong chuyển động, không vòng tay, cổ đổ đúng mẫu, móng tự nhiên. Sáng 53.5, hơi tối hơn 3 shot còn lại ~2 điểm (cân bằng lúc dựng). Giọng chờ Richard nghe. Richard 19/11: giọng Nam -> lồng clone ThaoMy (VieNeu Turbo, clone ThaoMyVeo). Bản lồng clone ThaoMy: generated/sh020-take003-dub-thaomy.mp4 (sha fceab9b8…, VieNeu Turbo trên Colab T4, enroll ref-clip2.wav). QC 19/11: không rò tiếng gốc (0-2.2s và 6.3-7.9s RMS 0.0000), đủ 3 câu đúng cửa sổ, F0 clone 229-246Hz khớp mẫu 247Hz; Q1/Q2 dài hơn miệng gốc 0.33/0.24s (chưa time-stretch). Chờ Richard nghe. Richard 20:27: DUYỆT bản lồng (giọng clone ok, không cần kéo nhanh Q1/Q2). Bản được duyệt = file lồng, không phải file gốc.'
+  - shot_id: sh030
+    approved_for_generation: true
+    dialogue: "Tôi không đi một mình. Tôi hẹn với người tôi thích nhất."
+    image_prompt:
+      path: input/prompts/sh030-image.txt
+      sha256: ef6a7a970768aa6c5362b5a281c242392de120f1f7a1534f59c1678c7e56745a
+    motion_prompt:
+      path: input/prompts/sh030-motion.txt
+      sha256: 7248f4ac7c593dd123629f927cc2fa435ea5a9bf5b5a87f5108ba6fb57224bac
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/restaurant-bg-wood.jpg
+        sha256: "c035ab8eac9afd1dcbdf8fc1e1f955c096a358f9f9ae26707405ab70c590bd9e"
+      - path: input/references/dress-sample-sanjoli-kem.webp
+        sha256: "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01"
+    first_frame:
+      path: input/frames/sh030-first-frame.jpg
+      sha256: 4e8bdbe01bc255adb8643f3a578466b4f2ab9b758a69a9da612017f28fab4671
+    frame_status: approved
+    flow_image_asset_id: 226622b0-8b4e-474a-8b28-734ee9322503
+    takes:
+      - take_id: take001
+        clip_id: af18e0b6-fa57-4f05-81c2-dfdca584a94e
+        status: needs_review
+        file:
+          path: generated/sh030-take001.mp4
+          sha256: 6834c7e0dc8a2ff3dd3a697ea2fea15ad6d3e2dc7a6263a3f19cfc002a676325
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, huynhdn.developer@gmail.com. QC 19/11: thoại đủ từng chữ 0.00-5.96s, không phụ đề giả, không bóng ma đuôi. Giọng chờ Richard nghe.'
+      - take_id: take002
+        clip_id: 3846e48c-f92d-40fe-b85f-69cd3554ed53
+        status: accepted_editorial
+        file:
+          path: generated/sh030-take002.mp4
+          sha256: ee57a41b67f2b4fc079d858c761023fc4482a09ced491ccf1f91386e5878efd8
+        note: 'take002, Frames-direct, Veo 3.1 Lite, 10cr, huynhdn.developer@gmail.com. QC 19/11: thoại đủ từng chữ 0.00-6.24s, không phụ đề giả, không bóng ma đuôi. Ghế gỗ tối + sáng 55.1 khớp cả 4. Giọng chờ Richard nghe. Richard 19/11: giọng Bắc, DUYỆT luôn (giữ tiếng Veo gốc).'
+  - shot_id: sh040
+    approved_for_generation: true
+    dialogue: "Là tôi."
+    image_prompt:
+      path: input/prompts/sh040-image.txt
+      sha256: b2b94c513363771171e1cd8249cd82515fe9cf0d27841d9b5d7b806a9f55881a
+    motion_prompt:
+      path: input/prompts/sh040-motion.txt
+      sha256: 0b7c71a8b6f173eddd5991ec1141b93158d0f4f9132859dc598ed7e78fabb27a
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/restaurant-bg-wood.jpg
+        sha256: "c035ab8eac9afd1dcbdf8fc1e1f955c096a358f9f9ae26707405ab70c590bd9e"
+      - path: input/references/dress-sample-sanjoli-kem.webp
+        sha256: "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01"
+    first_frame:
+      path: input/frames/sh040-first-frame.jpg
+      sha256: 554fda21c0bbc3562e2f4acea2c66229388789967c3ac1946de7ef09f5b8dbc4
+    frame_status: approved
+    flow_image_asset_id: a465e73c-12ee-4693-b677-c81e526e5638
+    takes:
+      - take_id: take001
+        clip_id: e329e1c8-1e01-4afa-96cc-a8cfe7b3676e
+        status: needs_review
+        file:
+          path: generated/sh040-take001.mp4
+          sha256: 2b1a2c01413b921441e03b3cb118b66c73f84cc884f2a16b534f2c6f5ff78435
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, huynhdn.developer@gmail.com. QC 19/11: "Là tôi" 4.68-6.90s; có tiếng "mmm" 3.28-4.68s trước câu (đang nhai bánh), không phụ đề giả. Giọng chờ Richard nghe.'
+      - take_id: take002
+        clip_id: 4d889094-c80d-4dbd-a4fe-79bd6662d9c1
+        status: needs_review
+        file:
+          path: generated/sh040-take002.mp4
+          sha256: 1b310231063d59411b8256096459d84c0c9f16968c1a2a541e87d72789cf4009
+        note: 'take002, Frames-direct, Veo 3.1 Lite, 10cr, huynhdn.developer@gmail.com. QC 19/11: "Là tôi" 4.66-5.38s; có tiếng cười "Hahaha" 0.00-0.34s đầu clip + "mmm" 3.32-4.08s trước câu. Không phụ đề giả. Ghế gỗ tối + sáng 54.9 khớp cả 4. Giọng chờ Richard nghe.'
+      - take_id: take003
+        clip_id: 426dae2e-350c-41d6-a4dd-c5e43e6a69e3
+        status: accepted_editorial
+        file:
+          path: generated/sh040-take003.mp4
+          sha256: 2d71a7eb365dd23b2edf7a353c778533b0e876aeffa3907d298260b74e7a5546
+        note: 'take003, Frames-direct, Veo 3.1 Lite, 10cr, huynhdn.developer@gmail.com. QC 19/11: "Là tôi" 0.00-0.60s (nói ngay đầu clip), tiếng cười/nhai 4.6-6.0s. Son đỏ + cổ đổ giữ nguyên trong chuyển động, không phụ đề giả, không bóng ma. Sáng 56.0 khớp cả tập. Giọng chờ Richard nghe. Richard 19/11: giọng Bắc -> giữ tiếng Veo gốc. Richard 22:12: DUYỆT take.'
