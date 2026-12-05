@@ -33,7 +33,7 @@ ep001 rev3 dùng mặt mới/body v003, chưa gen frame/clip mới; ID take rev2
 | ep017-bao-gio-lay-chong | Bao giờ lấy chồng | Draft |
 | ep018-no-800-trieu | Nợ 800 Triệu | Đã lên lịch đăng 19:00 03/12/2026 (Facebook + TikTok) |
 | ep019-don-hang-bi-an | Đơn Hàng Bí Ẩn | Đang gen (`sh010` dub xong chờ duyệt, `sh020` cắt 3s đã duyệt; chờ credit gen `sh030`, `sh050`) |
-| ep020-em-co-ten-roi | Em Có Tên Rồi! | Script duyệt (chốt tên **Báo** 01/12) |
+| ep020-em-co-ten-roi | Em Có Tên Rồi! | Review 03/12 duyệt, đã sửa 7 lỗi + lồng hết Báo bằng clone (mẫu sh050 ep019); đang làm 5 frame |
 | ep021-ai-moi-la-chu-nhan | Ai Mới Là Chủ Nhà? | Draft (chốt tên **Báo**, Veo native cho Báo, chờ duyệt script + đồ tối) |
 
 ### Ngoài series

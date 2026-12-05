@@ -1,29 +1,61 @@
 schema_version: 2
-episode_id: ep020
+episode_id: ep021
 revision: 1
-locked_duration_seconds: null
+locked_duration_seconds: 19.0
 planned_source_duration_seconds: 25
-selected_takes: []
-build_commands: []
+selected_takes:
+- shot_id: sh010
+  take_id: take001
+- shot_id: sh020
+  take_id: take001
+- shot_id: sh030
+  take_id: take001
+- shot_id: sh040
+  take_id: take003
+- shot_id: sh050
+  take_id: take001
+build_commands:
+- |
+  v1 (2026-12-05, script edit/build_ep021_master_v1.py, log edit/build1080p/build-run-v1.log, report edit/build1080p/build-report-v1.md): DUNG MASTER LAN DAU tu 5 clip dubbed da duyet (sh010/sh020/sh030/sh050 duyet 05/12 08:29, sh040-take003-dubbed duyet 05/12 08:53 "tam dc"; take001/take002 sh040 da loai, KHONG dung). CAT SAT theo luat 05/12: trim theo tieng noi (in = onset - 0.15s, out = ket thuc + 0.30s): sh010 0.00-4.50s, sh020 0.40-3.20s, sh030 1.05-4.40s, sh040 0.25-3.20s, sh050 0.55-3.40s => video 16.45s (khong giu slot 25s); hard cut. Crop watermark Veo crop=608:1080:40:0 (x 40..648, y 0..1080, 9:16) — sparkle + 'AI' pill + 'Veo' text o goc phai duoi (dinh sparkle cao nhat y=1092 o sh040-take003), clear >=12px; mat/tay giu nguyen, chi mat ban/guong tay tien canh sh040. Audio lay thang tu clip dubbed (khong dat lai, khong atempo) + Laugh Track 1 (LittleRainySeasons, CC BY) nghe 16.48-18.31s + cat den den 19.00s; loudnorm I=-15.5:TP=-1.0:LRA=11. Phu de Remotion BasicCaptions boxed (accent #F59E0B, chunked 0-286/287-493, concurrency=1, crf 18) + SRT delivery/ep021-subtitles-v1.srt (6 cue); word timings faster-whisper base map theo THU TU tu (49 tu, whisper 49 / even-split 0). File: delivery/ep021-master-1080p-v1.mp4 (sha 3a5d5924be396281b962a436cb099c247b374db421b45e064850fb60c8bf186b, 19.00s, 10.8 MB, loudness -14.84 LUFS, TP -1.00).
 audio_plan:
-  mute_veo_native: false
+  mute_veo_native: true
   engine: Colab-TTS-clone
   voice_preset: ThaoMy
   voice_status: locked_by_user_2026_11_18
   policy: >-
-    Thảo My (sh020, sh040): giữ tiếng gốc Veo nếu đúng giọng nữ miền Bắc; còn lại tắt hẳn tiếng gốc và lồng giọng clone ThaoMy (preset ThaoMy, Colab).
-    Thoại off-screen của My ở đầu sh010 ("Báo, dịch ra cho chị ngồi!") tạo riêng bằng clone ThaoMy và ghép ở hậu kỳ trước voice-over của Báo.
-    Báo (sh010 "Chị có đặt chỗ trước không?", sh030, sh050): để Veo tự sinh native voice (nam trẻ miền Bắc, tỉnh bơ) khi gen clip Flow; Richard đang tìm giọng cố định và sẽ để Muse chốt sau (nếu take Veo không đạt thì lồng fallback ở hậu kỳ).
+    CHỐT 04/12 21:34 (Richard): lồng HẾT — My + Báo đều lồng clone, tắt hẳn
+    tiếng Veo gốc ở cả 5 shot (mặt My chấp nhận như hiện tại, không gen lại).
+    Báo (sh010, sh030, sh050): clone Báo (mẫu
+    02_characters/ghost/source/bao-voice-sh050-netflix.wav, như ep020 v5).
+    Thảo My: clone ThaoMy (preset ThaoMy, Colab) — sh010 off-screen
+    'Báo, dịch ra cho chị ngồi!', sh020 'Em nhớ đây là nhà của ai không?',
+    sh040 'Biết thế hôm trước không mở cái thùng.'
+    (sh020 native lặp 2 lần, sh040 native nói tiếng Thái — lồng clone sửa cả hai).
+    Thoại off-screen của My ở đầu sh010 ("Báo, dịch ra cho chị ngồi!")
+    tạo riêng bằng clone ThaoMy và ghép ở hậu kỳ trước voice-over của Báo.
+    CẤM atempo > 1.15x khi lồng (bài học ep020 v3/v4: kéo giãn + ghi WAV sai tag
+    làm giọng méo); ghi WAV float32 đúng header tag 3 (IEEE float).
   note: >-
-    Hậu kỳ bằng Remotion (BasicCaptions boxed) + xuất .srt riêng + ffmpeg QC. Crop watermark Veo trước lớp phụ đề nếu có.
-    Âm thanh mặc định theo chuẩn series (không nhạc nền, chỉ 1 SFX Freesound ở cú twist cuối sh050 + cắt đen); nếu Richard muốn giữ tiếng TV nhỏ / nhạc nền buồn hài như bản nháp gốc thì bổ sung ở hậu kỳ.
+    Hậu kỳ bằng Remotion (BasicCaptions boxed) + xuất .srt riêng + ffmpeg QC.
+    Crop watermark Veo trước lớp phụ đề nếu có.
+    Âm thanh mặc định theo chuẩn series (không nhạc nền, chỉ 1 SFX Freesound
+    ở cú twist cuối sh050 + cắt đen).
+    CHỐT 05/12 (Richard): dựng master CẮT SÁT đầu/cuối theo tiếng nói — bỏ
+    khoảng thừa sau khi thoại dứt (đặc biệt các câu My), không giữ nguyên
+    slot 4–6s nếu thừa. Các clip dubbed còn lại (sh010/sh020/sh030/sh050)
+    Richard đã DUYỆT 05/12 (cả tiếng lồng, chấp nhận các đánh đổi QC đã nêu).
+    sh040: frame đổi sang reuse ep020 sh030 (C) 05/12, take001 superseded,
+    take002 đang gen; lồng My sh040 đặt lại theo khẩu hình take mới.
+    v1 (05/12): master v1 dựng xong từ 5 clip dubbed đã duyệt (xem build_commands).
+    Crop Veo: crop=608:1080:40:0 (x 40..648, y 0..1080), clear mọi mark >=12px.
+    Cắt sát: video 16.45s + Laugh Track 1 (16.48-18.31s) + cắt đen = 19.00s.
   lip_sync_qc: not_run
   sfx:
-    file: null
-    source: null
-    license: null
+    file: ~/workspace/laugh-sfx/final/laugh-track-1-ccby.mp3
+    source: https://freesound.org/ — Laugh Track 1 by LittleRainySeasons
+    license: CC BY (attribution required in descriptions)
     placement: at the final twist (sh050 punchline + black cut)
 transition_plan: hard_cuts_only
 qc:
-  status: not_run
-  report_file: null
+  status: passed
+  report_file: edit/build1080p/build-report-v1.md

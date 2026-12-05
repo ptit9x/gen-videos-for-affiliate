@@ -11,3 +11,13 @@
   bản Golden variant trước đó (chỉ giữ bản flow-reference-front này).
 - Chưa dùng trong frame nào tính đến 26/11/2026 — khi làm frame ep027 sh060
   thì lấy file này làm ref, rồi ghi asset/project Flow mới vào đây.
+- Giọng Báo (mẫu clone, 03/12/2026 — theo lệnh Richard "lấy giọng tập trước training cho Báo"):
+  nguồn `05_episodes/ep019-don-hang-bi-an/generated/sh050-take001.mp4` (clip `6cdf1de2…`,
+  7,93s, giọng Veo native "Chị ơi, nhà mình có Netflix không?" — Richard duyệt 02/12),
+  cắt đoạn thoại 1,70–4,80s thành mẫu 3,10s: `source/bao-voice-sh050-netflix.wav`
+  (sha256 `5bc6df8d4dfc94d345bd93ab1217f1bf225f82de46eedda4cc2db352eddfe7a9`,
+  48kHz mono) + `.mp3` (sha256 `f0119fb50b066b0c1a4fcffa55b3f803f1e95a463027d14f5d1fa0d1214ade12`)
+  + transcript `source/bao-voice-sh050-netflix.txt`. Dùng làm reference cho VieNeu v3 Turbo
+  clone (zero-shot từ sample, không phải train model); chưa lock thành preset — chỉ 1 câu,
+  7 từ, chưa có mẫu giọng "sếp"/trầm đanh đá. Muốn đồng nhất thật thì phải mute tiếng Veo
+  native ở các shot Báo ep020 rồi lồng clone này hậu kỳ, vì Veo gen mỗi shot một giọng khác nhau.

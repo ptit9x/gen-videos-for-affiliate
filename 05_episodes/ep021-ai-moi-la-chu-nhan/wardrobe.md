@@ -1,14 +1,13 @@
-# Wardrobe — ep020 Ai Mới Là Chủ Nhà?
+# Wardrobe — ep021 Ai Mới Là Chủ Nhà?
 
-Trạng thái: **pending_user_choice** (chờ Richard chốt bộ đồ mặc nhà buổi tối cho Thảo My trước khi gen frame).
+Trạng thái: **CHỐT 04/12 (Richard)** — trang phục My lấy váy ở ep20 (váy len đỏ đô + cardigan).
 
-## Thảo My (`sh020`, `sh040`) — cần Richard chốt 1 trong 2 phương án
+## Thảo My (`sh020`, `sh040`)
 
-1. **Phương án mặc định theo kịch bản (không affiliate):** Đồ mặc nhà đơn giản — áo thun cotton rộng màu kem + quần short ở nhà màu be (đã mô tả tạm trong `sh020-image.txt` và `sh040-image.txt`).
-2. **Phương án gắn affiliate sẵn có (`aff-0004`):** Áo thun chiết eo màu hồng pastel KVK (`https://s.shopee.vn/8fU4QqQvWj`, ảnh nguồn tại `02_characters/thao-my/wardrobe/inbox/ep007-pink-pastel-fitted-tee/`) phối quần short mặc nhà. *(Nếu chọn phương án này, cần copy ref áo hồng vào `input/references/` và cập nhật `sh020-image.txt` / `sh040-image.txt` trước khi dựng frame.)*
-
-- Nhận diện bắt buộc: `thao-my-face-front-v002.png` + `thao-my-body-front-v003-face-v002-review.png`.
-- Chi tiết QC bắt buộc: **son đỏ**, **móng tay tự nhiên**, giữ **nốt ruồi cằm trái**, tóc nâu tối dài xõa, mái thưa.
+- **Váy len đỏ đô + cardigan cùng tông** (bộ ep20, ảnh EP016): váy len gân dài, cổ vuông, cardigan ngắn khoác ngoài.
+- Ref trang phục: `input/references/ep016-v002-copy5-mirror.png` (toàn thân trước gương, sha256 `fe2521266259876c65111304c7157ae2a7cfa2d0213a8bca7739b7d5408bee66`) + `input/references/aff0009-01-post.jpg` (ảnh photo-set aff-0009, My mặc đúng bộ này).
+- Nhận diện bắt buộc: `thao-my-face-front-v002.png`; son đỏ, móng tay tự nhiên, nốt ruồi cằm trái, tóc nâu tối dài xõa, mái thưa.
+- Bỏ phương án cũ: áo thun kem mặc nhà + áo hồng pastel `aff-0004` (đề xuất trước 04/12, Richard không chọn).
 
 ## Báo — Golden Retriever (`sh010`, `sh030`, `sh050`)
 
@@ -17,4 +16,4 @@ Trạng thái: **pending_user_choice** (chờ Richard chốt bộ đồ mặc nh
 
 ## Bối cảnh
 
-- Phòng khách căn hộ buổi tối, ánh sáng đèn vàng ấm áp, sofa be dài, gối tựa và điều khiển TV đặt nhất quán cạnh Báo — tham chiếu bố cục từ `input/references/aff0009-01-post.jpg` (sha256 `edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7`).
+- Phòng khách căn hộ, ánh sáng ban ngày nối tiếp ep020 cùng ngày, sofa be dài, thảm phòng khách, gối tựa và điều khiển TV đặt nhất quán cạnh Báo — tham chiếu bố cục từ `input/references/living-room-empty-v001.png` (sha256 `ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2`).

@@ -44,7 +44,7 @@ shots:
     status: accepted_editorial
     file:
       path: generated/sh010-flow-veo31-lite-take001.mp4
-    note: 'Flow ULTRA (huynh@beenex.ai), Frames-direct tat Agent, Veo 3.1 Lite, 5cr, 7.93s, 720x1280, 24fps. Frame Nano Banana Pro tu frame two-shot Dreamina v002 + ref mat (Woman resting chin at table); video asset: Woman asking about marriage (chua ghi ID video). Khi dung: tat tieng Veo, long clone ThaoMy (ThaoMy-TikTok-7708358466150108423); doan dung trong master v7: 0-3.20s.'
+    note: 'Flow ULTRA, Frames-direct tat Agent, Veo 3.1 Lite, 5cr, 7.93s, 720x1280, 24fps. Frame Nano Banana Pro tu frame two-shot Dreamina v002 + ref mat (Woman resting chin at table); video asset: Woman asking about marriage (chua ghi ID video). Khi dung: tat tieng Veo, long clone ThaoMy (ThaoMy-TikTok-7708358466150108423); doan dung trong master v7: 0-3.20s.'
   flow_image_asset_id: 19ccfe6a-9c45-4b4e-88f1-df345610ba33
 - shot_id: sh020
   approved_for_generation: true

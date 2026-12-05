@@ -95,7 +95,7 @@
 
 ## 2026-12-02 — Gen các shot còn lại bằng Google Flow (ULTRA)
 
-- Richard mở sẵn tab Flow và chỉ định tài khoản ULTRA (`huynh@beenex.ai`); project riêng của tập: https://flow.google.com/project/4cd31fdd-6baf-4623-a481-acdd5d6c1f67 (project "Dec 02 - 13:31", lúc bắt đầu trống, đã upload frame two-shot Dreamina v002 đã duyệt + mặt My v002 + ref áo dài + mặt Thảo).
+- Richard mở sẵn tab Flow và chỉ định tài khoản ULTRA; project riêng của tập: https://flow.google.com/project/4cd31fdd-6baf-4623-a481-acdd5d6c1f67 (project "Dec 02 - 13:31", lúc bắt đầu trống, đã upload frame two-shot Dreamina v002 đã duyệt + mặt My v002 + ref áo dài + mặt Thảo).
 - Richard duyệt gen video luôn trong chat ("Duyệt mà, gen video đi") — không chờ duyệt frame riêng cho tập này.
 - Frame dựng bằng sửa ảnh Nano Banana Pro trong project (0 credit), từ frame two-shot v002 + ref mặt: sh010 "Woman resting chin at table" (asset `19ccfe6a-9c45-4b4e-88f1-df345610ba33`); sh020 "Man sitting at cafe table" (asset `82faa21e-2e94-49df-8360-05db8759ae20`); sh050 "Woman sitting at cafe table".
 - Gen video Frames trực tiếp, tắt Agent, Veo 3.1 Lite, dọc 9:16, 8s, 1 output/shot, 5 credit/shot (tổng 15, số dư 24,990 → 24,975): sh010 "Woman asking about marriage" → `generated/sh010-flow-veo31-lite-take001.mp4`; sh020 "Man talking about marriage" → `generated/sh020-flow-veo31-lite-take001.mp4`; sh050 "Woman speaking and drinking coffee" (asset `b9c2f356-967d-4f8b-8aa5-89ace31eeb9e`) → `generated/sh050-flow-veo31-lite-take001.mp4`. Cả 3 clip 720×1280, 24 fps, ~7.93s, đã ffprobe trên VM.

@@ -810,3 +810,36 @@
 - Manifest đã cập nhật (crops v2, sh040 dub + paper text, sfx 23.46/23.72/25.56,
   delivery v2 sha, qc pass_with_notes; revision giữ 1 theo episode.yaml).
 - Chờ Richard nghe/xem v2 (giọng lồng sh040 + chữ giấy + crop sâu).
+
+## 2026-12-04 19:30 — Ghim ep019 lên TikTok: video ĐÃ LÊN SÓNG, nhưng TikTok web KHÔNG có nút ghim — chờ Richard ghim bằng app điện thoại
+
+- Video ĐÃ LÊN SÓNG đúng giờ: TikTok @chuyennhathaomy, video ID
+  7714677262049905921 (đúng ID lúc hẹn), đăng 19:00 4/12, dài 00:27
+  (~27.5s), 6 view lúc kiểm 19:29. URL:
+  https://www.tiktok.com/@chuyennhathaomy/video/7714677262049905921.
+  Nội dung đã xác minh: Golden trong thùng carton, My váy đỏ, câu "Nhà
+  mình có Netflix không?". Caption: "Tự nhiên nhận được một đơn hàng
+  không hề đặt. Mở ra thì dễ thương lắm, mỗi tội không cho đổi trả...
+  Chắc từ nay nhà có thêm một ông chủ rồi. 🐶" + hashtag
+  #ChuyenNhaThaoMy #GoldenRetriever #DonHangBiAn #AIShorts #FunnyDogs.
+- GHIM KHÔNG LÀM ĐƯỢC TRÊN WEB: đã kiểm đủ 3 chỗ — menu "..." trên
+  trang video (chỉ có Privacy settings + Delete), menu "..." Actions
+  trong TikTok Studio > Posts (chỉ Download + Delete), trang edit bài
+  trong Studio (chỉ Caption/Cover/Location/Settings, không có mục ghim).
+  Không bấm lung tung, không đổi gì trên tài khoản.
+- 3 slot ghim ĐANG ĐẦY (0 slot trống):
+  (1) 7709931957366377735 "Tôi hẹn với người tôi thích nhất. Là tôi. 😌"
+  — 291 view; (2) 7709707638719778066 "Em muốn hẹn hò với anh. Không
+  phải hẹn hò với mẹ anh." — 272 view; (3) 7710391308421958920 "Không
+  có thì khỏi cần. 😌" — 280 view.
+- KHÔNG bỏ ghim video nào: dù Richard đã cho phép bỏ ghim (18:31 4/12),
+  bỏ ghim lúc này chỉ mất 1 video đang ghim mà không ghim được ep019
+  vào — nên giữ nguyên cả 3.
+- Xác minh cuối 19:33: reload trang profile, 3 video trên vẫn "Pinned",
+  ep019 vẫn chưa ghim.
+- CÒN LẠI — Richard ghim bằng app TikTok trên điện thoại: mở video ep019
+  (link trên) → menu "..." → Pin; vì hết slot nên bỏ ghim 1 trong 3 video
+  trên trước (đã được phép 18:31). Đây là video Báo thứ 1 trong 3 video
+  sẽ ghim (ep020 tối mai 5/12, ep021 sau khi đăng).
+- Lưu ý: lúc 19:32 mở trực tiếp URL 1 video đang ghim bị lỗi 403 thoáng
+  qua; reload profile ngay sau đó bình thường.

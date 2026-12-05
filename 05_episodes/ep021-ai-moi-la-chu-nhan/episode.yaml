@@ -2,8 +2,8 @@ schema_version: 2
 episode_id: ep021
 revision: 1
 title: Ai Mới Là Chủ Nhà?
-editorial_status: draft
-flow_project: null
+editorial_status: script_approved
+flow_project: https://flow.google.com/project/79393fe6-ed13-42a8-8f00-3b2756b3e31e
 generation:
   mode: frames
   agent: false
@@ -23,96 +23,155 @@ export:
 target_duration_seconds: 25
 shots:
 - shot_id: sh010
-  approved_for_generation: false
-  dialogue: Chị có đặt chỗ trước không?
+  approved_for_generation: true
+  dialogue: Chị có đặt chỗ trước không? [post-dub đầu shot — My clone "Báo, dịch ra cho chị ngồi!"]
   image_prompt:
     path: input/prompts/sh010-image.txt
-    sha256: dae176e482039cde8984bdfcd5abf2ddc302d8935cb0277f362c7df1670c14a2
+    sha256: 04b920a5fbc80f62c509b91a8fc00a39573afa698ebe65d86b87693200ae7b6c
   motion_prompt:
     path: input/prompts/sh010-motion.txt
     sha256: 6a5e5dd362e304a2b0f648d65938a0c90f9b9cf3f477a109a0197b3b09f72111
   image_sources:
   - path: input/references/ghost-golden-front-v001.webp
     sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
-  - path: input/references/aff0009-01-post.jpg
-    sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
-  first_frame: null
-  frame_status: missing_local
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh010-frame-reuse-ep019-sh050.png
+    sha256: 7d41f0bf8363855e0354b744f1e70ea6fb96510f0358f4e2fae8e15f56dfe938
+  frame_status: approved
   flow_image_asset_id: null
-  takes: []
+  takes:
+    - take_id: take001
+      clip_id: 50a12931-7429-4e71-add4-4104920b9681
+      status: needs_review
+      file:
+        path: generated/sh010-take001.mp4
+        sha256: 1e52eed6a3350472afdd8578cc0579a815348e5829f6343e72f4d8da6ad5bebf
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Credit 240 -> 230. Frame reuse EP018 project Golden Retriever lying on sofa (remote by paw). Browser verified audio: Chi co dat cho truoc khong? Bao muted + clone-dubbed in post per chot 04/12.'
 - shot_id: sh020
-  approved_for_generation: false
+  approved_for_generation: true
   dialogue: Em nhớ đây là nhà của ai không?
   image_prompt:
     path: input/prompts/sh020-image.txt
-    sha256: 68fe822c3ced55dd0a70b4779c7107938630ab2541de0e854b25fd431b6d51d1
+    sha256: 53fa93394793ceae5b7580588430f36499702e3755a758b980088a0e5f488424
   motion_prompt:
     path: input/prompts/sh020-motion.txt
-    sha256: db4384d7e3b89fd5849683ecdb048e13c07b16862f4ce99c799a3f08a1e37b55
+    sha256: 41751c00057d0f5ff9e827da67c683808cc815257897002058cdc1219c7e0226
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
-  - path: input/references/thao-my-body-front-v003-face-v002-review.png
-    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
-  - path: input/references/aff0009-01-post.jpg
-    sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
-  first_frame: null
-  frame_status: missing_local
+  - path: input/references/ep016-v002-copy5-mirror.png
+    sha256: fe2521266259876c65111304c7157ae2a7cfa2d0213a8bca7739b7d5408bee66
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh020-frame-v1.png
+    sha256: e9cc88b34b5b6ad1dfd0130d20135e079087bbd7edee0b036054ba3b087f8672
+  frame_status: approved
   flow_image_asset_id: null
-  takes: []
+  takes:
+    - take_id: take001
+      clip_id: 41f3f59f-ffd6-4760-b2f5-a4c836dd2aa8
+      status: needs_review
+      file:
+        path: generated/sh020-take001.mp4
+        sha256: a27edc1135b03a9763579f8dbcfdafac52fc41b9abbd2429303345850c12d9ab
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Credit 230 -> 220. Whisper tiny local (Bee): line spoken TWICE [0.56-2.62] + [4.08-5.52], language vi prob 1.00. Master cut 0-4s keeps only the first utterance (ends 2.62s). My audio: keep native if Northern female per manifest, else clone dub.'
 - shot_id: sh030
-  approved_for_generation: false
-  dialogue: Nhà của chị. Nhưng sofa có mùi của em rồi.
+  approved_for_generation: true
+  dialogue: Nhà của chị, nhưng sofa có mùi của em rồi.
   image_prompt:
     path: input/prompts/sh030-image.txt
-    sha256: 3ab1de4a6537014258e711ceb47f2717101573185e21c0dc9d05a1495ba016ac
+    sha256: 2ac798c85e59428567e6d98ef7b4879dfae25d98e81022ec97bae2ced19eb963
   motion_prompt:
     path: input/prompts/sh030-motion.txt
-    sha256: f9459d4e37bf35ecdb9eb2fb7f0fa2bb2c789037138221e0c7c718a5acfc6f0d
+    sha256: b99bfefe6e553aade98013f1a6e17d30fb30e32368f58d2a55623931047c690b
   image_sources:
   - path: input/references/ghost-golden-front-v001.webp
     sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
-  - path: input/references/aff0009-01-post.jpg
-    sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
-  first_frame: null
-  frame_status: missing_local
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh030-frame-v1.png
+    sha256: 6d51e190af1f6e8b9ed8d1c08244b9c5ab85365c2f06d8696613cc3634661e29
+  frame_status: approved
   flow_image_asset_id: null
-  takes: []
+  takes:
+    - take_id: take001
+      clip_id: 11e09e62-0362-43ba-8163-1b48e0dfb164
+      status: needs_review
+      file:
+        path: generated/sh030-take001.mp4
+        sha256: 2a7c7ef51dd0ab7373ef527192d75f66a8df655de2199669b67ac1ada5f2e50f
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Credit 220 -> 210. Browser verified audio: Nha cua chi, nhung sofa co mui cua em roi. Bao muted + clone-dubbed in post per chot 04/12.'
 - shot_id: sh040
-  approved_for_generation: false
+  approved_for_generation: true
   dialogue: Biết thế hôm trước không mở cái thùng.
   image_prompt:
     path: input/prompts/sh040-image.txt
-    sha256: 555c0d3b24b1a01fc98ea9e8f6ba73b490957be17da6383b90e174d1a1f9494f
+    sha256: 3e1b173d9e28d0ae86e2b2c6c0450b98a24356219ad2585499bd83ecbfad8da1
   motion_prompt:
     path: input/prompts/sh040-motion.txt
-    sha256: d0b7816c7adb8b3379390739755a7bc473b6de7875c93be3f22969f877dd0610
+    sha256: 66f2d672fe9fb49ff7184cd500d4689cf8a35ced88072bade1047e665214057a
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
-  - path: input/references/thao-my-body-front-v003-face-v002-review.png
-    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
-  - path: input/references/aff0009-01-post.jpg
-    sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
-  first_frame: null
-  frame_status: missing_local
+  - path: input/references/ep016-v002-copy5-mirror.png
+    sha256: fe2521266259876c65111304c7157ae2a7cfa2d0213a8bca7739b7d5408bee66
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh040-frame-reuse-ep020-sh030.png
+    sha256: a13194b9d18ac68f538a616bf3da7abb41b5ab377fbeccbd08c32056fafa5a25
+  frame_status: approved
   flow_image_asset_id: null
-  takes: []
+  takes:
+    - take_id: take001
+      clip_id: af02a140-b0c8-44cb-a482-136305819559
+      status: needs_review
+      file:
+        path: generated/sh040-take001.mp4
+        sha256: 15885c579834f46799be9fcdf04d6f09392a8e7d1803e0403bb95b8f534d88e4
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Credit 210 -> 200 (retry; first attempt clip 3d2404ca-e855-465c-9cb3-1559c0ddeb98 not downloaded). AUDIO WARNING: Whisper tiny local detected THAI (prob 0.93), transcript Thai [1.98-4.48]; browser reported same garbled Thai on both attempts. Native audio unusable as Vietnamese; options: dub clone ThaoMy (mute native) or regen. Richard decides by ear. SUPERSEDED 05/12 — Richard đổi frame sang reuse ep020 sh030 (C, My ngồi sofa nhìn Báo); take002 gen từ frame mới sẽ thay thế; lồng My sh040 đặt lại theo khẩu hình take mới.'
+    - take_id: take002
+      clip_id: 250035a4-02d3-4ff0-a290-54e70229e4fa
+      status: rejected_editorial
+      file:
+        path: generated/sh040-take002.mp4
+        sha256: b92fd37f07160f1471607ac85fea0b140f76d72adf0539a32b532cf22954e1c4
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Credit 230 -> 220 (sáng 5/12 balance 230 = 180 + refresh 50/ngày). WRONG FRAME — browser picked a near-duplicate sofa frame from the EP020 picker: red Peter Pan dress with white collar, wide shot, wall paintings — NOT frame C (burgundy ribbed knit dress + cardigan, medium close-up). Verified by Bee: first-frame aHash distance 80 vs frame C + visual side-by-side. Audio Thai again (repeated twice) — irrelevant, take rejected on visuals. DO NOT USE. take003 regen from correct frame with reference-image matching.'
+    - take_id: take003
+      clip_id: 4ca8e2fd-61b7-4058-ad7d-a7a10df974cb
+      status: needs_review
+      file:
+        path: generated/sh040-take003.mp4
+        sha256: 12dfd556a1566e245688dcea43171d4f15c8f1046297f809336af14d25e5fe95
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Credit 220 -> 210. Frame ĐÚNG C (verified by Bee: first frame same burgundy ribbed knit dress + cardigan, beige sofa, sheer curtains, no white collar, no wall paintings; framing wider than frame C — full seated body + coffee table/hand mirror foreground, left hand raised palm-up toward off-frame dog; aHash distance 52 vs frame C from wider framing, not wrong outfit). Audio Thai/garbled again — will be muted + clone-dubbed (re-place My sh040 clone per new mouth window). Veo AI watermark bottom-right visible — crop at master build per manifest.'
 - shot_id: sh050
-  approved_for_generation: false
-  dialogue: Không đổi trả đâu chị. Em đọc kỹ điều khoản rồi.
+  approved_for_generation: true
+  dialogue: Không đổi trả đâu chị, em đọc kỹ điều khoản rồi.
   image_prompt:
     path: input/prompts/sh050-image.txt
-    sha256: 31e7ed3a74ea82c3431bc7c6ca79c009d295b86137c3037cb9e58d2f0b5e311d
+    sha256: 64fb2f4b8b3a78bf70f8756dcc483b4d99b0344f06705921a435ed8181b01b37
   motion_prompt:
     path: input/prompts/sh050-motion.txt
-    sha256: fb9e91274467871d78f119780861cfada563a6cd6e8003012e85a26e3f7d2e06
+    sha256: fe98f19c81bc789da210fe6313de090e460f608559bc8c2a4ba378878baa74d9
   image_sources:
   - path: input/references/ghost-golden-front-v001.webp
     sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
-  - path: input/references/aff0009-01-post.jpg
-    sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
-  first_frame: null
-  frame_status: missing_local
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh050-frame-reuse-ep020-sh050.png
+    sha256: b6e0ed10a3d47a4b70abadb93b05ca8bb472410c2b81acce47d858f92998fea9
+  frame_status: approved
   flow_image_asset_id: null
-  takes: []
+  takes:
+    - take_id: take001
+      clip_id: eef90688-9dcd-404d-983a-c30d917b3844
+      status: needs_review
+      file:
+        path: generated/sh050-take001.mp4
+        sha256: 1a256693b2ea5b30965d8b6b3fc81c7f3ff118d1893d07283c73259c32f528aa
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Credit 200 -> 190. Frame reuse EP020 project Golden Retriever lounging on sofa (remote on armrest). Browser verified audio roughly: Khong doi tra dau chi, em doc ky dieu khoan roi. Bao muted + clone-dubbed in post per chot 04/12. Total credit 240 -> 180 (60 spent, 6 gens incl sh040 retry).'

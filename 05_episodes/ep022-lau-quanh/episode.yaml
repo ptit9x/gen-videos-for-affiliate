@@ -1,0 +1,96 @@
+schema_version: 2
+episode_id: ep022
+revision: 1
+title: Lau Quanh
+editorial_status: script_approved
+flow_project: null
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: '9:16'
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 20
+shots:
+- shot_id: sh010
+  approved_for_generation: false
+  dialogue: 'Báo, dịch ra chị lau cái nào. [My ngoài hình — ghép clone ThaoMy ở hậu kỳ]'
+  image_prompt:
+    path: input/prompts/sh010-image.txt
+    sha256: 7b3db2343307b1dc3ff12927f51888f8320bfc8fa9daa1a9e84751aa2d4640dd
+  motion_prompt:
+    path: input/prompts/sh010-motion.txt
+    sha256: 7f7164c8efa673ea392f4e0ccb4f824b8f144c50fb4466854307e3f571ad93a6
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame: null
+  frame_status: missing_local
+  flow_image_asset_id: null
+  takes: []
+- shot_id: sh020
+  approved_for_generation: false
+  dialogue: 'Lau quanh. [Báo — native tắt hẳn, lồng clone BaoClone ở hậu kỳ]'
+  image_prompt:
+    path: input/prompts/sh020-image.txt
+    sha256: 0ac23cd989e0e0aa41312f35dbb4a60f1f289876c6a250b5fa6aea44500b9c61
+  motion_prompt:
+    path: input/prompts/sh020-motion.txt
+    sha256: afbb7173bd7392286f1529c87035297634cb649bbd219bc5603eede0261b80e8
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame: null
+  frame_status: missing_local
+  flow_image_asset_id: null
+  takes: []
+- shot_id: sh030
+  approved_for_generation: false
+  dialogue: ''
+  image_prompt:
+    path: input/prompts/sh030-image.txt
+    sha256: 691aefe8ea887987d0eed7beb79c5452fdc9171dba501b1ec78598676f3405b7
+  motion_prompt:
+    path: input/prompts/sh030-motion.txt
+    sha256: 40eb0ec6d5e216831f7cc31c7e0c9681be6e9700189da6aa2409517a252f4095
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame: null
+  frame_status: missing_local
+  flow_image_asset_id: null
+  takes: []
+- shot_id: sh040
+  approved_for_generation: false
+  dialogue: ''
+  image_prompt:
+    path: input/prompts/sh040-image.txt
+    sha256: 04203753cc2e8078ec01ccdbd4724d0d289a486c4a8052a0a85419b8c841e610
+  motion_prompt: null
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame: null
+  frame_status: missing_local
+  flow_image_asset_id: null
+  takes: []
