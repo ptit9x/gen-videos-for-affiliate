@@ -84,7 +84,7 @@ Lưu ý: aff-0006 áo sơ mi kẻ Aristino ALS618EDP01 (https://s.shopee.vn/3qOu
 
 - ep022: đồ ngủ kem (chưa chốt) + chàng trai chưa chốt — chưa gen ref.
 - ep025: My sơ mi linen tím pastel LAHSTORE (`aff-0002`, từ ep010) + quần short trắng, Nam áo thun be + quần đen — kịch bản r02 & đồ đã chốt 02/12, chưa tạo project Flow / chưa gen frame.
-- ep026: áo thun be + quần xám (My) — kịch bản duyệt rồi, chưa gen ref.
+- ep026 (Về Muộn, r03): váy maxi lụa hai dây SANJOLI **màu trắng** (aff-0001) — CHỐT 08/12, thay trang phục cũ "áo thun be + quần xám" của bản r02. Ref trắng đã có trong Flow: dùng picker "Chọn dự án" từ project ep003 https://flow.google.com/project/ffee54dc-efb7-418c-9746-c8717e3f6441, KHÔNG upload bản copy (file local: `05_episodes/ep026-ve-muon/input/references/wardrobe-sanjoli-white-maxi-ref.webp`, sha `b16dae2e…`). Chưa gen frame/project ep026.
 - ep027: My áo hai dây kem + vòng cổ mảnh; Thảo giữ linen trắng ep021 — kịch bản duyệt rồi, chưa gen ref.
 - Khi nào gen xong món nào thì bổ sung vào bảng này ngay (kèm đường dẫn + project Flow), đừng để lần sau phải hỏi lại.
 
