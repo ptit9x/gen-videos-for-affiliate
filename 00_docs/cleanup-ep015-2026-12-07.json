@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-07",
+  "reason": "Richard yêu cầu bỏ ep015 và xóa phần không cần. Giữ script hiện hành và work-log; ảnh tham chiếu là bản sao khớp byte nguồn approved dùng chung.",
+  "files": [
+    {
+      "path": "05_episodes/ep015-lo-het/episode.yaml",
+      "bytes": 2889,
+      "sha256": "bd3effd1fabd3e079225e4b7fa090034afb3538391f1f4febab16d42e1e00d7c"
+    },
+    {
+      "path": "05_episodes/ep015-lo-het/wardrobe.md",
+      "bytes": 2089,
+      "sha256": "bfde5039a36ff4c963f8c9f26c2b6797f9bc68aece5390f9adacedeece5e3ab4"
+    },
+    {
+      "path": "05_episodes/ep015-lo-het/edit/manifest.yaml",
+      "bytes": 365,
+      "sha256": "0d6a152de707c3f319194ad554b994dc93c7ce0b86f08239085d8e9a43d3f281"
+    },
+    {
+      "path": "05_episodes/ep015-lo-het/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "bytes": 1695065,
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+    },
+    {
+      "path": "05_episodes/ep015-lo-het/input/references/thao-my-face-front-v002.png",
+      "bytes": 119857,
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+    },
+    {
+      "path": "05_episodes/ep015-lo-het/input/prompts/sh030-image.txt",
+      "bytes": 450,
+      "sha256": "530f4861559c611cfcbb976897124639f9c9a605eac3b9254fbd79598f5e2a8c"
+    },
+    {
+      "path": "05_episodes/ep015-lo-het/input/prompts/sh010-motion.txt",
+      "bytes": 256,
+      "sha256": "8e7089051ca35d58eae77ad112ef771f990341124cc4299da1311f377c09c2c7"
+    },
+    {
+      "path": "05_episodes/ep015-lo-het/input/prompts/sh010-image.txt",
+      "bytes": 435,
+      "sha256": "85f6c29b0be7b932faf0fc9bd525d4d4ed2af57f1c4b0efeec7efdbc37fe6aac"
+    },
+    {
+      "path": "05_episodes/ep015-lo-het/input/prompts/sh020-motion.txt",
+      "bytes": 245,
+      "sha256": "6e97a36442146b4db8211a61204c0c2f461d8d6761beffe8ece909758f76a836"
+    },
+    {
+      "path": "05_episodes/ep015-lo-het/input/prompts/sh020-image.txt",
+      "bytes": 450,
+      "sha256": "64944ac3c0d5564e22294eb155bc45eaa85888a80f6b131a90326078899eec05"
+    },
+    {
+      "path": "05_episodes/ep015-lo-het/input/prompts/sh030-motion.txt",
+      "bytes": 286,
+      "sha256": "12ae4230cacec4aab9e42d188f21ed402b20e05e6e4e852fb6b38a1fedad96bf"
+    },
+    {
+      "path": "05_episodes/ep015-lo-het/prep/before-dialogue-r02/script.md",
+      "bytes": 1966,
+      "sha256": "8f8a9b6ba46081fc510d1ac2d841cca44b088ff3d9056f59600b1448328f132e"
+    }
+  ]
+}

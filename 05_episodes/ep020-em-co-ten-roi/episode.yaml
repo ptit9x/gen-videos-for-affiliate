@@ -1,0 +1,157 @@
+schema_version: 2
+episode_id: ep020
+revision: 5
+title: Em Có Tên Rồi!
+editorial_status: script_approved
+flow_project: https://flow.google.com/project/62d5a53c-23af-4c6c-96cb-01c7ec16c534
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: '9:16'
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 27
+shots:
+- shot_id: sh010
+  approved_for_generation: true
+  dialogue: Từ nay chị gọi em là Bơ nhé! [post-dub tail — Báo clone "Em phản đối."]
+  image_prompt:
+    path: input/prompts/sh010-image.txt
+    sha256: a02ec9ef5e0a086f0dc09e4b1484cc593d24d5796cbcb1734e7c4d091dbb87dd
+  motion_prompt:
+    path: input/prompts/sh010-motion.txt
+    sha256: 687c4457699c92d4ba18f39612b9a26d8ac22af9a7c42fd6e8de718967d089b4
+  image_sources:
+  - path: input/references/ep016-v002-copy2-sofa-gesture.png
+    sha256: 172983e57b07f4206ebfa07635433dcc9853ba1c092276370ed884a56f7aa264
+  first_frame:
+    path: input/frames/sh010-frame-v3.png
+    sha256: e87eab25ee5c34b2ecccd97fae3543cbb95fcdefae03bf4a928f43807ce74b8a
+  frame_status: approved
+  flow_image_asset_id: 7fa1408e-92d2-4b67-b9a9-0f2c5428a94a
+  takes:
+    - take_id: take001
+      clip_id: 0e864123-6bbe-46e6-bce3-88f08ced6acd
+      status: accepted_editorial
+      file:
+        path: generated/sh010-take001.mp4
+        sha256: 1cd75b24feddb8edb32199a621de29eec4a3ba85a9a081dfa0c240b5dd34576f
+      note: 'TEST CLIP 4/12 06:49: Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps, 1K. Credit 240 -> 230. HINH: tot - mat giu nguyen suot clip, cuoi am roi chuyen sang deadpan dung prompt, camera tinh, tay trai tu dong ha xuong dui (khong co trong prompt) roi chap tay luc cuoi; vet sao tren guong + nhan AI/Veo goc duoi phai (crop luc delivery). AM THANH: co tieng; noi 2 lan - lan 1 manh 0.6-2.3s (trong cua 0-5s), lan 2 nho hon nhieu 5.2-5.9s (ngoai cua 0-5s, khong anh huong master). LOI THOAI: ASR nghe lan 1 la Tu nay CHI CO em la Bo/mua nhe thay vi Tu nay CHI GOI em la Bo nhe (browser transcript + Whisper tiny local). DINH CHINH 06:55: cung loi ASR xuat hien o sh030 (Whisper nghe chi co, browser lan 2 nghe ro chi goi) - day la artifact ASR nghe nham goi thanh co, khong phai Veo noi sai; Richard nghe tai va chot dung native. 06:55 Richard: Dung native dc - CHAP NHAN take001, giu nguyen tieng Veo (khong long clone). Flow: https://flow.google.com/project/62d5a53c-23af-4c6c-96cb-01c7ec16c534/edit/0e864123-6bbe-46e6-bce3-88f08ced6acd'
+- shot_id: sh020
+  approved_for_generation: true
+  dialogue: Chị đang đặt tên hay lên thực đơn đấy? [post-dub đầu shot — My clone ThaoMy "Thế Bắp? Mochi?"]
+  image_prompt:
+    path: input/prompts/sh020-image.txt
+    sha256: 56f38658b3969dee12f0c2c6f43f94d7481a3708dee027d00ecfd6a1d74c26bc
+  motion_prompt:
+    path: input/prompts/sh020-motion.txt
+    sha256: bced1851742393cb91b7f3bf664f2400db65a1144687f598a171afb1ff154298
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh020-frame-v1.png
+    sha256: f48f427891cfc66a475cb8bd2ecaedb5b446936762064db1b65847981120d1e1
+  frame_status: approved
+  flow_image_asset_id: null
+  takes:
+    - take_id: take001
+      clip_id: 274111ad-7575-40a2-a861-02ff8a25e7cd
+      status: accepted_editorial
+      file:
+        path: generated/sh020-take001.mp4
+        sha256: 5f00c8c2ddfd8554319c0e536f2ce20cc9526d445b0ce27dfdf503332ea47917
+      note: 'TEST CLIP 4/12 06:19: Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps, 1K (khong upscale). Credit 250 -> 240 (acc tinphim PLUS, reset 09:32 3/12). AM THANH: co tieng ngay lan dau, khong loi audio; Bee tu verify envelope: noi manh 0.1-1.6s (1 lan duy nhat), sau do chi ambience nho — khong lap cau. Browser nghe duoc cau "Chi dang dat ten hay len thuc don day?" giong nam tre, khong nhac nen. QC (Bee tu soi 3 frame grab): dau + cuoi clip binh tinh deadpan, khop frame; GIUA CLIP ~3s mieng ha to lo rang/nanh, dau ngua len — luc do khong co tieng noi (envelope im), mat ve deadpan; chuyen dong dau manh hon prompt "gently tilts slightly". LOI: vet sao 4 canh gan chan truoc phai (co san tu frame goc) + watermark "Veo" goc duoi phai (crop luc delivery). Frame dung sh020-frame-v1.png (asset ea6e3f18...). Flow: https://flow.google.com/project/62d5a53c-23af-4c6c-96cb-01c7ec16c534/edit/274111ad-7575-40a2-a861-02ff8a25e7cd. 13:22 Richard: cai 020 nay cung ok - CHAP NHAN take001 (hinh ok; giong long clone Bao o hau ky theo chot 07:52).'
+- shot_id: sh030
+  approved_for_generation: true
+  dialogue: Thế em muốn chị gọi em là gì?
+  image_prompt:
+    path: input/prompts/sh030-image.txt
+    sha256: c0e2ba261b7eb4eb61a50a22edd842768f195f03fc645febdde37d5b0d688c95
+  motion_prompt:
+    path: input/prompts/sh030-motion.txt
+    sha256: f613604871c6dd9bca7038c39a673d419792157f4f20364e6b29f7b07f89098c
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  first_frame:
+    path: input/frames/sh030-frame-ep016-copy3.png
+    sha256: a13194b9d18ac68f538a616bf3da7abb41b5ab377fbeccbd08c32056fafa5a25
+  frame_status: approved
+  flow_image_asset_id: 0915b4c2-bbcf-4452-8b0a-e3e600dcec77
+  takes:
+    - take_id: take001
+      clip_id: af8a165f-838d-44f3-9c52-87ea15c94e5b
+      status: accepted_editorial
+      file:
+        path: generated/sh030-take001.mp4
+        sha256: 38c09b4ba599bf8bd4a28295219ede3e7f94e21a2d168a6f678ec594fef2d74a
+      note: 'TEST CLIP 4/12 06:54: Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps, 1K. Credit 230 -> 220. First frame = EP016 copy 3/5 reuse-as-is. HINH: tot — chan dung can khop frame, mat giu nguyen, long may nhe + bieu cam ngac nhien dung prompt; cuoi clip ~7.5s mat nham nua (ngoai cua 0-4s, khong anh huong master); vet sao + nhan Veo goc duoi phai (crop luc delivery). AM THANH: co tieng; noi 1 lan duy nhat 1.3-2.8s (trong cua 0-4s), khong lap. LOI THOAI: browser transcript lan 2 nghe ro "The em muon CHI GOI em la gi?" (lan 1 nghe nham "chi co"); Whisper tiny local lai nghe "chi co" — cung loi ASR nhu sh010. KET LUAN TAM: Veo noi dung "chi goi", ASR nghe nham "goi" thanh "co" (ca 2 he, ca 2 clip). 07:01 Richard: ok do + lay giong native luon - CHAP NHAN take001, giu nguyen tieng Veo. Flow: https://flow.google.com/project/62d5a53c-23af-4c6c-96cb-01c7ec16c534/edit/af8a165f-838d-44f3-9c52-87ea15c94e5b'
+- shot_id: sh040
+  approved_for_generation: true
+  dialogue: Em tên Báo, nhưng ở nhà, chị cứ gọi em là sếp.
+  image_prompt:
+    path: input/prompts/sh040-image.txt
+    sha256: 184e1f9e83855d4f8dd0368bceb4044f9d4ceaa8434a396f35283a1c2adc1f12
+  motion_prompt:
+    path: input/prompts/sh040-motion.txt
+    sha256: 5a422e641d1ed74b9f8be2e4cc673599d73b7322f051b5994d2e29e409425b2c
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh040-frame-v1.png
+    sha256: bfea0d52ddab3889bf997a95765be1da13bef3526e284b5580d256d8b196f49d
+  frame_status: approved
+  flow_image_asset_id: null
+  takes:
+    - take_id: take001
+      clip_id: e212efce-457f-491f-959c-1c062709a4b8
+      status: accepted_editorial
+      file:
+        path: generated/sh040-take001.mp4
+        sha256: a0bcad84ad12507a44841918b06830af98681025813d78c1d611ba53d2ffc6fc
+      note: 'TEST CLIP 4/12 07:04: Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps, 2K. Credit 220 -> 210. HINH: tot - Bao ngoi thang tren tham, mat nghiem deadpan giu nguyen; ~4s cam nhac len + mieng mo dang noi dung prompt; cuoi clip tro ve trung tinh. KHONG co hieu ung bong ma/double-exposure trong file that (browser bao thay o player 00:00 - chi la artifact preview, grab 0.1s sach). Vet sao giua 2 chan truoc + nhan Veo goc duoi phai (crop luc delivery). AM THANH: co tieng; noi 1 lan duy nhat theo 3 cum 1.0-1.6s + 2.5-3.1s + 3.9-4.8s (nam gon trong cua 0-6s), sau 5s chi ambience - KHONG lap cau (browser bao 2 lan la sai, envelope chung minh). LOI THOAI: Whisper tiny local nghe "Em ten bao, nhung o nha CHI cu goi em la sep." - tu "chi" la artifact ASR quen thuoc (chi/chi), tu mo dau "Em" nghe ro; cau dung. CHOT 07:02 giu native (khong long clone) -> DOI LAI 07:52 Richard (tra loi clip sh040): Long giong cho dong nhat voi sh truoc - Bao LONG CLONE (mau ep019 sh050) cho dong nhat cac shot, khoi phuc ke hoach 03/12; My van native. 13:21 Richard: Hinh Sh040 thi ok r - CHAP NHAN take001 (hinh); giong long clone Bao o hau ky theo chot 07:52. Flow: https://flow.google.com/project/62d5a53c-23af-4c6c-96cb-01c7ec16c534/edit/e212efce-457f-491f-959c-1c062709a4b8'
+- shot_id: sh050
+  approved_for_generation: true
+  dialogue: Thế nhân viên cho sếp xin bữa sáng. [post-dub đầu shot — My clone ThaoMy "Sếp cái đầu em!"]
+  image_prompt:
+    path: input/prompts/sh050-image.txt
+    sha256: e95ffce62963e17b43495a7bc235166f53790cdf526bb044eda86bf1fff9787a
+  motion_prompt:
+    path: input/prompts/sh050-motion.txt
+    sha256: 5312c998f916406cdce9617d24f174e995faa59edb5f73bf7d5b83be837441f0
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh050-frame-v1.png
+    sha256: b6e0ed10a3d47a4b70abadb93b05ca8bb472410c2b81acce47d858f92998fea9
+  frame_status: approved
+  flow_image_asset_id: null
+  takes:
+    - take_id: take002
+      clip_id: 18972809-daa3-410d-8908-bbc55c23945f
+      status: accepted_editorial
+      file:
+        path: generated/sh050-take002.mp4
+        sha256: e24157d97f8b2dd195f8c6cdcbe5473d30a1da9d845f9cdead77941f8ed20de1
+      note: 'REGEN 4/12 08:49 (theo lenh Richard gen lai): Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps, 1K. Credit 200 -> 190. Session Flow het han luc bat dau (07:53) - browser dung o trang mat khau, Richard tu dang nhap lai 08:46, resume gen. KHUNG HINH DUNG: dung asset 1a4da954... truc tiep, verify preview rieng tung buoc - Bao LON trong khung, remote tay vin trai, chan kem trai, rem nau giua, cua ban cong phai, tulip phai, tham duoi; khong phai ban rong nhu take001. HINH: tot - Bao nam sofa deadpan, chop mat nhe; ~4s mieng mo trong luc burst nho (xem am thanh); cuoi clip tro ve trung tinh. AM THANH: co tieng; noi manh 0.0-1.6s (trong cua 0-6s), Whisper nghe RO ca cau "The nhan vien cho sep xin bua sang" (lan nay ca tu "The" cung dung); burst nho 2.2-4.2s Whisper khong dich duoc (lap lai mo). LUU Y: theo chot 07:52, tieng goc Bao se bi mute + long clone o hau ky nen burst nho khong anh huong master. CHO Richard duyet take (neu duyet, take001 khung rong se xoá theo quy tac backup). Flow: https://flow.google.com/project/62d5a53c-23af-4c6c-96cb-01c7ec16c534/edit/18972809-daa3-410d-8908-bbc55c23945f'

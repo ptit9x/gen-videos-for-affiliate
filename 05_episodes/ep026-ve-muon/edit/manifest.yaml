@@ -1,0 +1,34 @@
+schema_version: 2
+episode_id: ep026
+revision: 1
+locked_duration_seconds: null
+planned_source_duration_seconds: 35
+selected_takes: []
+build_commands: []
+audio_plan:
+  mute_veo_native: true
+  engine: Colab-TTS-clone
+  voice_preset: ThaoMy
+  voice_status: locked_by_user_2026_11_18
+  policy: >-
+    Toàn bộ thoại thuộc Thảo My, My trên hình nói ở cả 5 shot. Giữ tiếng gốc
+    Veo ở shot nào đúng giọng nữ miền Bắc; shot lệch giọng thì tắt tiếng gốc
+    và lồng clone ThaoMy (preset locked 18/11), kiểm tra từng shot lúc dựng.
+    Báo KHÔNG thoại (khác r02) — không cần mẫu clone Báo; native shot có tiếng
+    chó thì giữ tiếng ồn nền tự nhiên. SFX Freesound 1 file tại cú twist
+    sh040 (Báo vẫy đuôi lần đầu): chưa chọn file — chọn khi dựng, ghi
+    URL/license/tên file vào đây. Không nhạc nền. Câu hỏi kết sh050 burn-in
+    rõ, đủ thời gian đọc.
+  note: >-
+    Hồ sơ tiền sản xuất 08/12: kịch bản r03 đã CHỐT nội dung (Richard 08/12),
+    trang phục CHỐT 08/12: váy maxi lụa hai dây SANJOLI màu trắng (nguồn
+    sanjoli-color-variants, aff-0001) — ep026 KHÔNG gắn link affiliate.
+    Bối cảnh: vùng cửa vào căn hộ buổi tối dựa location phòng khách
+    living-room-empty-v001.png. Hook phải vào xung đột trong 2 giây đầu
+    (quy tắc 07/12); câu hỏi kết sh050 là lựa chọn 2 vế. Chưa có frame, chưa
+    có project Flow, chưa gen media; frame dựng xong phải trình Richard duyệt
+    từng frame trước gen (luật 26/11). Checklist trước giao: nghe riêng 3
+    giây đầu; kiểm tra câu hỏi kết rõ ràng.
+transition_plan: hard_cuts_only
+qc:
+  status: not_run

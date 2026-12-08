@@ -1,0 +1,17 @@
+sh020: timing from known dub (voice 2.00-2.45s in cut file), not Whisper (single short word)
+clamped overlap: Mình end -> 2680
+clamped overlap: có end -> 3040
+clamped overlap: đặt end -> 3300
+clamped overlap: gì end -> 3540
+clamped overlap: đâu end -> 3760
+clamped overlap: Ai end -> 10480
+clamped overlap: gửi end -> 10720
+clamped overlap: chó end -> 10900
+clamped overlap: cho end -> 11060
+clamped overlap: mình end -> 11180
+clamped overlap: thế end -> 11360
+clamped overlap: Chị end -> 21080
+clamped overlap: nhà end -> 22580
+clamped overlap: mình end -> 22720
+clamped overlap: có end -> 22880
+clamped overlap: Netflix end -> 23140

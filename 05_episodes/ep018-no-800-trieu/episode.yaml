@@ -1,0 +1,158 @@
+schema_version: 2
+episode_id: ep018
+revision: 4
+title: Nợ 800 Triệu
+editorial_status: script_approved
+flow_project: https://flow.google.com/project/4cd31fdd-6baf-4623-a481-acdd5d6c1f67
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite (Flow) + Kling 4.0 Flash (sh030+sh040)
+  duration_seconds: 8
+  aspect_ratio: '9:16'
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 26.4
+shots:
+- shot_id: sh010
+  approved_for_generation: true
+  dialogue: Bao giờ anh cưới em?
+  image_prompt:
+    path: input/prompts/sh010-image.txt
+    sha256: d8f6c433f98ae598c9a496d57816e8a203a02377f3331f732f843626cd8fbdfd
+  motion_prompt:
+    path: input/prompts/sh010-motion.txt
+    sha256: 668e0b971b09ca3067902aa67a7385c0666a0a7005818df183ce161a0a6d231b
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/aodai-thanh-nghi-xoa-v3.jpg
+    sha256: 3d262ba51cc4e82afc8350dab8a246c0fb345b949405a1667a5fc60912814b17
+  first_frame: null
+  frame_status: missing_local
+  takes:
+  - take_id: take001
+    clip_id: null
+    status: accepted_editorial
+    file:
+      path: generated/sh010-flow-veo31-lite-take001.mp4
+    note: 'Flow ULTRA, Frames-direct tat Agent, Veo 3.1 Lite, 5cr, 7.93s, 720x1280, 24fps. Frame Nano Banana Pro tu frame two-shot Dreamina v002 + ref mat (Woman resting chin at table); video asset: Woman asking about marriage (chua ghi ID video). Khi dung: tat tieng Veo, long clone ThaoMy (ThaoMy-TikTok-7708358466150108423); doan dung trong master v7: 0-3.20s.'
+  flow_image_asset_id: 19ccfe6a-9c45-4b4e-88f1-df345610ba33
+- shot_id: sh020
+  approved_for_generation: true
+  dialogue: Mới quen một tuần! Cưới xin phải tìm hiểu kỹ chứ.
+  image_prompt:
+    path: input/prompts/sh020-image.txt
+    sha256: 9620dd0398355bd990fc13c0f56aa823e61af435b777574762c955c33594ab43
+  motion_prompt:
+    path: input/prompts/sh020-motion.txt
+    sha256: d607cf7ee4ca12c6631c229fea2433ad7b96c385a374a99a0755852e336f6a95
+  image_sources:
+  - path: input/references/thao-front-temp-v001.jpg
+    sha256: f9c75fe8ba0144f536bcc35cfd6dc9bfcdeebff8b2b6d8ec0d7901d491c5f889
+  first_frame: null
+  frame_status: missing_local
+  takes:
+  - take_id: take001
+    clip_id: null
+    status: accepted_editorial
+    file:
+      path: generated/sh020-flow-veo31-lite-take001.mp4
+    note: 'Flow ULTRA, Frames-direct tat Agent, Veo 3.1 Lite, 5cr, 7.93s, 720x1280, 24fps. Frame Nano Banana Pro (Man sitting at cafe table); video asset: Man talking about marriage (chua ghi ID video). Khi dung: long clone giong nam lay tu doan Kling sh040 (donor 6.50-9.35s, dang ky trong phien Thao-ep021-Kling); crop watermark 657x1168 tai (54,38); doan dung trong master v7: 3.20-8.20s.'
+  flow_image_asset_id: 82faa21e-2e94-49df-8360-05db8759ae20
+- shot_id: sh030
+  approved_for_generation: true
+  dialogue: Em có khoản tám trăm triệu. Cưới xong, mỗi đứa một nửa.
+  image_prompt:
+    path: input/prompts/sh030-image.txt
+    sha256: cde4189ef77e93e7918a9a048bb9cba7c154e93d164ad1fd364a8903f820ba35
+  motion_prompt:
+    path: input/prompts/sh030-motion.txt
+    sha256: e5ac5cf884e583f6c3ea7ca64ec566c0f94467880a537304e315fce6f30acbca
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/aodai-thanh-nghi-xoa-v3.jpg
+    sha256: 3d262ba51cc4e82afc8350dab8a246c0fb345b949405a1667a5fc60912814b17
+  first_frame: null
+  frame_status: missing_local
+  takes:
+  - take_id: take001
+    clip_id: null
+    status: accepted_editorial
+    file:
+      path: apprroved/sh030_and_sh040.mp4
+    note: 'Kling 4.0 Flash, 720p, 10s, 60cr, tu frame Dreamina v002; clip CHUNG chua ca sh030 va sh040 (My 00:01-00:04, Thao 00:06-00:09 trong clip), 720x1280, 24fps, 10.04s. Khi dung: giu tieng native (con dinh piano nhe - muc con mo), crop watermark 657x1168 tai (54,38); doan dung trong master v7: 8.20-18.23s.'
+  flow_image_asset_id: null
+- shot_id: sh040
+  approved_for_generation: true
+  dialogue: Anh tìm hiểu kỹ rồi. Chủ nhật này cưới luôn!
+  image_prompt:
+    path: input/prompts/sh040-image.txt
+    sha256: ed1bcc2adbdac5ce12fa0e1494716600edbdba05bab8793192d36903d61022e6
+  motion_prompt:
+    path: input/prompts/sh040-motion.txt
+    sha256: ab7eac8dddd80c0442accb22f47c9055989c77600d705d80b68af0570f944448
+  image_sources:
+  - path: input/references/thao-front-temp-v001.jpg
+    sha256: f9c75fe8ba0144f536bcc35cfd6dc9bfcdeebff8b2b6d8ec0d7901d491c5f889
+  first_frame: null
+  frame_status: missing_local
+  takes:
+  - take_id: take001
+    clip_id: null
+    status: accepted_editorial
+    file:
+      path: apprroved/sh030_and_sh040.mp4
+    note: 'Cung clip Kling voi sh030 (xem take001 cua sh030); Thao noi o 00:06-00:09 trong clip. Giong nam native cua clip nay la mau donor clone cho sh020.'
+  flow_image_asset_id: null
+- shot_id: sh050
+  approved_for_generation: true
+  dialogue: Thế anh lo bốn trăm nhé. Cuối tháng ngân hàng đòi rồi.
+  image_prompt:
+    path: input/prompts/sh050-image.txt
+    sha256: 72c738bf6defd3cf9359075a65eeb0b111d0ad6ef3ea37734884ddf647b59683
+  motion_prompt:
+    path: input/prompts/sh050-motion.txt
+    sha256: c76a22f7ed49d7d66173b89d43bde36ba801885160ad9eb16956c50090d83eb3
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/aodai-thanh-nghi-xoa-v3.jpg
+    sha256: 3d262ba51cc4e82afc8350dab8a246c0fb345b949405a1667a5fc60912814b17
+  first_frame: null
+  frame_status: missing_local
+  takes:
+  - take_id: take001
+    clip_id: b9c2f356-967d-4f8b-8aa5-89ace31eeb9e
+    status: accepted_editorial
+    file:
+      path: generated/sh050-flow-veo31-lite-take001.mp4
+    note: 'Flow ULTRA, Frames-direct tat Agent, Veo 3.1 Lite, 5cr, 7.93s, 720x1280, 24fps. Frame Nano Banana Pro (Woman sitting at cafe table); video asset: Woman speaking and drinking coffee. Khi dung: giu tieng native, crop watermark 657x1168 tai (54,38), cat bot duoi nhap nuoc theo lenh Richard 2026-12-03; doan dung trong master v7: 18.23-24.85s.'
+  flow_image_asset_id: null
+- shot_id: sh060
+  approved_for_generation: true
+  dialogue: null
+  image_prompt: null
+  motion_prompt: null
+  image_sources:
+  - path: input/references/thao-front-temp-v001.jpg
+    sha256: f9c75fe8ba0144f536bcc35cfd6dc9bfcdeebff8b2b6d8ec0d7901d491c5f889
+  first_frame: null
+  frame_status: missing_local
+  takes:
+  - take_id: take001
+    clip_id: f8289b46-1e0a-4aeb-840e-da436ffdc24e
+    status: accepted_editorial
+    file:
+      path: generated/sh060-flow-veo31-lite-take001.mp4
+    note: 'Shot phan ung them 2026-12-03 theo lenh Richard. Flow ULTRA, Frames-direct tat Agent, Veo 3.1 Lite, 5cr (24,975 -> 24,970), 8s, 720x1280, 24fps. Frame sua tu frame sh020 (Man sitting at cafe table) thanh bieu cam dung hinh ngac nhien; video asset: Man staring in stunned silence. Khong thoai. Khi dung: lay raw 3.75-5.25s (1.5s), thay tieng bang im lang, crop watermark 657x1168 tai (54,38); doan dung trong master v7: 24.85-26.40s.'
+  flow_image_asset_id: null

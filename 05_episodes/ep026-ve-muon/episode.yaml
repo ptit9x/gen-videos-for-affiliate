@@ -1,0 +1,144 @@
+schema_version: 2
+episode_id: ep026
+revision: 1
+title: "Về Muộn"
+editorial_status: script_approved
+flow_project: null
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: "9:16"
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 35
+shots:
+  - shot_id: sh010
+    approved_for_generation: false
+    dialogue: "Chị làm thêm đến 10 giờ, được cộng 450 nghìn. Đừng nhìn chị như thế."
+    image_prompt:
+      path: input/prompts/sh010-image.txt
+      sha256: 8814063002ac3f24556f9a4aa3c58693b8315ef44688cc80956a94f9dbdca30a
+    motion_prompt:
+      path: input/prompts/sh010-motion.txt
+      sha256: c232c1914b7f3c3bda1eb5580367f5fcb45faa791fd11f635cf9d816d075a687
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/wardrobe-sanjoli-white-maxi-ref.webp
+        sha256: "b16dae2e50afd2d2cfac0a09715986d779ed7c711136a19331a8da42bbd9baf4"
+    first_frame: null
+    frame_status: missing_local
+    flow_image_asset_id: null
+    takes: []
+  - shot_id: sh020
+    approved_for_generation: false
+    dialogue: "Chị đi làm thêm, không phải đi chơi. Sao mày hỏi bằng mắt thế?"
+    image_prompt:
+      path: input/prompts/sh020-image.txt
+      sha256: 41049e341d6d44b2c1e417cd883374bee5ee2202b423d20983dc7e56ba5d7bba
+    motion_prompt:
+      path: input/prompts/sh020-motion.txt
+      sha256: 1eb272f42e9261bc0082b48878085da6622ece8a88ab305c7f23af7e24e00447
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/wardrobe-sanjoli-white-maxi-ref.webp
+        sha256: "b16dae2e50afd2d2cfac0a09715986d779ed7c711136a19331a8da42bbd9baf4"
+    first_frame: null
+    frame_status: missing_local
+    flow_image_asset_id: null
+    takes: []
+  - shot_id: sh030
+    approved_for_generation: false
+    dialogue: "Cái nhìn một là đi đâu, hai là với ai. Cái thứ ba đòi mùi thịt."
+    image_prompt:
+      path: input/prompts/sh030-image.txt
+      sha256: 204a98b42accfec180a43b8d8ef3848697446b601217f751468fbfa4400c9780
+    motion_prompt:
+      path: input/prompts/sh030-motion.txt
+      sha256: 73b10d6d90d1179fc3cf23794ae57e09be458c64c14ffb357c26a7f07eed80cb
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/wardrobe-sanjoli-white-maxi-ref.webp
+        sha256: "b16dae2e50afd2d2cfac0a09715986d779ed7c711136a19331a8da42bbd9baf4"
+    first_frame: null
+    frame_status: missing_local
+    flow_image_asset_id: null
+    takes: []
+  - shot_id: sh040
+    approved_for_generation: false
+    dialogue: "Rồi. Tiền tăng ca hôm nay mua gân bò. Đừng nói ai cả."
+    image_prompt:
+      path: input/prompts/sh040-image.txt
+      sha256: e09cee28d182149f58df003178bbd28dd9937730c141a77d3110a8e140729506
+    motion_prompt:
+      path: input/prompts/sh040-motion.txt
+      sha256: 233800cc1456a6acd24ceb389dbb41af35dfcb6e97795aa2e6df42d67058c772
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/wardrobe-sanjoli-white-maxi-ref.webp
+        sha256: "b16dae2e50afd2d2cfac0a09715986d779ed7c711136a19331a8da42bbd9baf4"
+    first_frame: null
+    frame_status: missing_local
+    flow_image_asset_id: null
+    takes: []
+  - shot_id: sh050
+    approved_for_generation: false
+    dialogue: "Tiền làm thêm đầu tiên — bạn tiêu cho mình, hay cho đứa chờ mình về?"
+    image_prompt:
+      path: input/prompts/sh050-image.txt
+      sha256: 15a11c7795b17cbf6d79d7beb0977b1cea4aedf71d8462526d44f3c52967ba2f
+    motion_prompt:
+      path: input/prompts/sh050-motion.txt
+      sha256: f436deac2fb416573fc675ef6c79602352aa09801d55a2dbed4f4bdb9fb9cdd9
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/wardrobe-sanjoli-white-maxi-ref.webp
+        sha256: "b16dae2e50afd2d2cfac0a09715986d779ed7c711136a19331a8da42bbd9baf4"
+    first_frame: null
+    frame_status: missing_local
+    flow_image_asset_id: null
+    takes: []

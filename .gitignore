@@ -1,0 +1,19 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+06_automation/config.local.yaml
+.env
+.env.*
+!.env.example
+# Giữ cấu trúc run, bỏ log/snapshot/runtime có thể lớn hoặc chứa thông tin phiên.
+runs/*/
+
+# Media nặng không backup trong git (chốt 2026-12-08):
+# - reel tham khảo từ kênh ngoài, quyền dùng không rõ
+# - video chỉ sống local tới khi đăng, hash + clip ID trong episode.yaml là bằng chứng
+# File mp4 đã track trước đây vẫn được track (gitignore không ảnh hưởng file cũ);
+# muốn đưa mp4 mới vào git phải git add -f kèm lý do trong work-log.
+05_episodes/**/input/references/source-reel-*.mp4
+05_episodes/**/delivery/*.mp4
+05_episodes/**/generated/**/*.mp4

@@ -1,0 +1,155 @@
+schema_version: 2
+episode_id: ep019
+revision: 1
+title: Đơn Hàng Bí Ẩn
+editorial_status: draft
+flow_project: https://flow.google.com/project/42d4187f-4e5b-4d7c-aafc-bf82621178fd
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: '9:16'
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 27
+shots:
+- shot_id: sh010
+  approved_for_generation: true
+  dialogue: Ủa? Mình có đặt gì đâu ta?
+  image_prompt: null
+  motion_prompt:
+    path: input/prompts/sh010-motion.txt
+    sha256: f99b4fcf5d88887e4282ee6196115b7a04e66aa0f36d91b07159d45dc48b3785
+  image_sources:
+    - path: input/references/aff0009-01-post.jpg
+      sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
+  first_frame:
+    path: input/frames/sh015-frame-v2.png
+    sha256: 533ef02948fd66a5b21152d8ccbb9ed3c4e52345c45a4424b319819a1e9a12a1
+  frame_status: approved
+  takes:
+    - take_id: take001
+      clip_id: 9af04e98-f44b-41f7-a764-049a461405b5
+      status: rejected_editorial
+      file: null # Dọn 07/12/2026; path/hash giữ trong cleanup-all-episodes-2026-12-07.json
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Credit luc kiem tra 09:35 1/12: 50 (reset 09:32 3/12) — con ~40 sau khi gen. LUU Y: Flow khong co chon thoi luong, clip ra 8s thay vi 6s nhu ke hoach (cat con 6s luc dung). Whisper base: "Ua" [0.00-2.00] + "Minh co dac gi dau ta" [3.26-4.50] — du 7 tu dung thu tu ("dac" la nham dong am dat/dac cua Whisper), thoai khong voi/khong cat. Cua mo dung chieu, tay roi khoi tay nam tu nhien, khong nhac nen. Giong nu mien Bac chua xac minh bang tai — Richard quyet. Richard REJECT 1/12 09:50: mat khong giong ThaoMy. Flow: https://flow.google.com/project/42d4187f-4e5b-4d7c-aafc-bf82621178fd/edit/9af04e98-f44b-41f7-a764-049a461405b5'
+    - take_id: take002
+      clip_id: 4baaec33-7d95-48e9-868d-e54af4e1d120
+      status: rejected_editorial
+      file: null # Dọn 07/12/2026; path/hash giữ trong cleanup-all-episodes-2026-12-07.json
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.85s, 1080x1920, 24fps (ban 1080p sau upscale). Credit luc gen 10:06 1/12: 40, con ~30 sau clip. Whisper base: cau thoai LAP LAI 2 LAN — "Ua! Minh co dac gi dau ta? Minh co dac gi dau ta?" [0.00-4.34], "dac" la nham dong am dat/dac cua Whisper; nua sau clip (4.34-7.85s) khong co thoai. Veo tu them nhan van chuyen co barcode/chu gia tren thung (frame goc khong co nhan). Cua mo dung chieu, tay tren tay nam tu nhien, khong nhac nen, may tinh. Richard REJECT 1/12 10:21: mat van khong giong ThaoMy — lenh lam lai frame sh010. Flow: https://flow.google.com/project/42d4187f-4e5b-4d7c-aafc-bf82621178fd/edit/4baaec33-7d95-48e9-868d-e54af4e1d120'
+    - take_id: take003
+      clip_id: 3dac9e14-76f5-4c9a-a998-8aa1518bbff2
+      status: accepted_editorial
+      file:
+        path: generated/sh010-take003.mp4
+        sha256: 9cdba183c06d633d13b2c6f79a00a2aa70c5068faa3715900d1194992dec00d7
+      note: 'Kich ban cu: thung o cua, KHONG nguoi, My thoai off-screen. Frames-direct, Veo 3.1 Lite, 10cr, 7.85s, 1080x1920, 24fps (ban 1080p sau upscale; upscale cham ~13 phut, 4 lan thu dau khong ra file). Credit 30 -> 20 sau clip (reset 09:32 3/12). Frame dung sh015-frame-v2.png (asset 6057860f...). Whisper base: du 7 tu 1 lan dung thu tu "Ua? Minh co dat gi dau ta?" [0.00-4.00], khong lap; nua sau im. Thung nghieng len goc, dong day ro. KHONG nhan gia tren thung, khong nhac nen. LOI: tay + cang tay + chut mat nguoi phu nu lo ra tu mep phai ~1.2s, tay cham vao thung — pha luat "khong co ai". Veo them vet sang lanh (starburst) o goc duoi phai suot clip. Watermark "Voo" goc duoi phai (crop luc delivery). Richard DUYET TAM 1/12 13:41 (chap nhan loi tay tam thoi). GIONG: Richard lenh PHai LONG GIONG CLONE ThaoMy — tat han tieng Veo goc, long clone (skill ai_sitcom_dubbing, VieNeu v3 Turbo tren Colab T4); ban dubbed rieng, trinh duyet truoc khi rap master. DUB XONG 13:49: file generated/sh010-take003-dubbed.mp4 (sha 7eb62d9621b441335ebc9ccdbeed3350ebf269a60f7fc433bc09369a1930256d, 7.85s, 1080x1920). Clone ThaoMyVeo, VieNeu v3 Turbo, Colab T4 (session ep018-dub-sh010, da stop, slot da tra). Onset verify bang energy envelope 48kHz: P1 "Ua?" 1.55-1.85s, P2 "Minh co dat gi dau ta?" 2.30-4.35s — DInh chinh: Whisper bao [0.00-4.00] la smear, cua so thoai that la 1.55-4.35s. Tieng Veo goc tat han (mute, khong ducking), corr ro giong goc ~0. QC pass: Whisper co prompt nghe du 7/7 tu dung thu tu; envelope ban long chi co tieng trong 2 cua so, im hoan toan cho khac. Script edit/build_wordalign_sh010.py, bao cao edit/dub-qc-ep018-sh010.md + edit/wordalign/. Richard 2/12 11:48: "ok chap nhan dc" — DUYET ban long. Flow: https://flow.google.com/project/42d4187f-4e5b-4d7c-aafc-bf82621178fd/edit/3dac9e14-76f5-4c9a-a998-8aa1518bbff2'
+  flow_image_asset_id: null
+- shot_id: sh020
+  approved_for_generation: true
+  dialogue: Ủa?
+  image_prompt: null
+  motion_prompt:
+    path: input/prompts/sh020-motion.txt
+    sha256: 787a9988a462dcffe54f44ffe4f13411ed1c7bbfb313d999cd589bdbb82396af
+  image_sources:
+    - path: input/references/thao-my-face-front-v002.png
+      sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+    - path: input/references/thao-my-body-front-v003-face-v002-review.png
+      sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+    - path: input/references/um-red-dress-01-white-collar-pleated.jpg
+      sha256: d981e10ce18bd86f156496395c1fa6126a6f58aba7d017b5c06b7aaf26e046fc
+    - path: input/references/aff0009-01-post.jpg
+      sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
+  first_frame:
+    path: input/frames/sh020-frame-v1.png
+    sha256: 9ee351a65ade66f203d8c38dae1e6081b8561195491e60c3773d4c5ad2185d93
+  frame_status: approved
+  takes:
+    - take_id: take001
+      clip_id: 8c966ea7-da28-4ab4-85a2-9c92c3486420
+      status: needs_review
+      file: null # Dọn 07/12/2026; path/hash giữ trong cleanup-all-episodes-2026-12-07.json
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 8.00s, 720x1280, 24fps, 1K (kich thuoc goc, khong upscale). Credit 20 -> 10 sau clip (reset 09:32 3/12). AM THANH: Flow bao loi "Khong tao duoc am thanh" 3 lan — 2 lan prompt goc (co hat xi + "Ua?"), 1 lan prompt sua lai (bo hat xi, giu "Ua?") — ca 3 deu duoc hoan credit. Theo quyet dinh cua Bee: gen bang cai dat tat am thanh (fallback), clip IM HOAN TOAN (ffprobe: chi 1 stream video, khong co audio track); cai dat da tra ve OFF sau khi tai. Giong "Ua?" + tieng hat xi se them o hau ky (long clone + SFX) theo ke hoach san xuat. QC (Bee tu soi frame): giat minh RO — mat mo to, mieng chu O, nguoi nga ve sau, tay chong xuong san; mieng chu O hop de long "Ua?"; mat/vay/phong khach nhat quan, may tinh, khong chu gia, khong nhac. LOI: vet sang vang (starburst) lon o goc duoi phai thung trong ~2s dau, bien mat sau do. Watermark "Veo" goc duoi phai (crop luc delivery). DUB XONG 15:12 (worker): file generated/sh020-take001-dubbed.mp4 (sha 28fa66912b0f71a1277420d598fd9aed8f6eb1f08f9672afefacff2a9f44ba18, 8.00s, 720x1280). Giong clone ThaoMyVeo "Ua?" + hat xi Freesound jes5ika "sneeze.wav" CC0 (https://freesound.org/people/jes5ika/sounds/370761/). Dat theo HINH (clip goc im, khong co onset am thanh): mieng mo lan dau 2.29s — hat xi 1.55-2.25s, giong 2.29-2.74s, khop mieng chu O (kiem tra tung frame). Bee tu verify bang envelope: tieng chi o 1.6-2.2 (hat xi) va 2.3-2.7 (giong), im hoan toan cho khac; Whisper khong prompt nghe nham 1 tu ngan ("U eigen") — bao cao QC ghi Whisper co prompt nghe dung "Ua", envelope + lip-sync la chung cu chinh. Script edit/build_wordalign_sh020.py, bao cao edit/dub-qc-ep018-sh020.md + edit/wordalign-sh020/. DUB v2 18:19 (Richard: "hat xi xong moi ua chu" — v1 giong 2.29s chi cach hat xi 0.04s, khong co nhip, lai den truoc luc giat minh): giong doi sang 3.40-3.85s (tren luc giat minh 3.4-4.0s, cach hat xi 1.15s); file cung ten, sha moi f94ca48787f57beac387bdc6e61fe8b5a451c0a3f47c8526a47a831f124743a7 (v1 sha 28fa6691... con trong git commit 422f334). Bee tu verify envelope: tieng chi o 1.6-2.2 (hat xi) va 3.4-3.8 (giong), im hoan toan cho khac. Cho Richard nghe duyet ban long v2. [2026-12-02] Richard da xoa file trung gian sh020-take001-dubbed.mp4 tren may, giu sh020-take001.mp4. Flow: https://flow.google.com/project/42d4187f-4e5b-4d7c-aafc-bf82621178fd/edit/8c966ea7-da28-4ab4-85a2-9c92c3486420'
+    - take_id: take002
+      clip_id: bd305adf-2275-4d5c-9ccf-87bff4dfe06a
+      status: accepted_editorial
+      file:
+        path: generated/sh020-take002-dubbed-cut3s.mp4
+        sha256: 74b879c6be9aa984cd29d2ed7c02ec9fce943cce6db1307e9de2ce1704d945bb
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 8.00s, 720x1280, 24fps, 1K (kich thuoc goc, khong upscale). Credit 10 -> 0 sau clip (reset 09:32 3/12) — HET credit thang nay. LAN DAU LOI "Khong tao duoc am thanh" (cai dat "tra ve video khong co am thanh" dang OFF nen gen co tieng) — duoc hoan 10cr day du trong ~2 phut; bat cai dat ON roi dung "Thu lai" 1 lan thi thanh cong (net 10cr). Luc bat dau gen co hien thoang dialog "Khong co du tin dung" du so du = 10 = gia clip — van gen duoc binh thuong. Clip IM HOAN TOAN (ffprobe: chi 1 stream video, khong audio track). QC (Bee tu soi frame): giat minh RO tu ~2.0s — mat mo to, mieng chu O rong tu ~2.25s, tay phai nhat khoi san, nguoi nga ve sau; mat/vay/phong khach nhat quan, may tinh, khong chu gia, khong starburst. Watermark "Veo" goc duoi phai + vet sang nho hinh sao tren thung (crop luc delivery). Cai dat am thanh sau khi tai chua xac minh da tra ve OFF hay chua. Cho Richard duyet MAT. Richard 1/12 19:51: TAM DUOC 3s dau (duyet tam, status accepted_editorial) + lenh long tieng (hat xi xong moi "Ua"). DUB take002 XONG 19:54: file generated/sh020-take002-dubbed.mp4 (sha db53278209f52e63ecf3ddb431e0372e8ffcd26ca06633a5f1838c9fd6c8f6c2, 8.00s, 720x1280). Dung lai file giong clone ThaoMyVeo tu take001 + hat xi trim da commit (khong mo Colab, khong gen TTS moi). Timing do lai tren take002 (KHONG copy take001): mieng mo lan dau 0.38s, chu O day ~0.67s, giat minh ~1.0-2.5s — hat xi 0.05-0.75s, giong "Ua?" 2.00-2.45s, nhip 1.25s sau hat xi. LUU Y: hat xi CHUA xong thi mieng da mo (0.38s, giua tieng hat xi) — co ay nghe hat xi roi ha mieng giat minh; luat "hat xi xong moi ua" giu duoc o phia GIONG (xong hat xi 1.25s moi noi). Bee tu verify envelope: tieng chi o 0.1-0.7 (hat xi) va 2.0-2.4 (giong), im hoan toan cho khac. Script edit/build_wordalign_sh020_take002.py, bao cao edit/dub-qc-ep018-sh020-take002.md. Cho Richard nghe duyet ban long take002. Richard 1/12 20:20: take nay se phai cat giu khoang 3s dau khi rap master (mat chi tam duoc 3s dau) — ban long van dung duoc (giong 2.00-2.45s nam trong 3s dau); cat o ~3.0s, ngay sau giong + 1 nhip ngan. Ban cat review XONG 21:44: file generated/sh020-take002-dubbed-cut3s.mp4 (sha 74b879c6be9aa984cd29d2ed7c02ec9fce943cce6db1307e9de2ce1704d945bb, 3.00s, 720x1280) — cat cung tu ban long take002 o 3.00s (hard cut, khong fade); giong het 2.45s + 0.55s im truoc diem cat; Bee tu verify envelope: tieng chi o 0.1-0.7 + 2.0-2.4. Cho Richard review. Richard 1/12 21:48: "on" — DUYET ban cat 3s (ke ca ban long trong do). [2026-12-02] Richard da xoa file goc sh020-take002.mp4 (sha 0fa87535...) va sh020-take002-dubbed.mp4 (sha db532782...), chi giu lai ban cat 3s da duyet generated/sh020-take002-dubbed-cut3s.mp4 lam file local cua take002. Flow: https://flow.google.com/project/42d4187f-4e5b-4d7c-aafc-bf82621178fd/edit/bd305adf-2275-4d5c-9ccf-87bff4dfe06a'
+  flow_image_asset_id: null
+- shot_id: sh030
+  approved_for_generation: true
+  dialogue: Ơ? Ai gửi chó cho mình thế này?
+  image_prompt: null
+  motion_prompt:
+    path: input/prompts/sh030-motion.txt
+    sha256: 396d4fae0e02de19ad500c2f05728ba01da636c13ee270b2b665cd4d89f56ed7
+  image_sources:
+    - path: input/references/ghost-golden-front-v001.webp
+      sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+    - path: input/references/aff0009-01-post.jpg
+      sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
+  first_frame:
+    path: input/frames/sh030-frame-v1.png
+    sha256: 6ed116a63b3b5441d49fb45599d701d6e831b55cd09fd732e0264c1d2d39fbeb
+  frame_status: approved
+  takes:
+    - take_id: take001
+      clip_id: d65eeac0-1d17-4ce2-87cf-58a26b2d2740
+      status: accepted_editorial
+      file:
+        path: generated/sh030-take001.mp4
+        sha256: 2f1f3ab2609244f942ecb3275850d71640e77af63d5248c71a5f7c84d5a84e32
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps, 1K (kich thuoc goc, khong upscale). Credit 50 -> 40 sau clip (reset 09:32 3/12). AM THANH: gen co tieng ngay lan dau, KHONG loi "Khong tao duoc am thanh" — cai dat "tra ve video khong co am thanh" luc bat dau dang ON (sot tu sh020 take002 1/12), da tat OFF truoc khi gen sh030, xac minh van OFF sau khi tai xong sh050. Frame dung tu picker trong project (asset 0fd9b3f3-792d-4544-8e6c-ee934b559398, ban dup 1/2 — project co 2 bien the frame thung gan giong nhau). Whisper base co prompt nghe du 8 tu "O? Ai gui cho cho minh the nay?" dung thu tu. QC (Bee tu soi frame): Golden ngoi trong thung mo, nghieng dau ve phia may giua clip, chop mat; KHONG chu gia/nhan tren thung; may tinh, khong nhac nen. LOI: vet sang trang hinh sao (starburst) o goc duoi phai suot clip + watermark "Veo" goc duoi phai (crop luc delivery). Giong nu mien Bac chua xac minh bang tai — Richard quyet. Richard 2/12 09:54: "kha on" — DUYET take001 (ca hinh + giong Veo native). Flow: https://flow.google.com/project/42d4187f-4e5b-4d7c-aafc-bf82621178fd/edit/d65eeac0-1d17-4ce2-87cf-58a26b2d2740'
+  flow_image_asset_id: null
+- shot_id: sh040
+  approved_for_generation: true
+  dialogue: Khoan... không cho đổi trả là sao?
+  image_prompt: null
+  motion_prompt:
+    path: input/prompts/sh040-motion.txt
+    sha256: 3b4d5370483afbe035ff26908ee4495f0e61c73e30b33f449a2f6ac8475e0a64
+  image_sources: []
+  first_frame:
+    path: input/frames/sh040-frame-v1.png
+    sha256: 5990d50bbcbad41cb2d71d1f7ebf420ffd46074ca34298ce9fccb1c9d2f527d4
+  frame_status: approved
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh050
+  approved_for_generation: true
+  dialogue: Chị ơi, nhà mình có Netflix không?
+  image_prompt: null
+  motion_prompt:
+    path: input/prompts/sh050-motion.txt
+    sha256: 79d90ff3d9c0df92b3b5f8d05f2e502fc1500f4fad175cfa1348e9104e5d9a0f
+  image_sources:
+    - path: input/references/ghost-golden-front-v001.webp
+      sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+    - path: input/references/aff0009-01-post.jpg
+      sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
+  first_frame:
+    path: input/frames/sh050-frame-v1.png
+    sha256: 7d41f0bf8363855e0354b744f1e70ea6fb96510f0358f4e2fae8e15f56dfe938
+  frame_status: approved
+  takes:
+    - take_id: take001
+      clip_id: 6cdf1de2-a5f6-4f7f-bccd-710700e4fdd8
+      status: accepted_editorial
+      file:
+        path: generated/sh050-take001.mp4
+        sha256: 50f95fce651476f4cb705c01e0b18a59beebd8963eb06b5c81e587dd6c39ad04
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps, 1K (kich thuoc goc, khong upscale). Credit 40 -> 30 sau clip (reset 09:32 3/12). AM THANH: gen co tieng ngay lan dau, KHONG loi — thu giong Veo native cho Golden THANH CONG: Whisper base co prompt nghe dung 7 tu "Chi oi, nha minh co Netflix khong?" [0.00-5.00]. Giong nam tre mien Bac hay khong thi Richard nghe bang tai moi quyet (F0 khong chung minh duoc mien). Frame dung tu picker trong project (ban dup 1/2 — project co 2 bien the frame sofa gan giong nhau). QC (Bee tu soi frame): Golden nam thoai mai tren sofa be, dieu khien TV canh chan truoc, quay dau ve phia may, mo mieng noi ~4s; may tinh, khong nhac nen, khong chu gia. LOI: vet sang trang hinh sao nho o goc duoi phai + watermark "Veo" goc duoi phai (crop luc delivery). Richard 2/12 09:54: "kha on" — DUYET take001 (ca hinh + giong Veo native). Flow: https://flow.google.com/project/42d4187f-4e5b-4d7c-aafc-bf82621178fd/edit/6cdf1de2-a5f6-4f7f-bccd-710700e4fdd8'
+  flow_image_asset_id: null

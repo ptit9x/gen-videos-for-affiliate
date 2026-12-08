@@ -1,0 +1,1063 @@
+{
+  "date": "2026-12-07",
+  "authorization": "Richard: Dọn dư của tất cả các tập rồi push lên",
+  "scope": "Toàn bộ thư mục ep trong 05_episodes; giữ hồ sơ chữ, nguồn dùng chung, nguồn take chọn và phần chưa xác minh",
+  "deleted_files": [
+    {
+      "path": "05_episodes/ep004-chia-bill/input/frames/sh010-first-frame.jpg",
+      "bytes": 129967,
+      "sha256": "dece006820c40641de288f561cbb4261e8b2c22751a3d0871a18362982c19ebd",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep004-chia-bill/input/frames/sh030-first-frame.jpg",
+      "bytes": 128474,
+      "sha256": "b524653501d2895da1f2fe5f4113bcb362e9877f2286767510a8dac76461fc42",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep005-me-anh-bao/input/frames/sh020-first-frame-v2.jpg",
+      "bytes": 130239,
+      "sha256": "bf555e80d082b2a050b61c93f13bf0ea7af748d393eb41ed5a48ef36412c30c0",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep005-me-anh-bao/input/frames/sh020-first-frame.jpg",
+      "bytes": 152900,
+      "sha256": "47a1ed8e4e4687b1038d7f45c747d25b1069578b5697666efb7bc3ecc8260d0b",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/sh010-take004.mp4",
+      "bytes": 1657593,
+      "sha256": "de18da76e3f669f2ef87e800e3b7ece6c2e9ad8af8f28d2ccfa4682ae21f697a",
+      "reason": "Bản độ phân giải thấp trùng shot/take; giữ bản upscale nguồn và bản lồng được chọn"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/sh020-take003.mp4",
+      "bytes": 1652758,
+      "sha256": "dca7b56cd1156a0ac6d7f5ff74dddeb4b2b5532391e77eb8c0ace04e5893d017",
+      "reason": "Bản độ phân giải thấp trùng shot/take; giữ bản upscale nguồn và bản lồng được chọn"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/sh030-take002.mp4",
+      "bytes": 1914648,
+      "sha256": "ee57a41b67f2b4fc079d858c761023fc4482a09ced491ccf1f91386e5878efd8",
+      "reason": "Bản độ phân giải thấp trùng shot/take; giữ bản upscale nguồn và bản lồng được chọn"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/sh040-take003.mp4",
+      "bytes": 1748466,
+      "sha256": "2d71a7eb365dd23b2edf7a353c778533b0e876aeffa3907d298260b74e7a5546",
+      "reason": "Bản độ phân giải thấp trùng shot/take; giữ bản upscale nguồn và bản lồng được chọn"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh010-first-frame-v1-linen.jpg",
+      "bytes": 447417,
+      "sha256": "d48b7b8d2187b3995984268dfdf84722c8eb0ee37b7e18b0b2c223cd39055899",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh010-first-frame-v2-black.jpg",
+      "bytes": 397283,
+      "sha256": "cc02928254f59aa10e4d99ce30eac52e99ba39bfdb5fbd28f97d95f1e4a039f5",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh010-first-frame-v3.jpg",
+      "bytes": 401488,
+      "sha256": "ce0387b144b35b8c778558ab3921828dd682b8b7c6c54e92c58eb008aeef32b4",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh010-first-frame-v4-flow.jpg",
+      "bytes": 450444,
+      "sha256": "5b12a656288689ddb983b64e7c06a75087fabf65ac3c5b5b32f087b2aad72f44",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh010-first-frame-v5-flow.jpg",
+      "bytes": 380232,
+      "sha256": "3e38a09bd556f456b3b9235dbaa5eab5fd9d785f608d1b3fffaec8e1372ba5ca",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh010-first-frame-v6-crop.jpg",
+      "bytes": 287029,
+      "sha256": "7ed61229515f2197a3b8a2c86f3a2178bce270aca7fef951c172955dd3fa95e1",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh010-first-frame-v6-flow.jpg",
+      "bytes": 374617,
+      "sha256": "1601f509d339c624fd636f0e44cee2d61ee887d1e189aa81b615098817f9ad9f",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh020-first-frame-v1-glasses.jpg",
+      "bytes": 290447,
+      "sha256": "2d10bccb3eedaf98c1514fb0651a1aaa5477078ff7530c2f650e46ba781998a9",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh020-first-frame-v2.jpg",
+      "bytes": 384263,
+      "sha256": "afc1dc9631d311b8c11d751ce27b7672259ff01a8e39e6d9fb1ec72a51068259",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh020-first-frame-v3-wood.jpg",
+      "bytes": 400601,
+      "sha256": "106251494a01f16b7009e348b64d65511e53e49dc2d317fd64b0bc529eb5dddc",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh020-first-frame-v4-flow.jpg",
+      "bytes": 413816,
+      "sha256": "e7eee66f450fb87d77c35040328698383ede5ae81dc9f34266e09fe960a3f214",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh020-first-frame-v5-flow.jpg",
+      "bytes": 434016,
+      "sha256": "932ee7a573a62fd4bf3dfcfd589c70945bf374d18564b86b444ee332344e24f6",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh020-first-frame-v6-flow.jpg",
+      "bytes": 406029,
+      "sha256": "08323f4f27694a6dea52ac0780afed68b37baccefc9d53232e219d72dc216ce1",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh030-first-frame-v1-outdoor.jpg",
+      "bytes": 488730,
+      "sha256": "2a1ad164dcdff0550ee1d4361aa8589cb650d7788538b4b025bf9b27ad06e1c3",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh030-first-frame-v2.jpg",
+      "bytes": 382433,
+      "sha256": "d69c2263c5c19ccf9df9a62bddbea6a81039ceca96e97186f053404dbc2e8ed2",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh030-first-frame-v3-flow.jpg",
+      "bytes": 390475,
+      "sha256": "4e8bdbe01bc255adb8643f3a578466b4f2ab9b758a69a9da612017f28fab4671",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh040-first-frame-v1.jpg",
+      "bytes": 389810,
+      "sha256": "284938b024bcfddc7f58a4595c51c855d14be72fdd476b8ace627002c3d71d67",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh040-first-frame-v2-flow.jpg",
+      "bytes": 431936,
+      "sha256": "ae581a32126a83162eeba69de81f408ad3df36c78d32509125fc7fdf35fd911f",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh040-first-frame-v3-flow.jpg",
+      "bytes": 417807,
+      "sha256": "d15060f40faa25fa2ba281b0d0cab0043f21f7abc3fde822542d1a8144589a11",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/frames/sh040-first-frame-v4-flow.jpg",
+      "bytes": 431169,
+      "sha256": "554fda21c0bbc3562e2f4acea2c66229388789967c3ac1946de7ef09f5b8dbc4",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/generated/sh010-take001.mp4",
+      "bytes": 1655185,
+      "sha256": "f67ca9ab04dc14627e148cab6adca7bdc245a20113ee28a4d4082f192eaefe1b",
+      "reason": "Bản độ phân giải thấp trùng shot/take; giữ bản upscale nguồn và bản lồng được chọn"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/generated/sh020-take001.mp4",
+      "bytes": 2103480,
+      "sha256": "ccef0fbcb7c93728d77d1aa7c11c3a7affb608a66c42d07ea511fb18cc2073fd",
+      "reason": "Bản độ phân giải thấp trùng shot/take; giữ bản upscale nguồn và bản lồng được chọn"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/generated/sh030-take001.mp4",
+      "bytes": 1826734,
+      "sha256": "79ba5f47aa3e6431bf1ba2f608e2b265887395dbdabf16471dae7e3b544f81cb",
+      "reason": "Bản độ phân giải thấp trùng shot/take; giữ bản upscale nguồn và bản lồng được chọn"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/generated/sh040-take002.mp4",
+      "bytes": 1685867,
+      "sha256": "dac85dd6664be46d1cca97c3725e9c01a92dae8feac295ae8f939aa9d1f95169",
+      "reason": "Bản độ phân giải thấp trùng shot/take; giữ bản upscale nguồn và bản lồng được chọn"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/generated/sh050-take002.mp4",
+      "bytes": 1411156,
+      "sha256": "6096f96b0d37e39ee926cb41ec8a2c921903e8470761b49a0d7ec4e581e2c0b5",
+      "reason": "Bản độ phân giải thấp trùng shot/take; giữ bản upscale nguồn và bản lồng được chọn"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/input/frames/sh010-first-frame-v1-knit.jpg",
+      "bytes": 174190,
+      "sha256": "64bbd263bfa48512bfb3d2b561f34daa0a6a8d3f20687fe92a4decb4dd0d3566",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/input/frames/sh010-first-frame-v2-pastel.jpg",
+      "bytes": 113709,
+      "sha256": "bad5815e4ba42b8ec78b416316d5d73e9f74366abf0082554d40874bb5837960",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/input/frames/sh010-first-frame-v3-padded.jpg",
+      "bytes": 139830,
+      "sha256": "5554c1f09816fd9390bb38409b0829283e8144751faff52dd316d1f8df9eba36",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/input/frames/sh010-first-frame-v4-padded.jpg",
+      "bytes": 109769,
+      "sha256": "1979153eb8abb18b3f4e2dafbb150659f0608b8fec6cd00e038ccbc7ff18808e",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/input/frames/sh010-first-frame-v5-padded.jpg",
+      "bytes": 125542,
+      "sha256": "3e61814629a6b3c7bc62a7164875c93a4ad7578a66664502a4d54fc2ae5bb3f7",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/input/frames/sh030-first-frame-v1-knit.jpg",
+      "bytes": 186850,
+      "sha256": "52342eca9601ed9a650ebe5d9c120fe627cee90b149dc6bcba8b76d24369a2b7",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/input/frames/sh030-first-frame-v2-pastel.jpg",
+      "bytes": 109920,
+      "sha256": "63486b6437b18af66179783477fb60727899b1bbd25b0267348cb3339062484d",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/input/frames/sh030-first-frame-v3-padded.jpg",
+      "bytes": 147324,
+      "sha256": "4f28b734ec78d9bbef8ff215517c5f62028ea5a9a5fcb0bd14c03deb6c0e1b96",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/input/frames/sh030-first-frame-v4-padded.jpg",
+      "bytes": 109654,
+      "sha256": "f0e52f40033fea9dcd72863e03650a647cfc1158a3ae833d15351b90340a64a7",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/input/frames/sh030-first-frame-v5-padded.jpg",
+      "bytes": 115079,
+      "sha256": "72637f1fd8d2cb7648b74edf358cd220d0bd927abb4316ef115054513620ce71",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/nam-cafe-frame-v001.jpg",
+      "bytes": 812735,
+      "sha256": "73aa4b75410890dc3c9b20427da492cf509342cd5ca1321c5a3b7ed3c97a2ce0",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh010-first-frame-v1.jpg",
+      "bytes": 157932,
+      "sha256": "7ef9502130bdfa36fd348a2b121347a92eb7ad02c346cde6702fa941cac08801",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh010-first-frame-v2.jpg",
+      "bytes": 322874,
+      "sha256": "c15564739ad6c7496bce5864be06d1a48bb3867ee787e237549953a573bc2564",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh020-first-frame-v1.jpg",
+      "bytes": 149863,
+      "sha256": "424d7836d316b9381457582b7bcbd3651b64734941e839c27dda3b45b0422db2",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh020-first-frame-v2.jpg",
+      "bytes": 785020,
+      "sha256": "27d1eea31da462bdd314e943a491900fecda461b1f9601baf6ed7a43ca0cf460",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh030-first-frame-v1.jpg",
+      "bytes": 172923,
+      "sha256": "d36148ad32d98415fee04687f3a81c4fa51533172f78eadac4dd27b8275406ad",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh030-first-frame-v2.jpg",
+      "bytes": 266664,
+      "sha256": "7ea3fd8e76cc9a20c8926feccfcf6fd0d11595d5795650240f35ed1840190acb",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh040-first-frame-v1.jpg",
+      "bytes": 174622,
+      "sha256": "e4d195524d39420850e916521924bc24a06d67dddb32b0214897e1b448496208",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh040-first-frame-v2-flipped.jpg",
+      "bytes": 768277,
+      "sha256": "e3ec7d095c95df252851ef53e56ca1c026eacbb9887da4076631563a22b06d94",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh040-first-frame-v2.jpg",
+      "bytes": 781393,
+      "sha256": "3b138b65fdb288406850198f9c654d1bc6a02e9b09e7c2fdad9239624861b066",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh050-first-frame-v1.jpg",
+      "bytes": 147133,
+      "sha256": "31294ad8c6c4b30a0ac747d8a22412988a69b7627f7ec4c779a664b9d73c82ea",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh050-first-frame-v2.jpg",
+      "bytes": 264709,
+      "sha256": "eab20065b43855a9d18193150def6337c498475a7911f74107c6cffbf70fd7a4",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh060-first-frame-tight-nam.jpg",
+      "bytes": 61788,
+      "sha256": "dc64ae18e6fa78d85ac4c96a79e7fa01f7ccb6b52265b5993a0b933cb0573b2d",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh060-first-frame-v1.jpg",
+      "bytes": 230393,
+      "sha256": "066d95d873d5776e61286deea4ee1f24a018852c5e9d51fcf166e1db16f3486e",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh060-first-frame-v2.jpg",
+      "bytes": 767675,
+      "sha256": "3917c6c0b0efa647a61e711bcce62819d144f6c7e489d822daa372fc93fef2df",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh060-first-frame-v3.jpg",
+      "bytes": 641548,
+      "sha256": "4e3a1c16a0cddd72aa8468648209aeaa8dcbdd1576c1d367ff6c5b46f74117ad",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh060-first-frame-v4.jpg",
+      "bytes": 518851,
+      "sha256": "1b28faa4037e1b499b451908e4b541d7e34da9f37cd93f218092dbe6ee081b3b",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh060-first-frame-v5.jpg",
+      "bytes": 520613,
+      "sha256": "2d0f333063d2a30530fde67dc0f8de09b51689bedc1fc57dd346a4c76fd28cd0",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh060-first-frame-v6.jpg",
+      "bytes": 585782,
+      "sha256": "a41d3f1f8c1f9a681eda7f8057825a44d27a783fb9671ee683620a653f89ae7e",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh060-first-frame-v7.jpg",
+      "bytes": 505218,
+      "sha256": "0f03d06275cef46e48443b6573a7e78ab7bce398dc1fac5c967c9b628535969b",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh060-first-frame-v8.jpg",
+      "bytes": 538968,
+      "sha256": "f841c02124f258e769c74a122603b12a4c0de3fe83a8c59df0916f4d11962b39",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh070-first-frame-v1.jpg",
+      "bytes": 161229,
+      "sha256": "79d76e2d4f2389996bddb02dd9bcf72bdaa36fc13d806d753732a7b18e9a03db",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/frames/sh070-first-frame-v2.jpg",
+      "bytes": 234701,
+      "sha256": "05d1b308ac331a0917ef38cfd82fddcb085c121f6d84e2c49a6a9296b279884a",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep010-love-bombing/generated/sh010-take003.mp4",
+      "bytes": 2587247,
+      "sha256": "8ce3e34f544029a4f701715b3e2c57f5b75e9b842aff091a53b44543851ba3f9",
+      "reason": "Bản độ phân giải thấp trùng shot/take; giữ bản upscale nguồn và bản lồng được chọn"
+    },
+    {
+      "path": "05_episodes/ep010-love-bombing/generated/sh020-take001.mp4",
+      "bytes": 2612368,
+      "sha256": "a2d9bc8ec632b5042ec45be93deb532edb4c71ce561c842b4d54920a58dcbcd3",
+      "reason": "Bản độ phân giải thấp trùng shot/take; giữ bản upscale nguồn và bản lồng được chọn"
+    },
+    {
+      "path": "05_episodes/ep010-love-bombing/generated/sh030-take002.mp4",
+      "bytes": 2137233,
+      "sha256": "8688d27bed9ca5198bbdad081bfdad4fa7e9b7abdaf6e088bf370d8b2e824ab0",
+      "reason": "Bản độ phân giải thấp trùng shot/take; giữ bản upscale nguồn và bản lồng được chọn"
+    },
+    {
+      "path": "05_episodes/ep010-love-bombing/input/frames/sh010-first-frame-v1.jpg",
+      "bytes": 257836,
+      "sha256": "cc0e7886b9652c57d4252c9faa39cc6dc8ddcd78475f0674a2645d7dcc60a857",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep010-love-bombing/input/frames/sh010-first-frame-v2.jpg",
+      "bytes": 225824,
+      "sha256": "b260177460d13e7c4b291588229b27127916cf8e5be59032d00973a6a976124d",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep010-love-bombing/input/frames/sh020-first-frame-v1.jpg",
+      "bytes": 272518,
+      "sha256": "cd44e6032b66c327fe65ee33ab640859e2adb7203f1766e8ebf3b227a12b4763",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep010-love-bombing/input/frames/sh020-first-frame-v2.jpg",
+      "bytes": 243325,
+      "sha256": "c25b905b207e9f5a27272707d3d8a63ecb6f1fb974af6547a7f2f67ee1ed7206",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep010-love-bombing/input/frames/sh030-first-frame-v1.jpg",
+      "bytes": 224891,
+      "sha256": "ca20fcb005fde03bc9b207657cebefb373d1b2ad49590131b9c9c624977a2921",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep010-love-bombing/input/frames/sh030-first-frame-v2.jpg",
+      "bytes": 239847,
+      "sha256": "357709a82308aef542b12935dcb704b727ef6e8f71c86dda2753bd7442cd5c3c",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/delivery/ep011-cover-alt-sh020-1p6.jpg",
+      "bytes": 165995,
+      "sha256": "ded96b700243f74ab9c2ca8052e8d36c6687e735d757f9425d842012021d79be",
+      "reason": "Ảnh bìa trùng byte bản bìa chính được giữ"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/delivery/ep011-cover-v1-rejected.jpg",
+      "bytes": 510904,
+      "sha256": "011f463dc00f22c47fdace79dd2233563df8fe3c200641cb5b5a9aea210c7c24",
+      "reason": "Ảnh bìa được ghi rõ rejected"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/wordalign/sh020-aligned.wav",
+      "bytes": 761324,
+      "sha256": "ae46d80ba6ce31562710ad38e4312a44461ed7ff512bc076b8be7f976400a12f",
+      "reason": "Audio căn chỉnh trung gian; bản lồng đã mux vào clip được chọn"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/generated/sh010-take001.mp4",
+      "bytes": 3057712,
+      "sha256": "e1402988f53f03d0be456cf06e3c9382ace675701d872f35790e6e12d56601b2",
+      "reason": "Bản độ phân giải thấp trùng shot/take; giữ bản upscale nguồn và bản lồng được chọn"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/generated/sh020-take001.mp4",
+      "bytes": 3537545,
+      "sha256": "3bb1a1b8665540ddfa404d103f7cc7849eeb72ce2958f905670ba35a6df165da",
+      "reason": "Bản độ phân giải thấp trùng shot/take; giữ bản upscale nguồn và bản lồng được chọn"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/generated/sh030-take002.mp4",
+      "bytes": 2387007,
+      "sha256": "01d7820ed9a9dbfc23396ff271c543e7fddf76dee8d8a7794b31bb3e7509491e",
+      "reason": "Bản độ phân giải thấp trùng shot/take; giữ bản upscale nguồn và bản lồng được chọn"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/generated/sh040-take001.mp4",
+      "bytes": 2653199,
+      "sha256": "0575057d97b425af002e87d4b2e6d3731cca39117bc337d3513b334952e299a0",
+      "reason": "Bản độ phân giải thấp trùng shot/take; giữ bản upscale nguồn và bản lồng được chọn"
+    },
+    {
+      "path": "05_episodes/ep012-flex/edit/wordalign/sh020-aligned.wav",
+      "bytes": 761324,
+      "sha256": "8e269a577005fef681a29143e6f912d42cfb2c97dc7ee88ae7c08eb4937f9800",
+      "reason": "Audio căn chỉnh trung gian; bản lồng đã mux vào clip được chọn"
+    },
+    {
+      "path": "05_episodes/ep012-flex/edit/wordalign/sh020-take005-aligned.wav",
+      "bytes": 761324,
+      "sha256": "a4af0484cd44666aa10fed6255db935505ac0c4e9dc2e93f995413d593d36958",
+      "reason": "Audio căn chỉnh trung gian; bản lồng đã mux vào clip được chọn"
+    },
+    {
+      "path": "05_episodes/ep012-flex/edit/wordalign/sh040-aligned.wav",
+      "bytes": 761324,
+      "sha256": "a0e27ed0d6b3401ec4b33eb1c88e138179c13a06ffe337b9eef49a976b5444d3",
+      "reason": "Audio căn chỉnh trung gian; bản lồng đã mux vào clip được chọn"
+    },
+    {
+      "path": "05_episodes/ep012-flex/input/frames/sh010-frame-v1.jpg",
+      "bytes": 132233,
+      "sha256": "ffb31434c4d51e6593ddbbe247dc533dc881346eb4b9eafe238e4d7c9c088ad1",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep012-flex/input/frames/sh020-frame-v1.jpg",
+      "bytes": 172048,
+      "sha256": "f5673908281df6d0d8eb5ac00f0deafbf64fc3eb56ea84ac00b01d5d55f9b514",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep012-flex/input/frames/sh020-frame-v2.jpg",
+      "bytes": 175109,
+      "sha256": "56ab98a354ddf5a1e306245a00419ef0e17952c21f0a98c6c62b46c576001bdf",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep012-flex/input/frames/sh020-frame-v3.jpg",
+      "bytes": 42296,
+      "sha256": "4f07d75886dec2c0c53312a7ec65902b25205f8d208b233eb136693459ab3769",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep012-flex/input/frames/sh030-frame-v1.jpg",
+      "bytes": 120413,
+      "sha256": "89d2bb5e48165b2905acef5b399571e0a5f23889c613504dc4d5938f259f5701",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep012-flex/input/frames/sh040-frame-v1.jpg",
+      "bytes": 172200,
+      "sha256": "bd12340fd8915e889a97284f8ea79fc8b076db062435bb957880d7117b99ca0d",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep012-flex/input/frames/sh040-frame-v2.jpg",
+      "bytes": 181422,
+      "sha256": "f5a6995d63a452ae11b0761f2134d7576236427033cb17149ed46a740ac343cc",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep012-flex/input/frames/sh040-frame-v3.jpg",
+      "bytes": 162230,
+      "sha256": "0cb787c1f9dc2eab56c70ba05cf541abb57070e9ffacc40faeddc18515906a66",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep012-flex/input/frames/sh040-frame-v4.jpg",
+      "bytes": 167283,
+      "sha256": "d93117b05f6b75a1fa76093893b9658f73d19d23461e6d874c1e26d499e8128b",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep013-chi-biet-de-thuong/generated/sh040-take002.mp4",
+      "bytes": 2401940,
+      "sha256": "b0a508ecc14882ba0b0ac3465311a82f0c272041d806df8de2d1e3abb23f308b",
+      "reason": "Bản độ phân giải thấp trùng shot/take; giữ bản upscale nguồn và bản lồng được chọn"
+    },
+    {
+      "path": "05_episodes/ep013-chi-biet-de-thuong/input/frames/sh010-frame-v1.jpg",
+      "bytes": 288004,
+      "sha256": "fd6bb347710cee3f24a8bbfc269a4dd9cb18fdce6174aca465cd1d8c2f7bb58b",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep013-chi-biet-de-thuong/input/frames/sh010-frame-v2.jpg",
+      "bytes": 464048,
+      "sha256": "24c74ae7615a6a2dd596552502447d8aeca2095297eb11e1e21741621da81c66",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep013-chi-biet-de-thuong/input/frames/sh020-frame-v1.jpg",
+      "bytes": 307745,
+      "sha256": "3c28f1335f37f4d2bc5573c460d338b7217a6df890b9a83ade6472aa9b51e5ac",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep013-chi-biet-de-thuong/input/frames/sh020-frame-v2.jpg",
+      "bytes": 414334,
+      "sha256": "59752aa592024645616d242680076d3561dbf7fce45d3d70f06dc7eb6f594db9",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/wordalign/sh020-aligned.wav",
+      "bytes": 761324,
+      "sha256": "2fae06e796feb2c69a40d988b08e0f702a84427db92f3d9013204297f825fc27",
+      "reason": "Audio căn chỉnh trung gian; bản lồng đã mux vào clip được chọn"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/input/frames/sh010-frame-v1.png",
+      "bytes": 2477653,
+      "sha256": "149168b46264739f2e108e90a2a4493defd9c5130a13de314b56de075d7ef27d",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/input/frames/sh010-frame-v2.png",
+      "bytes": 2669322,
+      "sha256": "b4005b4cb737ba5b6b999ec4c3a1233356d2f00e625e84213123885c73b0985a",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/input/frames/sh030-frame-v1.png",
+      "bytes": 2655055,
+      "sha256": "03dafe8186ba4254ad91bb270e55308fef9f51bfe347626a9c86c92606d433e7",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep016-last-christmas/edit/wordalign/sh020-aligned.wav",
+      "bytes": 753644,
+      "sha256": "4a40b57992e849390ba5a2ce6bcdd98a1bfc9476dfe256dfd9ca8ac1f06ce5b2",
+      "reason": "Audio căn chỉnh trung gian; bản lồng đã mux vào clip được chọn"
+    },
+    {
+      "path": "05_episodes/ep017-bao-gio-lay-chong/delivery/ep017-master-1080p.mp4",
+      "bytes": 15424005,
+      "sha256": "74516aefbc1b3198d51633f6a1958b137ed460501745a554b6931fad83e0c8ab",
+      "reason": "Bản cuối đã có bằng chứng published cả hai nền tảng trong publications.csv ngày 01/12; giữ nguồn đã chọn và SRT"
+    },
+    {
+      "path": "05_episodes/ep018-no-800-trieu/.DS_Store",
+      "bytes": 6148,
+      "sha256": "5b597554f700dfd96a522aa0a2486b73943c15aff6ccebc7f5a04d3838002e86",
+      "reason": "Metadata Finder không phục vụ sản xuất"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/delivery/ep018-master-1080p.mp4",
+      "bytes": 14963638,
+      "sha256": "cea5c787d54cb082433f285ae8e713c863486257e05ee0aa2361dc9aeaebf66e",
+      "reason": "Master v1 đã được thay bằng v2; giữ v2 do trạng thái duyệt cần đối soát"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/face-grid4-1.2-3.6s.png",
+      "bytes": 2570149,
+      "sha256": "45d75e0d7373a9125a697901f62aa410b1c7228d07ac7a07992fa279141231ba",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/face-grid5-0-1.5s.png",
+      "bytes": 1474152,
+      "sha256": "1b1e01811b9f4c4c75c25eb23366f6831977fb7045b453a90ae1a9893a97bcff",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/lip-strip-1.9-2.45s.png",
+      "bytes": 236345,
+      "sha256": "ef1917c740ce03debbdac91f846e341a1b270e4ee7e1bed03655801c2dd6b618",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/mouth-strip2-0.25-0.67s.png",
+      "bytes": 312233,
+      "sha256": "83097ec817bf600d02ba0e65965a2b9a1083c4ea4f1fa0ff85499cb0f6ce5ee0",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-001.jpg",
+      "bytes": 19639,
+      "sha256": "a9f63e81aceaf5b8dc461293c53ea97e65f6487a466ccecadadc48b7c66c0359",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-002.jpg",
+      "bytes": 25405,
+      "sha256": "1a8723901b84ec2922f9d3b4b8416bf7048151b45077baa7635f30581ab1a1fe",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-003.jpg",
+      "bytes": 40615,
+      "sha256": "87a5ad044272bdc28a81fa2ea298cc59959f7043ddada45cf91da5494c0ac24b",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-004.jpg",
+      "bytes": 40950,
+      "sha256": "7bfea959713afbf2bdc9f70a7ee6a18b3e3515fb8494587c3427f8e6d5418edc",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-005.jpg",
+      "bytes": 40786,
+      "sha256": "49ec3dc75af497c825dbf731d044afe9a41bf38dea0b03409a05b220a1147e53",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-006.jpg",
+      "bytes": 25942,
+      "sha256": "089d7d5f9db0a9a2008439fd04e646a50d09a8b023b92ec29336b2fbb1a51cb1",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-007.jpg",
+      "bytes": 19512,
+      "sha256": "2d3749c76b7c7dfaaa3b7b45e196fe83a44a17f4d1c49b41815e38a65f5f6f35",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-008.jpg",
+      "bytes": 16570,
+      "sha256": "b8f1235364b14d428c90ba5ca98efc1bf87c373ee1d832098fc1f51d095a49c6",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-009.jpg",
+      "bytes": 14466,
+      "sha256": "16d2c862bcd9be1ed2f1981a21e4e031b9f7b6d0bbd2c0cf1dfa8ce56f864474",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-010.jpg",
+      "bytes": 12803,
+      "sha256": "32ee2716ff295575777d152c6f01987f22f4564053f693a32d5b32f2ab617d3a",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-011.jpg",
+      "bytes": 11109,
+      "sha256": "6b55d90d004947fc5923aa81c0b23df288487d93b10ad58b010932cbb4066f4e",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-012.jpg",
+      "bytes": 10350,
+      "sha256": "f6cb60c69117a05d465840126d90b93ac63143a46845f98799d6cf5be3265b39",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-013.jpg",
+      "bytes": 9749,
+      "sha256": "74a4c0bf855c97b96432976cda58567d7227171343ff9b846eb867bf6834b4d4",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-014.jpg",
+      "bytes": 9380,
+      "sha256": "f010834e814afea72c5de0578a38b332727663f47fd458fad37330e5baac276a",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-015.jpg",
+      "bytes": 8704,
+      "sha256": "df2c8ff8aa81b8acf96d59b1edd779adcdc07ea0c1c47dcd39f79c838b462787",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-016.jpg",
+      "bytes": 8507,
+      "sha256": "78cfd4ee17cbbdadcf8cbd6e2f0cdb065bc334d79b194a2671586c7c6a544224",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-017.jpg",
+      "bytes": 8531,
+      "sha256": "0a6c41a425ba1110a85527c577b988c806bb254e658a3c20f621ba5de7e8e08a",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-018.jpg",
+      "bytes": 8509,
+      "sha256": "e3d039e74fe60d15e93b9e48272f2c9806d240a7aaa802f73b2adeae3d6ba191",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-019.jpg",
+      "bytes": 8482,
+      "sha256": "dd1c3441b7bd38d84c50dfa31a20962d3b94ec3795322517fbb39c2c9fe69460",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-020.jpg",
+      "bytes": 8486,
+      "sha256": "e11fb77be00e099e21727657615649be7424f3957a4a02c9fb4ae0073e2cbf35",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-021.jpg",
+      "bytes": 8500,
+      "sha256": "ae4b4faed04ff8eeb91a86e3165f224968f992d3820e6ff437a4bdaa51294db6",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-022.jpg",
+      "bytes": 8465,
+      "sha256": "2601d0e95c7b9056ab1f556578625be423673f3d5b1d60f4e23253d3d1efc3fa",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-023.jpg",
+      "bytes": 8480,
+      "sha256": "1f6203b350e37ddbf7dceb6bbe6464d794b5bd8430f09f16687a2e19a1bbed33",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-024.jpg",
+      "bytes": 8417,
+      "sha256": "ec253f92a4de071c7b0ef332e1c6f01a5a0954dac8cf00e7658de53f667c9125",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-025.jpg",
+      "bytes": 8391,
+      "sha256": "7600e78291226f0db6796e621ce6eb3879fe0b48fdef9dc6024ab8ac3b25ab4f",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-026.jpg",
+      "bytes": 8403,
+      "sha256": "1d59b627031a2c065f459195b7c4c9bc23946a913a3f1cbb23902e31476f37a6",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-027.jpg",
+      "bytes": 8397,
+      "sha256": "d07789238fc6023cb98ed5fa632abc55d0df31800775422de65f80b62fd3891f",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-028.jpg",
+      "bytes": 8360,
+      "sha256": "df853cd4b2ad4b160cd2363525f2b28516181dc33bf42e39741a499522d0ccd4",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-029.jpg",
+      "bytes": 8356,
+      "sha256": "c8cd02e1a6d5f813017e23414595b744a2de2d481b7ac8e99ebd80ccb7cdd33b",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-030.jpg",
+      "bytes": 8353,
+      "sha256": "2e19e21f0b9806c96d748b6805601e19034366dd22df25907a9f9edb7201d829",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-031.jpg",
+      "bytes": 8366,
+      "sha256": "3fd48a5cb37114a935cd33c2370b1931908d7a7b2fdc35b8731620571b68b23e",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/qc-take002/strip-032.jpg",
+      "bytes": 8334,
+      "sha256": "33c04c652f3629f22e9384c57666be294053e2f7a08735aef73fc976545be329",
+      "reason": "Ảnh QC/thử trung gian; giữ báo cáo chữ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/wordalign-sh020-take002/sh020-take002-aligned.wav",
+      "bytes": 768044,
+      "sha256": "7ad3bf547201bdab73bddb3e742e473019a0dca62dd435c325b23ff8ef77c699",
+      "reason": "Audio căn chỉnh trung gian; bản lồng đã mux vào clip được chọn"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/wordalign-sh020-take002/sneeze-trim.wav",
+      "bytes": 134478,
+      "sha256": "9903a3192a2e426c05b77290ae6db710001a2b14e2cc20720ff518f5d959aabb",
+      "reason": "Audio căn chỉnh trung gian; bản lồng đã mux vào clip được chọn"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/wordalign-sh020-take002/tts-Ua-raw.wav",
+      "bytes": 43278,
+      "sha256": "6aab4375fcddd3bb9463ba1dd6f7b934bb30bfa1a178002847532eeee461bdab",
+      "reason": "Audio căn chỉnh trung gian; bản lồng đã mux vào clip được chọn"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/wordalign-sh020/sh020-aligned.wav",
+      "bytes": 768044,
+      "sha256": "3122891d995eec9e4d146db97e71ee7cb3a826c8412c7a7903962538c58408fd",
+      "reason": "Audio căn chỉnh trung gian; bản lồng đã mux vào clip được chọn"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/wordalign-sh020/sneeze-trim.wav",
+      "bytes": 134478,
+      "sha256": "9903a3192a2e426c05b77290ae6db710001a2b14e2cc20720ff518f5d959aabb",
+      "reason": "Audio căn chỉnh trung gian; bản lồng đã mux vào clip được chọn"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/wordalign-sh020/tts-Ua-raw.wav",
+      "bytes": 43278,
+      "sha256": "6aab4375fcddd3bb9463ba1dd6f7b934bb30bfa1a178002847532eeee461bdab",
+      "reason": "Audio căn chỉnh trung gian; bản lồng đã mux vào clip được chọn"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/wordalign/sh010-aligned.wav",
+      "bytes": 753644,
+      "sha256": "448cf63c55bec08e57c52fe44862b9b0a9cd717c5398604d273998a01edbf24a",
+      "reason": "Audio căn chỉnh trung gian; bản lồng đã mux vào clip được chọn"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/wordalign/tts-P1-raw.wav",
+      "bytes": 33244,
+      "sha256": "b86cdfefe60e6ac6528e54daa384d82c5234e75f0b7a81858d06e36a86e63875",
+      "reason": "Audio căn chỉnh trung gian; bản lồng đã mux vào clip được chọn"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/edit/wordalign/tts-P2-raw.wav",
+      "bytes": 207464,
+      "sha256": "f37a9c8651a43e4ff9057010fac3c7cca5c13a628c513d47791b423669739529",
+      "reason": "Audio căn chỉnh trung gian; bản lồng đã mux vào clip được chọn"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/generated/sh010-take001.mp4",
+      "bytes": 1837121,
+      "sha256": "fc994459b0aba51f03920dd82b825c946766064c75b422fefea9384c43ff0529",
+      "reason": "Take không được chọn trong manifest; giữ take đã chọn và bản lồng"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/generated/sh010-take002.mp4",
+      "bytes": 5476540,
+      "sha256": "0570d6c3abb4831e1c517e415737db049d46c33731749a02089a67e54c74d586",
+      "reason": "Take không được chọn trong manifest; giữ take đã chọn và bản lồng"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/generated/sh020-take001.mp4",
+      "bytes": 1651930,
+      "sha256": "3ac946f354c80633b6df0c949f9e485e9c5ec8692420f8737d1d871afcc6c03e",
+      "reason": "Take không được chọn trong manifest; giữ take đã chọn và bản lồng"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/input/frames/sh010-frame-v3.png",
+      "bytes": 7616630,
+      "sha256": "3eadfa595f492cecf185329d4d7b76b73a7a826be4fbff71f8473e08174a84ec",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/input/frames/sh015-frame-v1.png",
+      "bytes": 8485697,
+      "sha256": "6b67a99a2cac1394c0c9125404aac7aea70ba35dba3355e6ed1db4aec1745c70",
+      "reason": "Frame phiên bản cũ, không phải first_frame hiện hành; đã đối chiếu tham chiếu ngoài tập"
+    }
+  ],
+  "retained_uncertain": [
+    {
+      "path": "05_episodes/ep018-no-800-trieu/input/frames/ep021-dreamina-frame-test-r04-v001.jpeg",
+      "reason": "Frame thử ep018 chưa đủ ánh xạ với bản chọn"
+    },
+    {
+      "path": "05_episodes/ep018-no-800-trieu/input/frames/ep021-dreamina-frame-test-r04-v002.jpeg",
+      "reason": "Frame thử ep018 chưa đủ ánh xạ với bản chọn"
+    },
+    {
+      "path": "05_episodes/ep018-no-800-trieu",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep020-em-co-ten-roi",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep021-ai-moi-la-chu-nhan",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep022-lau-quanh",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep023-phi-giu-bi-mat",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep024-ai-bay",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep025-hang-moi",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep026-ve-muon",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep027-nhan-chung",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep028-tan-lam",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep029-nghe-chon-loc",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep030-di-dao",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep031-anh-tu-nhien",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep032-ai-goi",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep033-choi-tron-tim",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep034-doi-vai",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep035-chi-noi-khong-lam",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep036-ngu-khong-ngay",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep037-nguoi-mot-tay",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep042-gym",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    },
+    {
+      "path": "05_episodes/ep043-cuop-dep-trai",
+      "reason": "Giữ nguồn/frame chờ dùng và hồ sơ; không suy ra tài nguyên dư từ thiếu bản local hoặc trạng thái scheduled"
+    }
+  ],
+  "total_bytes": 137167194,
+  "validation": {
+    "new_failing_episodes": [],
+    "pre_existing_failing_episodes": [
+      "05_episodes/ep006-hen-ho-voi-ai",
+      "05_episodes/ep007-kham-benh",
+      "05_episodes/ep009-gio-hang",
+      "05_episodes/ep010-love-bombing",
+      "05_episodes/ep011-noi-xau-ex",
+      "05_episodes/ep012-flex",
+      "05_episodes/ep013-chi-biet-de-thuong",
+      "05_episodes/ep016-last-christmas",
+      "05_episodes/ep018-no-800-trieu",
+      "05_episodes/ep019-don-hang-bi-an",
+      "05_episodes/ep020-em-co-ten-roi",
+      "05_episodes/ep021-ai-moi-la-chu-nhan",
+      "05_episodes/ep022-lau-quanh"
+    ],
+    "method": "Validator mặc định trước/sau; không chạy generation/edit hoặc media QC"
+  }
+}

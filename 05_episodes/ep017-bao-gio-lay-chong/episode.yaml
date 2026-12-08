@@ -1,0 +1,137 @@
+schema_version: 2
+episode_id: ep017
+revision: 1
+title: "Bao giờ lấy chồng"
+editorial_status: script_approved
+flow_project: https://flow.google.com/project/32a1fa8f-d196-4f03-95db-decbfa184f07
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: "9:16"
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 32
+shots:
+  - shot_id: sh010
+    approved_for_generation: true
+    dialogue: "Tết này về, cô Hai chắc chắn hỏi: Bao giờ lấy chồng?"
+    image_prompt:
+      path: input/prompts/sh010-image.txt
+      sha256: 839695a99ad8e15d761e2e90e31214ad2acbef5c3767839ea3543c06a74bbe8a
+    motion_prompt:
+      path: input/prompts/sh010-motion.txt
+      sha256: 8a9043b509fac6df309e5dd7431c207c358ea8789c2775d37cfced460d9f4ad7
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+    first_frame:
+      path: input/frames/sh010-frame-v1.png
+      sha256: fe2521266259876c65111304c7157ae2a7cfa2d0213a8bca7739b7d5408bee66
+    frame_status: approved
+    flow_image_asset_id: null
+    takes:
+      - take_id: take001
+        clip_id: d9b1f9f9-1805-4673-b05e-b2bab2f47d44
+        status: accepted_editorial
+        file:
+          path: generated/sh010-take001-dubbed.mp4
+          sha256: c95176a5378f30fff93d17c96067096638377f833baaee064f17fa3fbb036d16
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Whisper base: du 12 tu dung thu tu (nham dong am "cua"/"co" cua Whisper) — Richard xem 09:05 che mat "khong giong lam", lenh cat 1.5s cuoi + long giong clone ThaoMy. Dub 30/11: cat con 6.43s (154 frames), long clone ThaoMyVeo (VieNeu v3 Turbo, Colab T4, session ep017-dub-sh010) — file generated/sh010-take001-dubbed.mp4, 6.43s, mono 48kHz; native tat han (corr per-channel vs native am, corr vs track clone da can = 1.000). Whisper base tren ban long: du 12 tu dung thu tu (4 lech dong am la artifact Whisper tren giong clone; prompted khoi phuc dung cau). QC DAT — Richard duyet ban long 14:40 ("ok do").'
+  - shot_id: sh020
+    approved_for_generation: true
+    dialogue: "Dạ chưa cô, con đang ế nhưng ế có chọn lọc ạ."
+    image_prompt:
+      path: input/prompts/sh020-image.txt
+      sha256: e1e07e707b975f9ade32e06112d17e02323a81e6f429b2ba7ae3a90d6ed7c3a9
+    motion_prompt:
+      path: input/prompts/sh020-motion.txt
+      sha256: eab04804f6d0ec9ef769cebb95eecc932d95258f8dd8e31ea95893018e76aba8
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+    first_frame:
+      path: input/frames/sh020-frame-v1.png
+      sha256: ceb451af1b20b41058ae1daeed50e718d202292e510431dff21502e18a28a9e1
+    frame_status: approved
+    flow_image_asset_id: null
+    takes:
+      - take_id: take001
+        clip_id: 54efc2fc-d2b0-4b35-a5b9-dee58d09b15e
+        status: rejected_editorial
+        file: null
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Whisper base: 11/12 tu ro ("a" cuoi chua xac nhan); mat guong khong meo/nhan doi; giong nu F0 224 Hz, khong marker Nam. Richard xem 09:14 che mat "khong giong lam" (14:20 xac nhan la sh020) — gen lai take002. File goc chi o workspace clips (sh020-clip-v1.mp4), khong dua vao repo.'
+      - take_id: take002
+        clip_id: aed0dc59-b0a4-4118-9d15-b0c703ad8157
+        status: accepted_editorial
+        file:
+          path: generated/sh020-take002-dubbed.mp4
+          sha256: 1fe159fc33ee528c94eec38776367127cdd3356ebf93625d3b01dccb4c7a39ed
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps — gen lai tu dung frame da duyet + prompt y het (lan dau thanh cong). Whisper base: du 12 tu dung thu tu, "a" cuoi co thanh tu rieng; mat guong khong meo/nhan doi, khac take001 o ma day hon, mat nheo cuoi hon, mieng mo rong hon; giong nu F0 258 Hz (Veo roll giong khac), khong marker Nam. Richard 14:30 lenh long giong clone ThaoMy. Dub 30/11: long clone ThaoMyVeo (VieNeu v3 Turbo, Colab T4, session ep017-dub-sh020) — file generated/sh020-take002-dubbed.mp4, 7.93s, mono 48kHz; native tat han (corr per-channel vs native -0.006, corr vs track clone da can = 1.000). Whisper base tren ban long: du 12 tu dung thu tu (3 lech dong am la artifact Whisper; prompted khoi phuc dung cau). QC DAT — Richard duyet ban long 14:40 ("ok do").'
+  - shot_id: sh030
+    approved_for_generation: true
+    dialogue: "Dạ con không kén, con chỉ cần anh ấy giàu, đẹp, ngoan thôi ạ."
+    image_prompt:
+      path: input/prompts/sh030-image.txt
+      sha256: 656838422caf30f6f13b0262e3ed336ff929a2e3804fbaf0dfcee2baa9e5177a
+    motion_prompt:
+      path: input/prompts/sh030-motion.txt
+      sha256: f23608c5ea163e5a94eb6f4bb40e1a75607015aef1f71bf50694d40c5bddb0fe
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+    first_frame:
+      path: input/frames/sh030-frame-v1.png
+      sha256: a13194b9d18ac68f538a616bf3da7abb41b5ab377fbeccbd08c32056fafa5a25
+    frame_status: approved
+    flow_image_asset_id: null
+    takes:
+      - take_id: take001
+        clip_id: 1a4795c1-c6da-4b26-8cd7-fb7f7a40386d
+        status: accepted_editorial
+        file:
+          path: generated/sh030-take001-dubbed.mp4
+          sha256: a1e9e0f74f70faed15e4783460a7b88da71504cbd725d92cf256c43560a3edde
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Whisper base: du 14/14 tu dung thu tu; giong nu F0 208 Hz, khong marker Nam. Nit hinh: giua cau cuoi rong ho rang, pha ve "mat lanh"; sao Gemini sang ro tren tay ao (crop luc dung). Richard 14:30 lenh long giong clone ThaoMy. Dub 30/11: long clone ThaoMyVeo (VieNeu v3 Turbo, Colab T4, session ep017-dub-sh030-040) — file generated/sh030-take001-dubbed.mp4, 7.93s, mono 48kHz; native tat han (corr per-channel vs native -0.005/-0.006, corr vs track clone da can = 1.000). Whisper base tren ban long: du 14 tu dung thu tu (prompted; khong prompt co 5 lech dong am la artifact Whisper). QC DAT — Richard duyet ban long 14:40 ("ok do").'
+  - shot_id: sh040
+    approved_for_generation: true
+    dialogue: "Thôi, năm nay con về quê ăn Tết với mẹ."
+    image_prompt:
+      path: input/prompts/sh040-image.txt
+      sha256: 14f0defae123750592e593f4451927ee9fa4ab53d5b9aa2682e57099c0fd8d6b
+    motion_prompt:
+      path: input/prompts/sh040-motion.txt
+      sha256: 02880f0ed437a211cf6e4687c0d73749dbfbd6d852b9b4f9d7cfd4818d135af2
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+    first_frame:
+      path: input/frames/sh040-frame-v1.png
+      sha256: 172983e57b07f4206ebfa07635433dcc9853ba1c092276370ed884a56f7aa264
+    frame_status: approved
+    flow_image_asset_id: null
+    takes:
+      - take_id: take001
+        clip_id: aad6e8df-be8e-4eb8-a5c9-efb1b690a333
+        status: accepted_editorial
+        file:
+          path: generated/sh040-take001-dubbed.mp4
+          sha256: 6099ac5ff0899aa536d9ba09d32cfd35f5531cca401055db0943ab463ec4673e
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Whisper base: du 10/10 tu dung thu tu; giong nu F0 198 Hz, khong marker Nam. Nit hinh: thoai het 3.06s, con ~4.9s duoi mat troi sang cuoi rong; guong tay phan chieu doi (vet toi -> trang tron). Duoi KHONG cat — quyet dinh cua Richard, dung du 7.93s. Richard 14:30 lenh long giong clone ThaoMy. Dub 30/11: long clone ThaoMyVeo (VieNeu v3 Turbo, Colab T4, session ep017-dub-sh030-040) — file generated/sh040-take001-dubbed.mp4, 7.93s, mono 48kHz; native tat han (corr per-channel vs native +0.003/+0.002, corr vs track clone da can = 1.000). Whisper base tren ban long: du 10 tu dung thu tu (chi Tet->tep nham thanh dieu). QC DAT — Richard duyet ban long 14:40 ("ok do").'
