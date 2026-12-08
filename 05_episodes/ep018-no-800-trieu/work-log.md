@@ -131,3 +131,7 @@
 - Đã xóa 1 file dư (6148 byte). Danh sách, SHA-256 và lý do từng file tại `00_docs/cleanup-all-episodes-2026-12-07.json`.
 - Giữ nguồn/frame đang khai báo, clip nguồn take chọn ở độ phân giải cao và bản lồng cần dùng, hồ sơ chữ và nguồn dùng chung. Phần chưa xác minh giữ lại theo danh sách trong báo cáo.
 - Đường dẫn lịch sử ở manifest/lệnh dựng/báo cáo được giữ để truy vết; tài sản đã dọn tra theo inventory, không tự khôi phục.
+
+## 08/12/2026 — Xác nhận đăng và dọn master
+
+Richard xác nhận ep018 đã đăng trong chat 08/12 (URL bài đăng chưa đối soát). Master delivery/master-v7.mp4 đã xóa theo policy backup 02/12, hash/size ghi tại 00_docs/cleanup-2026-12-08.json; file "ep018-master-1080p-v2.mp4" trong delivery của ep019 (đặt tên theo số tập cũ trước renumber 03/12) cũng xóa cùng đợt.

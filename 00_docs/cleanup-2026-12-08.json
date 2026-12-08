@@ -7,7 +7,8 @@
     "Clip nguồn take được chọn giữ 1 bản resolutions cao nhất; bản dubbed/crop/cut là trung gian, xóa.",
     "Reel nguồn kênh ngoài: bỏ khỏi git, giữ local (quyền dùng không rõ).",
     "Ref trùng hash với nguồn chuẩn: xóa ở tập đã đăng, hash còn trong episode.yaml để truy vết.",
-    "Thao-my/review: ảnh vòng review đã chốt, xóa; approved/ không đụng."
+    "Thao-my/review: ảnh vòng review đã chốt, xóa; approved/ không đụng.",
+    "Bổ sung 08/12: 2 master delivery ep018/ep019 đã xóa sau khi Richard xác nhận đăng."
   ],
   "entries": [
     {
@@ -590,6 +591,20 @@
       "size": 1647905,
       "action": "delete",
       "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "05_episodes/ep018-no-800-trieu/delivery/master-v7.mp4",
+      "action": "delete",
+      "reason": "master video cuối của tập đã đăng — Richard xác nhận ep018 đăng 08/12 (ep019 đăng 04/12 theo scan); không lưu backup lâu dài theo policy 02/12",
+      "sha256": "b716bb5e11d2c7d12dddf0443ba0e686d4c3b27aded9ae0e355e301a52d27467",
+      "size": 17967936
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/delivery/ep018-master-1080p-v2.mp4",
+      "action": "delete",
+      "reason": "master video cuối của tập đã đăng — Richard xác nhận ep018 đăng 08/12 (ep019 đăng 04/12 theo scan); không lưu backup lâu dài theo policy 02/12",
+      "sha256": "99ff2b2b2196fdd388d23e22fdb58c01fea112bb15625dd4b956b0828df57ded",
+      "size": 15292670
     }
   ]
 }
