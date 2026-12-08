@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-05",
+  "inserted": "ep024-ai-bay",
+  "reason": "Richard: ok thêm vào ep24 nhé, đánh số lại ep khác",
+  "directories": {
+    "ep024-chi-noi-khong-lam": "ep025-chi-noi-khong-lam",
+    "ep025-ngu-khong-ngay": "ep026-ngu-khong-ngay",
+    "ep032-cuop-dep-trai": "ep033-cuop-dep-trai",
+    "ep026-nguoi-mot-tay": "ep027-nguoi-mot-tay",
+    "ep031-gym": "ep032-gym"
+  },
+  "preserved_files": {
+    "ep024-chi-noi-khong-lam": {
+      "work-log.md": "eca1d6025c3af1aad840f828209bac9e37cd20ad9514a983c7b9ee86cc03202f",
+      "episode.yaml": "5cf422faa343003ad8391ccb140e478ebe1ffd011fd79b05a4f7c3723fdd5797",
+      "script.md": "7616e3a9d94305307453e726b5bf247cf69f84b0f63b76c244c14268d4db6f81",
+      "wardrobe.md": "80a91bba1bee7b51b60ea254b59fdc38ce2c7270bfe90fc210a2f2f7814acc50",
+      "edit/manifest.yaml": "2f6a17fb966d6007c717927f36c9d7c2aa89df026bec24faec8307f02bbc8c86",
+      "input/references/source-transcript.md": "182da3c4aad197f643aea33bb33d5568c354dfd900ef4cab75c6e33c98b4abd7",
+      "input/references/source-reel-ho-hung-sao-anh-noi-ma-khong-thay-lam.mp4": "0e047e8690418d28dea40a1333ce76e0d49c94632a392c4f173fa0af48d562b7",
+      "input/references/nam-front-v002.jpg": "340a246d8119201bc28bd18721fede3cb2a14a44fac1e003efae2ca3b92a0d1f",
+      "input/references/thao-my-body-front-v003-face-v002-review.png": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "input/references/thao-my-face-front-v002.png": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "input/references/lahstore-linen-shirt-2026-11-19.jpg": "c5b3cb9af2daa86bf651416053faa664a928cc9f5e65e56c7736feb228e4e6ac",
+      "input/prompts/sh030-image.txt": "202b84d8134da830dfc04aaed4b552191836a5f011332bf5c295ad64f6bbc2e2",
+      "input/prompts/sh010-motion.txt": "49e13bc40f711e7625690eb7b34e214b11a4cea1fec64025422bc2484f16dd93",
+      "input/prompts/sh040-motion.txt": "31973107a1cd63e37301246d641441bb237d59e1d4d74082aae3a0b404263713",
+      "input/prompts/sh010-image.txt": "2690913cd80821a96b4f0a173bc2fe01908aa8226a19cf07322b1f8cfdf640aa",
+      "input/prompts/sh020-motion.txt": "d7668b0bad073b9bb113bfc5a58ff0cfde2b63b66c19d0f9224bfcd8e7587f0e",
+      "input/prompts/sh040-image.txt": "ab3815598ebda7560e88913024678a51562b84579828a29f4f2f5b95751c1f98",
+      "input/prompts/sh050-motion.txt": "4b4490eb55c5d2d71f2f74e441e1e282ce86994bc859b02c148c2a37d1fb461c",
+      "input/prompts/sh020-image.txt": "431b1f7860c7620f8544402977bd9f6011dea076ade11e8f346355912d5532bc",
+      "input/prompts/sh050-image.txt": "bf05101f0f45bc1e900eac58c4f8f50f7aab2601fb89380bca87db93dcaafe03",
+      "input/prompts/sh030-motion.txt": "dd6c9b5c060c129d76c74c16f934641857e5ff926e0ebfa13ff8ae82530ee523"
+    },
+    "ep025-ngu-khong-ngay": {
+      "work-log.md": "f4eee5e9b3e5cd22229034fff12369cb1d4350189d0802b684be3238ba21f667",
+      "episode.yaml": "fad67a106ab8e9e7e0d46a476bf44c2db25c4c6232d042d0a25adb1e4c11d75b",
+      "script.md": "faa80bb539c0c453bcd2644144c0c0be1274fa194881d66ad63143f244ce8368",
+      "wardrobe.md": "d23cf0fd4a0d18e9322a7008ad5929cc185ce8f88cc43ec097bfefdb0ba7be2f",
+      "edit/manifest.yaml": "aa1e2ca052dcf1d20f017a6ccebf234a332ad5067ab2de35d6bb68d8fb537307",
+      "input/references/source-transcript.md": "50648975619d2f5d00067215bd2d2ebbbf348b0ea36e5d7f72743012dbef2546",
+      "input/references/source-reel-chuyen-doi-daily-ngu-khong-ngay.mp4": "a5c04b23d8766ba37abc8acc21474b3f28be4ef681a756d95bcec562a5d5cc16"
+    },
+    "ep032-cuop-dep-trai": {
+      "work-log.md": "daa6b8d1cb4eacde9e9c64e544b4e25c8cbf0312a3ac1b7f16164ea83a71f05f",
+      "episode.yaml": "6d51d2e5e598ec019372172fb1bd396469fde65a3cfea9b7c1140b1f1b86b831",
+      "script.md": "2c9c517e6de580e7ea621fa6c592de49da84e22779f8c5188faa758a6f2a5882",
+      "wardrobe.md": "9ac826949950b3ccaf67a0aa701a8aa12e976f4a3bb182f60d8ba1b357bedc75",
+      "edit/manifest.yaml": "7b89a601e9092eb38015356daa6c78758acebad87c941d017b239c5e0bf59e11",
+      "input/references/aodai-van-linh-xoa-v3.jpg": "2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8",
+      "input/references/source-facebook.md": "663b2869176f306f87038f22ca47369bc917c4bb7bd2635b93cab3158bd65e88",
+      "input/references/slimcase-phone-ref.jpg": "e492d33a58196ca5811bb23725ddd5c7ced7add63d3b53f9a1e0311c4468fcc9",
+      "input/frames/sh010-frame-v1.jpg": "7edc1df3143c9812c56538a121bc4bc206757f3b17e185963a5c0e91ed601398",
+      "input/frames/sh050-frame-v1.jpg": "5a046ee22672e1c57b1fdbd2db69ff5c910c82cf09fd412f6f5742ef37924b99",
+      "input/frames/sh020-frame-v1.jpg": "9aa2e0d4e54b70477595a0e8d1c69fe4c47ba9c5b9a6e010f03d23c023b687da",
+      "input/frames/sh060-frame-v1.jpg": "5763b3f9a44ffb8fdfe8c0a17d84c35d4d38680a8977458d1082f9cd242c6dff",
+      "input/frames/sh030-frame-v1.jpg": "4b45541a060d779c0bfc07ebb422a8c238d0fbaa955508fe5b742e48db3f7212",
+      "input/frames/sh040-frame-v1.jpg": "c191b2c798cabf1296ac2f43c2abf52d7a1174164a127a3eabf659484e56dd2e"
+    },
+    "ep026-nguoi-mot-tay": {
+      "work-log.md": "6dd1d874fb84fbb4267436149b057bf4a4607b86feb8ffe99c0a1c91c5138a73",
+      "episode.yaml": "4a78445448bebf213fb909a5f60ba6da9a47303277dc277d3341ba6d79387c96",
+      "script.md": "28ecaff3f5ded633353c26b619603f4feb44a34d79e0951b7a54dc8f561ff715",
+      "wardrobe.md": "9c000ccc1f7c79aba688c30a6b22d78214949326e4f73628d25dcb2bd174ce03",
+      "edit/manifest.yaml": "7d242f6b3d1f697ff2bb41c973b619fd2265bae2019c2d06a77c73b631acabe3",
+      "input/references/source-transcript.md": "6ae8efbb272c134bf67490f424d2ba8f6eac8f93c357196db4135441427ff975",
+      "input/references/source-reel-jason-chen-uno-reverse.mp4": "86a3a57e80d8fa93a1d52db6c1102b42ce631a239348a7a0f3ceb6c7a2f3d051"
+    },
+    "ep031-gym": {
+      "work-log.md": "e26b0df6cd17d92e20b37b548678edc1bbbc7605e189e86ba975b9d2079dce5c",
+      "episode.yaml": "86dda8a3fa42a76bf5b8bfa15ca81530e6dd886d315474f091cb51a3a5cebbbb",
+      "script.md": "63f2f8fe07e93d64a57a830c918330b9185b18fad4904dd77ce2c941dd6e179f",
+      "wardrobe.md": "1e3af8c888fa761257633a56196f82147ffa2061634f2c960ad4f5fc1b5eefbe",
+      "edit/manifest.yaml": "73acf30d2fb6ba6969428b1584c11eb1953d61f4fcb10d68a2c5a050332aebe1",
+      "input/references/thao-my-body-front-v003-face-v002-review.png": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "input/references/thao-my-face-front-v002.png": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "prep/before-dialogue-r02/script.md": "0dd820b3aae3a55155e166a8dd34b930c2b03adc7d75d10ed7d634f831e99a4d",
+      "prep/noel-stale-2026-11-20/sh030-image.txt": "a2ea2da144c26e145440054016d959c19a856fbbd3160b34401c4c40f57a9bd6",
+      "prep/noel-stale-2026-11-20/sh010-motion.txt": "c71ff37da15252d5669c2889b03c26030b3b2171c17949b7ca5a3c0ceaa7b7cf",
+      "prep/noel-stale-2026-11-20/sh040-motion.txt": "0118c69c748cfb88329e6fe86738102e021b6e40ee6f7f667b331699fdb4c216",
+      "prep/noel-stale-2026-11-20/sh010-image.txt": "d69d65260fb1eab2b32fbbbbb248271c6804d5a2940f01d27abd46e7f5e52abe",
+      "prep/noel-stale-2026-11-20/sh020-motion.txt": "32e78be2797f5e86b7696c21299caa738fd6b156b39c92c7d186a7acf0954a38",
+      "prep/noel-stale-2026-11-20/sh040-image.txt": "75547b2e1f6a037a3c9eac8907592ebfbfd1309cb9c4b2bc8a3782b04f26e625",
+      "prep/noel-stale-2026-11-20/README.md": "b77cdbd84d53c4a88d338b57ae77592f30a173ae442af1d3963d92f857baee90",
+      "prep/noel-stale-2026-11-20/sh020-image.txt": "0862b056b457a941d404612953296990168c37c29d254d54a5c48f1e38b2e061",
+      "prep/noel-stale-2026-11-20/sh030-motion.txt": "09a4d5b7893ecc612cb4356f9a19c96e202386733cf43ae6b6570cc64241bfa4"
+    }
+  },
+  "note": "Dịch thư mục đang có từ ep024 lên 1. Giữ nguyên lịch sử, nguồn và tên project Flow thực tế. Không khôi phục file đã bị xóa trước tác vụ."
+}

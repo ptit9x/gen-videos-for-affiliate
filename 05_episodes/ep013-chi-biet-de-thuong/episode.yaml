@@ -1,0 +1,218 @@
+schema_version: 2
+episode_id: ep013
+revision: 1
+title: Chỉ Biết Dễ Thương
+editorial_status: published
+flow_project: https://flow.google.com/project/7ac61787-27b9-4022-ac91-fe3f15d02414
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: '9:16'
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 48
+shots:
+- shot_id: sh010
+  approved_for_generation: true
+  dialogue: Anh xem giúp em bộ này, thấy sao?
+  image_prompt:
+    path: input/prompts/sh010-image.txt
+    sha256: 40f1eba595e088a3c45383e3e6924ac8cf2fe2583f222872fc90710a17cee50c
+  motion_prompt:
+    path: input/prompts/sh010-motion.txt
+    sha256: b45a255e3729afc1c7be119350ef861fd5bb83a0ac6a6546225e5df81e94e7ca
+  image_sources: []
+  first_frame:
+    path: input/frames/sh010-frame-v3.jpg
+    sha256: 88b40f5b1bdb0edb24342ffd70877c25c237afbf02d43117a21cbcc48acd8f98
+  frame_status: approved
+  takes:
+    - take_id: take001
+      clip_id: af4a540f-176d-4f83-80a9-5688290ec8c6
+      status: rejected_editorial
+      file:
+        path: generated/sh010-take001.mp4
+        sha256: 37fe1f564d1f2472f06a3740cc40cc6458af1e45f804a039a1e2c4cc0d97890f
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. Whisper base: du 8 tu "Anh xem giup em bo nay, thay sao?" 0.00-1.96s; F0 median 230Hz (giong nu). Hinh: vay hong, xoay nguoi cuoi, khong chu gia. NHUNG mat lech khoi frame da duyet (mat tron/rong hon, mat + cuoi khac) — Richard 13:57: "mat nay khong giong ThaoMy" → REJECT, can gen lai take002 prompt + frame y nguyen (10cr).'
+    - take_id: take002
+      clip_id: 00fb14d4-a68c-433c-8be9-b2051ccd432b
+      status: rejected_editorial
+      file:
+        path: generated/sh010-take002.mp4
+        sha256: 0e4bdc0379130745a2455f63294a862677c9c2b4f6bc4fb702cc778924d54baf
+      note: 'Frames-direct, project MOI tinphim 7ac61787 (26/11 17:05), Veo 3.1 Lite, 10cr, 7.93s, 720x1280. Whisper base: du 8 tu "Anh xem giup em bo nay, the sao?" 0.00-2.22s (nghe "the" thay "thay" — co the Veo phat am gan giong, can Richard nghe lai); 1 burst thoai duy nhat (energy 0.3-2.3s), khong lap cau; F0 median ~258Hz (giong nu). Hinh: vay hong ro, xoay nguoi cuoi, mat khop frame da duyet (khong tron/rong nhu take001); 4s quay lung theo dong tac xoay. Nit: watermark Veo + sao Gemini goc phai duoi (crop luc dung). So du tinphim sau clip: 40cr. REJECT 26/11 18:38 — Richard: "Mat on cai con khi, mat ko giong ThaoMy chut nao". Bee da nhan dinh sai mat khop frame (QC mat cua Bee KHONG dang tin — mat do Richard quyet, khong trinh nhan dinh khop nhu ket luan). Can gen lai take003 (10cr) — NHUNG theo luat moi 18:39: phai gui anh frame cho Richard duyet TRUOC khi gen video, khong gen mu truoc.'
+    - take_id: take003
+      clip_id: 617855ff-274e-4273-88ea-a54bba15126b
+      status: rejected_editorial
+      file:
+        path: generated/sh010-take003.mp4
+        sha256: be80a0908a7faa698d2ec1267523f50d98156b9986548ae1d3094f6b16573a8c
+      note: 'Frames-direct, project tinphim 7ac61787, frame v2 da duyet (pipeline, sha 24c74ae7), Veo 3.1 Lite, 10cr, 7.93s, 720x1280. Whisper base: du 8 tu "...giup em bo nay, thay sao?" 4.24-6.16s, "thay" nghe DUNG lan nay (take002 nghe "the"); tu dau bi smeared ("an" thay "Anh", artifact onset); 1 burst thoai duy nhat, khong lap cau; F0 median ~260Hz (giong nu). LUU Y: thoai bat dau MUON (~4.2s), nua dau clip chi xoay nguoi khong loi — can Richard xem co chap nhan khong. Hinh: vay hong ro, phong khach khop, dang cao/gay o frame 2s (quay lung) + 4s (doi dien cuoi); watermark Veo goc phai duoi (crop luc dung). So du tinphim sau clip: 30cr. REJECT 26/11 19:57 — Richard: "Mat cam giac van khong giong lam".'
+    - take_id: take004
+      clip_id: 380c71b4-744e-4d8b-a43c-ed9b433a0531
+      status: accepted_editorial
+      file:
+        path: generated/sh010-take004.mp4
+        sha256: 762e57731d2784798810ccd2dd1bcfca45713f75097084c97b8cda983ffe3f1e
+      note: 'Frames-direct, project tinphim 7ac61787, frame v3 da duyet (pipeline, mat thang, sha 88b40f5b), Veo 3.1 Lite, 10cr, 7.93s, 720x1280. Whisper base: du 8 tu 0.80-2.64s, "Anh" + "thay" nghe DUNG; tu thu 3 mo: Whisper nghe "duoi", ASR trinh duyet nghe "truoc" (prompt: "giup") — can Richard nghe lai tu nay. Thoai SOM (0.8s, khac take003 muon 4.2s); 1 burst duy nhat, khong lap cau; F0 median ~254Hz (giong nu). Hinh: vay hong ro, phong khach khop, dang cao/gay; frame 5s quay 3/4 nhin ve camera, cuoi; watermark Veo goc phai duoi (crop luc dung). So du tinphim sau clip: 20cr. ACCEPT 26/11 20:19 — Richard: "ok do" (mat/dang OK). Giong phai long clone ThaoMy (Richard 20:19, "long ThaoMy ay") — tat tieng goc, long clone ThaoMy wordalign (nhu ep011). Dub xong 20:28: generated/sh010-take004-dubbed.mp4 (sha c2289096...), Whisper du 8/8 tu dung cua so ("xem" + "thay sao?" dung, chi "giup"->"xuc" nham dong am), nang luong ngoai cua so = 0.000, QC DAT (ban no-stretch, atempo 1.0 — ban stretch nghe sai 4 tu nen bo) - cho Richard nghe chot. Dub ACCEPT 26/11 20:31 — Richard: "ok, chap nhan dc". sh010 HOAN THANH (take004 + dub clone ThaoMy).'
+  flow_image_asset_id: null
+- shot_id: sh020
+  approved_for_generation: true
+  dialogue: Dễ thương nha
+  image_prompt:
+    path: input/prompts/sh020-image.txt
+    sha256: dd2a8162cbd65ac4693dd90d698e0400842d00c75243d53f724febe493d34257
+  motion_prompt:
+    path: input/prompts/sh020-motion.txt
+    sha256: 0e7a140a26e535ca0d09d17056645962c0a288845ad74a79ec07efb4018a8a93
+  image_sources: []
+  first_frame:
+    path: input/frames/sh020-frame-v3.jpg
+    sha256: 17423ea7ed440eb05e996b8a780d75a776664fec0bd6e14532ea8f9cd481ed7a
+  frame_status: approved
+  takes:
+    - take_id: take001
+      clip_id: 4d9a6a9e-8bf6-45da-acc6-264da649f957
+      status: rejected_editorial
+      file:
+        path: generated/sh020-take001.mp4
+        sha256: 9436040461c167af70b2b93e32a04261d1a1c0c160acb1f606232e709d69211f
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 8.00s, 720x1280. LOI: clip KHONG CO AM THANH — Flow bao "Chua tao am thanh nao", ffprobe khong co audio stream, nang luong 0. Nam cuoi ha mieng suot 2s/5s. Hinh thi dung (cua go + tu giay, mat khop). DUB 27/11 16:42: long clone NamVeo (VieNeu v3 Turbo, Colab T4, enroll tu audio goc sh040 take001) — file generated/sh020-take001-dubbed.mp4, sha 51810b3b (v1), 8.00s, mono 48kHz; Whisper nghe de thuong 1 lan dung cua so 0.15-0.85s. v2 27/11 16:52: Richard bao chua khop moi + doi cau thanh De thuong nha — nguyen nhan: mieng Nam 0s van khep, ~0.3s moi bat dau ha (v1 dat tieng 0.15s, som ~0.3s); long lai clone NamVeo cau De thuong nha (TTS 1.44s, Whisper 3/3 tu), dat 0.30-1.21s, onset tieng 0.35s dung luc mieng ha; file dubbed ghi de, sha moi 4424473d; QC cap nhat edit/dub-qc-ep013-sh020.md. REJECTED 27/11 16:54: Richard bao sh020 ko on (dub v2 van chua khop), thay slot bang clip sh040 take002 ban face-crop 1080p (generated/sh040-take002-1080p-facecrop.mp4, sha 01c798fc) — clip sh040 dung 3 slot trong tap (sh020 + sh040 + sh060), tieng o slot sh020 la cau ''Um... de thuong!'' cua sh040. Khong can gen take002 tren Flow, khong ton credit. sh020 HOAN THANH bang cach thay the.'
+    - take_id: take002
+      clip_id: 4538e5a7-73f2-4ac3-82d9-39ed0e1b0a3e
+      status: accepted_editorial
+      file:
+        path: generated/sh040-take002-1080p-facecrop.mp4
+        sha256: 01c798fcf472c8ce3ac70c6ef842a1753999fc5ef1608676090b806ee0fbcd31
+      note: 'REUSE — khong phai gen moi: slot sh020 dung clip sh040 take002 ban face-crop 1080p (cung file voi slot sh040 va sh060); tieng la cau ''Um... de thuong!'' cua sh040. Richard 16:54 27/11: thay slot sh020 bang sh040. Dung trong master 1080p 27/11.'
+  flow_image_asset_id: null
+- shot_id: sh030
+  approved_for_generation: true
+  dialogue: Thế còn bộ này?
+  image_prompt:
+    path: input/prompts/sh030-image.txt
+    sha256: 352bdba4c2a2beb8af6b8d0ed87f5fa6b5ffb3fa2a1408a238eb2704a4a4aaf9
+  motion_prompt:
+    path: input/prompts/sh030-motion.txt
+    sha256: afa3ea256436f892ac2c52555acd5d49b6642bd1f34c98b07dacd8301b511e8b
+  image_sources: []
+  first_frame:
+    path: input/frames/sh030-frame-v1.jpg
+    sha256: 33ae748ed13f75b7b685aac9d63bd78f11240ea2d1370f3c167884be005dfa36
+  frame_status: approved
+  takes:
+    - take_id: take001
+      clip_id: 92030214-77ca-4279-80ba-2529b0c5f805
+      status: accepted_editorial
+      file:
+        path: generated/sh030-take001.mp4
+        sha256: fc2c73c161293f643f301e2d29f8f6799ebf008441ff1cc49dadfd78a58b6824
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. Whisper base: du 4 tu "The con bo nay" 0.4-1.2s (onset that theo energy envelope, khong phai 0.00); F0 median 215Hz (giong nu). Hinh: vay kem phan biet ro voi hong, xoay nguoi roi doi dien camera, khong chu gia; Veo watermark goc phai duoi (crop luc dung). Richard 15:27: "mat cung chua giong lam nhi, giong thi Bac roi, tam on" + "Dang hoi lun" → CHOT TAM (accepted_editorial, ghi nhan: mat chua giong han, dang lun hon frame).'
+  flow_image_asset_id: d8c7f1cd-8d47-487a-92bf-fea66b7367e0
+- shot_id: sh040
+  approved_for_generation: true
+  dialogue: Ừm... dễ thương!
+  image_prompt:
+    path: input/prompts/sh040-image.txt
+    sha256: bd30335fcb91a0c0ff9a22980a94f7677c622b96486d7caa5021975596d94a30
+  motion_prompt:
+    path: input/prompts/sh040-motion.txt
+    sha256: 7d9d84544281f73f9d0030eccb15794e5f92da344472f5136271075c7cc9669e
+  image_sources: []
+  first_frame:
+    path: input/frames/sh040-frame-v1.jpg
+    sha256: 1e5f32f771427972be61ce2d7fd017c93bfdb068a48b4aaa0f421420cd27bf8e
+  frame_status: approved
+  takes:
+    - take_id: take001
+      clip_id: 14dd8966-3dfb-424d-8fca-337003c77f7f
+      status: rejected_editorial
+      file:
+        path: generated/sh040-take001.mp4
+        sha256: f0ee287df31c414d389e71507e7c5e61cab1f9a4cdbe59ec44c0b04c330ec545
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. LOI: Veo noi cau 2 LAN — Whisper nghe "U, de thuong." 0.00-1.30s VA 2.12-4.20s; energy envelope xac nhan 2 burst thoai that (0.0-1.4s + 2.8-4.2s), khong phai artifact ASR. Hinh thi dung (Nam gai dau, cuoi tru, mat khop). KHONG dung duoc — can gen lai take002 (10cr).'
+    - take_id: take002
+      clip_id: 4538e5a7-73f2-4ac3-82d9-39ed0e1b0a3e
+      status: accepted_editorial
+      file:
+        path: generated/sh040-take002-1080p.mp4
+        sha256: 15ed07d08e2a65556115d755af8a27712313188c2c4acdb7e95b0ee2cf8466a6
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. Re-roll tu cung frame v1. CO TIENG — Whisper base (word timestamps): cau noi DUNG 1 LAN "U, de thuong" 0.00-1.16s. Energy envelope: 1 burst thoai 0.0-1.2s + 1 burst ngan khong loi 4.7-4.9s (0.3s, Whisper khong dich duoc — co the la cuoi tru/hoi tho, dung prompt "cuoi tru"). Khong phai loi noi 2 lan nhu take001. Gen 14:39 27/11, 1 lan thanh cong. So du 20->10cr. 2K DOWNLOAD DUOC 15:12 27/11: menu 1080p mo (4K khoa, Ultra), click lan 1 chay upscale ~1 phut, click lan 2 tai ve; ffprobe xac nhan 1080x1920, AAC, 7.85s, sha 15ed07d0 — file generated/sh040-take002-1080p.mp4. Richard quyet dung take002 nay 2 lan (sh040 + sh060). 15:16 crop sat mat theo lenh Richard: crop 500x889 tai (40,478) tu ban 2K (mat do bang visual grounding: x 214-365, y 787-970 tren 1080x1920; tay gai dau toi x 462) roi scale ve 1080x1920 (lanczos, crf 18), audio copy — file generated/sh040-take002-1080p-facecrop.mp4, sha 01c798fc, 7.85s. Khung moi: mat ~35% be rong, chi con ream/sofa/mot it tuong; ban, tham, san, cua ban-cong da cat het. Ban 2K goc giu nguyen.'
+  flow_image_asset_id: d7cf4553-76fd-4d62-8d42-ea232566713c
+- shot_id: sh050
+  approved_for_generation: true
+  dialogue: Còn bộ cuối này thì sao? Anh chỉ biết nói mỗi dễ thương thôi hả?
+  image_prompt:
+    path: input/prompts/sh050-image.txt
+    sha256: f94cd18a84a3576da255ec4b156dd00e73d6aeb13c313067fde80f159db36ecc
+  motion_prompt:
+    path: input/prompts/sh050-motion.txt
+    sha256: 4f3a646850317a4f8454646ed6cf4537adc0bcbc01f07af6e1f6afeff87c0f84
+  image_sources: []
+  first_frame:
+    path: input/frames/sh050-frame-v1.jpg
+    sha256: 856b2361bd1759e9d4ef258527e454c1a33fcf254380fa96e7cd14348f6773b0
+  frame_status: approved
+  takes:
+    - take_id: take001
+      clip_id: f175fd88-5daa-47fb-95fc-b96a1c5aa4e4
+      status: rejected_editorial
+      file:
+        path: generated/sh050-take001.mp4
+        sha256: c963afde675a76e4bf026fbd6468022436f4485ac0129c5791fcffe5e8de18e7
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. CO TIENG — Whisper base nghe dung ca 2 cau: "Con bo cuoi nay thi sao? Anh chi biet noi moi de thuong thoi ha?" (0.00-5.40s). Gen 1 lan thanh cong ngay 14:04 27/11. So du 50->40cr. CHAN DOAN: sh020 loi audio la rieng shot do, khong phai acc/Flow — sh050 gen binh thuong. REJECTED 14:12 — mat luc noi khong giong ThaoMy (Richard).'
+    - take_id: take002
+      clip_id: 235a3da1-dd2d-4dc9-ac99-1c7ea15ac98b
+      status: rejected_editorial
+      file:
+        path: generated/sh050-take002.mp4
+        sha256: 8e0d39e5979f0e702b3f3a4f6b38797c25078b0430c828d7a90856d60409900d
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. Re-roll tu cung frame v1 (take001 mat drift). CO TIENG — Whisper base nghe dung ca 2 cau (0.00-5.00s). Gen 14:15 27/11, 1 lan thanh cong. So du 40->30cr. REJECTED 14:21 — mat khong giong ThaoMy ti nao (Richard).'
+    - take_id: take003
+      clip_id: 0f521d57-a0a0-42ed-a7ec-af9fc138f08e
+      status: accepted_editorial
+      file:
+        path: generated/sh050-take003.mp4
+        sha256: f5c8bfa3b637da5ec27ec20d6f07ea797af688455a007902663516e998e64d55
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. Re-roll tu cung frame v1 (take001+002 mat drift). CO TIENG — Whisper base nghe dung ca 2 cau: "Con bo cuoi nay thi sao?" (0.00-2.48s) + "Anh chi biet noi moi de thuong thoi ha?" (2.48-5.48s). ASR trinh duyet nghe nham "thoi" thanh "roi" — Whisper xac nhan dung "thoi". Gen 14:25 27/11, 1 lan thanh cong. So du 30->20cr. Cat duoi 7.93s->6.04s (Richard 14:29 ''Cat 2 giay cuoi thi ok'') ->5.17s (Richard 14:32 ''cat them 1 giay cuoi nua''); Whisper van nghe du 2 cau. DUB 27/11 15:37: long clone ThaoMyVeo (VieNeu v3 Turbo, Colab T4) theo lenh Richard — file generated/sh050-take003-dubbed.mp4, sha 836ef244, 5.17s, mono 48kHz; Whisper nghe du 15/15 tu dung thu tu (chi ''cuoi''->''quy'' la nham dong am, cho tai Richard); QC edit/dub-qc-ep013-sh050.md. Dub ACCEPT 27/11 15:58 — Richard duyet ban long sh050 take003. sh050 HOAN THANH (take003 cat 5.17s + dub clone ThaoMy).'
+  flow_image_asset_id: 713a3c42-ca2f-4d6e-8faa-1b17ebd8efe8
+- shot_id: sh060
+  approved_for_generation: true
+  dialogue: Ồ... thì... phối kiểu... dễ thương.
+  image_prompt:
+    path: input/prompts/sh060-image.txt
+    sha256: eff5f2438ef8dc65651fabde93a8178a94103f6dbab8114f187927a8ddd8eb7d
+  motion_prompt:
+    path: input/prompts/sh060-motion.txt
+    sha256: 1402d22d3a0b0af483306bd2cc37c2782beae6b5357dc3fdd44fe39bb9d4a1ed
+  image_sources: []
+  first_frame:
+    path: input/frames/sh060-frame-v1.jpg
+    sha256: f6fa85dade327c44ee11ca306cc9a6d81d3a9b874e006054805f416d0b17262a
+  frame_status: approved
+  takes:
+    - take_id: take001
+      clip_id: 12dabd9e-ceb5-4236-96a6-3c8ffc3ada10
+      status: rejected_editorial
+      file:
+        path: generated/sh060-take001.mp4
+        sha256: 995a302dd913f3493f329bc56fe8a3a61d2568f599473c54211c356024ce0da5
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. LOI: Veo noi duoi cau 2 LAN — Whisper base (word timestamps): "de thuong" 3.26-3.72s VA 4.02-4.86s; energy envelope xac nhan 2 burst rieng biet (3.3-3.7s + 4.5-4.9s, giua la 0.8s im). Giong loi nhu sh040 take001. Gen 14:46 27/11, 1 lan thanh cong. So du 10->0cr — take002 phai cho reset 09:32 3/12.'
+    - take_id: take002
+      clip_id: 4538e5a7-73f2-4ac3-82d9-39ed0e1b0a3e
+      status: accepted_editorial
+      file:
+        path: generated/sh040-take002-1080p-facecrop.mp4
+        sha256: 01c798fcf472c8ce3ac70c6ef842a1753999fc5ef1608676090b806ee0fbcd31
+      note: 'REUSE — khong phai gen moi: slot sh060 dung clip sh040 take002 ban face-crop 1080p (cung file voi slot sh020 va sh040); tieng la cau ''Um... de thuong!'' cua sh040. Richard 15:08 27/11: ''ko duyet cai tren dc, dung luon cai nay 2 lan'', xac nhan 15:18. Dung trong master 1080p 27/11.'
+  flow_image_asset_id: 24b59127-5a96-458a-984d-ceae133c7017

@@ -1,0 +1,1269 @@
+{
+  "date": "2026-12-02",
+  "scope": "ep001–ep016",
+  "authorization": "Richard yêu cầu xóa version không dùng và không backup video cuối; giữ tư liệu đã dùng và váy sẽ dùng.",
+  "deleted_bytes": 639233024,
+  "deleted": [
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/sh040-take001.mp4",
+      "bytes": 1986090,
+      "sha256": "2b1a2c01413b921441e03b3cb118b66c73f84cc884f2a16b534f2c6f5ff78435",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/sh030-take001.mp4",
+      "bytes": 1898872,
+      "sha256": "6834c7e0dc8a2ff3dd3a697ea2fea15ad6d3e2dc7a6263a3f19cfc002a676325",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/sh040-take002.mp4",
+      "bytes": 1679196,
+      "sha256": "1b310231063d59411b8256096459d84c0c9f16968c1a2a541e87d72789cf4009",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/sh020-take001.mp4",
+      "bytes": 1793808,
+      "sha256": "ca93548f809baf7416d8e9fb683c29a82843905e92b091286deb28bec7cf858a",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/sh020-take002.mp4",
+      "bytes": 1814144,
+      "sha256": "408d387a4fcc4890da7b3bde7e3d2a3eb3f4b7b9b24978cd07478e0880d827d5",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/sh010-take001.mp4",
+      "bytes": 1781526,
+      "sha256": "e9cde7522483dac71b1aae307ee7b6ea0bbd91af69dd836010f2b214219be83c",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/sh010-take002.mp4",
+      "bytes": 1458192,
+      "sha256": "71b3b181817d4caed959447614ebc983454d4b034ae00442d4d0cfff5e612555",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/sh010-take003.mp4",
+      "bytes": 1869010,
+      "sha256": "3b7d82dc308dcbfc8f5421a8bfcc7252b5bb30077704323f44d34f6ffd27bd40",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh030-t7.5.jpg",
+      "bytes": 86277,
+      "sha256": "43187861cf6c86e54a5965c134f8d8ae186c81577a403cb812106d566ffacaec",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh030-take002-t4.jpg",
+      "bytes": 59902,
+      "sha256": "bb712c511af2701d116c2042a0edbcd6b659d1d8f13f49a9e1b49116db2e5546",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh040-take002-t1.jpg",
+      "bytes": 61714,
+      "sha256": "96073b9aed91288585c04c629ebe3fdcb067b720a015e8e8d67c66f7c5a5303c",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh010-t4.jpg",
+      "bytes": 107787,
+      "sha256": "d46daab78d4191ac096d82dc1b64fdeb99b2a774870a55606ef1e77dd255ff90",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh010-t1.jpg",
+      "bytes": 108287,
+      "sha256": "f9a3b95294124a53ed3440ba53bb51aa944b059cc1dcb229620789d97cf5cc4a",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh020-take003-2k-t4.jpg",
+      "bytes": 111607,
+      "sha256": "bdcb0160105a4364b9fa2436770b8ae523a864aed10815798f5a534b533e6e13",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh030-take002-t1.jpg",
+      "bytes": 58146,
+      "sha256": "fe4c19fb3c39d723b0f68ed1fa2268a200ce515440f17588d148871ac304f613",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh040-take002-t4.jpg",
+      "bytes": 61564,
+      "sha256": "009f6e3b2bed4d6f1cb5f6e795f66938bbc0c895c250d828066fa8a58dfb5c14",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh020-t4.jpg",
+      "bytes": 100736,
+      "sha256": "3fefea09c08e1808ea67b5f32a0f00c30962aa4186df08859ed996ca87715136",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh030-t1.jpg",
+      "bytes": 86675,
+      "sha256": "5876a2a68281dcd0e962624ff4ffd272d7f28dd2c1e26b1cd047f249a6511e9e",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh020-t7.5.jpg",
+      "bytes": 94109,
+      "sha256": "1f5b2ef62c278fad681ee11d09ed8b1338fdab3be7830bab19e924d9dc7717f6",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh040-take003-2k-t4.jpg",
+      "bytes": 122343,
+      "sha256": "7d6e68d283c8438d4edf2a679b310c1578480e132004937839f4793f9d9ce08f",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh020-take002-t1.jpg",
+      "bytes": 60189,
+      "sha256": "d9686188d4958b4d9568824228975644ec06eb113abab33ef952ed3e5c995e47",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh010-take003-t4.jpg",
+      "bytes": 62002,
+      "sha256": "47f9bf36d446ebe4f69c2e7f2c6460ecca15509f43e6e6de7cbe5d68c50e0a81",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh020-take002-t4.jpg",
+      "bytes": 61046,
+      "sha256": "e4e4d063a72806c71a60fda2a8ae121aef433c2a84e0c8dc728883c42cb2b12c",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh010-take004-2k-t4.jpg",
+      "bytes": 106967,
+      "sha256": "e2d95632f85ac3fef5a4b5039d8d6920625383c5e0e965fa2addd9498d6d5ee2",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh010-take003-t1.jpg",
+      "bytes": 61945,
+      "sha256": "e1db4cdfc4b89fbc423da196e71ecfc25b097ffd7a6159ee8e57752c5fb43772",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh040-t7.5.jpg",
+      "bytes": 93924,
+      "sha256": "3e499cf32e8866c12d8c0130cbe8d918f4abd0c5b49969284e99dca667068514",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh020-t1.jpg",
+      "bytes": 94235,
+      "sha256": "7612c70f0890938f01acb911e8ae5a16d9e4a8572aab04a594da4de79ae4453d",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh030-t4.jpg",
+      "bytes": 88286,
+      "sha256": "0bab8baaff13bb685f531f0c81dbd4abd296e1d3670b4ba743cf7aa7ec408901",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh040-take002-t7.5.jpg",
+      "bytes": 61170,
+      "sha256": "47c84f31e827aae65a18f90f0311464665ea23a39be0581bf010fdd00fc4d269",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh010-take004-t0.5.jpg",
+      "bytes": 52528,
+      "sha256": "3aa9f14f98caaca4cf0225578039ff9bdf2b0890149ebf0aecfa48208c488b4e",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh040-take003-t7.5.jpg",
+      "bytes": 60294,
+      "sha256": "00aeca6bc3c8e9b249d827a70720fe1abb13f6a341e36f8b048dc1c617890ce4",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh010-t7.5.jpg",
+      "bytes": 107001,
+      "sha256": "5e007bf73764f6d94ee823904ad172b37de597cb4b6d9e0c2875177afcb9e7af",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh040-take003-t1.jpg",
+      "bytes": 60763,
+      "sha256": "2049df73462177c010da03c2ad148aca6c6b46648ef254a752b680fbbd842613",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh010-take003-t7.5.jpg",
+      "bytes": 62104,
+      "sha256": "d738977f4c33c7b57fec64222588e92f554ac299e0c932b68f28ee7725eb93ff",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh010-take002-t7.5.jpg",
+      "bytes": 62271,
+      "sha256": "33bf6d5e11c7a661a8a00b1538e377097e1e85b6289f976ce8872691b266a3ee",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh010-take004-t4.jpg",
+      "bytes": 54628,
+      "sha256": "36236e298b84e1b355a1ed6d476fded9df4cecf9dba2a84b72d6d42dec92e026",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh030-take002-2k-t4.jpg",
+      "bytes": 113780,
+      "sha256": "646817250e9908e714cd40a8c473c1dbdd62119f58dab3cb6171e546d32ee604",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh040-take003-t4.jpg",
+      "bytes": 62405,
+      "sha256": "18fdf55890c1688932dd863a5fd5913afd1537aabf26669df552acbc4e0c1f05",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh010-take004-t1.jpg",
+      "bytes": 52403,
+      "sha256": "c4d29350f1974d1173b7c74c72895dee367671b50aae3c162dc459590d62b0c7",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh020-2k-dub-t4.1.jpg",
+      "bytes": 109176,
+      "sha256": "81953827cb138ecc4e9327cd2cd810fc38a0009784b039d9ea9f8825a8eb1396",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh020-2k-dub-t2.5.jpg",
+      "bytes": 111734,
+      "sha256": "9a6912b67a5dec0d0166d9fecf7a43f9751ce3e4359343c2525f034d77c58546",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh020-take003-t1.jpg",
+      "bytes": 59684,
+      "sha256": "617181b35c0b068e1d088430e89a63cf135af4d1693a0e7d2a8c9004afdaec41",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh010-take002-t4.jpg",
+      "bytes": 61573,
+      "sha256": "7c323f30db4dc3c66292404033588acaa869736c5bf52a18d760ecc932e4de12",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh020-2k-dub-t5.7.jpg",
+      "bytes": 106663,
+      "sha256": "ce9c8bfee7f3d91db4e219fc576b09e6281517e6b6c6539cb02ef5d8b6c15d76",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh030-take002-t7.5.jpg",
+      "bytes": 58025,
+      "sha256": "fdb5900f34830a4cdf9ee5865ed179093c51995fca8ac6de8e11d1fa9e97165c",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh040-t1.jpg",
+      "bytes": 100090,
+      "sha256": "90716a3766854628e705a703de65e83c4b5391cbf4def0e8ac660f3522fc0e68",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh040-t4.jpg",
+      "bytes": 97522,
+      "sha256": "ec8e6811e57cd6393677d3b00918e6b5d0f70065ae1b432cbf15e7d420513c8e",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh020-take003-t7.5.jpg",
+      "bytes": 57335,
+      "sha256": "72bf0f81dfe891b95e4e4a80ed2ca579c2c7ad58d1c36924f791fdc02cbc6409",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh020-take002-t7.5.jpg",
+      "bytes": 57567,
+      "sha256": "8f8d789e5b3ed1f3a24c146b298ac40f245c561be36359243a02e93c38c8cd22",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh010-take004-t7.5.jpg",
+      "bytes": 54324,
+      "sha256": "efae4d5b57073e8eb7d8f0277cde984ff2addfd0857a100024d673ffc2c85da1",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh020-take003-t4.jpg",
+      "bytes": 58272,
+      "sha256": "dcde0a74de3088af4d65d24d3139038ad6e5b8ede3aca2ff4849a0268664b2ec",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/generated/qc/sh010-take002-t1.jpg",
+      "bytes": 62027,
+      "sha256": "206a9ba292eed206f2b74b6f8af0fb2a1d2431be79722259d806a307ba895ce7",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/generated/sh040-take001.mp4",
+      "bytes": 1500285,
+      "sha256": "cd5af82f993b85f77cb4211e01cac68a5b58d33768d894664211587ec2819836",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/generated/sh050-take001.mp4",
+      "bytes": 3196118,
+      "sha256": "9ce958c1fef91bc446e18485ac02923778f8826413daee597e90965538f14f3e",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/delivery/ep007-kham-benh-master-v1.mp4",
+      "bytes": 13763335,
+      "sha256": "1965039c55ff4bf7218a6bd65cc3dfb1f0aafc669a8956f937c2d363eff37edf",
+      "reason": "video giao cuối: không lưu backup theo yêu cầu 2026-12-02"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/delivery/ep007-kham-benh-master-v2.mp4",
+      "bytes": 13376176,
+      "sha256": "88712050e4eab3da07ac289bbb5639b9e985056c6141c918c7a5660b27c1e038",
+      "reason": "video giao cuối: không lưu backup theo yêu cầu 2026-12-02"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/delivery/ep007-kham-benh-master-v2-2k.mp4",
+      "bytes": 16457536,
+      "sha256": "bae4d71623ab4162a1bd91886c0187e38f15a0fc12f35aebcaf2cd15f92e38d4",
+      "reason": "video giao cuối: không lưu backup theo yêu cầu 2026-12-02"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/delivery/ep008-master-2k.mp4",
+      "bytes": 36966784,
+      "sha256": "d1d6ea5703f58107fe0ffc9ea8ba61645e3ef7bb4ad7fab8a08c55864da64c74",
+      "reason": "video giao cuối: không lưu backup theo yêu cầu 2026-12-02"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/edit/build1k/qc-contact.png",
+      "bytes": 4695056,
+      "sha256": "876768f11836c9103deba7de2011ba408a7a9e2123a3941885d725564f053cba",
+      "reason": "ảnh kiểm tra trung gian"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/edit/build2k/qc-contact.png",
+      "bytes": 3651901,
+      "sha256": "f01bce8a716b1aa0c0e1ac9b8c11b114e67bcbd3bd86b40beaa9dc8958939d22",
+      "reason": "ảnh kiểm tra trung gian"
+    },
+    {
+      "path": "05_episodes/ep010-love-bombing/generated/sh030-take001.mp4",
+      "bytes": 2215308,
+      "sha256": "db77c364e2e413e504f30b34fe85b478eb4ce4503dc8b9bf81c35e380fe7a30b",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep010-love-bombing/generated/sh010-take001.mp4",
+      "bytes": 2633141,
+      "sha256": "b992ed010f16d6a7a5c855a575eb60a552ce0d6696be502f4e3fb704582b94c7",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep010-love-bombing/generated/sh010-take002.mp4",
+      "bytes": 2505653,
+      "sha256": "37575e50196cb0f2119ca8cd13ac8363a4aaee0eacfb10d8e0c6f9691ee917c8",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep010-love-bombing/delivery/ep010-master-2k.mp4",
+      "bytes": 20865243,
+      "sha256": "780df2bf9fcd57bd008f8f0e5978ca2512ccca20aed32954a037e4a8dfc2378f",
+      "reason": "video giao cuối: không lưu backup theo yêu cầu 2026-12-02"
+    },
+    {
+      "path": "05_episodes/ep010-love-bombing/edit/build2k/qc-contact.png",
+      "bytes": 1836762,
+      "sha256": "3b68e6afa2d71c529463770487a0144b3dd575ee03090caf6135ea6662be0b11",
+      "reason": "ảnh kiểm tra trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/generated/sh030-take001.mp4",
+      "bytes": 2362799,
+      "sha256": "f19f56825f65908f4a75edc3973c3c31509caa62e4b47c7e579ece3fb0596182",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/delivery/ep011-master-2k.mp4",
+      "bytes": 43463754,
+      "sha256": "ebfdb8573e28e332b2f6a98c7e1c82f641380aed5c7554c81fe944d5e80d314b",
+      "reason": "video giao cuối: không lưu backup theo yêu cầu 2026-12-02"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/final-16k.wav",
+      "bytes": 903282,
+      "sha256": "94bf40776d6b5facab596116187f3f7d20f0397e69575dfbdac184901c77d665",
+      "reason": "audio render trung gian; giữ clip nguồn và bản lồng đã chọn"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/seg-sh040.mp4",
+      "bytes": 9494820,
+      "sha256": "ee6d76384e97af4674a47b135a4d438559cd773d4b644f0a94b8d4dcfb062274",
+      "reason": "video render trung gian/preview"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/final-tmp.mp4",
+      "bytes": 43464301,
+      "sha256": "77e00e9fbab951fbecd350c00b3348bfdb44124546713436dd45356689986172",
+      "reason": "video render trung gian/preview"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/lastframe.png",
+      "bytes": 2952465,
+      "sha256": "b6ccd252cb9f7d78db7d72bcc70852184a35cce6250b99253e5c085e5fa65b16",
+      "reason": "ảnh kiểm tra trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/laugh1-48k.wav",
+      "bytes": 403278,
+      "sha256": "689befe36e0eae0653a2e543a549d69791ee819109b16b0538f8e740246b02c9",
+      "reason": "audio render trung gian; giữ clip nguồn và bản lồng đã chọn"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc-contact.png",
+      "bytes": 2257559,
+      "sha256": "1cc52ea9512edabc08434533eab3254259d18ef757961bcad9277aa562466bb1",
+      "reason": "ảnh kiểm tra trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/seg-sh030.mp4",
+      "bytes": 6555940,
+      "sha256": "6956a4d80440ab57a03f6cfb30bfd8d81d37e7a08c9ff1351a15a3858a9e7b37",
+      "reason": "video render trung gian/preview"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/assembly-raw.mp4",
+      "bytes": 32698988,
+      "sha256": "134557e8a5f1d64758ef40d6936955e90e8c5c8ff4ad4faa476ae421c7a28f96",
+      "reason": "video render trung gian/preview"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/seg-sh020.mp4",
+      "bytes": 8789130,
+      "sha256": "c22c09855b89c433162379651aaadd06a41e4ab816639fbded79d2740db0926c",
+      "reason": "video render trung gian/preview"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/assembly-16k.wav",
+      "bytes": 886180,
+      "sha256": "c196260e79adfd5c872d0182ac9242d2dc24c732cb87ae40a3c75c5a3da4eb72",
+      "reason": "audio render trung gian; giữ clip nguồn và bản lồng đã chọn"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/assembly-norm.mp4",
+      "bytes": 32703915,
+      "sha256": "be11a38051d6bf50bd434066e9a1f88c85a82f0ed7f4d3235cf6a321daa52f13",
+      "reason": "video render trung gian/preview"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/seg-sh010.mp4",
+      "bytes": 9743796,
+      "sha256": "80a9855423f6f27f3de7503249b26f5db179d69b0713a6c47481f897dfb8da29",
+      "reason": "video render trung gian/preview"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/final-48k.wav",
+      "bytes": 5419122,
+      "sha256": "a4160a78ac55ceddd348679e8874cc1cbacd340573bddf402d5b7babd8a6e5da",
+      "reason": "audio render trung gian; giữ clip nguồn và bản lồng đã chọn"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/boxed-48k.wav",
+      "bytes": 5316722,
+      "sha256": "f81b876378d6d6c1afdd6c63ef96aea037c70abd6c068d62534c57175dd59b50",
+      "reason": "audio render trung gian; giữ clip nguồn và bản lồng đã chọn"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/full-audio.wav",
+      "bytes": 5433644,
+      "sha256": "b3daa957f498d958271f45bf7abcbc59ce054c1ea6dc80d424af4f61fb5de600",
+      "reason": "audio render trung gian; giữ clip nguồn và bản lồng đã chọn"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/boxed-video-only.mp4",
+      "bytes": 45529524,
+      "sha256": "be94ffee366856ae9cad57905e46b5a46867ae1e19bc6c0c5e25fe77cd012008",
+      "reason": "video render trung gian/preview"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/wordalign/tts-P3-raw.wav",
+      "bytes": 86756,
+      "sha256": "060d0a8421616114a845e00934f140f2b328d2b97a5ebcab0b9bb160f0008155",
+      "reason": "audio đo/thử trung gian; clip nguồn được giữ"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/wordalign/tts-P2-raw.wav",
+      "bytes": 141474,
+      "sha256": "d3f5cf2b585fba1505f908f013d5f8a96918e6441c96a643530fdadc1628cf20",
+      "reason": "audio đo/thử trung gian; clip nguồn được giữ"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/wordalign/tts-P1-raw.wav",
+      "bytes": 91324,
+      "sha256": "39a9e0b4ba5c9b3679584a9ba730285797fec9e98cbe5bb422a8d5eebfa2026d",
+      "reason": "audio đo/thử trung gian; clip nguồn được giữ"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc/final-mid-sh010.png",
+      "bytes": 3106167,
+      "sha256": "33a92e30d59cb4fe03bc66c7890e0cec1b63f49df0d4e567fad4d24d92b55493",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc/final-cap-t1.5.png",
+      "bytes": 3060810,
+      "sha256": "30e2fecea7a9ca6e3b629d85f4ce4d24294c5ce02239fad287608d34e1f7abdf",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc/final-cap-t22.0.png",
+      "bytes": 3052533,
+      "sha256": "37d530d6f71014cd29e9f1c61afe3dc1b13cdec32af8f47bb560f7242fe211a5",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc/final-cut-sh030-pre.png",
+      "bytes": 2735438,
+      "sha256": "11a1b1c59ec8e80537d616fbf93bfe3da01af4aa19ced0c8569114da97567f48",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc/final-cut-sh020-pre.png",
+      "bytes": 3131097,
+      "sha256": "601bf944e6e363d8f2fb3b8bbdbfbafe38c347bc94d72e7ca21af42a37278542",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc/final-cut-sh020-post.png",
+      "bytes": 2726024,
+      "sha256": "b63aa2ac14c7b9c650a03191ba4ddc95bf60b500f676c4dd0f0a0babe9ee9700",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc/final-mid-sh030.png",
+      "bytes": 2707370,
+      "sha256": "c6eb95d18bc61b9d0512c0f7598fd9621ed38edcdc0173109ed4d9b8facdd108",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc/final-mid-sh020.png",
+      "bytes": 2932352,
+      "sha256": "9eeda5259d05253ad104b28dfb046a6f2fecba191abe8c5fc8f6121cef9d97ff",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc/final-cut-sh040-post.png",
+      "bytes": 2948468,
+      "sha256": "aaa59d68371f3c5036defd0577a29ebeb130b19bcc6bed62630a7a2ed5fec0f9",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc/final-cap-t15.0.png",
+      "bytes": 2695731,
+      "sha256": "ee862982626a9e11bef1c1ef44e31c4d8ac2dd25d6b26396ffac2279ff7e78cd",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc/final-cap-t8.0.png",
+      "bytes": 2832717,
+      "sha256": "5aecc01cb93c03932bbd93e5456cc5cae8f12de17566a9313ee29064935940fa",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc/final-cut-sh030-post.png",
+      "bytes": 2531782,
+      "sha256": "1a7611e618baaeefa167f99f316a59ea4cf0a2a0101e545a048c5557dda1f9a5",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc/final-cut-sh040-pre.png",
+      "bytes": 2668408,
+      "sha256": "c96e9aa36f374951adf6556b5adfd62cee2d06807bfaa2acd7deb653720d8a7e",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc/final-mid-sh040.png",
+      "bytes": 3094671,
+      "sha256": "34a6d2daa6dd923db7a8df1f497b9766cea1b028f8636abe13a53b181feeafa7",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc-frames/sh010-corner-br.png",
+      "bytes": 27276,
+      "sha256": "a3147d30ca8b235012eeb56c06d1ec6cab5360316fb4b7053376ff2e8194e2a5",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc-frames/sh040-t6.5.png",
+      "bytes": 3287446,
+      "sha256": "e4bd4a33c57e51aad6deba2af72d37e85451356ca48167c01cfc130f0cbbd307",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc-frames/sh040-t7.0.png",
+      "bytes": 3268502,
+      "sha256": "45f338333de4565b16533cfcba3399ca954044c6d9120acc8a6abd3de82a24ec",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc-frames/sh030-t6.0.png",
+      "bytes": 2857769,
+      "sha256": "279ec1f6cdb80bdb50b12fcfada49831ec83dca7c72d1820d016be0d7625e383",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc-frames/sh010-t5.9.png",
+      "bytes": 3235337,
+      "sha256": "f14e35004168a591a2e296c626304598072d728dd432eb56a413f5f8cc4cf5a6",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc-frames/sh040-take001-1080p-t2.5.png",
+      "bytes": 3255740,
+      "sha256": "898f72e6de163ec062bb57f5c221768527bc3d4c941a1ca4c1a36c585ee0259e",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc-frames/sh040-t7.5.png",
+      "bytes": 3211439,
+      "sha256": "ffd899692fd7a5f06383506d703cc7a54c20b8895d6abcc54a4248b708c1fbdb",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc-frames/sh040-corner-br.png",
+      "bytes": 57440,
+      "sha256": "6a3ff9a3caf7284cd52c0335fa1cf6e47401dbf844ab333d5368605f1c7f6d83",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc-frames/sh030-t6.2.png",
+      "bytes": 2822958,
+      "sha256": "529e98166f394c84b1ea4a08ea5c6aa86d13ffbf0dca52714c6579b0d5392cb8",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc-frames/sh030-take002-1080p-t2.5.png",
+      "bytes": 2824702,
+      "sha256": "0bb5792873a5a9acf53dea4f9abf3cf3bedbc478c39f856475b0d4816240b5b9",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc-frames/sh020-take001-dubbed-1080p-t2.5.png",
+      "bytes": 3100758,
+      "sha256": "1fe9b599662300d3ba8950b7914a7102222edc056d95d0d7fb7b45087a0c163f",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc-frames/sh010-t6.4.png",
+      "bytes": 3246447,
+      "sha256": "f28b420b3e461f80f73c1e4274b1b857f4af96ac7e7c2535d8266da950065e5c",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc-frames/sh030-t5.8.png",
+      "bytes": 2879428,
+      "sha256": "8e9f322015e8cef8afd533bf1cbfee7a5869f46bc324bf0d7605bc16f26158e9",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc-frames/sh010-t6.1.png",
+      "bytes": 3241816,
+      "sha256": "bdf3cfe1c4a77f9d7a4419a636fe1e51fae5a444c03ef680d74b9e51f5a9905b",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/edit/build2k/qc-frames/sh010-take001-1080p-t2.5.png",
+      "bytes": 3265175,
+      "sha256": "7f651e93862f8954df9c6724e9a1c0748a2a086f13fb28bddebf28b456ec91f5",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/input/frames/media-pipeline-v1-superseded/media-generation-ep011-sh010-frame-v1-0-3559c745-9630-4a8c-acaa-69990cb2c4c7.webp",
+      "bytes": 570420,
+      "sha256": "165049a0d5e62f59b12d9276550402d3b54ed14b356ac94ac7324fe71c5cdab0",
+      "reason": "frame phiên bản cũ không còn khai báo trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/input/frames/media-pipeline-v1-superseded/media-generation-ep011-sh030-frame-v1-0-d72e6165-8f23-42c1-af11-adec07aacb2a.webp",
+      "bytes": 588136,
+      "sha256": "daef994d72d640af7f68139000fc6b2bd4fc4d6e11e6f59452562087a1f6d546",
+      "reason": "frame phiên bản cũ không còn khai báo trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/input/frames/media-pipeline-v1-superseded/media-generation-ep011-sh020-frame-v1-0-4d5eec73-baca-4a5b-b258-5db0bc47644d.webp",
+      "bytes": 436880,
+      "sha256": "f7e123e8fc12755f95405324514e0f3af42f3b626c1a06ab5bc1b28b766f7621",
+      "reason": "frame phiên bản cũ không còn khai báo trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/input/frames/media-pipeline-v1-superseded/media-generation-ep011-sh040-frame-v1-0-9112bdde-488e-4e27-8bf8-8526fa0cd9a3.webp",
+      "bytes": 545684,
+      "sha256": "00da65d3ef42bdffc7e6cdf5d5e881629fb188dba2396d78b60caf9855b22395",
+      "reason": "frame phiên bản cũ không còn khai báo trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep012-flex/generated/sh030-take001.mp4",
+      "bytes": 1849508,
+      "sha256": "379a5720643759cf556894452969b9f7930550c751b3e49e20f0d080a398cede",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep012-flex/generated/sh040-take002.mp4",
+      "bytes": 2215577,
+      "sha256": "9563430b072cf2c16f22146359e2d4cf93b51a2d347bab66bee3ed71d14ab93a",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep012-flex/generated/sh020-take004.mp4",
+      "bytes": 1993354,
+      "sha256": "34cd488af296744135a96a623d8b1f3dcc7db9c2d0def656054c845166568689",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep012-flex/generated/sh040-take004.mp4",
+      "bytes": 2039790,
+      "sha256": "40ef6ed7383b6653d21a9004f90a942aed2299586da482e557398cc9b3b7c982",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep012-flex/generated/sh020-take003.mp4",
+      "bytes": 1699631,
+      "sha256": "918adb652d6a4f20edfd423db2f97b3c8fd8852588a3ab2ca7ec054fba04d0e5",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep012-flex/generated/sh020-take002.mp4",
+      "bytes": 1798136,
+      "sha256": "4965ae3d5f336e38b535c225b117a95e9a9927b9f5883d55ce46632630d146bb",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep012-flex/generated/sh020-take004-dubbed.mp4",
+      "bytes": 1842530,
+      "sha256": "963882b52f7835c17d1de725f5ff50aef172ef67b008f095282e3ede4a2d6ca5",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep012-flex/generated/sh010-take004.mp4",
+      "bytes": 1589262,
+      "sha256": "943a6597d0b06330ad453e4d03ac95e04cdff08060c01be954fdadc6824b1569",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep012-flex/delivery/ep012-master-1k.mp4",
+      "bytes": 8162670,
+      "sha256": "c2b0abec4da100b1c39516b919391d80f70a1bef0de0264e17aedb22172129e8",
+      "reason": "video giao cuối: không lưu backup theo yêu cầu 2026-12-02"
+    },
+    {
+      "path": "05_episodes/ep013-chi-biet-de-thuong/generated/sh040-take001.mp4",
+      "bytes": 1218901,
+      "sha256": "f0ee287df31c414d389e71507e7c5e61cab1f9a4cdbe59ec44c0b04c330ec545",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep013-chi-biet-de-thuong/generated/sh020-take001.mp4",
+      "bytes": 1972137,
+      "sha256": "9436040461c167af70b2b93e32a04261d1a1c0c160acb1f606232e709d69211f",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep013-chi-biet-de-thuong/generated/sh050-take001.mp4",
+      "bytes": 1517025,
+      "sha256": "c963afde675a76e4bf026fbd6468022436f4485ac0129c5791fcffe5e8de18e7",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep013-chi-biet-de-thuong/generated/sh050-take002.mp4",
+      "bytes": 1827571,
+      "sha256": "8e0d39e5979f0e702b3f3a4f6b38797c25078b0430c828d7a90856d60409900d",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep013-chi-biet-de-thuong/generated/sh010-take001.mp4",
+      "bytes": 2053156,
+      "sha256": "37fe1f564d1f2472f06a3740cc40cc6458af1e45f804a039a1e2c4cc0d97890f",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep013-chi-biet-de-thuong/generated/sh060-take001.mp4",
+      "bytes": 1662473,
+      "sha256": "995a302dd913f3493f329bc56fe8a3a61d2568f599473c54211c356024ce0da5",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep013-chi-biet-de-thuong/generated/sh010-take002.mp4",
+      "bytes": 2086517,
+      "sha256": "0e4bdc0379130745a2455f63294a862677c9c2b4f6bc4fb702cc778924d54baf",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep013-chi-biet-de-thuong/generated/sh010-take003.mp4",
+      "bytes": 2047797,
+      "sha256": "be80a0908a7faa698d2ec1267523f50d98156b9986548ae1d3094f6b16573a8c",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep013-chi-biet-de-thuong/generated/sh020-take001-dubbed.mp4",
+      "bytes": 1992220,
+      "sha256": "4424473d93e6e4755698c7db7da3f8d41cffc2495b31a1712001a2408f697486",
+      "reason": "take không được chọn trong manifest"
+    },
+    {
+      "path": "05_episodes/ep013-chi-biet-de-thuong/delivery/ep013-master-1080p.mp4",
+      "bytes": 21336523,
+      "sha256": "5c9568bc5215d28b56689edbbd5a4083ef902c0897c8115c98f2c3f0a33d4044",
+      "reason": "video giao cuối: không lưu backup theo yêu cầu 2026-12-02"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/delivery/ep014-master-1080p.mp4",
+      "bytes": 19398923,
+      "sha256": "a724a463005e82e2162a4b9a0bdc016d091b2e376a9d03702e626dfed15fa336",
+      "reason": "video giao cuối: không lưu backup theo yêu cầu 2026-12-02"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/build1080p/corner-sh010.png",
+      "bytes": 19511,
+      "sha256": "f8f9106b07519396c87a192ba6b7ec2ad5b58a445d3ddeeaf202f13c012cd827",
+      "reason": "ảnh kiểm tra trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/build1080p/qc-contact.png",
+      "bytes": 2633942,
+      "sha256": "f6e5ec0d71e00731efeb6158ef708b121c89ecab628b2bb47ceda43c1c9b1bb0",
+      "reason": "ảnh kiểm tra trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/build1080p/corner-sh040.png",
+      "bytes": 15293,
+      "sha256": "0a7eaf091980ecd3a8ee2d9353929382d207d60353a7d86e01a206a8ae222399",
+      "reason": "ảnh kiểm tra trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/build1080p/corner-sh020.png",
+      "bytes": 18000,
+      "sha256": "96c8fcd9adf741903dd440fd63f777d749b2593efe40f549bac93799bee56ca2",
+      "reason": "ảnh kiểm tra trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/build1080p/corner-sh030.png",
+      "bytes": 17827,
+      "sha256": "cd853e951bd7f3d133b87e7ff7bd23b9958fafb50b2c4b80a25a98e06d433119",
+      "reason": "ảnh kiểm tra trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh040-f08.png",
+      "bytes": 411517,
+      "sha256": "1b6cc926aacd78eb86dcaa99af4a6fb4d5c05d016ccddea1167785e862630685",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh010-f02.png",
+      "bytes": 433144,
+      "sha256": "d27a9960173479aa54db314baebb7046c2c6e4a5666de4628785a22c2e727cde",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sheet-sh010.png",
+      "bytes": 3413238,
+      "sha256": "309896649c02ab509b6df57ae1b87d3d006998a89e09e3b5231a9b2ee2a165a2",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/sh020-dubbed-t0.5.png",
+      "bytes": 1256472,
+      "sha256": "a38758dd5c5cea9ae852d34fab49b76b7977cb720d771f056c30651b0d31536c",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/icon-sh020-take001-dubbed.png",
+      "bytes": 24826,
+      "sha256": "573fe4dc5d602a050a16b2325d9a73aa1dd28aa750d73a1095edb56a50a951bd",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh010-f03.png",
+      "bytes": 435035,
+      "sha256": "18a38c470c7edb52b2c608eff9a4aac2d02b7aa3e3539393b93d30fe22661abb",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh010-f01.png",
+      "bytes": 426726,
+      "sha256": "3e14b22911662794cdaeb6200a9b62fcc8b670b225f4a8a5daed71dd0f94d325",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/sh040-m4-grid.png",
+      "bytes": 1259890,
+      "sha256": "46472cd67f16b4d520ec814cd44b2f82520a886f5851b04506a96674e1fe70eb",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/sh040-t4-guides.png",
+      "bytes": 1269960,
+      "sha256": "e3ce86617e1dfa80e10208d8028809df2ae292b0acc1db385d317eb1b175ef30",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh010-f04.png",
+      "bytes": 435932,
+      "sha256": "9b06c9e123ad4dd4bfe9cb84f5eef6c820a6a1bc273a6b6917d00028004f8d42",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/sh020-dubbed-t2.0.png",
+      "bytes": 1304057,
+      "sha256": "c3da46101b1781b7ec359e75087054c2f9ba1ad66443fa3d1786241180cf9f41",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh010-f05.png",
+      "bytes": 436406,
+      "sha256": "fcc730102ff99c04eb1f373831d11d43ca229969955b51e495950710416ffe48",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh010-f07.png",
+      "bytes": 434243,
+      "sha256": "a4011b63eb3f45394681348e15ddf46d76a278e920b08f83715109a06b70e5c8",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh010-f06.png",
+      "bytes": 434931,
+      "sha256": "2fc78ab33d7ef32d84b50821de57366b88886377b16c602182c1e6129a6153d8",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/sh020-dubbed-t3.5.png",
+      "bytes": 1311239,
+      "sha256": "7c389a14d9b43db60aafcee50a663562503b95710b4787842ed5979955a5e8f9",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/icon-sh030-take001.png",
+      "bytes": 25172,
+      "sha256": "7b94fab583e31d67cff88995ae9aa4bcd8ab5073abba55022ab4b99d8f2d4861",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh020-f08.png",
+      "bytes": 432994,
+      "sha256": "3d5be0a8689565bd785e34dd136b43632a7fdafbab84bd1152fe3b5d2fedf8aa",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh030-f08.png",
+      "bytes": 435503,
+      "sha256": "faa5cea9194772847cccab8baaa35c8899678e277b0ace7abef90b4fd40efd14",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh020-f07.png",
+      "bytes": 434973,
+      "sha256": "ea6280422e28af4d40a70815195f1cc374f73e3e9daf4068421991140bf14c77",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh030-f07.png",
+      "bytes": 436478,
+      "sha256": "63a77b7262215205b7ced0eb4b9a75117480006fb5652b1a22b405de6b2f0b7a",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh030-f06.png",
+      "bytes": 434638,
+      "sha256": "b8d98493fce9d176ad515a352b5bee2e81b5c044b040f006673993abd11ae90e",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh020-f06.png",
+      "bytes": 437838,
+      "sha256": "dbb23099c5b2517945556fd129712ad5cd8a73bbb50a7cb45fc54637e5d91a99",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh030-f04.png",
+      "bytes": 433859,
+      "sha256": "7246ffda53741981868ff271f270f8ae17a29f9b31341029181c955522dbae7a",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh020-f04.png",
+      "bytes": 435566,
+      "sha256": "e2e84724ced70d9a0c8831f59dd2dd83c71ae477adc4dc986de8987a1a33d29e",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh020-f05.png",
+      "bytes": 436556,
+      "sha256": "c9962d2f77c1701edba52a393db88fbd698d40722beeff588420d5d03b7ce79d",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh030-f05.png",
+      "bytes": 435823,
+      "sha256": "0cfde5561cc09e9b230a8adaeceef1faaf311e724669197b4b4b1d880735dc9f",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh030-f01.png",
+      "bytes": 426169,
+      "sha256": "c8056aafadeeb325b5e2bcdd0519fd866f144112a9f28400c7c1577ce8e39d34",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh020-f01.png",
+      "bytes": 424945,
+      "sha256": "4afb545d9b26b9a7b3bc40d0108639857def8b5e8a0a5ca8013a634075a102a8",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/icon-sh010-take001.png",
+      "bytes": 24298,
+      "sha256": "f93bad80eb8eee3e9cac9c1db909b06abd17acd46865853e9d0887b76eba012e",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sheet-sh040.png",
+      "bytes": 3289269,
+      "sha256": "5d59e42a8760b1945b2a2566d6aa80795b145e47ccbbc8acd709d74559aea743",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh020-f02.png",
+      "bytes": 432558,
+      "sha256": "cb6b9b95ebfa175e9663923b73b1dc331c6adbfc14b722f9acec4d372234c518",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh030-f02.png",
+      "bytes": 432663,
+      "sha256": "478d6a833a11c116610a3c030f5169995234bd9c5e1b6755ab0f1b0fa2e6435f",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/sh040-crop-v2-light.png",
+      "bytes": 1261027,
+      "sha256": "e13d8e1707abeb7b6e86e1b8c138e189dda98414b03e0d6eca2e939a746352d9",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh030-f03.png",
+      "bytes": 435374,
+      "sha256": "8fa79b4da33b1ce4f5da3ef61614b1c0d095d6059393cbcca4176f716458021e",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh020-f03.png",
+      "bytes": 434832,
+      "sha256": "c938485e1977493d67d9941c38035a85849819c618a5a9af37bce77c3772b4df",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/sh040-m1.png",
+      "bytes": 1211244,
+      "sha256": "9d1cd5c9d393bd5f822af3a3d88d485467e7bf7f6505bfa6c67a0f794ef30349",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh040-f01.png",
+      "bytes": 409073,
+      "sha256": "a467357f0d180b2c760eac9c39a1efb4a4d25a1ee7d64a6e4f3b4bac37dae351",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sheet-sh030.png",
+      "bytes": 3421982,
+      "sha256": "b333803e41da851028c6740cb7a41ea5395b231b6c68202541c8d3979b2b2be1",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/sh040-m2.png",
+      "bytes": 1233695,
+      "sha256": "122f24948f162e3b7f12ac7517dd4d645faf3da19d4150cfa8f542cae376cd3c",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh040-f02.png",
+      "bytes": 414677,
+      "sha256": "0b25cb05e3a5c17b5ebd62ab6b831ed5b480f78327840e5f9518781c8875a274",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh010-f08.png",
+      "bytes": 435363,
+      "sha256": "0d9554d7011218692671b49da59a4305381a51290aeef29054aa13a8a75d267c",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/sh040-t1.png",
+      "bytes": 1211244,
+      "sha256": "9d1cd5c9d393bd5f822af3a3d88d485467e7bf7f6505bfa6c67a0f794ef30349",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh040-f03.png",
+      "bytes": 417843,
+      "sha256": "128181637bdb56b6f1c5b90e34c4bc51e305eb545efba1418b43993e78cdc287",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/sh040-m7.png",
+      "bytes": 1249392,
+      "sha256": "ab08146d01e48a48fb141990089d25a172e8c2bd33e5db404020accab8f1c23f",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/sh040-crop-candidate.png",
+      "bytes": 1202862,
+      "sha256": "2e79f0188a4431fc7485cdecd6867b49cf9288154bd81272485553f9b5e450d0",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh040-f07.png",
+      "bytes": 421252,
+      "sha256": "f357abd6150c91a06ef69805e7746b3194a1b762b150284cdbfbac2a789448e2",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/sh040-m5.5.png",
+      "bytes": 1260091,
+      "sha256": "d1d4cf386388db62c2b8f98bc2e4d8886c123d3e201cec29ba38c843d4b0747c",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/sh040-t4.png",
+      "bytes": 1253695,
+      "sha256": "569c82f244c3aab076f307ce082c0d1b34b34d1c740e21fb934dc7fdda5b96fd",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh040-f06.png",
+      "bytes": 420768,
+      "sha256": "65a9f5b288424082d32c9244a6cc0eff1bfab7135fa22d6c8fc0a0b2e331ada9",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/sh040-m4.png",
+      "bytes": 1253695,
+      "sha256": "569c82f244c3aab076f307ce082c0d1b34b34d1c740e21fb934dc7fdda5b96fd",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh040-f04.png",
+      "bytes": 419748,
+      "sha256": "25411ecb2957f325b0d34467a6a65855f9de793e0548028318fe1246575689d0",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sheet-sh020.png",
+      "bytes": 3405481,
+      "sha256": "e66b84c31b5fd77dd0256e4192def217004273a8fd32a423f73288928fabdd16",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/sh040-t7.png",
+      "bytes": 1249392,
+      "sha256": "ab08146d01e48a48fb141990089d25a172e8c2bd33e5db404020accab8f1c23f",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/qc-frames/trim-sh040-f05.png",
+      "bytes": 420191,
+      "sha256": "0e22264641db93944b330fe37e2c49c28a8b73e0c86f3bc27a5d8414a45f18ac",
+      "reason": "ảnh QC trung gian"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/wordalign/sh020-dubbed-16k.wav",
+      "bytes": 254030,
+      "sha256": "2167d9d4b62de7db4d85c4f23ca3154a9b4f918ed612eee1f789c49add832289",
+      "reason": "audio đo/thử trung gian; clip nguồn được giữ"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/wordalign/tts-P2-raw.wav",
+      "bytes": 67154,
+      "sha256": "64667423a6787a5c792ed6a93fffc5abf1d07b5a3908692070c4b99ce6c02956",
+      "reason": "audio đo/thử trung gian; clip nguồn được giữ"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/wordalign/sh010-native-16k.wav",
+      "bytes": 254030,
+      "sha256": "c2dcf6ecd3a7b97e37ca19a607b538eb587264254f38d752e7401dc2e11eb86c",
+      "reason": "audio đo/thử trung gian; clip nguồn được giữ"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/wordalign/tts-P1-raw.wav",
+      "bytes": 267956,
+      "sha256": "ecb4229c9ce9e890861fdb090709bffe23f24acc0c6bf288a68991bf57d11ae0",
+      "reason": "audio đo/thử trung gian; clip nguồn được giữ"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/wordalign/sh030-native-16k.wav",
+      "bytes": 254030,
+      "sha256": "0d2ea73c2bce60742c0cd25a9d8f11dabe9e532274f0d1c7a63a8ae5c81670c4",
+      "reason": "audio đo/thử trung gian; clip nguồn được giữ"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/wordalign/sh040-native-16k.wav",
+      "bytes": 254030,
+      "sha256": "682b5747e1657ac53aac077c97f2a928b4217195d5c6d2d19c106aa8b94db97b",
+      "reason": "audio đo/thử trung gian; clip nguồn được giữ"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/edit/wordalign/sh020-native-16k.wav",
+      "bytes": 254030,
+      "sha256": "321af55bc3b74ba5d88ce6f66c029665332af9467ba67dc0e16b86260d444392",
+      "reason": "audio đo/thử trung gian; clip nguồn được giữ"
+    },
+    {
+      "path": "05_episodes/ep016-last-christmas/delivery/ep016-master-1080p.mp4",
+      "bytes": 24773419,
+      "sha256": "5a75a6a17642551f3a09315a27b377363a0ce1c17467f748cab6d155c2a2ebe2",
+      "reason": "video giao cuối: không lưu backup theo yêu cầu 2026-12-02"
+    },
+    {
+      "path": "05_episodes/ep016-last-christmas/edit/wordalign/tts-P1-trimmed.wav",
+      "bytes": 87884,
+      "sha256": "0866123b03a419e284a43c928254c9f01ce42543aba6dc569e657dbc769cfacf",
+      "reason": "audio đo/thử trung gian; clip nguồn được giữ"
+    },
+    {
+      "path": "05_episodes/ep016-last-christmas/edit/wordalign/sh020-dubbed-16k.wav",
+      "bytes": 251300,
+      "sha256": "e7e4f487f2649ac8687b7bcbe849af357afe210f7b491b07eaeaeb20ea3b7d75",
+      "reason": "audio đo/thử trung gian; clip nguồn được giữ"
+    },
+    {
+      "path": "05_episodes/ep016-last-christmas/edit/wordalign/tts-P2-raw.wav",
+      "bytes": 278350,
+      "sha256": "0a83114e95fa539c2b31a7433ad863cc5fb1a08262322b59d36c9b60dd10d445",
+      "reason": "audio đo/thử trung gian; clip nguồn được giữ"
+    },
+    {
+      "path": "05_episodes/ep016-last-christmas/edit/wordalign/tts-P1-raw.wav",
+      "bytes": 67788,
+      "sha256": "e19275a4e97069c7f7a5b3a87900d448419f8494dbaa14146ad642ec58cd21ed",
+      "reason": "audio đo/thử trung gian; clip nguồn được giữ"
+    }
+  ],
+  "protected_cross_episode": []
+}

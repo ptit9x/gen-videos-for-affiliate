@@ -1,0 +1,147 @@
+schema_version: 2
+episode_id: ep014
+revision: 2
+title: "Dạy Đời"
+editorial_status: published
+# Published 2026-11-29 19:00 Asia/Ho_Chi_Minh, verified 19:21-19:25 29/11:
+# TikTok https://www.tiktok.com/@chuyennhathaomy/video/7713114506557263122 (public, caption dung, nhan AI, cover My cuoi cam ly; 4 views 19:22)
+# Facebook https://www.facebook.com/reel/1759514978909699 (Public, caption dung, the polo HIEN panel phai + Commission eligible, 5 views, Page da like 19:25)
+flow_project: https://flow.google.com/project/a765ad21-a30f-4f9a-8bef-199e294d671f
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: "9:16"
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 32
+shots:
+  - shot_id: sh010
+    approved_for_generation: true
+    dialogue: "Cà phê đen không tốt cho dạ dày em đâu, em nên uống latte nhé."
+    image_prompt:
+      path: input/prompts/sh010-image.txt
+      sha256: 869d4b5f1885be9835b55ee871331a41132f45c00f046c38b771af593c6e85d3
+    motion_prompt:
+      path: input/prompts/sh010-motion.txt
+      sha256: f47f535eac63f71d753030648785173d7374f659ec3d82d9fbdbb188791b6095
+    image_sources:
+      - path: input/references/polo-falcon.jpg
+        sha256: "cb2325e5f1b5a394462dbc0eea4602c20fc16b3f2905ea61c16159ff266fa704"
+      - path: input/references/date-cafe-v003-day.png
+        sha256: "1a66036ea6abda7cf5a09dab6a7b5ae2f1b676f3db1cfb3e885be64dd7778fbb"
+    first_frame:
+      path: input/frames/sh030-frame-v2.png
+      sha256: 4c57f2d18c8bfde6f46da0bc619db0c5aae61d252a8f3440c226777748f29de7
+    frame_status: approved
+    flow_image_asset_id: 7db09558-dd3a-438b-beaf-24cc30b7cbcb
+    takes:
+      - take_id: take001
+        clip_id: a68ac8e1-d528-4980-acc0-c262307a8f12
+        status: accepted_editorial
+        file:
+          path: generated/sh010-take001.mp4
+          sha256: 30c9a71815e623f38cbf6e06f3c25cc14435fd36d33268b326d463a30031aa23
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Whisper base: du 15 tu, cau ca phe den/latte dung thu tu (lech thanh dieu ASR: ca phe -> ca phia, latte -> lat te, nen -> den). Giong nam Bac theo browser. Hinh: mat Tri khop frame da duyet, polo Falcon + logo, ly ca phe den ro tren ban, khong chu gia; watermark AI/Veo goc phai duoi (crop luc dung). Cho Richard duyet take.'
+
+  - shot_id: sh020
+    approved_for_generation: true
+    dialogue: "Mà hôm qua em xem phim Parasite hay lắm, anh xem chưa?"
+    image_prompt:
+      path: input/prompts/sh020-image.txt
+      sha256: a6c098b84a29f829231f3d35fbab47c9f5865e7d55758cc12614f7aa461d5e67
+    motion_prompt:
+      path: input/prompts/sh020-motion.txt
+      sha256: 85c65ed602ed826a6f33bb83f5c54b7817f5623214aa96618288edffb791fbf9
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/aodai-van-linh-xoa-v3.jpg
+        sha256: "2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8"
+      - path: input/references/date-cafe-v003-day.png
+        sha256: "1a66036ea6abda7cf5a09dab6a7b5ae2f1b676f3db1cfb3e885be64dd7778fbb"
+    first_frame:
+      path: input/frames/sh020-frame-v1.png
+      sha256: ea20150e383a1aa13b1cf9a39d7230414bb5427ec3165f4c04c2808cc1e0fde4
+    frame_status: approved
+    flow_image_asset_id: 7b0d7352-acbf-4866-8c09-d233952567ab
+    takes:
+      - take_id: take001
+        clip_id: ab3ea55d-5461-47f3-8c1b-0cb2a8b6e3c9
+        status: accepted_editorial
+        file:
+          path: generated/sh020-take001.mp4
+          sha256: 0202760a6cddad3c4ceb96800d951f6663c6fd7536e98f6c4175ab5d5a387039
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Whisper base: du 12 tu, cau Parasite dung thu tu (Parasite -> Parasai, chua -> chua theo ASR). Giong nu Bac theo browser. Hinh: mat My khop frame, ao dai Van Linh xanh nhat, ly ca phe den; nit: giua clip My cam ly bang 2 tay (frame goc 1 tay); khong chu gia; watermark AI/Veo goc phai duoi. Cho Richard duyet take. Dub 28/11: long clone ThaoMyVeo (VieNeu v3 Turbo, Colab T4, session ep014-dub) theo lenh Richard 10:21 — file generated/sh020-take001-dubbed.mp4 (sha 30c2077206f2d56d5b20824b520cfc13068fb03fdd6f1e2451d33bd3330a8e04), 7.93s, mono 48kHz; native tat han (nang luong ngoai cua so = 0.000). TTS v2 phonetic "Pa-ra-sai" (v1 "Parasite" Whisper garble 6/12 tu; v2 nghe 9/12 dung + title dang am tiet VN). Wordalign phrase: P1 0.20-2.95 (atempo 1.425, ratio 0.70x), P2 3.20-3.95 (atempo 1.0, no-stretch); onset nang luong 0.20, gap 3.0-3.1, ket 3.95 — khop cua so native. Whisper base tren ban long: du 12 tu dung thu tu (xem->xin 2 lan + Pa-ra-sai->va gia xai + anh->em la artifact Whisper tren giong clone, da chung minh: cung audio P2 nghe "anh" dung khi doc rieng); mieng mo 0.5s, mim cuoi 3.5s khop tieng. QC DAT — cho Richard nghe chot.'
+
+  - shot_id: sh030
+    approved_for_generation: true
+    dialogue: "Nói chung em chưa hiểu ý đạo diễn đâu, để anh giải thích cho nhé."
+    image_prompt:
+      path: input/prompts/sh030-image.txt
+      sha256: 915088e50e5f258edc9b0854e5a02524220b26208aa6d83092bd2b683b2c2a50
+    motion_prompt:
+      path: input/prompts/sh030-motion.txt
+      sha256: 8b725ff704f52348b96d1790ccbeeb14daa4f1c303419a6939bb5ed5065321a2
+    image_sources:
+      - path: input/references/polo-falcon.jpg
+        sha256: "cb2325e5f1b5a394462dbc0eea4602c20fc16b3f2905ea61c16159ff266fa704"
+      - path: input/references/date-cafe-v003-day.png
+        sha256: "1a66036ea6abda7cf5a09dab6a7b5ae2f1b676f3db1cfb3e885be64dd7778fbb"
+    first_frame:
+      path: input/frames/sh030-frame-v2.png
+      sha256: 4c57f2d18c8bfde6f46da0bc619db0c5aae61d252a8f3440c226777748f29de7
+    frame_status: approved
+    flow_image_asset_id: 7db09558-dd3a-438b-beaf-24cc30b7cbcb
+    takes:
+      - take_id: take001
+        clip_id: da2a7b2d-a468-44b5-ae2e-a5026fab0c8e
+        status: accepted_editorial
+        file:
+          path: generated/sh030-take001.mp4
+          sha256: ea8cff4d2c0c9f41385151026dd44f3d07de1761f35fdaf70ba22639d9ab6581
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Whisper base: du 15 tu, dung cau truc cau dao dien (y -> vi, de anh giai thich -> Me anh day thiet theo ASR). Luu y: ASR trinh duyet nghe garbled + lan audio clip truoc, KHONG dung de ket luan — Whisper base local moi la can cu. Giong nam Bac theo browser. Hinh: mat Tri khop frame, polo Falcon, ly den; badge AI trong frame goc chi hien nhu watermark AI/Veo chuan, khong them badge khac; khong chu gia. Cho Richard duyet take.'
+
+  - shot_id: sh040
+    approved_for_generation: true
+    dialogue: "Anh ơi, em không cần thầy giáo, em cần người ngồi ăn cùng thôi."
+    image_prompt:
+      path: input/prompts/sh040-image.txt
+      sha256: 561c18d36334439289ad0753e77531e41ad21f13af2a793bc3104987988e426f
+    motion_prompt:
+      path: input/prompts/sh040-motion.txt
+      sha256: c1dee478a152ee31ab69352a951db6234db9ee43e7f38b70313eef0d653b5519
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/aodai-van-linh-xoa-v3.jpg
+        sha256: "2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8"
+      - path: input/references/date-cafe-v003-day.png
+        sha256: "1a66036ea6abda7cf5a09dab6a7b5ae2f1b676f3db1cfb3e885be64dd7778fbb"
+    first_frame:
+      path: input/frames/sh040-frame-v1.png
+      sha256: 82c4b4fea58fe686add492d6799307fc0da3c12ee2b3fab5c968f5194d8b101c
+    frame_status: approved
+    flow_image_asset_id: fe9a177e-b916-48e5-9286-ffcae2559c1f
+    takes:
+      - take_id: take001
+        clip_id: 123d9550-af61-432e-8268-51cee65c8858
+        status: accepted_editorial
+        file:
+          path: generated/sh040-take001.mp4
+          sha256: bce44a479e0d398a40878a96fb98aa0af899af1c7c4e44b484576f99bcef33a4
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Whisper base: du 14 tu, cau chot dung nguyen van. Giong nu Bac theo browser. Hinh: mat My khop frame, ao dai Van Linh, ly dat xuong ban, ca phe den ro; nit: vai tien canh cua Tri doc xanh navy dam (khong phai polo xanh nhat), mo nhe; khong chu gia; watermark AI/Veo goc phai duoi. Cho Richard duyet take. Richard 28/11: CROP SAU HON bo vai Nam (sai mau ao) luc dung — crop 440:782:0:270 (do tu frame t=1/4/7: vai trai nhat x~450-490 tuy y; crop giu mat My + ly + ban, giu 9:16; watermark AI/Veo cung bi loai). Richard 28/11 11:16: DUNG BAN GOC, KHONG crop vai — crop v1 (mat 75-82%) + v2 nhe hon (mat 71%) deu REJECT; giu nguyen take001 (vai Nam sai mau ao chap nhan).'
+

@@ -1,0 +1,595 @@
+{
+  "generated": "2026-12-08",
+  "rules": [
+    "Chỉ dọn tập đã xác nhận đăng (tracker published + scan 08/12).",
+    "ep017 (chưa đăng, Tết) và ep018 (scheduled, chưa xác minh đăng) GIỮ nguyên mọi mp4.",
+    "2 master delivery ep018/ep019 GIỮ vì chưa xác minh đăng xong — cần Richard xác nhận rồi dọn riêng.",
+    "Clip nguồn take được chọn giữ 1 bản resolutions cao nhất; bản dubbed/crop/cut là trung gian, xóa.",
+    "Reel nguồn kênh ngoài: bỏ khỏi git, giữ local (quyền dùng không rõ).",
+    "Ref trùng hash với nguồn chuẩn: xóa ở tập đã đăng, hash còn trong episode.yaml để truy vết.",
+    "Thao-my/review: ảnh vòng review đã chốt, xóa; approved/ không đụng."
+  ],
+  "entries": [
+    {
+      "path": "05_episodes/ep001-sap-toi/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep001-sap-toi/input/references/thao-my-face-front-v002.png",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-face-front-v002.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep002-ly-do/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep002-ly-do/input/references/thao-my-face-front-v002.png",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-face-front-v002.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep003-co-hoi-cuoi/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep003-co-hoi-cuoi/input/references/thao-my-face-front-v002.png",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-face-front-v002.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep004-chia-bill/input/references/bang-front-v001.jpg",
+      "sha256": "4c120352aced23571b8e0d0dbf1fdc83814a8572a4c411256c5c41c858051ae1",
+      "size": 610892,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/bang/approved/bang-front-v001.jpg — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep004-chia-bill/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep004-chia-bill/input/references/thao-my-face-front-v002.png",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-face-front-v002.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep005-me-anh-bao/input/references/khoi-front-casting-20261118-v001.png",
+      "sha256": "621db2721f8cf5f6eb55428661fefc8f053ac6efc92ababb58939eb931111179",
+      "size": 2112111,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/khoi/approved/khoi-front-casting-20261118-v001.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep005-me-anh-bao/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep005-me-anh-bao/input/references/thao-my-face-front-v002.png",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-face-front-v002.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/restaurant-bg-wood.jpg",
+      "sha256": "c035ab8eac9afd1dcbdf8fc1e1f955c096a358f9f9ae26707405ab70c590bd9e",
+      "size": 424509,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 03_locations/restaurant-evening/approved/restaurant-bg-wood.jpg — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/references/dress-sample-sanjoli-kem.webp",
+      "sha256": "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01",
+      "size": 91348,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/wardrobe/inbox/ep002-sanjoli-kem/vn-11134207-81ztc-mthrovoch3ibe2.webp — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep006-hen-ho-voi-ai/input/references/thao-my-face-front-v002.png",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-face-front-v002.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep007-kham-benh/input/references/thao-my-face-front-v002.png",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-face-front-v002.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/references/source-reel-heymen-yeu-kho-qua-thoi-dep-nghi-het-di.mp4",
+      "sha256": "9a71ae6d485d8ed6e9d8448f99119609fb70efe2bee27f63d4ee960db6d0c450",
+      "size": 24407376,
+      "action": "untrack_keep_local",
+      "reason": "reel tham khảo từ kênh ngoài — bỏ khỏi git, giữ bản local"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/references/nam-front-v001.jpg",
+      "sha256": "b8aadb519f46ec5f1ff7d7543aa000df8a58d614e71bfe38524e42c60dc2570c",
+      "size": 431239,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/nam/approved/nam-front-v001.jpg — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/references/nam-front-v002.jpg",
+      "sha256": "340a246d8119201bc28bd18721fede3cb2a14a44fac1e003efae2ca3b92a0d1f",
+      "size": 229319,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/nam/approved/nam-front-v002.jpg — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep008-con-nho-do/input/references/thao-my-face-front-v002.png",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-face-front-v002.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep009-gio-hang/input/references/sanjoli-be-dress-reference-v001.jpg",
+      "sha256": "f77702d9120f4fe3c0bc7563c0d861b62b855bb8a478ee9543cb5966290d02a3",
+      "size": 143392,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/wardrobe/inbox/ep009-sanjoli-be/sanjoli-be-dress-reference-v001.jpg — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep009-gio-hang/input/references/slimcase-phone-ref.jpg",
+      "sha256": "e492d33a58196ca5811bb23725ddd5c7ced7add63d3b53f9a1e0311c4468fcc9",
+      "size": 112748,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 04_products/prd-0003/slimcase-iphone-16-17-18-promax-02-2026-11-19.jpg — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep009-gio-hang/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep009-gio-hang/input/references/thao-my-face-front-v002.png",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-face-front-v002.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep010-love-bombing/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep010-love-bombing/input/references/thao-my-face-front-v002.png",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-face-front-v002.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/input/references/dung-front-v002.jpg",
+      "sha256": "5622b65998f3f8157bb90fe0122d6dd4a83e215f7173db0f84e264c0f230649b",
+      "size": 371822,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/dung/approved/dung-front-v002.jpg — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep011-noi-xau-ex/input/references/thao-my-face-front-v002.png",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-face-front-v002.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep012-flex/input/references/restaurant-bg-wood.jpg",
+      "sha256": "c035ab8eac9afd1dcbdf8fc1e1f955c096a358f9f9ae26707405ab70c590bd9e",
+      "size": 424509,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 03_locations/restaurant-evening/approved/restaurant-bg-wood.jpg — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep012-flex/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep012-flex/input/references/thao-my-face-front-v002.png",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-face-front-v002.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep014-day-doi/input/references/thao-my-face-front-v002.png",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-face-front-v002.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep016-last-christmas/generated/sh020-take001-dubbed.mp4",
+      "sha256": "8f05cc4cde5537d45bfa2e9df7419f7b1c61d061b08192a2486fa36c93ae8996",
+      "size": 6390734,
+      "action": "keep",
+      "reason": "chỉ còn bản dubbed (không có bản gốc) của take được chọn take001 — GIỮ"
+    },
+    {
+      "path": "05_episodes/ep016-last-christmas/generated/sh030-take001-dubbed.mp4",
+      "sha256": "c5dcb0fcd624a4f3847477dd77075db6f94d6905c972381f019f3f785f675678",
+      "size": 5261850,
+      "action": "keep",
+      "reason": "chỉ còn bản dubbed (không có bản gốc) của take được chọn take001 — GIỮ"
+    },
+    {
+      "path": "05_episodes/ep016-last-christmas/generated/sh040-take001-dubbed.mp4",
+      "sha256": "7614869a343e9a0f628dab097e50801b496c373fc16408263e19753cbd64ac18",
+      "size": 4985086,
+      "action": "keep",
+      "reason": "chỉ còn bản dubbed (không có bản gốc) của take được chọn take001 — GIỮ"
+    },
+    {
+      "path": "05_episodes/ep016-last-christmas/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep016-last-christmas/input/references/thao-my-face-front-v002.png",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-face-front-v002.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep018-no-800-trieu/input/references/source-reel-hoang-hieu-cuoi-sau-mot-tuan.mp4",
+      "sha256": "6628dfc2aa2f44566dab12ab2d081e9eeb578bbb08c2a5b8767cf0106e9e7757",
+      "size": 9361765,
+      "action": "untrack_keep_local",
+      "reason": "reel tham khảo từ kênh ngoài — bỏ khỏi git, giữ bản local"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/generated/sh020-take002-dubbed-cut3s.mp4",
+      "sha256": "74b879c6be9aa984cd29d2ed7c02ec9fce943cce6db1307e9de2ce1704d945bb",
+      "size": 664700,
+      "action": "keep",
+      "reason": "chỉ còn bản dubbed-cut3s (không có bản gốc) của take được chọn take002 — GIỮ"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/input/references/aff0009-01-post.jpg",
+      "sha256": "edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7",
+      "size": 433772,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/photo-series/2026-11-29-aff-0009-red-knit-set/aff0009-01-tree.jpg — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/input/references/ghost-golden-front-v001.webp",
+      "sha256": "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6",
+      "size": 304590,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/ghost/approved/ghost-golden-front-v001.webp — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep019-don-hang-bi-an/input/references/thao-my-face-front-v002.png",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-face-front-v002.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep020-em-co-ten-roi/input/references/aff0009-01-post.jpg",
+      "sha256": "edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7",
+      "size": 433772,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/photo-series/2026-11-29-aff-0009-red-knit-set/aff0009-01-tree.jpg — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep020-em-co-ten-roi/input/references/ghost-golden-front-v001.webp",
+      "sha256": "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6",
+      "size": 304590,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/ghost/approved/ghost-golden-front-v001.webp — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep020-em-co-ten-roi/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep020-em-co-ten-roi/input/references/thao-my-face-front-v002.png",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-face-front-v002.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep021-ai-moi-la-chu-nhan/input/references/aff0009-01-post.jpg",
+      "sha256": "edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7",
+      "size": 433772,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/photo-series/2026-11-29-aff-0009-red-knit-set/aff0009-01-tree.jpg — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep021-ai-moi-la-chu-nhan/input/references/ghost-golden-front-v001.webp",
+      "sha256": "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6",
+      "size": 304590,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/ghost/approved/ghost-golden-front-v001.webp — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep021-ai-moi-la-chu-nhan/input/references/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep021-ai-moi-la-chu-nhan/input/references/thao-my-face-front-v002.png",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "bản sao trùng hash của 02_characters/thao-my/approved/thao-my-face-front-v002.png — ep đã đăng, hash còn trong episode.yaml"
+    },
+    {
+      "path": "05_episodes/ep035-chi-noi-khong-lam/input/references/source-reel-ho-hung-sao-anh-noi-ma-khong-thay-lam.mp4",
+      "sha256": "0e047e8690418d28dea40a1333ce76e0d49c94632a392c4f173fa0af48d562b7",
+      "size": 2245078,
+      "action": "untrack_keep_local",
+      "reason": "reel tham khảo từ kênh ngoài — bỏ khỏi git, giữ bản local"
+    },
+    {
+      "path": "05_episodes/ep036-ngu-khong-ngay/input/references/source-reel-chuyen-doi-daily-ngu-khong-ngay.mp4",
+      "sha256": "a5c04b23d8766ba37abc8acc21474b3f28be4ef681a756d95bcec562a5d5cc16",
+      "size": 12890778,
+      "action": "untrack_keep_local",
+      "reason": "reel tham khảo từ kênh ngoài — bỏ khỏi git, giữ bản local"
+    },
+    {
+      "path": "05_episodes/ep037-nguoi-mot-tay/input/references/source-reel-jason-chen-uno-reverse.mp4",
+      "sha256": "86a3a57e80d8fa93a1d52db6c1102b42ce631a239348a7a0f3ceb6c7a2f3d051",
+      "size": 2363050,
+      "action": "untrack_keep_local",
+      "reason": "reel tham khảo từ kênh ngoài — bỏ khỏi git, giữ bản local"
+    },
+    {
+      "path": "02_characters/thao-my/review/flow-realism-test/README.md",
+      "sha256": "0bed7038f0e24a1d9671fdd2a549011ded73f156fda1cfedf8d0364521f2b4c5",
+      "size": 2569,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/flow-realism-test/body-natural-trial-01-prompt.txt",
+      "sha256": "1d68fe3abe41cc259390d40cf8e870ade55ba99a7e86d5ea259d621680a2611f",
+      "size": 759,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/flow-realism-test/body-natural-trial-01.jpg",
+      "sha256": "ffbcafa848a578b015139361a0b8fff07bbd707219875166df49136343cde1c8",
+      "size": 110659,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/flow-realism-test/body-natural-trial-02-prompt.txt",
+      "sha256": "d4369dab6f859f711c9a52808cbfadd27a6829515acd176887b58a1df79adcd7",
+      "size": 816,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/flow-realism-test/body-natural-trial-02.jpg",
+      "sha256": "b4f451186e42abee6d30e39bd19cf7268c0a236bafb8e35c60cd4c024322b00e",
+      "size": 116900,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/flow-realism-test/thao-my-face-front-v002-upload.jpg",
+      "sha256": "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4",
+      "size": 119857,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/flow-realism-test/trial-log.json",
+      "sha256": "1892443e436e7bd52cac413768eee4bf6ae6d64401a9e58d817023272acfe872",
+      "size": 3115,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/body-v003-face-v002/README.md",
+      "sha256": "3001bfef3bd465fb8a608429337e994bab4f3d7d100e89f05e1dd187d393881a",
+      "size": 2678,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/body-v003-face-v002/generation-record.json",
+      "sha256": "2ba0c596b7131d2740dbd69bfe0673f394f71ba845c70d415ba7d1906ab4ad4c",
+      "size": 3994,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/body-v003-face-v002/revision-record.json",
+      "sha256": "0fb42f33d177e61da101d5b619f1a964254103777eabe34eeae2deb7f60b644b",
+      "size": 7407,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/body-v003-face-v002/thao-my-body-back-v003-face-v002-review.png",
+      "sha256": "4a6053b5134ed97cf47cf8268b98ff22ba77db17fa2c30c3d36a8cb10e89cf8d",
+      "size": 1685759,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/body-v003-face-v002/thao-my-body-front-v003-face-v002-review.png",
+      "sha256": "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684",
+      "size": 1695065,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/body-v003-face-v002/thao-my-body-profile-screen-left-v003-face-v002-review.png",
+      "sha256": "fdd5dde5ec65fc6d480d8e3c8aa7e55009e2366c40717003d05e14c49467e4e6",
+      "size": 1634719,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/body-v003-face-v002/face-correction-superseded/thao-my-body-front-v003-face-correction-superseded.png",
+      "sha256": "308751b7eb0dac5945bbcf44b444d86547bccb1a40930ef4436e48df7a8dfee5",
+      "size": 1680308,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/body-v003-face-v002/face-correction-superseded/thao-my-body-profile-screen-left-v003-face-correction-superseded.png",
+      "sha256": "03c354bbba4adcdd6bb97afcaf1404ad1790a3fd28ba340c42e21b65a163e22f",
+      "size": 1611300,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/body-v003-face-v002/hair-density-r02/thao-my-body-back-v003-hair-density-r02.png",
+      "sha256": "d3fa2f7076691fab924c7b91437a81e50ea91a1480fe10df203e7437a9f39b77",
+      "size": 1680192,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/body-v003-face-v002/hair-density-r02/thao-my-body-front-v003-hair-density-r02.png",
+      "sha256": "826026493803643d69361e2c5bdd5a9a5136e91fa31e0c41a8c1a87d27df94e6",
+      "size": 1669234,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/body-v003-face-v002/hair-density-r02/thao-my-body-profile-screen-left-v003-hair-density-r02.png",
+      "sha256": "846530156b065707879a508c5f87cabe063adfded737cbf0ce8a3411835a74d1",
+      "size": 1623675,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/face-reference-2026-11-15/README.md",
+      "sha256": "8f5c41c023646a8f003acce8a2d88afd04046233da91a9db6ddf6f8a34cb35a6",
+      "size": 1669,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/face-reference-2026-11-15/thao-my-face-front-v001.png",
+      "sha256": "d05d9b911551df5d1dca84ca2bf44419a6d2a9d557d919ccae4065cf183a3324",
+      "size": 2063188,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/body-v003/README.md",
+      "sha256": "98dff9837c7d600b5be80eccc9a0fc79681e9c23d7b33e0a8e94e1d64c8ce59a",
+      "size": 3989,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/body-v003/thao-my-body-back-v003.png",
+      "sha256": "d8ab7e517849aa883606a3fcbb6ded033aa8d9794aca3b15cda311dc1b3d5dbc",
+      "size": 1710155,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/body-v003/thao-my-body-front-v003.png",
+      "sha256": "9f48d9c945a8f68adc740cb8b2a6693caf7a214d1a5cd957e6124d20e30f00ea",
+      "size": 1736492,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    },
+    {
+      "path": "02_characters/thao-my/review/body-v003/thao-my-body-profile-screen-left-v003.png",
+      "sha256": "f1e28d333056e7cb371dc22f759c4fcda55279d8a9a55f0f0efa7bde2f7ddda1",
+      "size": 1647905,
+      "action": "delete",
+      "reason": "ảnh review lịch sử đã qua quyết duyệt — approved/ giữ bản chuẩn"
+    }
+  ]
+}

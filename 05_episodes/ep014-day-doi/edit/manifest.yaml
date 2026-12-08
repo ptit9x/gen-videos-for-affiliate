@@ -1,0 +1,49 @@
+schema_version: 2
+episode_id: ep014
+revision: 2
+locked_duration_seconds: null
+planned_source_duration_seconds: null
+selected_takes:
+  - shot_id: sh010
+    take_id: take001
+    file: generated/sh010-take001.mp4
+    trim_seconds: 5.5
+    audio: native Northern male
+  - shot_id: sh020
+    take_id: take001
+    file: generated/sh020-take001-dubbed.mp4
+    trim_seconds: 5.5
+    audio: clone ThaoMy wordalign (native muted)
+  - shot_id: sh030
+    take_id: take001
+    file: generated/sh030-take001.mp4
+    trim_seconds: 4.5
+    audio: native Northern male
+  - shot_id: sh040
+    take_id: take001
+    file: generated/sh040-take001.mp4
+    trim_seconds: 7.93
+    audio: native Northern female
+build_commands:
+  - python3 05_episodes/ep014-day-doi/edit/build_master_ep014.py
+audio_plan:
+  mute_veo_native: false
+  engine: clone ThaoMy (Colab)
+  voice_preset: ThaoMy (clone VieNeu v3 Turbo) — only for My shots that are not Northern female; Trí native
+  voice_by: mixed_clone_My_native_Tri
+  voice_status: decided_by_user
+  lip_sync_qc: not_run
+  note: 'My: keep Veo native if Northern female, else mute + dub clone ThaoMy wordalign (as ep010/ep011/ep012). Trí: keep Veo native always, no preset, never dub ThaoMy into Trí (script r02; Richard approved the review 2026-11-27). If Trí native voice is not Northern male, decide at assembly (re-gen or accept) — no clone exists for Trí.'
+  sfx:
+    file: ~/workspace/laugh-sfx/final/laugh-track-1-ccby.mp3
+    source: Freesound, LittleRainySeasons, Laugh Track 1 (2.10s)
+    license: CC BY (attribution required in descriptions)
+    placement: 'at the final twist (sh040 punchline): laugh audible 21.14s, ends ~22.98s, video 23.50s (built 28/11)'
+transition_plan: hard_cuts_only
+captions:
+  style: Remotion BasicCaptions Boxed, accent '#F59E0B'
+  words: 56
+  srt: delivery/ep014-subtitles.srt
+qc:
+  status: pass
+  report_file: edit/build-report-ep014.md

@@ -1,0 +1,112 @@
+schema_version: 2
+episode_id: ep020
+revision: 5
+locked_duration_seconds: 27.5
+planned_source_duration_seconds: 27
+selected_takes:
+- shot_id: sh010
+  take_id: take001
+- shot_id: sh020
+  take_id: take001
+- shot_id: sh030
+  take_id: take001
+- shot_id: sh040
+  take_id: take001
+- shot_id: sh050
+  take_id: take002
+build_commands:
+- ~/MoneyPrinterTurbo/.venv/bin/python edit/build_ep020_master.py (stages 1-3 + QC; run log edit/build1080p/build-run.log,
+  report edit/build1080p/build-report.md)
+- 'Stage 1 (video-only): ffmpeg -i <take> -vf "trim=0:<T>,setpts=PTS-STARTPTS,crop=640:1138:40:0,scale=1080:1920:flags=lanczos,fps=30"
+  -an -c:v libx264 -crf 18 -preset medium -pix_fmt yuv420p -t <T> seg-<sh>-v.mp4; concat filter "[0:v]...[4:v]concat=n=5:v=1:a=0[v]";
+  mux dialogue mix; loudnorm I=-15.5:TP=-1.0:LRA=11 -> assembly-norm.mp4 (probed 27.10s, +0.10s padding)'
+- 'Stage 1b (dialogue mix, numpy, no adelay): My native kept (sh010 0-5s at 0.0, sh030 0-4s at 11.0);
+  Bao native MUTED; clones +4dB dual-mono at 4.00s (tail), 5.00/5.75s (My pre-sh020, pause tightened 0.90->0.20s),
+  6.70s (Bao sh020), 16.00/17.50/18.85s (Bao sh040, per native chunk), 21.00s (My pre-sh050), 22.35s (Bao
+  sh050); mix -> edit/build1080p/dialogue-27s.wav (float32)'
+- 'Stage 2 (captions, KNOWN timings): 55 words, 8 SRT cues; Remotion Boxed chunked render (frames 0-286/287-573/574-812,
+  --concurrency=1 --muted --crf=18, props {"accent": "#F59E0B"}, chrome-headless-shell 131) -> out/ep020-boxed-1080p-tmp.mp4'
+- 'Stage 3: Laugh Track 1 mixed at audible 24.20s (stem 23.94s, ends 26.04s); 0.5s black tail (effective
+  0.40s — assembly padding, total exactly 27.50s); final loudnorm I=-15.5:TP=-1.0:LRA=11 -> delivery/ep020-master-1080p.mp4
+  (sha 809eef0899017f99fb2902c04716541a82eddfb171019b68cb3a67c2dfc3cd10)'
+- 'v2 (2026-12-04, 2 sua theo Richard — script edit/build_ep020_master_v2.py, log edit/build1080p/build-run-v2.log,
+  report edit/build1080p/build-report-v2.md): gate ambience native (sh010 giu 0.65-2.40s + 4.05-4.71s,
+  sh030 giu 12.25-13.72s, fade 30ms) -> edit/build1080p/dialogue-27s-v2.wav; + chuckle cuoi-nu-ngan-cc0
+  (stem 19.84s, nghe ~19.95s, het 20.73s) + Laugh Track 1 (stem 23.94s, nghe 24.20s) -> edit/build1080p/full-audio-v2.wav
+  (float32); mux video v1 tai dung (edit/build1080p/boxed-video-only.mp4, 27.10s) + black-tail 0.5s +
+  full-audio-v2, loudnorm I=-15.5:TP=-1.0:LRA=11 -> delivery/ep020-master-1080p-v2.mp4 (sha 4cee901533df06157887a239a8aa94b02e9d4717704f6b02806a6bb87d093bb9,
+  27.50s, loudness -15.25 LUFS). SRT tai dung v1 (8 cue, khong doi). v1 KHONG bi ghi de/xoa.'
+- 'v3 (2026-12-04, theo Richard 14:53/14:56 — script edit/build_ep020_master_v3.py, log edit/build1080p/build-run-v3.log,
+  report edit/build1080p/build-report-v3.md): bo het native Veo (ke ca My sh010/sh030); 8 clone MOI tu Colab
+  session ep020-dub-v3 (VieNeu v3 Turbo, BaoClone tu bao-voice-sh050-netflix.wav, ThaoMyVeo tu ref-clip2.wav;
+  file clone v1 KHONG dung trong mix); gate nhe 0.002-0.008 moi file -> edit/build1080p/dialogue-v3/*-gated.wav;
+  My sh010/sh030 word-align atempo theo khau hinh native (0.65-2.40s / 12.25-13.85s); Bao sh040 3 chunk
+  (c1 1.15x, c3 1.25x), sh050 1.30x, My pre-sh020 2 part 1.24x, pre-sh050 1.43x; + chuckle (stem 19.84s) +
+  Laugh Track 1 (stem 23.94s) -> edit/build1080p/full-audio-v3.wav (float32, pre-codec L-R diff 0.00000);
+  mux video v1 tai dung (edit/build1080p/boxed-video-only.mp4, 27.10s) + black-tail 0.5s + full-audio-v3,
+  loudnorm I=-15.5:TP=-1.0:LRA=11 -> delivery/ep020-master-1080p-v3.mp4 (sha 550a7a7a7365e3ad932f26fe7cbdb55a7e3b9bec4b06ce89596bb64451b0e3cc,
+  27.50s, loudness -15.29 LUFS). SRT tai dung v1 (8 cue). v1/v2 KHONG bi ghi de/xoa.'
+- 'v4 (2026-12-04, theo Richard "sua di" — script edit/build_ep020_master_v4.py, log edit/build1080p/build-run-v4.log,
+  report edit/build1080p/build-report-v4.md): CHI SUA 3 duoi phu de chay qua cue SRT v1 (do lai tren final v3,
+  envelope 50ms 48k stereo: cue3 giong dut ~6.60s, cue5 ~13.85s, cue7 ~22.24-22.25s): SRT moi delivery/ep020-subtitles-v4.srt
+  (cue3 6.40->6.60, cue5 13.72->13.85, cue7 22.03->22.25; 5 cue con lai giong het v1); word timings Remotion
+  ("Mochi?" endMs 6400->6600, "gi?" 13720->13850, "em!" 22030->22250; 52 tu con lai khong doi; input v1 backup
+  ~/workspace/remotion-captions-test/public-ep020-v1-backup); render lai Boxed chunked 0-286/287-573/574-812,
+  --concurrency=1 --muted --crf=18, accent #F59E0B, chrome-headless-shell 131 -> edit/build1080p/boxed-video-only-v4.mp4
+  (27.10s); mux + black-tail 0.5s + full-audio-v3.wav NGUYEN VEN (khong mix lai) -> loudnorm I=-15.5:TP=-1.0:LRA=11
+  -> delivery/ep020-master-1080p-v4.mp4 (sha adc1a45239e141d17403c3f724446e617cd8fe7c5eab4c6e62cc5e651a373feb,
+  27.50s, loudness -15.29 LUFS). Audio v4 == v3 bit-identical (decoded PCM sha match, max diff 0.000000).
+  QC: highlight #F59E0B con tren tu cuoi o 6.55/13.80/22.20s (31093/14658/15970 px, v3 = 0 px o cung frame);
+  silent zones 0.0000; blue-dot 0. v1/v2/v3 KHONG bi ghi de/xoa.'
+- 'v5 (2026-12-04, theo Richard 17:12 "Voice long tieng bi loi roi, lam lai di" — script edit/build_ep020_master_v5.py, log edit/build1080p/build-run-v5.log, report edit/build1080p/build-report-v5.md): LONG LAI 8 cau clone MOI tu Colab session ep020-dub-v5 (VieNeu v3 Turbo, 28 take, BaoClone tu bao-voice-sh050-netflix.wav, ThaoMyVeo tu ref-clip2.wav; file clone v1/v3 KHONG dung trong mix); QUY TAC CUNG: CAM atempo >1.15x — moi cau dat o toc do tu nhien 1.00x tai onset dung (slice thang, khong keo tu nao): My sh010 0.65-2.85s (tran +0.45s), Bao tail 4.05-4.70s, My pre-sh020 2 part 5.05-6.20s, Bao sh020 6.70-8.55s (dut som 0.40s), My sh030 12.25-14.40s (tran +0.55s), Bao sh040 3 chunk 16.00-19.80s, My pre-sh050 21.05-22.00s, Bao sh050 22.35-23.85s (dut som 0.22s); SUA LOI float32 WAV tag (v1-v4 viet tag 1, ffmpeg doc sai thanh s32 — giong meo o muc sample, da kiem chung tren final v3); v5 viet tag 3 IEEE float + assert ffmpeg-vs-wave read-back va corr(final, mix) >0.90; gate nhe 0.002-0.008 moi file -> edit/build1080p/dialogue-v5/*-gated.wav; + chuckle (stem 19.84s, nghe ~19.95s) + Laugh Track 1 (stem 23.94s, nghe 24.20s) -> edit/build1080p/full-audio-v5.wav (float32, pre-codec L-R diff 0.00000); SRT moi delivery/ep020-subtitles-v5.srt (8 cue, timings moi); word timings Remotion do lai tu file clone moi bang faster-whisper base (map theo THU TU tu, khong tin text ASR) -> captions.json 55 tu; render lai Boxed chunked 0-286/287-573/574-812, --concurrency=1 --muted --crf=18, accent #F59E0B, chrome-headless-shell 131 -> edit/build1080p/boxed-video-only-v5.mp4 (27.10s); mux + black-tail 0.5s + full-audio-v5, loudnorm I=-15.5:TP=-1.0:LRA=11 -> delivery/ep020-master-1080p-v5.mp4 (sha 950de0458125f6eeae6b14f2afa5ee9cd13783dfd5be8192b73e86ec647830fc, 27.50s, loudness -15.82 LUFS). v1-v4 KHONG bi ghi de/xoa.'
+- 'APPROVED 2026-12-04 18:18 (Richard, chat ep020): master v5 delivery/ep020-master-1080p-v5.mp4 (sha 950de0458125f6eeae6b14f2afa5ee9cd13783dfd5be8192b73e86ec647830fc, 27.50s) DUYET — san sang dang, cho lich dang.'
+audio_plan:
+  mute_veo_native: false
+  engine: Colab-TTS-clone
+  voice_preset: ThaoMy
+  voice_status: locked_by_user_2026_11_18
+  policy: 'CHỐT 04/12 (Richard): My giữ nguyên tiếng gốc Veo (sh010, sh030 — chốt 07:01/07:02). Báo LỒNG
+    CLONE cho đồng nhất — CHỐT 07:52 (Richard, trả lời clip sh040: "Lồng giọng cho đồng nhất với sh trước"):
+    lồng hết 4 câu Báo bằng clone từ mẫu `02_characters/ghost/source/bao-voice-sh050-netflix.wav` (3,10s,
+    cắt từ ep019 sh050 take001 "Chị ơi, nhà mình có Netflix không?", sha256 5bc6df8d4dfc94d345bd93ab1217f1bf225f82de46eedda4cc2db352eddfe7a9,
+    VieNeu v3 Turbo trên Colab T4, zero-shot): tail sh010 "Em phản đối.", sh020 "Chị đang đặt tên hay
+    lên thực đơn đấy?", sh040 "Em tên Báo, nhưng ở nhà, chị cứ gọi em là sếp.", sh050 "Thế nhân viên cho
+    sếp xin bữa sáng.". Gen Veo để lấy khẩu hình rồi tắt hẳn tiếng gốc từng shot Báo và lồng clone word-aligned
+    (energy onset, không dùng timestamp Whisper thô), như quy trình clone ThaoMy. (Lịch sử: 03/12 chốt
+    lồng clone Báo → 07:02 Richard đổi sang native hết → 07:52 Richard đổi lại lồng clone Báo vì giọng
+    Veo mỗi shot một khác, nghe không đồng nhất → 14:53 Richard: vẫn nghe tạp âm, lệnh bỏ hết tiếng native,
+    lồng lại hết; 14:56 Richard: Báo cũng dính tạp âm, lồng lại hết (v3: toàn bộ 8 câu bằng clone mới, tắt
+    hẳn native vì room tone Veo nằm dưới lời thoại trong cửa thoại, gate v2 chỉ sạch được khoảng im).) Thoại off-screen KHÔNG có trong clip Veo nên vẫn phải
+    tạo bằng clone ở hậu kỳ: tail sh010 Báo "Em phản đối." (clone Báo), trước sh020 My "Thế Bắp? Mochi?"
+    (clone ThaoMy, preset ThaoMy Colab), trước sh050 My "Sếp cái đầu em!" (clone ThaoMy). Nếu Richard
+    muốn bỏ luôn 3 câu này thì nói rõ ở hậu kỳ. v3 (04/12): 8 câu clone mới từ Colab session ep020-dub-v3
+    (VieNeu v3 Turbo, preset BaoClone/ThaoMyVeo như v1; file clone v1 KHÔNG dùng trong mix); My sh010/sh030
+    word-align theo khẩu hình native;  v5 (04/12, theo Richard 17:12 "Voice long tieng bi loi roi, lam lai di"): long lai 8 cau clone moi tu Colab session ep020-dub-v5 (VieNeu v3 Turbo, preset BaoClone/ThaoMyVeo nhu v1/v3; file clone v1/v3 KHONG dung trong mix); QUY TAC CUNG: CAM atempo >1.15x o moi noi — moi cau dat o toc do tu nhien (1.00x) tai onset dung, chap nhan khop mieng long (My sh010 tran +0.45s, My sh030 tran +0.55s, Bao sh020 dut som 0.40s, Bao sh050 dut som 0.22s); VieNeu KHONG co speed/rate parameter (da kiem chung tu source vieneu 3.8.6) — thoi luong chi dieu chinh bang nhieu take o temperature khac nhau + tach tong hop theo cum tu; 2 SFX giu nguyen vi tri v2.'
+  note: 'Hau ky bang Remotion (BasicCaptions boxed) + xuat .srt rieng + ffmpeg QC. Crop watermark Veo
+    truoc lop phu de neu co. Nhac nen: giu chuan series im lang + 1 SFX Freesound o cu twist cuoi sh050
+    + cat den; Richard duyet 03/12 KHONG chen nhac nen vui ngat nhip o sh010. v2 (04/12, theo Richard):
+    (1) gate tieng nen native ngoai cua thoai (sh010 chi giu 0.65-2.40s + 4.05-4.71s, sh030 chi giu 12.25-13.72s)
+    vi loudnorm v1 day nen len ~0.09-0.13 RMS; (2) NGOAI LE do Richard yeu cau truc tiep 04/12: them 1
+    tieng cuoi ngan (chuckle) sau cau sh040 ''...goi em la sep.'' (~19.95s) — vi pham quy tac repo AGENTS.md
+    ''chi 1 SFX o twist cuoi'' (tien le: ep005 dung Laugh Track 1 2 lan theo lenh truc tiep cua Richard
+    2026-11-19, ghi ngoai le trong manifest). v3 (04/12, theo Richard): bo het native (ke ca My sh010/sh030),
+    long lai 8 cau bang clone moi; gate nhe 0.002-0.008 tren moi file clone; video + SRT tai dung v1. v4 (04/12,
+    theo Richard "sua di"): chi sua 3 duoi phu de (cue3 6.40->6.60, cue5 13.72->13.85, cue7 22.03->22.25);
+    audio dung lai nguyen ven v3 (bit-identical). v5 (04/12, theo Richard 17:12): long lai toan bo o toc do tu nhien, khong atempo >1.15x; SRT + word timings Remotion do lai tu audio moi (8 cue moi, 55 tu); render lai Boxed -> boxed-video-only-v5.mp4; audio mix moi hoan toan (full-audio-v5.wav).'
+  lip_sync_qc: passed
+  sfx:
+  - file: ~/workspace/laugh-sfx/final/laugh-track-1-ccby.mp3
+    source: https://freesound.org/ — Laugh Track 1 by LittleRainySeasons
+    license: CC BY (attribution required in descriptions)
+    placement: at the final twist (sh050 punchline + black cut) — audible 24.20s (last word ends 24.05s
+      + 0.15s), ends 26.04s
+  - file: ~/workspace/laugh-sfx/final/cuoi-nu-ngan-cc0.mp3
+    source: 'https://freesound.org/s/348289/ — "woman laugh" by marilenatip (CC0). Da xac minh 04/12: file nay la doan trich chinh xac (cross-correlation 1.000, offset 0.40s) cua ~/workspace/laugh-sfx/02-woman-laugh-cc0.mp3 (1.29s) — khop ho so 17/11 (CC0 woman laugh 0.9s, marilenatip 348289). Khong can ghi nguon khi dang (CC0).'
+    license: CC0
+    placement: chuckle ngan 0.89s sau cau sh040 "chi cu goi em la sep." — stem 19.84s, nghe ~19.95s, het
+      20.73s, DUT truoc cau My "Sep cai dau em!" luc 21.05s. USER-DIRECTED EXCEPTION (Richard 04/12) —
+      khac track voi Laugh Track 1 o twist cuoi.
+transition_plan: hard_cuts_only
+qc:
+  status: passed
+  report_file: edit/build1080p/build-report-v5.md

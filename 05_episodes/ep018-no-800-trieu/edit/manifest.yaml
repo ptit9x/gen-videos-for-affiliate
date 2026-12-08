@@ -1,0 +1,61 @@
+schema_version: 2
+episode_id: ep018
+revision: 4
+master_version: v7
+master_source: VM ~/workspace/ep021-trial/ep021-trial-master-v7.mp4 (ban giao tai delivery/master-v7.mp4 sau khi doi so thanh ep018)
+locked_duration_seconds: 26.40
+planned_source_duration_seconds: null
+selected_takes:
+- shot_id: sh010
+  take: generated/sh010-flow-veo31-lite-take001.mp4
+  edit_range_seconds: 0-3.20
+  audio: dub_clone_thaomy
+- shot_id: sh020
+  take: generated/sh020-flow-veo31-lite-take001.mp4
+  edit_range_seconds: 3.20-8.20
+  audio: dub_clone_kling_male
+- shot_id: sh030
+  take: apprroved/sh030_and_sh040.mp4
+  edit_range_seconds: 8.20-18.23
+  audio: native_kling_shared_clip
+- shot_id: sh040
+  take: apprroved/sh030_and_sh040.mp4
+  edit_range_seconds: 8.20-18.23
+  audio: native_kling_shared_clip
+- shot_id: sh050
+  take: generated/sh050-flow-veo31-lite-take001.mp4
+  edit_range_seconds: 18.23-24.85
+  audio: native_trimmed_sip_tail
+- shot_id: sh060
+  take: generated/sh060-flow-veo31-lite-take001.mp4
+  source_range_seconds: 3.75-5.25
+  edit_range_seconds: 24.85-26.40
+  audio: silence
+build_commands:
+- 'Du chi tiet day du cac lenh dung v1-v7 nam trong ~/workspace/ep021-trial/manifest.md tren VM (concat filter, crop, loudnorm, Remotion render).'
+audio_plan:
+  sh010: 'Tat tieng Veo; long clone ThaoMy (VieNeu clone-B, giong ThaoMy-TikTok-7708358466150108423) cau "Bao gio anh cuoi em?".'
+  sh020: 'Long clone giong nam lay tu doan Kling sh040 (donor 6.50-9.35s cua clip Kling, dang ky trong phien la Thao-ep021-Kling).'
+  sh030_sh040: 'Giu tieng native Kling (clip chung 10.04s); con dinh piano nhe - muc con mo.'
+  sh050: 'Giu tieng native; cat bot duoi nhap nuoc theo lenh Richard 2026-12-03.'
+  sh060: 'Thay tieng bang im lang (shot phan ung dung hinh).'
+  engine: VieNeu (Colab)
+  voice_preset: ThaoMy
+  voice_status: locked_by_user_2026_11_18
+transition_plan: hard_cuts_only
+watermark_crop: 'Crop 657x1168 tai (54,38) roi scale lai 9:16, ap cho doan Kling, sh020, sh050, sh060.'
+sfx:
+- name: laugh
+  source: '"small group laugh" - tim.kahn, freesound.org sound 30045'
+  license: CC-BY 4.0 (dang bai phai ghi credit tim.kahn)
+  placements_seconds:
+  - 17.50-18.70 (sau sh040)
+  - 24.85-26.40 (tai shot phan ung sh060; Richard lenh doi tu vi tri cu o doan My nhap nuoc, 2026-12-03)
+captions: 'Burn-in boxed kieu Remotion BasicCaptions (style tai tao faithful - khong tai duoc source element goc) + SRT roi ep021-trial-v4.srt.'
+qc:
+  status: passed_trial_master_v7
+  summary: 'ffprobe xac minh master v7: 26.40s, 1080x1920, 30fps, H.264 yuv420p + AAC 48kHz; loudness khoang -14.4 LUFS; contact sheet da soi: mat/trang phuc/bo canh nhat quan, khong frame den/dung, doan nhap nuoc va phan ung dung kich ban.'
+  report_file: null
+open_items:
+- 'Doan Kling sh030+sh040 con dinh nhac piano nhe du prompt ghi No music; huong cu tat tieng long lai - Richard de hoan, ban v7 giu native.'
+- 'Badge "AI" goc tren trai van con o cac doan dau (crop da chot khong loai duoc); can quyet dinh crop rieng truoc ban giao cuoi neu muon sach han.'

@@ -1,0 +1,89 @@
+schema_version: 2
+episode_id: ep018
+revision: 1
+locked_duration_seconds: 27.5
+planned_source_duration_seconds: 32
+selected_takes:
+- shot_id: sh010
+  take_id: take003
+- shot_id: sh020
+  take_id: take002
+- shot_id: sh030
+  take_id: take001
+- shot_id: sh050
+  take_id: take001
+build_commands:
+- "python: /home/hatch/MoneyPrinterTurbo/.venv/bin/python edit/build_master_1080p_v2.py (stages 1-3 + QC in one script; system python3 lacks faster_whisper; see edit/build1080p-v2/build-report-v2.md for the full run log)"
+- "segments: ffmpeg -i generated/<src> -vf \"trim=0:<T>,setpts=PTS-STARTPTS,<CROP>,scale=1080:1920:flags=lanczos,fps=30\" -af \"atrim=0:<T>,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo\" -c:v libx264 -crf 18 -preset medium -pix_fmt yuv420p -c:a aac -b:a 192k -t <T> edit/build1080p-v2/seg-<sh>.mp4"
+- "sh040: PIL burn paper text onto pre-crop crop=1333:2370:101:0 (DejaVu Sans 31px, 5 lines, font 31 pitch 42 cx 910 y0 1730) -> edit/build1080p-v2/sh040-text.png; ffmpeg -i sh040-text.png -i edit/wordalign-sh040/sh040-segment-audio.wav -vf \"zoompan=z='min(zoom+0.001,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=120:s=1080x1920:fps=30\" -af aresample=48000,aformat=channel_layouts=stereo -map 0:v -map 1:a -frames:v 120 -t 4.0 edit/build1080p-v2/seg-sh040.mp4"
+- "concat: ffmpeg -i seg-sh010.mp4 -i seg-sh020.mp4 -i seg-sh030.mp4 -i seg-sh040.mp4 -i seg-sh050.mp4 -filter_complex \"[0:v][0:a][1:v][1:a][2:v][2:a][3:v][3:a][4:v][4:a]concat=n=5:v=1:a=1[v][a]\" -map \"[v]\" -map \"[a]\" -c:v libx264 -crf 18 -preset medium -pix_fmt yuv420p -c:a aac -b:a 192k edit/build1080p-v2/assembly-raw.mp4"
+- "loudnorm: ffmpeg -i assembly-raw.mp4 -af \"loudnorm=I=-15.5:TP=-1.0:LRA=11\" -c:v copy -c:a aac -b:a 192k edit/build1080p-v2/assembly-norm.mp4"
+- "captions: Whisper base (faster_whisper, ~/MoneyPrinterTurbo/models/whisper-base, cpu int8) re-run on assembly audio inside build_master_1080p_v2.py; words aligned to script in order, energy-refined, clamped to shot bounds; sh020 timing from known dub (voice 2.00-2.45s in cut file); sh010 fallback to known dub phrase windows if Whisper count mismatches; sh040 fallback to known dub windows (15.40-17.75 master) if Whisper count mismatches (not triggered: Whisper heard 7/7)"
+- "remotion (chunked, concurrency=1, muted): cd ~/workspace/remotion-captions-test && npx remotion render Boxed out/ep018-boxed-1080p-v2-chunk<N>.mp4 --props '{\"accent\":\"#F59E0B\"}' --browser-executable /home/hatch/.cache/hyperframes/chrome/chrome-headless-shell/linux-131.0.6778.85/chrome-headless-shell-linux64/chrome-headless-shell --concurrency=1 --crf=18 --frames <range> --muted ; chunks 0-286, 287-573, 574-809 (810 frames total, 27.00s @ 30fps)"
+- "boxed: concat video-only chunks -> out/ep018-boxed-1080p-v2-tmp.mp4 (muxed with assembly-norm audio)"
+- "stage3: numpy mix Laugh Track 1 (stem_start 23.46s, gain 1.0) + 0.5s black tail (color=black 1080x1920 30fps) -> final loudnorm I=-15.5:TP=-1.0:LRA=11 -> delivery/ep018-master-1080p-v2.mp4"
+crops:
+  sh010: "crop=906:1610:87:0 (1080x1920 source, x 87..993, y 0..1610) then lanczos to 1080x1920 — v2 deeper crop (v1 crop=960:1707:60:0 kept a ray tip + blue dot)"
+  sh020: "crop=640:1138:40:0 (720x1280 source, x 40..680, y 0..1138) then lanczos to 1080x1920"
+  sh030: "crop=619:1100:50:0 (720x1280 source, x 50..669, y 0..1100) then lanczos to 1080x1920 — v2 deeper crop (v1 crop=640:1138:40:0 kept a star tip)"
+  sh040: "pre-crop crop=1333:2370:101:0 (1536x2752 still, x 101..1434, y 0..2370) then zoompan 1.00->1.12; paper text burned onto the pre-crop by PIL before zoompan (DejaVu Sans 31px, 5 lines, cx 910 y0 1730, pitch 42)"
+  sh050: "crop=640:1138:40:0 (720x1280 source, x 40..680, y 0..1138) then lanczos to 1080x1920"
+  watermark_position: "Veo/Voo text + starburst verified BOTTOM-RIGHT on all 4 video clips; top-right clean on all 4. sh040 still had a faint bottom-right star, removed by the pre-crop."
+  remnants: "v1 remnants GONE in v2: sh010 ray tip + blue dot and sh030 star tip removed by the deeper crops. Verified on the final: bottom-100-rows bright>200 = 0 and blue-dot = 0 at sh010 t=3s and sh030 t=12s. No faces/hands/props or joke beats cut."
+audio_plan:
+  mute_veo_native: false
+  engine: Colab-TTS-clone
+  voice_preset: ThaoMy
+  voice_status: locked_by_user_2026_11_18
+  policy: "Giữ tiếng gốc Veo nếu đúng giọng nữ miền Bắc; còn lại tắt hẳn tiếng gốc và lồng giọng clone ThaoMy (preset ThaoMy, clone trên Colab). Riêng sh050: để Veo tự sinh giọng Golden (nam trẻ miền Bắc, tỉnh bơ) thử, nghe rồi mới quyết có lồng voice-over không; không mute trước. Ghi rõ per-shot sau khi có take."
+  note: 'Review 06:30 1/12 + Richard duyệt hết 1/12: mute chỉ áp theo từng shot My, không mute toàn tập (mute=true cũ mâu thuẫn Veo trial Golden sh050). Engine ghi Colab-TTS-clone theo validator (chỉ nhận VieNeu-TTS / Colab-TTS-clone / clone ThaoMy (Colab)); phần trial Golden ghi ở policy này.'
+  lip_sync_qc: "checked_during_dub_qc: sh010/sh020 clone dubs word-aligned to lip timing in dub QC (energy envelope, not Whisper); sh030/sh050 Veo native kept as approved by Richard by ear"
+  per_shot:
+  - shot_id: sh010
+    handling: "clone ThaoMyVeo dubbed (take003), Veo original fully muted; P1 'Ủa?' 1.55-1.85s, P2 'Mình có đặt gì đâu ta?' 2.30-4.35s; trim 0-6.0s"
+  - shot_id: sh020
+    handling: "clone ThaoMyVeo dubbed cut (take002, first 3.00s as-is); sneeze 0.05-0.75s, voice 'Ủa?' 2.00-2.45s; Veo original fully muted"
+  - shot_id: sh030
+    handling: "Veo native kept (Northern female, approved by Richard 2/12); speech 0.0-2.8s in clip (envelope); trim 0-6.0s"
+  - shot_id: sh040
+    handling: "clone ThaoMyVeo dubbed (VieNeu v3 Turbo on Colab T4, session ep018-dub-sh040; TTS 2.88s, line onset 0.40s, end 2.75s in segment, +4dB, no atempo; segment audio edit/wordalign-sh040/sh040-segment-audio.wav 48kHz stereo 4.00s sha 116bcdd4...; dry clone over the silent still, no native voice to mute). Master line 15.40-17.75s. Paper text burned in by PIL (DejaVu Sans 31px, 5 lines per script.md) BEFORE the zoompan — static post-zoom text cannot fit the paper (intersection across the zoom is a ~90-150px tall lens; 5 lines need ~200px at 24px font); text rides the zoom with the paper, verified on frame grabs at 15.3/17.0/18.7s. Final font ~25-28px. See edit/dub-qc-ep018-sh040.md + edit/wordalign-sh040-report.md + edit/build1080p-v2/build-report-v2.md"
+  - shot_id: sh050
+    handling: "Veo native Golden kept (trial succeeded, approved by Richard 2/12); speech strong bursts end ~4.6s in clip, last word ends ~23.59s master; full 7.93s"
+  sfx:
+    file: ~/workspace/laugh-sfx/final/laugh-track-1-ccby.mp3
+    source: Freesound, LittleRainySeasons, Laugh Track 1 (2.10s)
+    license: CC BY (attribution required in descriptions)
+    placement: 'at the final twist (sh050 punchline + black cut)'
+    gain: 1.0
+    stem_start_seconds: 23.46
+    audible_seconds: 23.72
+    ends_seconds: 25.56
+transition_plan: hard_cuts_only
+delivery:
+  master: delivery/ep018-master-1080p-v2.mp4
+  master_sha256: 99ff2b2b2196fdd388d23e22fdb58c01fea112bb15625dd4b956b0828df57ded
+  master_duration_seconds: 27.5
+  subtitles: delivery/ep018-subtitles-v2.srt
+  subtitles_cues: 5
+  previous_master_v1: delivery/ep018-master-1080p.mp4 (sha cea5c787d54cb082433f285ae8e713c863486257e05ee0aa2361dc9aeaebf66e, 27.50s, commit 8e7ef27; kept, not overwritten)
+  spec: 1080x1920, 30fps, H.264 yuv420p, AAC 48kHz stereo
+  bounds_seconds:
+    sh010: [0.0, 6.0]
+    sh020: [6.0, 9.0]
+    sh030: [9.0, 15.0]
+    sh040: [15.0, 19.0]
+    sh050: [19.0, 27.0]
+    black_tail: [27.0, 27.5]
+qc:
+  status: pass_with_notes
+  report_file: edit/build1080p-v2/build-report-v2.md
+  notes:
+  - "ffprobe final: 1080x1920, 30fps, H.264 + AAC 48kHz stereo, 27.50s; loudnorm measure input_i -15.80 (target -15.5)"
+  - "Envelope (final, 0.1s buckets): sh010 speech 1.5-1.8 + 2.4-4.3s; sh020 sneeze 6.0-6.7 + voice 8.0-8.3s; sh030 speech 9.0-9.2 + 10.1-11.8s; sh040 line 15.4-15.8 + 16.3-17.7s (with the ... pause 15.8-16.3s), silence elsewhere in the segment; sh050 speech bursts 19.0-23.6s; laugh audible 23.7-25.6s decaying; black tail 27.0-27.5s silent"
+  - "Frame means: all shot mids/cuts 107-146 (no black frames mid-video); black tail 0.0 at 27.0/27.3/27.4s"
+  - "Contact sheet edit/build1080p-v2/qc-contact.png: row1 mids, row2 cut-pre, row3 cut-post — framing intact, subtitles show the right text at the right time (Boxed style, orange current-word highlight)"
+  - "Whisper transcript of final (record only): 'Ủa, mình có đặt gì đâu ta' 0.00-4.50; 'Ủa, Ướ, ai người chó cho mình thế này' 8.00-12.00; 'Hoàng, không cho đổi trả là sao' 15.00-18.00 (Khoan misheard as Hoàng, known short-word artifact — script word governs the caption); 'Chị ơi, nhà mình có Netflix không?' 21.00-24.00 — matches script lines"
+  - "SRT verified: 5 cues, timings match caption words, no overlaps, max 1 line/cue; sh040 cue 15.44-17.73 'Khoan... không cho đổi trả là sao?'"
+  - "Paper text verified on frame grabs at 15.3/17.0/18.7s: all 5 lines on the paper, correct diacritics, final font ~25-28px. NOTE: at ~17.0s the boxed caption 'TRẢ LÀ SAO?' briefly overlaps the paper text while those words are spoken (transient, expected subtitle behavior); the paper text is fully visible at segment start (15.3s) and end (18.7s)."
+  - "Bottom remnants GONE: final bottom-100-rows bright>200 = 0 and blue-dot = 0 at sh010 t=3s and sh030 t=12s."
+  - "DEVIATION (recorded for the owner): paper text burned BEFORE the zoompan, not after on the final segment frames as briefed — static post-zoom text cannot fit the paper (see build-report-v2.md FLAGS). Owner can veto / ask for a reframe (tighter crop on the paper) if bigger text is wanted."

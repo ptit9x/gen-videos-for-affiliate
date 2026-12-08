@@ -1,0 +1,58 @@
+schema_version: 2
+episode_id: ep016
+revision: 1
+locked_duration_seconds: 23.8
+planned_source_duration_seconds: null
+selected_takes:
+  - shot_id: sh010
+    take_id: take001
+    file: generated/sh010-take001-1080p.mp4
+    trim_seconds: 6.2
+    audio: native Veo kept (female, F0 median 219 Hz; Richard approved by ear 29/11 without dub order)
+    crop: crop=888:1580:96:0
+  - shot_id: sh020
+    take_id: take001
+    file: generated/sh020-take001-dubbed.mp4
+    trim_seconds: 6.3
+    audio: clone ThaoMy wordalign (native muted)
+    crop: crop=888:1580:96:0
+  - shot_id: sh030
+    take_id: take001
+    file: generated/sh030-take001-dubbed.mp4
+    trim_seconds: 5.2
+    audio: clone ThaoMy wordalign (native muted)
+    crop: crop=888:1580:96:0
+  - shot_id: sh040
+    take_id: take001
+    file: generated/sh040-take001-dubbed.mp4
+    trim_seconds: 6.0
+    audio: clone ThaoMy wordalign (native muted)
+    crop: crop=888:1580:96:0
+build_commands:
+  - /home/hatch/MoneyPrinterTurbo/.venv/bin/python 05_episodes/ep016-last-christmas/edit/build_master_ep016.py
+audio_plan:
+  mute_veo_native: false
+  engine: Colab-TTS-clone
+  voice_preset: ThaoMy
+  voice_status: locked_by_user_2026_11_18
+  policy: "Giữ tiếng gốc Veo nếu đúng giọng nữ miền Bắc; còn lại tắt tiếng gốc và lồng giọng clone ThaoMy (preset ThaoMy, clone trên Colab). Ghi rõ per-shot sau khi có take."
+  lip_sync_qc: not_run
+  note: 'sh010 GIU GIONG GOC 29/11: Richard duyet take001 bang tai 09:59 ("duyet luon"), khong lenh long; F0 median 219 Hz (Q1 204, Q3 234, n=127) — nu, cung band clone ThaoMy 227 Hz; Whisper du khung 12 tu dung thu tu, khong marker mien Nam. Han che: F0 khong chung minh duoc mien — Richard xac nhan bang tai tren master preview. sh020/sh030/sh040: MUTE giong goc hoan toan + long clone ThaoMy wordalign (QC per-channel corr ~0, im tuyet doi ngoai 2 nhip thoai); Richard duyet ca 3 ban long.'
+  sfx:
+    file: ~/workspace/laugh-sfx/final/laugh-track-1-ccby.mp3
+    source: Freesound, LittleRainySeasons, Laugh Track 1 (2.10s)
+    license: CC BY (attribution required in descriptions)
+    placement: 'at the final twist (sh040 punchline): laugh audible 21.46s, ends ~23.30s, video 23.80s (built 29/11)'
+transition_plan: hard_cuts_only
+captions:
+  style: Remotion BasicCaptions Boxed, accent '#F59E0B'
+  words: 47
+  srt: delivery/ep016-subtitles.srt
+qc:
+  status: pass
+  report_file: edit/build-report-ep016.md
+  loudness_lufs: -15.72
+  true_peak_db: -2.83
+  master: delivery/ep016-master-1080p.mp4
+  master_sha256: 5a75a6a17642551f3a09315a27b377363a0ce1c17467f748cab6d155c2a2ebe2
+  master_duration_seconds: 23.8

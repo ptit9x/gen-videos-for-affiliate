@@ -1,0 +1,42 @@
+schema_version: 2
+episode_id: ep022
+revision: 1
+locked_duration_seconds: null
+planned_source_duration_seconds: 20
+selected_takes: []
+build_commands: []
+audio_plan:
+  mute_veo_native: true
+  engine: Colab-TTS-clone
+  voice_preset: ThaoMy + BaoClone
+  voice_status: locked_2026_12_05
+  policy: >-
+    CHỐT 05/12 (Richard, sau review r01): lồng clone cả 2 câu, tắt hẳn tiếng
+    Veo gốc ở mọi clip Flow. My (sh010 ngoài hình 'Báo, dịch ra chị lau cái
+    nào.'): clone ThaoMy, ghép ở hậu kỳ trước câu Báo. Báo (sh020 'Lau quanh.'):
+    clone Báo (preset BaoClone, mẫu
+    02_characters/ghost/source/bao-voice-sh050-netflix.wav, như ep020 v5 và
+    ep021) — KHÔNG dùng native nam Bắc theo quyết định 02/12 (luật đó đã bị
+    thay bằng lồng clone từ 04/12). Motion prompt sh020 vẫn giữ câu thoại để
+    khẩu hình Veo khớp khi lồng (theo mẫu ep021). CẤM atempo > 1.15x khi lồng
+    (bài học ep020 v3/v4); ghi WAV float32 đúng header tag 3 (IEEE float).
+  note: >-
+    Hồ sơ tiền sản xuất 05/12: kịch bản + 4 quyết định đã CHỐT
+    (thời lượng 18–20s; text 'Dọn nhà: 99%' chỉ là fallback ở hậu kỳ, KHÔNG
+    đưa vào prompt Flow; location phòng khách ep021 ban ngày). Wardrobe ĐỔI
+    14:35–14:36 05/12 (Richard): bỏ bộ áo thun xanh nhạt + quần kem, THỬ 2 bộ
+    cherry — A pijama trắng họa tiết cherry đỏ (prompt sh030-image.txt, bản
+    chính trong episode.yaml), B váy lụa trắng họa tiết cherry xanh (prompt
+    sh030-image-b.txt, sha 09d2cd43…). Chưa chốt bộ nào — dựng 2 frame sh030,
+    Richard chọn sau khi xem; sau đó mới ghi first_frame vào episode.yaml.
+    Hook giữ như bản nháp (chỉ Báo + đầu lau, My ngoài hình) theo chốt 05/12.
+    sh040 là ẢNH TĨNH, không phải clip Flow: dựng bằng Nano Banana sửa từ frame
+    sh010 đã duyệt, trình frame cho Richard duyệt trước khi dùng; giữ 6–8s
+    trong master (12–18/20s). Generation gate (--stage generation) chỉ áp cho
+    sh010–sh030; sh040 không có motion_prompt và không qua gate clip. SFX ở cú
+    lộ sh040: chưa chọn file — chọn Freesound khi dựng, ghi URL/license/file
+    vào đây. Không nhạc nền. Master CẮT SÁT theo luật 05/12. Crop watermark Veo
+    trước lớp phụ đề nếu có.
+transition_plan: hard_cuts_only
+qc:
+  status: not_run
