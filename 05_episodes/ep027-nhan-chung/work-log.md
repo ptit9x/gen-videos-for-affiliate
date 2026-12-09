@@ -23,3 +23,7 @@ Richard yêu cầu bổ sung kịch bản Báo và gán số tiếp theo, lùi n
 ## 05/12/2026 — Phát triển r02 sau pull
 
 Đã pull origin/main tới 1951393 trước khi sửa tiếp. Theo yêu cầu Richard phát triển hài và cho phép dài hơn: 10 shot thoại, mục tiêu dự kiến 42s; thêm đối đáp, phản đòn và cú chốt. R02 nháp chờ duyệt; lưu r01 trong prep/before-r02. Cập nhật ghi chú mẫu giọng Báo theo repository mới, chưa gen media.
+
+## 09/12/2026 — Trang phục chốt kem + sửa wardrobe theo r04 (Bee)
+
+Richard chốt kem 15:32 09/12 (thay chỉ định trắng trong r04). Đã sửa: wardrobe.md (váy SANJOLI kem, ref ep002-sanjoli-kem sha 214c8c45…, đạo cụ đống 4 món theo r04 thay mô tả đôi dép cũ), script.md (3 chỗ trắng → kem), 6 image prompt (trắng → kem, ref kem), episode.yaml (script_note + image_sources kem + sha image_prompt tính lại, verify PASS), muse-handoff.md (váy kem), tracker (váy kem). Ref trắng đã xóa khỏi input/references của ep027. Thoại r04 không đổi. Tiếp theo: làm 6 frame theo handoff, gốc 5 frame ep026 đã duyệt, trình Richard duyệt từng frame trước khi gen clip.

@@ -1,6 +1,6 @@
 # ep027 — Nhân Chứng
 
-Series: **Thảo My và chó Báo** · r04 · 09/12/2026. **ĐÃ DUYỆT NỘI DUNG thoại/premise — Richard duyệt trong chat 09/12/2026; trang phục đã chỉ định giữ nguyên ep026; frame và gen chưa duyệt.** Viết lại theo yêu cầu Richard 09/12 sau scan 08/12: My solo toàn bộ thoại, Báo không thoại, hook 2 giây, kết bằng câu hỏi hai vế. R04 sửa nhịp r03 (Richard nhận xét r03 nhạt): bỏ đoạn điều tra ba shot nhại lại một lời; bắt quả tang ngay giây đầu, escalation bằng 3 phản đòn của Báo (từ chối hối lộ → ôm cả kho → giữ chặt nhất món đồ rách My định vứt), My đầu hàng ở chốt. Hook siết cùng ngày: "Bị mất đồ bốn lần trong tháng. Trộm là người trong nhà." Trang phục: váy SANJOLI trắng giữ nguyên ep026 (đã chốt 08/12, chỉ định giữ nguyên 09/12). Lịch sử: r03 tại `prep/before-r04/script.md`; r02 (thoại My–Báo) tại `prep/before-r03/script.md`; r01 tại `prep/before-r02/script.md`.
+Series: **Thảo My và chó Báo** · r04 · 09/12/2026. **ĐÃ DUYỆT NỘI DUNG thoại/premise — Richard duyệt trong chat 09/12/2026; trang phục chốt kem 09/12 (đổi màu so với ep026); frame và gen chưa duyệt.** Viết lại theo yêu cầu Richard 09/12 sau scan 08/12: My solo toàn bộ thoại, Báo không thoại, hook 2 giây, kết bằng câu hỏi hai vế. R04 sửa nhịp r03 (Richard nhận xét r03 nhạt): bỏ đoạn điều tra ba shot nhại lại một lời; bắt quả tang ngay giây đầu, escalation bằng 3 phản đòn của Báo (từ chối hối lộ → ôm cả kho → giữ chặt nhất món đồ rách My định vứt), My đầu hàng ở chốt. Hook siết cùng ngày: "Bị mất đồ bốn lần trong tháng. Trộm là người trong nhà." Trang phục: váy SANJOLI màu kem, cùng kiểu ep026 đổi trắng sang kem (Richard chốt kem 09/12, thay chỉ định trắng trong r04). Lịch sử: r03 tại `prep/before-r04/script.md`; r02 (thoại My–Báo) tại `prep/before-r03/script.md`; r01 tại `prep/before-r02/script.md`.
 
 ## Tình huống và nhịp hài
 
@@ -28,11 +28,11 @@ Ràng buộc gen (đối chiếu đơn vị Flow 8 giây đã kiểm chứng): m
 
 ## Continuity và khả năng thực hiện
 
-Bối cảnh **vùng cửa vào căn hộ, buổi tối, đèn vàng** — continuity trực tiếp với ep026: cùng buổi tối My được cộng 450 nghìn và hứa gân bò (vụ hối lộ sh030 nối thẳng câu "tiền tăng ca hôm nay mua gân bò"), váy trắng, thảm cửa giữ nguyên. My quỳ xuống thảm từ sh020 và ngồi xuống từ sh060 — cùng vị trí, không đổi chỗ.
+Bối cảnh **vùng cửa vào căn hộ, buổi tối, đèn vàng** — continuity trực tiếp với ep026: cùng buổi tối My được cộng 450 nghìn và hứa gân bò (vụ hối lộ sh030 nối thẳng câu "tiền tăng ca hôm nay mua gân bò"), váy kem (đổi màu so với ep026, cùng buổi tối), thảm cửa giữ nguyên. My quỳ xuống thảm từ sh020 và ngồi xuống từ sh060 — cùng vị trí, không đổi chỗ.
 
 Đạo cụ: **một đống đồ cố định** gồm 1 dép mới (vừa mua), 1 tất, 1 cái lược, và ở dưới cùng 1 dép cũ rách mũi — giữ nguyên số lượng và vị trí mọi shot, chỉ đổi tay cầm/tư thế. Đề xuất tông: dép mới màu đất/camel, dép rách màu bạc màu hơn để khán giả phân biệt khi lộ ở sh050; chốt màu khi trình frame. Không AI zoom reveal, không nhai hoặc xé đồ; tang vật luôn nguyên. Báo nằm trên đống từ frame đầu sh010, chỉ đổi tư thế tại sh040 (ôm kho) và sh050–060 (gác cằm lên dép rách) — cần frame riêng cho từng tư thế, không dùng frame nằm im chung.
 
-My: `02_characters/thao-my/approved/thao-my-face-front-v002.png` + `02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png`. Báo: `02_characters/ghost/approved/ghost-golden-front-v001.webp`, Golden trưởng thành, lông vàng mật ong, không tay người hoặc đồ mặc. Trang phục: váy SANJOLI trắng (xem `wardrobe.md` của tập, chỉ định giữ nguyên ep026 ngày 09/12). Tra frame có sẵn theo workflow (`00_docs/flow-frame-locations.csv` + `REGISTRY.md`) trước khi đề xuất dựng ảnh mới; **mọi frame phải trình Richard duyệt trước khi gen clip, kể cả frame cũ (luật 26/11).**
+My: `02_characters/thao-my/approved/thao-my-face-front-v002.png` + `02_characters/thao-my/approved/thao-my-body-front-v003-face-v002-review.png`. Báo: `02_characters/ghost/approved/ghost-golden-front-v001.webp`, Golden trưởng thành, lông vàng mật ong, không tay người hoặc đồ mặc. Trang phục: váy SANJOLI màu kem (xem `wardrobe.md` của tập, Richard chốt kem ngày 09/12). Tra frame có sẵn theo workflow (`00_docs/flow-frame-locations.csv` + `REGISTRY.md`) trước khi đề xuất dựng ảnh mới; **mọi frame phải trình Richard duyệt trước khi gen clip, kể cả frame cũ (luật 26/11).**
 
 ## Giọng, hậu kỳ và trạng thái
 
