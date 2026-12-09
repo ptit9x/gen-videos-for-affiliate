@@ -51,7 +51,7 @@ shots:
     flow_image_asset_id: 3e15da7c-0ed4-4c4a-b3cb-0b830f7f186f
     takes:
   - shot_id: sh020
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Một dép, hai tất, ba cái lược. Mày mở cửa hàng đồ cũ à?"
     image_prompt:
       path: input/prompts/sh020-image.txt
@@ -70,8 +70,11 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-kem-maxi-ref.webp
         sha256: "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01"
-    first_frame: null
-    frame_status: pending_review
+    first_frame:
+      path: input/frames/sh020-frame-v3.png
+      sha256: f8a1fe108f6b123849378dd02a943cfea5ac39a6317ea4af2c4ed9d2e78291a5
+    frame_status: approved
+    flow_image_asset_id: 3e15da7c-0ed4-4c4a-b3cb-0b830f7f186f
     takes:
   - shot_id: sh030
     approved_for_generation: false
