@@ -70,3 +70,7 @@ Richard duyệt sh020 v3 (tin nhắn 18:46) — đã ghi episode.yaml (first_fra
 ## 09/12/2026 — sh030 dùng chung frame sh050, sh040 v1 soi lại có lỗi (Bee)
 
 19:13 Richard: sh030 v5 'ko giống, đung luôn sh050 làm 2 sh'. Đã ghi episode.yaml: sh030 first_frame = sh050-frame-v4.png (sha 9281aa53…, asset aff5417f…), approved_for_generation true + commit/push (xem log). sh030 v1/v5 đã xóa local (không còn cần). HẬU QUẢ cần nói rõ với Richard: sh030 sẽ thấy Báo gác cằm trên dép rách sớm hơn kịch bản 1 shot (đó là beat sh050), và hình sh030/sh050 gần như giống nhau, chỉ khác thoại + motion. sh040 v1: soi lại bằng crop phóng to thấy THỪA 1 dép nâu — có 2 chiếc (1 kẹp dưới cằm Báo, 1 dưới chân trước phải), đống thành 5 món thay vì 4; dép nâu kẹp dưới cằm chứ không ngậm trong miệng. Đã trình cho Richard kèm lỗi, chờ chốt duyệt nguyên hay sửa.
+
+## 09/12/2026 — sh040 v1 DUYỆT nguyên, đủ 6 frame (Bee)
+
+19:42 Richard duyệt sh040 v1 nguyên (chấp nhận thừa 1 dép nâu, đống 5 món). Đã ghi episode.yaml (first_frame v1, sha 2054bef3…, asset ef183c0a…) + commit/push (xem log). CẢ 6 FRAME ĐÃ DUYỆT: sh010 v3, sh020 v3, sh030 = frame sh050 v4 dùng chung, sh040 v1, sh050 v4, sh060 v4. CHƯA gen clip — chờ Richard lệnh gen 6 clip Veo 3.1 Lite (60cr, acc milo còn ~790cr).

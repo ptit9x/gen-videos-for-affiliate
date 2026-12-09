@@ -103,7 +103,7 @@ shots:
     flow_image_asset_id: aff5417f-d467-45a0-bc2e-01f4e194fb8f
     takes:
   - shot_id: sh040
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Chiếc này mới mua hôm qua. Một. Hai."
     image_prompt:
       path: input/prompts/sh040-image.txt
@@ -122,8 +122,11 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-kem-maxi-ref.webp
         sha256: "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01"
-    first_frame: null
-    frame_status: pending_review
+    first_frame:
+      path: input/frames/sh040-frame-v1.png
+      sha256: 2054bef3ce8ffa43e468ec21901dc400d675938f839e443fe9c0feee0e744538
+    frame_status: approved
+    flow_image_asset_id: ef183c0a-f8a1-443b-9c05-afcf7078d52f
     frame_note: "Cận ngang tầm mắt Báo, Báo ôm cả đống đồ — KHÔNG dùng frame nằm im chung của shot khác; dựng riêng từ ref Báo + bối cảnh."
     takes:
   - shot_id: sh050
