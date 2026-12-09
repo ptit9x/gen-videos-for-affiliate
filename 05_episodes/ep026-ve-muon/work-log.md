@@ -334,3 +334,9 @@ Richard duyệt trong 2 chat sáng 8/12: chat review ep026 ("Đổi sang đi ăn
 - TikTok Studio: post 7717122843518979336, hen 19:00 T6 11/12 (GMT+7). Caption dung y ("Làm thêm được 450 nghìn, mua gân bò cho sếp. 🐶"), nhan AI BAT, bia mat My ~00:04 (vay trang + Bao, chu "GÂN BÒ." tren man hinh). Khong co email verification/captcha. Story TikTok share tay sau len song.
 - Facebook: browser task dang chay (Business Suite, cung caption + 19:00 11/12, story ON). Post ID cho sau.
 - Kiem chung 19:20 11/12 ca 2 ben.
+
+## 09/12/2026 — Facebook DA HEN (09:17-09:21), ca 2 ben xong
+
+- Facebook Business Suite: post 1719623302910334, hen 19:00 T6 11/12 (hien Asia/Jakarta UTC+7 = gio ICT). Caption dung y, khong link Shopee. Share to Facebook Story: ON ("Facebook story • Public", da xac nhan dialog; story se tao khi reel len song). Cover mac dinh (Business Suite khong co cover picker cho reel hen gio). Khong co nut nhan AI trong composer — kiem sau len song.
+- TikTok post 7717122843518979336 + Facebook post 1719623302910334 — ca 2 ben hen xong 19:00 11/12.
+- Kiem chung 19:20 11/12: ca 2 ben live + caption + nhan AI + story; TikTok story share tay sau len song.
