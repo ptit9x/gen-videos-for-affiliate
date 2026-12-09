@@ -2,7 +2,7 @@ schema_version: 2
 episode_id: ep027
 revision: 1
 title: "Nhân Chứng"
-editorial_status: script_approved
+editorial_status: master_built
 script_revision: r04
 script_note: "Kịch bản r04 ĐÃ DUYỆT thoại/premise 09/12/2026 (Richard, chat). Trang phục váy SANJOLI màu kem, cùng kiểu ep026 đổi trắng sang kem (Richard chốt kem 09/12, thay chỉ định trắng trong r04). Frame và gen CHƯA duyệt — Muse trình từng frame trước khi gen (luật 2026-11-26)."
 flow_project: https://flow.google.com/project/f9d022c6-d628-4c99-b1a6-370544de8376
@@ -23,6 +23,22 @@ export:
   height: 1920
   fps: 30
 target_duration_seconds: 34
+master:
+  version: v1
+  file: delivery/ep027-master-1080p.mp4
+  file_v1: delivery/ep027-master-v1.mp4
+  sha256: 537bbae84d4ccb449c0122fa65a06d658ad080640190b87cdc926e0ee456b988
+  nocap_file: edit/master-v1-nocap.mp4
+  nocap_sha256: eb76f7f747b1a24eec02ba97c5dc24a886f75b16e1ecc2db26e4e12f258b3250
+  srt_file: delivery/ep027-subtitles.srt
+  srt_sha256: 8bfdadc3083fdc3af66e5b3905f3df16846ee56ec960e4baa860a95a305d081c
+  duration_seconds: 31.17
+  crop: crop=702:1248:9:0
+  sfx: "Laugh Track 1 (LittleRainySeasons, CC BY, Freesound 395410) 24.21-24.76s sau twist sh050"
+  loudness: "I=-16.64 LUFS, TP=-2.44 dBTP, LRA=7.10"
+  qc: "clip_qa.py ok (onset 0.31s, sync +0.000s, a/v +0.001s); ffprobe 1080x1920 30fps; contact sheet 6/6 caption; Veo mark da crop; outro whisper da cat (Whisper 4x tail sach); laugh dung vi tri, fade truoc sh060"
+  sparkle_flag: "CHUA XU LY: dom sang trang goc duoi phai VAN CON trong master (Richard chot 'crop' 22:47 09/12 nhung crop 9:16 sach khong ton tai — cat dom sang thi mat ca dong do; delogo/patch/inpaint deu de vet). KHONG trinh master la ban final cho toi khi Richard chon lai: (a) giu dom sang, (b) crop duoi mat dong do, (c) inpaint co vet mo. Chi tiet edit/manifest.yaml sparkle_note."
+  status: built_pending_review
 shots:
   - shot_id: sh010
     approved_for_generation: true
