@@ -2,7 +2,7 @@
 
 ## Mục tiêu và giao tiếp
 
-- Đây là workspace sản xuất video sitcom AI ngắn hướng tới affiliate, hiện ở giai đoạn thử nghiệm cho Page “Chuyện Nhà Thảo My”. Quy trình Flow qua UI đã chạy thành công; chưa có runner tự động. Validator hồ sơ tập nằm trong `06_automation/`.
+- Đây là workspace sản xuất video sitcom AI ngắn hướng tới affiliate, hiện ở giai đoạn thử nghiệm cho Page “Chuyện Nhà Thảo My”. Quy trình Flow qua UI đã chạy thành công; chưa có runner tự động. Validator hồ sơ tập offline đã bỏ ngày 09/12/2026 theo yêu cầu Richard; `episode.yaml` vẫn là hồ sơ chuẩn nhưng không còn kiểm tra schema tự động.
 - Trao đổi, viết kịch bản và báo cáo bằng tiếng Việt. Prompt tạo hình/video có thể dùng tiếng Anh; lời thoại giữ tiếng Việt có dấu.
 - Ưu tiên hoàn thành đầu việc đã được yêu cầu. Phân biệt rõ đề xuất, nội dung đã chốt và kết quả đã kiểm chứng; không tự biến gợi ý trong tài liệu thành quyết định của chủ dự án.
 
@@ -39,7 +39,7 @@
 
 ## Tổ chức workspace và bản đồ tài liệu
 
-Thứ tự thư mục gốc đã chốt: `00_docs` → `01_brand` → `02_characters` → `03_locations` → `04_products` → `05_episodes` → `06_automation` → `07_analytics`. Giữ kịch bản, clip và bản giao trong cùng tập; không tách thành kho scripts/outputs/final chung. Các đường dẫn cũ chưa đánh số trong bản nghiên cứu là lịch sử, không dùng làm đường dẫn vận hành.
+Thứ tự thư mục gốc: `00_docs` → `01_brand` → `02_characters` → `03_locations` → `04_products` → `05_episodes` → `07_analytics` (`06_automation` đã bỏ 09/12/2026 theo yêu cầu Richard, số thứ tự giữ nguyên). Giữ kịch bản, clip và bản giao trong cùng tập; không tách thành kho scripts/outputs/final chung. Các đường dẫn cũ chưa đánh số trong bản nghiên cứu là lịch sử, không dùng làm đường dẫn vận hành.
 
 
 - `00_docs/README.md`: mục lục và phân biệt nghiên cứu với kế hoạch hiện hành. `00_docs/production-plan.md` là lộ trình đề xuất mới, chưa phải toàn bộ quyết định đã duyệt.
@@ -51,7 +51,7 @@ Thứ tự thư mục gốc đã chốt: `00_docs` → `01_brand` → `02_charac
 - `02_characters/thao-my/`: mặt mới và body v003 đã duyệt 2026-11-15; `approved/` giữ 3 ảnh body v003, mặt v001 lịch sử và mặt/tóc v002 hiện hành. `references.json` ghi tên và SHA-256, `character.yaml` ghi tạo hình/giọng. 27 ảnh cũ đã xoá theo yêu cầu, không khôi phục hoặc dùng lại cho sản xuất mới. `source/` giữ nguồn xuất xứ.
 - `03_locations/`: phòng khách căn hộ 50 m², sân nội khu và café hẹn hò. Mỗi location có `source/`, `review/`, `approved/`, README và `location.json`; cả ba đang chờ duyệt, chưa có master. 50 m² là tổng diện tích căn hộ, không phải phòng khách.
 - `04_products/`: hồ sơ sản phẩm và tư liệu xác thực; `affiliate-links.csv` lưu link sản phẩm/link affiliate thực tế, `affiliate-placements.csv` ánh xạ link với tập/bài/vị trí dùng. Muse và Schedule cập nhật theo README của thư mục, giữ lịch sử, không tự coi lưu link là đã gắn hoặc có doanh thu; `07_analytics/`: kết quả từng tập/nền tảng, chỉ ghi số liệu thật.
-- `05_episodes/`: kịch bản, input, generated, edit và delivery theo từng tập. Dùng [skill thao-my-episode](/Users/richard/.codex/skills/thao-my-episode/SKILL.md) để viết kịch bản và lập hồ sơ tập; bộ khung nằm trong assets của skill, không còn thư mục templates tại gốc dự án. `06_automation/README.md` hướng dẫn validator offline; `episode.yaml` là hồ sơ sản xuất duy nhất, ghi take và ID Flow. Không lưu secret.
+- `05_episodes/`: kịch bản, input, generated, edit và delivery theo từng tập. Dùng [skill thao-my-episode](/Users/richard/.codex/skills/thao-my-episode/SKILL.md) để viết kịch bản và lập hồ sơ tập; bộ khung nằm trong assets của skill, không còn thư mục templates tại gốc dự án. `episode.yaml` là hồ sơ sản xuất duy nhất, ghi take và ID Flow (validator offline đã bỏ 09/12/2026; hồ sơ do Muse/Richard tự rà khi lập). Không lưu secret.
 - `/Users/richard/.codex/skills/sitcom-flow-assembly/SKILL.md`: quy trình hậu kỳ chi tiết; đọc trước khi dựng, xử lý âm thanh hoặc giao video. `SOURCES.md` trong cùng thư mục skill ghi nguồn; `scripts/` chứa công cụ QC. Gọi skill bằng `$sitcom-flow-assembly`.
 
 ## Bảo toàn nguồn và quyết định
