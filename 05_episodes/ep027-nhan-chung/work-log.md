@@ -118,3 +118,7 @@ Richard duyệt sh020 v3 (tin nhắn 18:46) — đã ghi episode.yaml (first_fra
 ## 09/12/2026 — take003 cả 2 về, QC GIỮ FRAME (chờ duyệt) (Bee)
 
 21:59–22:05, gen 20cr (Flow còn ~740cr). sh010 take003 (07953db1…, sha c6f71c10…, 7.93s): aHash frame 0 vs v4 3/256 — GIỮ FRAME (take001/002: 37/38). Thoại đủ 0–4.94s, nghe được số 4. Đuôi khuếch đại 4x nghe 'Cảm ơn' (outro Veo thì thầm, cắt khi dựng). sh020 take003 (ee2ee2a6…, sha 1cd655d9…, 7.93s): aHash 5/256 — GIỮ FRAME (take001/002: 24/24). Thoại đủ 2 câu 0–4.84s. Đuôi khuếch đại 4x nghe 'Hãy subscribe cho kênh Ghiền Mì Gõ' (outro Veo, cắt khi dựng). Cả 2: camera tĩnh, mặt ổn định, Báo nằm yên miệng trống, đống đủ 4 món, không chữ giả, góc trên phải sạch; còn đốm sáng trắng góc dưới phải + watermark Veo nhỏ (crop khi dựng). KẾT LUẬN: frame đối diện đã sửa được lỗi Veo bỏ frame. CHỜ Richard duyệt 2 clip + chọn giọng (nguyên/lồng) từng shot. Git push vẫn lỗi SSH — commit local sau.
+
+## 09/12/2026 — Richard DUYỆT take003 cả 2, giữ giọng gốc (Bee)
+
+22:34 Richard: 'duyệt, giữ giọng gốc luôn' → sh010 take003 + sh020 take003 APPROVED, voice native. Đã ghi episode.yaml (sh020 frame v4 cũng coi như duyệt qua clip). Cả 6 shot ep027 giờ đã có take duyệt: sh010/sh020/sh030/sh040/sh050 native, sh060 hình duyệt + LỒNG clone (chốt từ 20:33). Còn lại: lồng sh060 → trình duyệt riêng → dựng master. Git push vẫn lỗi SSH — 3 commit local (e4a09f0, f33e5a1 + commit này) chưa lên remote.
