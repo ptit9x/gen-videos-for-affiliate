@@ -23,3 +23,7 @@ Richard yêu cầu review ep028 mới (sau đổi số 09/12, trước là ep029
 ## 09/12/2026 — Richard duyệt r04 + lập gói bàn giao Muse
 
 Richard duyệt kịch bản r04 trong chat. Script header ghi ĐÃ DUYỆT (trang phục đề xuất và frame/gen chưa duyệt). Đã lập: episode.yaml (schema 2, 7 shot, approved_for_generation=false); 14 prompt input/prompts/ (7 image + 7 motion, tiếng Việt); 4 references copy từ ep026 (hash khớp; không có ref trang phục vì set đang đề xuất thuần); production/muse-handoff.md (gate trang phục trước khi dựng frame, kế hoạch frame A–D có dùng lại frame nằm mắt nhắm cho sh010/sh020/sh050); tracker ep028 → ready_for_muse. Chưa tạo frame/media; chờ Richard duyệt trang phục và phân công Muse.
+
+## 09/12/2026 — Richard chỉ định trang phục: váy SANJOLI đen
+
+Richard chỉ định giữ nguyên váy tập trước nhưng màu đen → đầm maxi lụa hai dây SANJOLI màu đen (bộ đen đã dùng ep006, ref `02_characters/thao-my/wardrobe/sanjoli-maxi-dress-black-reference.png`, hash `c65c647d…`, copy nguyên byte vào input/references). wardrobe.md chuyển ĐỀ XUẤT → ĐÃ CHỈ ĐỊNH. 7 image prompt đổi khối trang phục + re-hash; episode.yaml thêm wardrobe source cho cả 7 shot + cập nhật hash; muse-handoff cập nhật: bỏ gate trang phục, gốc dựng frame = 5 frame ep026 duyệt 08/12 đổi màu trắng→đen bằng Nano Banana. Tracker cập nhật ghi chú. Chưa tạo frame/media.
