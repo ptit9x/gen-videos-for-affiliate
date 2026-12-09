@@ -1,5 +1,9 @@
 # Work log — ep028-nghe-chon-loc
 
+## 09/12/2026 — R04: viết lại lần 2 sau phản hồi "r03 không hay"
+
+Richard nhận xét r03 không hay. Chẩn đoán: twist "bánh tên đi tắm" lỏng logic (chó vẫn muốn bánh, việc lùi lại vì cái tên không thuyết phục); trò tai chọn lọc lặp một note, không ai thua; My bình luận thay vì hành động. R04 đổi thành đàm phán bánh–lông đảo ngược leverage: dọa cất bánh → chó ngồi dậy; đòi đổi chải lông → chó lùi khuyểu; đếm đến ba → chó nằm lại nhắm mắt (lá bài đếm thất bại); My đầu hàng "bánh trước, lông để mai" → chó bật dậy vẫy đuôi tức thì. Mọi beat là động tác đơn gen được (nằm nhắm/hít mũi/ngồi dậy/lùi/bật dậy vẫy đuôi); sh010 và sh050 dùng chung frame nằm mắt nhắm. Câu hỏi hai vế "giả điếc chuyên nghiệp hay nghe một chữ là dậy". Lưu r03 tại prep/before-r04/script.md. Chưa tạo frame/media; r04 chờ duyệt.
+
 ## 05/12/2026 — Kịch bản và slot
 
 Richard yêu cầu bổ sung kịch bản Báo và gán số tiếp theo, lùi nhóm các anh trai. Đã lưu script r01, số tập đã xếp; thoại/trang phục/frame còn chờ duyệt. Chưa phân công tài khoản Muse; chưa tạo media/Flow hoặc đăng bài.
