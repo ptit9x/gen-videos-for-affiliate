@@ -1,5 +1,17 @@
 # Work log — ep027-nhan-chung
 
+## 09/12/2026 — Richard duyệt r04
+
+Richard duyệt trong chat sau khi xem cấu trúc r04 + hook siết. Trạng thái: thoại/premise đã duyệt; frame, trang phục-frame và gen chưa duyệt — bước tiếp theo tra sổ `00_docs/flow-frame-locations.csv` + `REGISTRY.md`, dựng/trình từng frame trước gen (luật 26/11). Chiến lược `00_docs/content-strategy-2026-12-09.md` vẫn ghi đề xuất (chưa có câu duyệt riêng cho tài liệu này).
+
+## 09/12/2026 — R04: sửa nhịp sau phản hồi Richard "r03 nhạt"
+
+Richard nhận xét r03 chưa thấy hay, nghi nhạt. Chẩn đoán: bí ẩn chết từ giây đầu (thấy dép dưới cằm ngay khi đọc hình), sh020–030 nhại lại một lời đòi đồ, My thắng quá dễ, không có beat để share. R04 đổi cấu trúc: bắt quả tang ngay giây đầu (Báo nằm trên kho đồ của My ở cửa), escalation 3 phản đòn của Báo (từ chối hối lộ gân bò → ôm cả kho khi bị đếm → giữ chặt nhất chiếc dép rách My định vứt), twist đổi màu sang cú ấm, My đầu hàng ("Kho này phê duyệt") rồi chốt câu hỏi hai vế "lấy lại hay cho hẳn". Lưu r03 tại `prep/before-r04/script.md`. Siết hook cùng ngày theo phản hồi Richard "cần hook 2 giây đầu đủ mạnh": sh010 đổi thành "Bị mất đồ bốn lần trong tháng. Trộm là người trong nhà." — giây 0–2 là số liệu + bị phạm tội, nửa cú cười (thủ phạm là chó) do hình trong cùng frame giơ, kèm ràng buộc trim đầu dựng thẳng vào khung mở màn. Chưa tạo frame/media; r04 chờ duyệt.
+
+## 09/12/2026 — Viết lại r03 theo chiến lược sau scan 08/12
+
+Richard báo videos flop, yêu cầu chiến lược cho các tập tiếp theo, viết lại ep027, trang phục giữ nguyên ep026. Đã lập `00_docs/content-strategy-2026-12-09.md` (đề xuất chờ duyệt) và viết lại script thành r03: bỏ toàn bộ thoại Báo (r02 lồng clone 5 shot — đúng dạng scan 08/12 chấm 1–3 views TikTok), chuyển My solo 6 shot ~33s, hook số tiền 189 nghìn trong 2 giây đầu, twist chuyển sang diễn xuất của Báo (ôm dép ở sh040), kết bằng câu hỏi hai vế cho người xem. Lưu r02 tại `prep/before-r03/script.md`. Lập `wardrobe.md`: váy SANJOLI trắng giữ nguyên ep026 theo chỉ định Richard. Chưa tạo frame/prompt/media; kịch bản r03 và chiến lược chờ duyệt.
+
 ## 05/12/2026 — Kịch bản và slot
 
 Richard yêu cầu bổ sung kịch bản Báo và gán số tiếp theo, lùi nhóm các anh trai. Đã lưu script r01, số tập đã xếp; thoại/trang phục/frame còn chờ duyệt. Chưa phân công tài khoản Muse; chưa tạo media/Flow hoặc đăng bài.
