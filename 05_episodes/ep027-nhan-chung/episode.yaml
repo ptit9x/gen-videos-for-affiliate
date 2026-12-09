@@ -64,6 +64,13 @@ shots:
         path: generated/sh010-take002.mp4
         sha256: d45e105c1425584c5cf3832a468ea36ff4fad1b62fd4c0e0f802fd88ca0210de
       note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:46 09/12: Veo BO QUA frame dau LAN 2 — aHash 38/256 (take001: 37/256), canh y het take001 (ngoi xom, sneaker trang + dep navy, Bao ngam dep xam). Bao ben gen bao PASSED la SAI — mo ta cua no chinh la canh sai, khong phai frame duyet. Thoai du 1 lan (Whisper 0-4.22s); duoi 4.5-7.93s -43.1dB, KHONG co lan noi thu 2 nhu bao (do la loop player). REJECT.'
+    - take_id: take003
+      clip_id: 07953db1-7247-4691-9e2e-b5df843a4e6d
+      status: pending_review
+      file:
+        path: generated/sh010-take003.mp4
+        sha256: c6f71c10991d2d3e4c7e5830de2aae613d43d723c798aa8755237bc5cf47dbc4
+      note: 'Frames-direct tu frame v4 (mat doi dien), Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 22:06 09/12: GIU FRAME — aHash frame 0 vs v4 3/256 (take001/002: 37/38). Thoai du 0-4.94s, nghe duoc so 4 (Whisper viet "tron" thay "Trom" — loi nghe Whisper, worker nghe dung cau). Duoi 5.0-7.93s khuong dai 4x nghe "Cam on" (outro Veo thi tham, cat khi dung master). Camera tinh, mat on dinh, Bao nam yen mieng trong, dong du 4 mon, khong chu gia, goc tren phai sach. Con dom sang trang goc duoi phai + watermark Veo nho (crop khi dung). CHO Richard duyet + chon giong (nguyen/long).'
   - shot_id: sh020
     approved_for_generation: true
     dialogue: "Một dép, hai tất, ba cái lược. Mày mở cửa hàng đồ cũ à?"
@@ -104,6 +111,13 @@ shots:
         path: generated/sh020-take002.mp4
         sha256: d40ee205d4b3ff63ebccd90fcd6d1d67fab944355809a09e7f422756376e47c1
       note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:46 09/12: Veo BO QUA frame dau LAN 2 — aHash 24/256 (take001: 24/256), canh y het take001. Thoai du 2 cau. REJECT.'
+    - take_id: take003
+      clip_id: ee2ee2a6-d71e-42cb-a5ab-90bf35ea2537
+      status: pending_review
+      file:
+        path: generated/sh020-take003.mp4
+        sha256: 1cd655d97db7530f9c632408a998ac738859418d0a534dce3c0d8cd57c4d1f6d
+      note: 'Frames-direct tu frame v4 (mat doi dien), Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 22:06 09/12: GIU FRAME — aHash frame 0 vs v4 5/256 (take001/002: 24/24). Thoai du 2 cau 0-4.84s (Whisper viet "zep/luot/co a" thay "dep/luoc/cu a" — loi nghe Whisper, worker nghe dung cau). Duoi 5.0-7.93s khuong dai 4x nghe "Hay subscribe cho kenh Ghien Mi Go" (outro Veo thi tham, cat khi dung master). My cuoi lon giua clip, chi tay 1 cai (them so voi prompt nhung hop giong dieu), Bao nam yen, dong du 4 mon, khong chu gia, goc tren phai sach. Watermark Veo nho goc duoi phai (crop khi dung). CHO Richard duyet + chon giong (nguyen/long).'
   - shot_id: sh030
     approved_for_generation: true
     dialogue: "Trả đủ đi. Tối nay chị vẫn tính phần gân bò cho mày."
