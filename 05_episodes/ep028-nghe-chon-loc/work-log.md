@@ -19,3 +19,7 @@ Xóa ep028-tan-lam (Tan Làm), các tập sau dịch số lên 1. Đổi slot ep
 ## 09/12/2026 — R03: viết lại theo chiến lược sau scan 08/12
 
 Richard yêu cầu review ep028 mới (sau đổi số 09/12, trước là ep029-nghe-chon-loc). R02 có cùng lỗi các r02 ngày 05/12: Báo thoại 5/10 shot, hook yếu ("Báo, ra đây chị chải lông"), không câu hỏi kết, 41s/10 clip. R03: My solo 7 shot ~33s; giữ premise tai chọn lọc và hai câu đắt r02 ("tin nhắn tự động" — chuyển thành My dịch cái nhắm mắt; "thuê bao vừa tắt máy" — My kết khi Báo úp cằm); twist mới: gài "bánh này tên là đi tắm", Báo chồm dậy khựng rồi tự ngắt kết nối; chốt câu hỏi hai vế "gọi tên hay nhắc đồ ăn". Ghi ràng buộc đạo cụ: bao bánh nhãn trơn không chữ (chống lỗi chữ giả). Lập wardrobe.md đề xuất (áo thun nâu sữa + quần âu đen) chờ duyệt. Lưu r02 tại prep/before-r03/script.md. Chưa tạo frame/media; r03 + trang phục chờ duyệt.
+
+## 09/12/2026 — Richard duyệt r04 + lập gói bàn giao Muse
+
+Richard duyệt kịch bản r04 trong chat. Script header ghi ĐÃ DUYỆT (trang phục đề xuất và frame/gen chưa duyệt). Đã lập: episode.yaml (schema 2, 7 shot, approved_for_generation=false); 14 prompt input/prompts/ (7 image + 7 motion, tiếng Việt); 4 references copy từ ep026 (hash khớp; không có ref trang phục vì set đang đề xuất thuần); production/muse-handoff.md (gate trang phục trước khi dựng frame, kế hoạch frame A–D có dùng lại frame nằm mắt nhắm cho sh010/sh020/sh050); tracker ep028 → ready_for_muse. Chưa tạo frame/media; chờ Richard duyệt trang phục và phân công Muse.

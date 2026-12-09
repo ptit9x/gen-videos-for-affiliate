@@ -1,0 +1,170 @@
+schema_version: 2
+episode_id: ep028
+revision: 1
+title: "Nghe Chọn Lọc"
+editorial_status: script_approved
+script_revision: r04
+script_note: "Kịch bản r04 ĐÃ DUYỆT thoại/premise 09/12/2026 (Richard, chat). Trang phục: ĐỀ XUẤT (áo thun nâu sữa + quần âu đen) CHỜ DUYỆT — dựng frame phải trình cùng trang phục để Richard chốt trước khi gen. Frame và gen CHƯA duyệt — Muse trình từng frame trước khi gen (luật 2026-11-26). Tập đổi số 09/12: trước là ep029-nghe-chon-loc."
+flow_project: null
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: "9:16"
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 31
+shots:
+  - shot_id: sh010
+    approved_for_generation: false
+    dialogue: "Chị gọi em ba lần rồi. Giả vờ điếc cái gì thế?"
+    image_prompt:
+      path: input/prompts/sh010-image.txt
+      sha256: 7091815d33285411200b540f211cc82f5f5de97d00d55ae0e87b28398cbba091
+    motion_prompt:
+      path: input/prompts/sh010-motion.txt
+      sha256: 0731e6a847cdae7d2ae1009f8d3e61f4b69b53c6d3fe72b40053ed56b011e90c
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+    first_frame: null
+    frame_status: pending_review
+    takes:
+  - shot_id: sh020
+    approved_for_generation: false
+    dialogue: "Mắt ngủ mà mũi thì hít suốt. Trực ca đấy à?"
+    image_prompt:
+      path: input/prompts/sh020-image.txt
+      sha256: 1baf29e2450f5b1a443c5cb7bfb797e0384704fa78f4d3dde0931f9223596aea
+    motion_prompt:
+      path: input/prompts/sh020-motion.txt
+      sha256: 2ad71f9d3fd69ec85f0a75b972da2147a33b76b536b34e5f4a77ee2335a2de3b
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+    first_frame: null
+    frame_status: pending_review
+    frame_note: "Tư thế Báo giống sh010 (nằm mắt nhắm) + mũi hít là chuyển động trong clip — có thể dùng chung frame với sh010 nếu bố cục khớp."
+    takes:
+  - shot_id: sh030
+    approved_for_generation: false
+    dialogue: "Thôi. Chị cất bánh thật đấy. Từ mai hết phần."
+    image_prompt:
+      path: input/prompts/sh030-image.txt
+      sha256: 1da2069d779d576bce26ccb1ed3001f9e88eca116e86b94f3625e00cf7d2ff04
+    motion_prompt:
+      path: input/prompts/sh030-motion.txt
+      sha256: de4775ae531327d5fba569b4fe088dec59ccfb9bcad516f50b58cd6d934d29a5
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+    first_frame: null
+    frame_status: pending_review
+    frame_note: "Frame riêng tư thế Báo ngồi dậy — không dùng frame nằm."
+    takes:
+  - shot_id: sh040
+    approved_for_generation: false
+    dialogue: "Ngồi nhanh thế. Muốn bánh thì chải lông đã."
+    image_prompt:
+      path: input/prompts/sh040-image.txt
+      sha256: 338408a258d24a326744d08ed3b4f46af22bae54304862d2d11a089444eaa9cd
+    motion_prompt:
+      path: input/prompts/sh040-motion.txt
+      sha256: d9a10a7dc15ce13702e2817d0f1ce323ab343e32520b2cc513bcc77fc19e431e
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+    first_frame: null
+    frame_status: pending_review
+    frame_note: "Frame riêng tư thế Báo lùi ra sau — không dùng frame nằm/đứng khác."
+    takes:
+  - shot_id: sh050
+    approved_for_generation: false
+    dialogue: "Chị đếm đến ba. Một… Hai…"
+    image_prompt:
+      path: input/prompts/sh050-image.txt
+      sha256: 1104cd02d2ce07f4e968b0a1873388bb7a8e68c88058cca73a26b0e7d0fe0d35
+    motion_prompt:
+      path: input/prompts/sh050-motion.txt
+      sha256: fddd54be2d8f65668250970ae29897b0d311f7b9175fd880b30a5c7728217d85
+    image_sources:
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+    first_frame: null
+    frame_status: pending_review
+    frame_note: "Close-up chỉ có Báo, nằm lại mắt nhắm — dùng lại frame nằm mắt nhắm của sh010 nếu bố cục khớp."
+    takes:
+  - shot_id: sh060
+    approved_for_generation: false
+    dialogue: "Thôi rồi. Bánh trước, lông để mai. Đúng không?"
+    image_prompt:
+      path: input/prompts/sh060-image.txt
+      sha256: 27ce2bb65ad4f36766a65d29a15a685fc121b6575fa26edcc0eeccf6df4df3c0
+    motion_prompt:
+      path: input/prompts/sh060-motion.txt
+      sha256: 8c71bae2b71d26effc4922ceb0c9f619f94bd0d21612b8e096ec0be8a2c2f4b6
+    image_sources:
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+    first_frame: null
+    frame_status: pending_review
+    frame_note: "Frame riêng tư thế Báo bật dậy vẫy đuôi — không dùng frame khác."
+    takes:
+  - shot_id: sh070
+    approved_for_generation: false
+    dialogue: "Giả điếc chuyên nghiệp, hay nghe một chữ là dậy — chó nhà bạn thuộc kiểu nào?"
+    image_prompt:
+      path: input/prompts/sh070-image.txt
+      sha256: af58e23033a6720a1ef642e52719f6ba1fa20f6ef8760f828eebfb3ce1e27129
+    motion_prompt:
+      path: input/prompts/sh070-motion.txt
+      sha256: 9c543301188f02327a54bce0ce958bc222d9f9e43933514af2b215b687e4bf78
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+    first_frame: null
+    frame_status: pending_review
+    takes:
