@@ -49,7 +49,14 @@ shots:
       sha256: 979f9d8f485ed42c3bd78538ffd675e1a4785656af48ede53550a12c621039c9
     frame_status: approved
     flow_image_asset_id: 3e15da7c-0ed4-4c4a-b3cb-0b830f7f186f
-    takes:
+    takes: 
+    - take_id: take001
+      clip_id: be5d5a86-fb2a-4b8a-b9da-1c48dcdc6daa
+      status: rejected_editorial
+      file:
+        path: generated/sh010-take001.mp4
+        sha256: 8b0b8743200f883760cc5b9ef57be47b6978eefc9de24ffa0254ad4c146ca868
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: Veo BO QUA frame dau — aHash frame 0 vs frame duyet 37/256; canh khac han (My ngoi xom, dong co sneaker trang + dep navy, Bao ngam dep xam trong mieng). Thoai du (Whisper nghe du cau, so 4). Tail 6-7.93s -50.4dB, khong outro. REJECT — can gen lai.'
   - shot_id: sh020
     approved_for_generation: true
     dialogue: "Một dép, hai tất, ba cái lược. Mày mở cửa hàng đồ cũ à?"
@@ -75,7 +82,14 @@ shots:
       sha256: f8a1fe108f6b123849378dd02a943cfea5ac39a6317ea4af2c4ed9d2e78291a5
     frame_status: approved
     flow_image_asset_id: 3e15da7c-0ed4-4c4a-b3cb-0b830f7f186f
-    takes:
+    takes: 
+    - take_id: take001
+      clip_id: a5c6873c-5f71-455a-92ae-5da07e1bfe4b
+      status: rejected_editorial
+      file:
+        path: generated/sh020-take001.mp4
+        sha256: 071e785b223e38734036bb98571f31bb4970116edd2c065c268a9cf56c527bba
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: Veo BO QUA frame dau — aHash 24/256; canh khac han giong sh010 (ngoi xom, sneaker + dep navy). Thoai du 2 cau, cau sau ket ~7s (tail -18.1dB la thoai, khong outro). REJECT — can gen lai.'
   - shot_id: sh030
     approved_for_generation: true
     dialogue: "Trả đủ đi. Tối nay chị vẫn tính phần gân bò cho mày."
@@ -101,7 +115,14 @@ shots:
       sha256: 9281aa5348832ce4bd5cf374d3cb0971da8c9dea38673b51a64272b93bddeef1
     frame_status: approved
     flow_image_asset_id: aff5417f-d467-45a0-bc2e-01f4e194fb8f
-    takes:
+    takes: 
+    - take_id: take001
+      clip_id: c9211ff1-73f2-44b3-84c6-dc1e8ee476b1
+      status: needs_review
+      file:
+        path: generated/sh030-take001.mp4
+        sha256: da36a8a1d9937877e1e544642bf38164130aab057b23c1e5b0a0ed00cc2d5177
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: aHash frame 0 vs frame chung sh050 v4: 1/256 — giu frame. Bao quay mat di dung prompt. Thoai du. Tail -30.1dB, khong outro. CHO Richard duyet.'
   - shot_id: sh040
     approved_for_generation: true
     dialogue: "Chiếc này mới mua hôm qua. Một. Hai."
@@ -128,7 +149,14 @@ shots:
     frame_status: approved
     flow_image_asset_id: ef183c0a-f8a1-443b-9c05-afcf7078d52f
     frame_note: "Cận ngang tầm mắt Báo, Báo ôm cả đống đồ — KHÔNG dùng frame nằm im chung của shot khác; dựng riêng từ ref Báo + bối cảnh."
-    takes:
+    takes: 
+    - take_id: take001
+      clip_id: 9aae9d8a-bc43-4296-af6c-e4e813f36fe2
+      status: rejected_editorial
+      file:
+        path: generated/sh040-take001.mp4
+        sha256: 102e33aeb5996457f21a0ac94373e8ecdee69d9cfbf40c09859687cfea41b1af
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: aHash frame 0: 4/256 — giu frame luc dau, nhung nen troi thanh den nhay trong 1s dau + mat/toc nguoi la lot vao goc phai tren (~2s) + Bao nhai/liem dep nau o nua sau clip (prompt cam nhai). Thoai du, dem ket ~5.4s. Tail -33.3dB, khong outro. REJECT — can gen lai.'
   - shot_id: sh050
     approved_for_generation: true
     dialogue: "…Đây là dép rách chị định vứt tuần trước mà."
@@ -154,7 +182,14 @@ shots:
       sha256: 9281aa5348832ce4bd5cf374d3cb0971da8c9dea38673b51a64272b93bddeef1
     frame_status: approved
     flow_image_asset_id: aff5417f-d467-45a0-bc2e-01f4e194fb8f
-    takes:
+    takes: 
+    - take_id: take001
+      clip_id: d76ef3b8-5f44-4b29-8f40-6013b4c0c513
+      status: needs_review
+      file:
+        path: generated/sh050-take001.mp4
+        sha256: 3f6ca1f885b4ab4d5c10f8d7728ebdeeb6a18fed1a3b63070f815efa74efab4d
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: aHash 1/256 — giu frame. Thoai thua am Hoi dau cau (Whisper 2 lan deu nghe thay). Tay My nhac dep rach len o giua clip (prompt chi khong tay, khong lay dep). Vet sao trang rat ro. Tail -32.4dB, khong outro. CHO Richard duyet (loi nho).'
   - shot_id: sh060
     approved_for_generation: true
     dialogue: "Ờ. Kho này phê duyệt. Đồ của chị bị chó giữ — bạn lấy lại, hay cho hẳn nó?"
@@ -180,4 +215,11 @@ shots:
       sha256: b35f1c7df57b85467f14e574601e62ccecefd44b785188f2f7b8b80fbbc96fc3
     frame_status: approved
     flow_image_asset_id: 43bb4743-dc19-418f-aeac-4bd619ae5793
-    takes:
+    takes: 
+    - take_id: take001
+      clip_id: 06d606fb-a649-4247-b903-65dcf0e4a096
+      status: rejected_editorial
+      file:
+        path: generated/sh060-take001.mp4
+        sha256: 1a29a34a734dabe8ed8221d6796de28e7c44ab37e05b0227f48f2259696d4101
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: aHash frame 0 vs frame duyet 65/256 — Veo doi tu the (ngoi xom goi len thay vi ngoi xep chan) + them 1 tat trang (dong 2 tat). Thoai: cho bi cho giu — ban lay lai nghe nhoe ca 2 lan nghe (worker + Whisper). Tail -38.1dB, khong outro. REJECT — can gen lai.'
