@@ -74,3 +74,11 @@ Richard duyệt sh020 v3 (tin nhắn 18:46) — đã ghi episode.yaml (first_fra
 ## 09/12/2026 — sh040 v1 DUYỆT nguyên, đủ 6 frame (Bee)
 
 19:42 Richard duyệt sh040 v1 nguyên (chấp nhận thừa 1 dép nâu, đống 5 món). Đã ghi episode.yaml (first_frame v1, sha 2054bef3…, asset ef183c0a…) + commit/push (xem log). CẢ 6 FRAME ĐÃ DUYỆT: sh010 v3, sh020 v3, sh030 = frame sh050 v4 dùng chung, sh040 v1, sh050 v4, sh060 v4. CHƯA gen clip — chờ Richard lệnh gen 6 clip Veo 3.1 Lite (60cr, acc milo còn ~790cr).
+
+## 09/12/2026 — Richard lệnh gen 6 clip, đang chạy (Bee)
+
+19:50 Richard: 'có'. Đang gen 6 clip Veo 3.1 Lite, Frames-direct, 8s, 10cr/clip = 60cr, prompt motion nguyên văn từ input/prompts/ (sh030 dùng chung frame sh050 v4 theo lệnh Richard). 1 attempt/shot, fail thì báo, không retry. Chờ kết quả về QC từng clip (thoại 'bốn' sh010, pacing sh030/sh060, timing ôm đống sh040).
+
+## 09/12/2026 — 6 clip take001 về, QC của Bee: 2 giữ được, 4 phải gen lại (Bee)
+
+19:51–20:11, 6 clip Veo 3.1 Lite Frames-direct 8s, 60cr (acc milo 840 → 780). File trong generated/ (sha đã ghi episode.yaml + commit/push, xem log). QC CỦA BEE TRÊN FILE (không tin báo worker — báo sai 2 chỗ): aHash frame 0 vs frame duyệt: sh010 37/256, sh020 24/256, sh030 1/256, sh040 4/256, sh050 1/256, sh060 65/256. sh010/sh020 Veo BỎ QUA frame đầu — cảnh khác hẳn (My ngồi xổm, đống có sneaker trắng + dép navy, Báo ngậm dép xám). sh060 Veo đổi tư thế (ngồi xổm gối lên thay vì ngồi xếp chân) + thêm 1 tất trắng. sh040 giữ frame lúc đầu nhưng nền trôi thành đèn nháy + mặt/tóc người lạ lọt góc phải trên (~2s) + Báo nhai/liếm dép nâu nửa sau clip (prompt cấm nhai). sh030 giữ frame, Báo quay mặt đi đúng prompt. sh050 giữ frame nhưng thừa âm 'Hơi' đầu câu (Whisper 2 lần đều nghe) + tay My nhấc dép rách lên giữa clip (chỉ được khựng tay). Thoại: sh010 'bốn' đủ, sh020 đủ 2 câu (câu sau kết ~7s), sh030/sh040 đủ, sh060 chỗ 'bị chó giữ — bạn lấy lại' nhòe cả 2 lần nghe. Đuôi 6 clip đều không có outro lạ (sh020 đuôi ồn là do câu thoại thứ 2). Kết luận Bee: REJECT sh010/sh020/sh040/sh060, needs_review sh030/sh050 — CHỜ Richard xem clip + chốt gen lại 4 clip (40cr) hay không, và sh050 giữ hay gen lại cùng.
