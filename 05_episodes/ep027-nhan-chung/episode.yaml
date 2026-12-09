@@ -34,7 +34,11 @@ publication:
     status: scheduled
     scheduled_at: "00:40 10/12/2026"
   facebook:
-    status: scheduling_in_progress
+    post_id: "30019535190966258"
+    status: scheduled
+    scheduled_at: "01:07 10/12/2026"
+    story_share: "ON trong composer + bat lai 2 lan, NHUNG toggle hien OFF moi lan mo lai — KHONG xac minh duoc da luu, kiem tra story sau len song"
+    ai_label: "khong co nut trong composer — kiem sau len song"
 master:
   version: v2
   file: delivery/ep027-master-v2.mp4
