@@ -24,21 +24,25 @@ export:
   fps: 30
 target_duration_seconds: 34
 master:
-  version: v1
-  file: delivery/ep027-master-1080p.mp4
-  file_v1: delivery/ep027-master-v1.mp4
-  sha256: 537bbae84d4ccb449c0122fa65a06d658ad080640190b87cdc926e0ee456b988
-  nocap_file: edit/master-v1-nocap.mp4
-  nocap_sha256: eb76f7f747b1a24eec02ba97c5dc24a886f75b16e1ecc2db26e4e12f258b3250
-  srt_file: delivery/ep027-subtitles.srt
-  srt_sha256: 8bfdadc3083fdc3af66e5b3905f3df16846ee56ec960e4baa860a95a305d081c
-  duration_seconds: 31.17
-  crop: crop=702:1248:9:0
-  sfx: "Laugh Track 1 (LittleRainySeasons, CC BY, Freesound 395410) 24.21-24.76s sau twist sh050"
-  loudness: "I=-16.64 LUFS, TP=-2.44 dBTP, LRA=7.10"
-  qc: "clip_qa.py ok (onset 0.31s, sync +0.000s, a/v +0.001s); ffprobe 1080x1920 30fps; contact sheet 6/6 caption; Veo mark da crop; outro whisper da cat (Whisper 4x tail sach); laugh dung vi tri, fade truoc sh060"
-  sparkle_flag: "CHUA XU LY: dom sang trang goc duoi phai VAN CON trong master (Richard chot 'crop' 22:47 09/12 nhung crop 9:16 sach khong ton tai — cat dom sang thi mat ca dong do; delogo/patch/inpaint deu de vet). KHONG trinh master la ban final cho toi khi Richard chon lai: (a) giu dom sang, (b) crop duoi mat dong do, (c) inpaint co vet mo. Chi tiet edit/manifest.yaml sparkle_note."
+  version: v2
+  file: delivery/ep027-master-v2.mp4
+  sha256: b939bbc9532e2af325764a5f3f2a2409694c46f5ad8269b7c382a7fb18ed7ced
+  nocap_file: edit/master-v2-nocap.mp4
+  nocap_sha256: 2f82a44d9e6094acb5a0b5e2a762e4cda2ba5df2769a90de5bef71b51b1f0f63
+  srt_file: delivery/ep027-subtitles-v2.srt
+  srt_sha256: 95eb01e25ce3059cfec15f45ecf429d246e67a3cefebae9c09d63992fdb19cd3
+  duration_seconds: 31.10
+  crop: "sh010/sh020/sh030/sh050/sh060 crop=598:1064:56:0 (bottom crop); sh040 crop=702:1248:9:0 (v1, no sparkle)"
+  sfx: "Laugh Track 1 (LittleRainySeasons, CC BY, Freesound 395410) 23.52-24.07s sau twist sh050"
+  loudness: "I=-16.97 LUFS, TP=-2.44 dBTP, LRA=7.00"
+  qc: "clip_qa.py ok (onset 0.31s, sync -0.533s, r=0.08 inconclusive, a/v +0.000s); ffprobe 1080x1920 30fps A/V drift 0.000s; contact sheet 6/6 caption; sparkle REMOVED (62-frame 2fps scan, 0 bright px bottom-right); Veo mark cropped; outro whisper cut (Whisper 4x tails clean); laugh in place, faded before sh060; SRT 6 cues verbatim, no overlaps"
+  sparkle_flag: "DA XU LY (v2): dom sang trang goc duoi phai da crop het theo phuong an B Richard chon 23:36 09/12 — crop duoi 598:1064:56:0 o 5 shot co dom, day dong do bi cat theo dung lua chon. sh040 khong co dom, giu crop v1. Chi tiet edit/manifest-v2.yaml sparkle_note."
   status: built_pending_review
+  previous_version:
+    version: v1
+    file: delivery/ep027-master-1080p.mp4
+    sha256: 537bbae84d4ccb449c0122fa65a06d658ad080640190b87cdc926e0ee456b988
+    duration_seconds: 31.17
 shots:
   - shot_id: sh010
     approved_for_generation: true
@@ -236,7 +240,7 @@ shots:
       file:
         path: generated/sh050-take001.mp4
         sha256: 3f6ca1f885b4ab4d5c10f8d7728ebdeeb6a18fed1a3b63070f815efa74efab4d
-      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: aHash 1/256 — giu frame. Thoai thua am Hoi dau cau (Whisper 2 lan deu nghe thay). Tay My nhac dep rach len o giua clip (prompt chi khong tay, khong lay dep). Vet sao trang rat ro. Tail -32.4dB, khong outro. CHO Richard duyet (loi nho). DUYET 20:33 09/12 (Richard): clip on, lay giong native (chap nhan thua am Hoi + nhac dep giua clip). Dub 09/12 (VieNeu v3 Turbo, Colab T4, session ep027-dub-sh050, ThaoMyVeo tu ref-clip2.wav): file generated/sh050-take001-dubbed.mp4 (sha b7905669ffff7039e16b50d6398200b278d3dcb9127c37e65cd80e81cbc9edfe), 7.93s, 720x1280, mono 48kHz; native tat han, am thua Hoi bien mat (nang luong ngoai cua so bucket max 0.000167, corr dubbed-vs-native L/R -0.032/-0.032; corr dubbed-vs-aligned = 0.999994). Onset 2.70s (energy envelope; Whisper day 2.56 la smear; burst Hoi 1.48-1.86s khong long). Wordalign 3 cum, atempo 1.15x moi tu: A 2.70-3.69, B 4.06-4.73, C 4.73-5.60; tran A +0.27s, B +0.25s, C +0.10s; C bat dau muon 0.13s do B tran sang. Whisper base tren ban long: du 10/10 tu dung thu tu (xep/xach/chi/dinh/phuc/ton la artifact Whisper tren giong clone; prompted khoi phuc dung). Cau chinh 10 tu, khong phai 11 (11 la dem gop am Hoi). WAV float32 IEEE tag 3 (offset 20 = 3, ffprobe pcm_f32le, read-back diff 0, corr 1.0). QC chi tiet edit/dub-qc-ep027-sh050.md. CHO Richard duyet ban long.'
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: aHash 1/256 — giu frame. Thoai thua am Hoi dau cau (Whisper 2 lan deu nghe thay). Tay My nhac dep rach len o giua clip (prompt chi khong tay, khong lay dep). Vet sao trang rat ro. Tail -32.4dB, khong outro. CHO Richard duyet (loi nho). DUYET 20:33 09/12 (Richard): clip on, lay giong native (chap nhan thua am Hoi + nhac dep giua clip). Dub 09/12 (VieNeu v3 Turbo, Colab T4, session ep027-dub-sh050, ThaoMyVeo tu ref-clip2.wav): file generated/sh050-take001-dubbed.mp4 (sha b7905669ffff7039e16b50d6398200b278d3dcb9127c37e65cd80e81cbc9edfe), 7.93s, 720x1280, mono 48kHz; native tat han, am thua Hoi bien mat (nang luong ngoai cua so bucket max 0.000167, corr dubbed-vs-native L/R -0.032/-0.032; corr dubbed-vs-aligned = 0.999994). Onset 2.70s (energy envelope; Whisper day 2.56 la smear; burst Hoi 1.48-1.86s khong long). Wordalign 3 cum, atempo 1.15x moi tu: A 2.70-3.69, B 4.06-4.73, C 4.73-5.60; tran A +0.27s, B +0.25s, C +0.10s; C bat dau muon 0.13s do B tran sang. Whisper base tren ban long: du 10/10 tu dung thu tu (xep/xach/chi/dinh/phuc/ton la artifact Whisper tren giong clone; prompted khoi phuc dung). Cau chinh 10 tu, khong phai 11 (11 la dem gop am Hoi). WAV float32 IEEE tag 3 (offset 20 = 3, ffprobe pcm_f32le, read-back diff 0, corr 1.0). QC chi tiet edit/dub-qc-ep027-sh050.md. CHO Richard duyet ban long. DUNG TRONG MASTER v2 (10/12): trim 2.30-6.25, line 2.70-5.60 clip-local; am Hoi bien mat; Richard nghe duyet qua master v2.'
   - shot_id: sh060
     approved_for_generation: true
     dialogue: "Ờ. Kho này phê duyệt. Đồ của chị bị chó giữ — bạn lấy lại, hay cho hẳn nó?"
