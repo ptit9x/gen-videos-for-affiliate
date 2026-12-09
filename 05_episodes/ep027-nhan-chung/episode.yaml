@@ -2,7 +2,7 @@ schema_version: 2
 episode_id: ep027
 revision: 1
 title: "Nhân Chứng"
-editorial_status: master_built
+editorial_status: master_approved
 script_revision: r04
 script_note: "Kịch bản r04 ĐÃ DUYỆT thoại/premise 09/12/2026 (Richard, chat). Trang phục váy SANJOLI màu kem, cùng kiểu ep026 đổi trắng sang kem (Richard chốt kem 09/12, thay chỉ định trắng trong r04). Frame và gen CHƯA duyệt — Muse trình từng frame trước khi gen (luật 2026-11-26)."
 flow_project: https://flow.google.com/project/f9d022c6-d628-4c99-b1a6-370544de8376
@@ -23,6 +23,18 @@ export:
   height: 1920
   fps: 30
 target_duration_seconds: 34
+publication:
+  caption: "Mất đồ 4 lần trong tháng, trộm là người trong nhà. 🐶"
+  scheduled_for: "19:00 12/12/2026 Asia/Ho_Chi_Minh"
+  tiktok:
+    post_id: "7717360434323590418"
+    url: https://www.tiktok.com/@chuyennhathaomy/video/7717360434323590418
+    ai_label: true
+    cover: "00:04, My dung o cua, mat nhin thang may"
+    status: scheduled
+    scheduled_at: "00:40 10/12/2026"
+  facebook:
+    status: scheduling_in_progress
 master:
   version: v2
   file: delivery/ep027-master-v2.mp4
