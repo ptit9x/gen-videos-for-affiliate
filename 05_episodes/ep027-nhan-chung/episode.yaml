@@ -29,7 +29,7 @@ master:
   sha256: b939bbc9532e2af325764a5f3f2a2409694c46f5ad8269b7c382a7fb18ed7ced
   nocap_file: edit/master-v2-nocap.mp4
   nocap_sha256: 2f82a44d9e6094acb5a0b5e2a762e4cda2ba5df2769a90de5bef71b51b1f0f63
-  srt_file: delivery/ep027-subtitles-v2.srt
+  srt_file: delivery/ep027-master-v2.srt
   srt_sha256: 95eb01e25ce3059cfec15f45ecf429d246e67a3cefebae9c09d63992fdb19cd3
   duration_seconds: 31.10
   crop: "sh010/sh020/sh030/sh050/sh060 crop=598:1064:56:0 (bottom crop); sh040 crop=702:1248:9:0 (v1, no sparkle)"
@@ -37,7 +37,8 @@ master:
   loudness: "I=-16.97 LUFS, TP=-2.44 dBTP, LRA=7.00"
   qc: "clip_qa.py ok (onset 0.31s, sync -0.533s, r=0.08 inconclusive, a/v +0.000s); ffprobe 1080x1920 30fps A/V drift 0.000s; contact sheet 6/6 caption; sparkle REMOVED (62-frame 2fps scan, 0 bright px bottom-right); Veo mark cropped; outro whisper cut (Whisper 4x tails clean); laugh in place, faded before sh060; SRT 6 cues verbatim, no overlaps"
   sparkle_flag: "DA XU LY (v2): dom sang trang goc duoi phai da crop het theo phuong an B Richard chon 23:36 09/12 — crop duoi 598:1064:56:0 o 5 shot co dom, day dong do bi cat theo dung lua chon. sh040 khong co dom, giu crop v1. Chi tiet edit/manifest-v2.yaml sparkle_note."
-  status: built_pending_review
+  status: approved
+  approved_at: "00:05 10/12/2026"
   previous_version:
     version: v1
     file: delivery/ep027-master-1080p.mp4
