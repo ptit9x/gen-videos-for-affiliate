@@ -1,0 +1,66 @@
+{
+  "episode": "ep027",
+  "version": "v2-nocap",
+  "total_video": 31.1,
+  "total": 31.1,
+  "offsets": {
+    "sh010": 0.0,
+    "sh020": 4.5,
+    "sh030": 9.366667,
+    "sh040": 14.233334,
+    "sh050": 20.166667,
+    "sh060": 24.1
+  },
+  "voice_spans": {
+    "My sh010": [
+      0.30000000000000004,
+      4.44
+    ],
+    "My sh020": [
+      4.65,
+      9.24
+    ],
+    "My sh030": [
+      9.566666999999999,
+      13.766666999999998
+    ],
+    "My sh040": [
+      14.383334,
+      19.633334
+    ],
+    "My sh050": [
+      20.566667,
+      23.466666999999998
+    ],
+    "My sh060": [
+      24.78,
+      30.36
+    ]
+  },
+  "laugh_stem": 23.516666999999998,
+  "laugh_slice": [
+    0.3,
+    0.85
+  ],
+  "sha256": "2f82a44d9e6094acb5a0b5e2a762e4cda2ba5df2769a90de5bef71b51b1f0f63",
+  "loudness": {
+    "input_i": "-16.97",
+    "input_tp": "-2.44",
+    "input_lra": "7.00",
+    "input_thresh": "-28.20",
+    "output_i": "-24.92",
+    "output_tp": "-10.90",
+    "output_lra": "4.40",
+    "output_thresh": "-36.11",
+    "normalization_type": "dynamic",
+    "target_offset": "0.92"
+  },
+  "crop": {
+    "sh010": "crop=598:1064:56:0 (bottom crop, sparkle removed)",
+    "sh020": "crop=598:1064:56:0 (bottom crop, sparkle removed)",
+    "sh030": "crop=598:1064:56:0 (bottom crop, sparkle removed)",
+    "sh040": "crop=702:1248:9:0 (v1 crop, no sparkle in this shot)",
+    "sh050": "crop=598:1064:56:0 (bottom crop, sparkle removed)",
+    "sh060": "crop=598:1064:56:0 (bottom crop, sparkle removed)"
+  }
+}
