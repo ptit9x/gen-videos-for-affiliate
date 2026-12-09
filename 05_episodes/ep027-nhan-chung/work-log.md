@@ -58,3 +58,15 @@ Richard duyệt sh020 v3 (tin nhắn 18:46) — đã ghi episode.yaml (first_fra
 ## 09/12/2026 — 3 frame v4 về (máy đối diện), chờ duyệt (Bee)
 
 18:47–18:56, gen tươi 0cr/ảnh, dựng từ mặt v002 ngay từ đầu, máy đối diện My (không xoay mặt từ frame 3/4). File trong input/frames/ (sha khớp bản tải): sh030 v4 5df37126…, sh050 v4 9281aa53…, sh060 v4 b35f1c7d…. QC của Bee trên file (mặt do Richard quyết): mặt cả 3 nhìn thẳng máy, không méo, nhất quán với nhau; đống đủ 4 món cả 3; sh050/sh060 gác cằm đúng, chỉ 1 dép rách. Lưu ý: (1) sh030 v4 góc máy đổi hẳn sang đối diện (cửa sang phải, đống xếp thành hàng ngay ngắn trước mặt) — khác hẳn sh010/sh020 quay nghiêng, cắt sang sẽ thấy đổi góc; (2) sh050 v4 lược gỗ nằm rời dưới thảm, không nằm trong đống trên thảm; (3) vết sao trắng góc dưới phải vẫn còn ở sh030/sh050 (sh060 không thấy rõ). sh040 giữ v1, chưa trình riêng.
+
+## 09/12/2026 — sh050 + sh060 v4 DUYỆT, sh030 v4 reject, đang gen v5 (Bee)
+
+19:09 Richard duyệt sh050 v4 + sh060 v4, sh030 v4 'vẫn ko giống'. Đã ghi episode.yaml (sh050 v4 sha 9281aa53…, asset aff5417f…; sh060 v4 sha b35f1c7d…, asset 43bb4743…) + commit/push 19c70cf; file v1/v3 thừa của sh050/sh060 và v3/v4 của sh030 đã xóa local (giữ sh030 v1 làm gốc). sh030 v5 đang gen lại tươi, mặt đối diện, nhấn khớp đúng mặt các shot đã duyệt (môi hồng nhạt, mặt oval dài, mày cong) — v4 mặt tròn hơn + môi đỏ hơn. sh040 v1 vẫn chưa trình riêng.
+
+## 09/12/2026 — sh030 v5 về, chờ duyệt (Bee)
+
+19:10–19:12, gen tươi 0cr, mặt đối diện, nhấn khớp mặt các shot đã duyệt (môi hồng nhạt, mặt oval dài, mày cong). File input/frames/sh030-frame-v5.png (sha 5ec8ca98…). QC của Bee trên file (mặt do Richard quyết): mặt nhìn thẳng máy, cười nhẹ môi khép, giống mặt các shot đã duyệt hơn v4 (v4 mặt tròn hơn, môi đỏ hơn); đống đủ 4 món xếp hàng trước mặt; Báo nằm cạnh nhìn máy; góc trên phải sạch; hành lang về đúng hướng cũ (cửa trái) như sh010/sh020 — không bị lật như v4. Lưu ý: vết sao trắng vẫn còn ở góc dưới phải; ngón tay hơi mềm khi soi kỹ.
+
+## 09/12/2026 — sh030 dùng chung frame sh050, sh040 v1 soi lại có lỗi (Bee)
+
+19:13 Richard: sh030 v5 'ko giống, đung luôn sh050 làm 2 sh'. Đã ghi episode.yaml: sh030 first_frame = sh050-frame-v4.png (sha 9281aa53…, asset aff5417f…), approved_for_generation true + commit/push (xem log). sh030 v1/v5 đã xóa local (không còn cần). HẬU QUẢ cần nói rõ với Richard: sh030 sẽ thấy Báo gác cằm trên dép rách sớm hơn kịch bản 1 shot (đó là beat sh050), và hình sh030/sh050 gần như giống nhau, chỉ khác thoại + motion. sh040 v1: soi lại bằng crop phóng to thấy THỪA 1 dép nâu — có 2 chiếc (1 kẹp dưới cằm Báo, 1 dưới chân trước phải), đống thành 5 món thay vì 4; dép nâu kẹp dưới cằm chứ không ngậm trong miệng. Đã trình cho Richard kèm lỗi, chờ chốt duyệt nguyên hay sửa.
