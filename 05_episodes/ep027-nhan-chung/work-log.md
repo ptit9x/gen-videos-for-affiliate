@@ -126,3 +126,7 @@ Richard duyệt sh020 v3 (tin nhắn 18:46) — đã ghi episode.yaml (first_fra
 ## 09/12/2026 — sh060 lồng clone XONG, QC ĐẠT, chờ Richard duyệt bằng tai (Bee)
 
 22:35–22:45 (giờ UTC+7 ~15:35–15:45). Clone ThaoMyVeo (VieNeu v3 Turbo, Colab T4, session ep027-dub — đã stop, không orphan) từ ref-clip2.wav, gen 3 cụm + 1 bản full-line backup. Onset xác minh bằng energy envelope: 0.68s (thump 0.0–0.36s không phải tiếng nói; speaker = My, miệng mở 2.50/5.20s). Word-align 3 cụm, atempo 1.15x mỗi từ (không vượt): A 0.68–2.43, B 2.43–4.08, C 4.12–6.26; tràn đuôi +0.52s (từ "nó" nói trên miệng khép từ 5.74s — khớp lỏng, cùng loại ep020 +0.45/+0.55s đã duyệt). File dubbed: generated/sh060-take001-dubbed.mp4 (sha 0a21c679…, 720×1280, 7.93s). WAV float32 IEEE tag 3 (offset 20 = 3, ffprobe pcm_f32le, read-back diff 0, corr 1.0). QC: Whisper base đủ 19/19 từ đúng thứ tự; năng lượng ngoài cửa sổ = 0.000000; corr dubbed-vs-native L/R -0.010/-0.011; corr dubbed-vs-aligned 0.999994. Chi tiết: edit/dub-qc-ep027-sh060.md + edit/wordalign-sh060-report.md. Native tắt hẳn (mute), không ducking. Git push vẫn lỗi SSH — commit local, chưa push được.
+
+## 09/12/2026 — Richard DUYỆT lồng sh060, đủ 6 shot (Bee)
+
+22:45 Richard duyệt bản lồng sh060. Đã ghi episode.yaml (sh060 take001 status approved, voice dubbed). Cả 6 shot ep027 đã duyệt xong: sh010/sh020 take003 native, sh030/sh040/sh050 take001 native, sh060 take001 dubbed. CÒN CHỐT TRƯỚC KHI DỰNG MASTER: đốm sáng trắng góc dưới phải — giữ hay crop (chưa quyết). Commit local sau (push vẫn lỗi SSH).
