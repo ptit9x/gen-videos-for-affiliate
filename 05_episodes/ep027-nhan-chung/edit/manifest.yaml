@@ -1,0 +1,131 @@
+master_clean: edit/master-v1-nocap.mp4
+master_captioned: delivery/ep027-master-1080p.mp4
+master_captioned_v1: delivery/ep027-master-v1.mp4
+master_captioned_sha256: 537bbae84d4ccb449c0122fa65a06d658ad080640190b87cdc926e0ee456b988
+master_clean_sha256: eb76f7f747b1a24eec02ba97c5dc24a886f75b16e1ecc2db26e4e12f258b3250
+srt: delivery/ep027-subtitles.srt
+srt_v1: delivery/ep027-master-v1.srt
+srt_sha256: 8bfdadc3083fdc3af66e5b3905f3df16846ee56ec960e4baa860a95a305d081c
+locked_duration_seconds: 31.17
+final_duration_seconds: 31.17
+source_clip_duration_s: 7.93
+trim_seconds: 0.1
+selected:
+  sh010:
+    take: 3
+    file: generated/sh010-take003.mp4
+    flow_clip: 07953db1-7247-4691-9e2e-b5df843a4e6d
+    voice: native
+  sh020:
+    take: 3
+    file: generated/sh020-take003.mp4
+    flow_clip: ee2ee2a6-d71e-42cb-a5ab-90bf35ea2537
+    voice: native
+  sh030:
+    take: 1
+    file: generated/sh030-take001.mp4
+    voice: native
+  sh040:
+    take: 1
+    file: generated/sh040-take001.mp4
+    voice: native
+  sh050:
+    take: 1
+    file: generated/sh050-take001.mp4
+    voice: native
+  sh060:
+    take: 1
+    file: generated/sh060-take001-dubbed.mp4
+    voice: dubbed
+    note: clone ThaoMy, native muted fully (edit/wordalign/sh060-aligned.wav)
+build_commands:
+  - python3 edit/build_ep027_master_v1.py
+  - python3 edit/build_captions.py
+  - cd edit/remotion && cp ../master-v1-nocap.mp4 public/video.mp4 && cp ../build-v1/captions.json public/captions.json && meta.json duration 31.166667
+  - CI=true ./node_modules/.bin/remotion render src/index.ts Boxed out/chunk1.mp4 --frames=0-284 --muted --concurrency=1
+  - CI=true ./node_modules/.bin/remotion render src/index.ts Boxed out/chunk2.mp4 --frames=285-569 --muted --concurrency=1
+  - CI=true ./node_modules/.bin/remotion render src/index.ts Boxed out/chunk3.mp4 --frames=570-854 --muted --concurrency=1
+  - CI=true ./node_modules/.bin/remotion render src/index.ts Boxed out/chunk4.mp4 --frames=855-934 --muted --concurrency=1
+  - ffmpeg -i out/chunk1.mp4 -i out/chunk2.mp4 -i out/chunk3.mp4 -i out/chunk4.mp4 -filter_complex "[0:v][1:v][2:v][3:v]concat=n=4:v=1:a=0[v]" -map "[v]" -c:v libx264 -crf 18 -pix_fmt yuv420p -r 30 out/video-only-joined.mp4
+  - ffmpeg -i out/video-only-joined.mp4 -i ../master-v1-nocap.mp4 -map 0:v -map 1:a -c:v copy -c:a copy -shortest ../../delivery/ep027-master-v1.mp4
+  - cp delivery/ep027-master-v1.mp4 delivery/ep027-master-1080p.mp4 && cp delivery/ep027-master-v1.srt delivery/ep027-subtitles.srt
+audio_plan:
+  policy: 5 native takes + sh060 dubbed clone, native muted fully. No background music.
+  laugh: "Laugh Track 1 (LittleRainySeasons, CC BY, Freesound 395410, https://freesound.org/s/395410/) file ~/workspace/laugh-sfx/final/laugh-track-1-ccby.mp3 — burst slice 0.30-0.85s (0.55s, fade-in 20ms, fade-out 0.15s), placed 24.21-24.76s after sh050 twist line ends 24.16s, sh060 line starts 24.85s (margin 0.09s, measured gap max 0.0003)"
+  loudness: I=-16.64 LUFS, TP=-2.44 dBTP, LRA=7.10 (target I=-15.5, TP<=-1.0)
+crop_regions:
+  crop: crop=702:1248:9:0 then lanczos scale 1080x1920
+  note: "Veo mark only (y>=1250 excluded). Sparkle KEPT — see sparkle_note."
+sparkle_note:
+  decision: "Richard 22:47 09/12: 'crop' — crop sparkle at master assembly, same region as Veo watermark."
+  outcome: "NOT removed. Pure 9:16 crop excluding the sparkle (x>=555, y>=1095) while keeping My's head and the pile bottom does not exist; the ep026-style crop 608:1080:40:0 rendered on sh010 erases the entire pile. Delogo/patch/inpaint tests all leave visible smear, ghost fur, or a soft patch (evidence ~/workspace/ep027-qc/frames/). Master keeps the sparkle; DO NOT present as final until Richard re-decides: (a) keep sparkle, (b) bottom crop that deletes the pile, (c) inpainted master with faint remnant/soft patch."
+  sparkle_positions_720x1280: "x 555-650, y 1095-1210 (sh050 second small sparkle x~690-715 y~1180-1210; sh020 partly hidden behind paw; sh060 overlaps grey slipper); sh040 has NO sparkle (Veo morphed background to fairy lights). Veo mark x~675-710, y~1250-1270 on all six clips — cropped out."
+shot_offsets:
+  sh010: 0.0
+  sh020: 4.5
+  sh030: 9.366667
+  sh040: 14.233334
+  sh050: 20.166667
+  sh060: 24.166667
+trimmed_durations:
+  sh010: 4.5
+  sh020: 4.866667
+  sh030: 4.866667
+  sh040: 5.933333
+  sh050: 4.0
+  sh060: 7.0
+clip_trims_local:
+  sh010: 0.50-4.97
+  sh020: 0.10-5.00
+  sh030: 0.30-5.20
+  sh040: 0.20-6.10
+  sh050: 1.30-5.33
+  sh060: 0.00-7.00
+voice_spans_timeline:
+  sh010: 0.30-4.44
+  sh020: 4.65-9.24
+  sh030: 9.57-13.77
+  sh040: 14.38-19.63
+  sh050: 21.43-24.16
+  sh060: 24.85-30.43
+caption_spec:
+  style: Boxed (Remotion BasicCaptions), 75 words
+  srt: "6 cues, 2 lines max each, script text verbatim (sh050 leading '…' kept, sh060 '—' kept, unscripted 'Hơi' not captioned)"
+  cues:
+    - "00:00:00,250 --> 00:00:04,540 | Bị mất đồ bốn lần trong tháng. Trộm là người trong nhà."
+    - "00:00:04,600 --> 00:00:09,340 | Một dép, hai tất, ba cái lược. Mày mở cửa hàng đồ cũ à?"
+    - "00:00:09,517 --> 00:00:13,867 | Trả đủ đi. Tối nay chị vẫn tính phần gân bò cho mày."
+    - "00:00:14,333 --> 00:00:19,733 | Chiếc này mới mua hôm qua. Một. Hai."
+    - "00:00:21,377 --> 00:00:24,257 | …Đây là dép rách chị định vứt tuần trước mà."
+    - "00:00:24,797 --> 00:00:30,527 | Ờ. Kho này phê duyệt. Đồ của chị bị chó giữ — bạn lấy lại, hay cho hẳn nó?"
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+  video_codec: h264
+  pix_fmt: yuv420p
+  audio_codec: aac
+  audio_sample_rate: 48000
+  audio_channels: stereo
+qc:
+  status: passed_with_flag
+  flag: "sparkle kept (see sparkle_note) — master must NOT be presented as final until Richard re-decides"
+  checks:
+    - "ffprobe: 31.166667s, 1080x1920, 30fps, H.264 yuv420p, AAC 48kHz stereo — PASS"
+    - "A/V duration drift: video 31.166667 vs audio 31.166000 = 0.0007s — PASS"
+    - "duration vs sum of trimmed shots: 31.17s measured vs 31.17s — PASS"
+    - "Remotion chunks: 4/4 rendered (285+285+285+80 frames), mean Y per chunk 110.1-113.9, no black chunk — PASS"
+    - "contact sheet (mid-dialogue grabs 2.0/7.0/11.5/17.0/22.5/27.5s): Boxed captions visible on all 6 shots — PASS"
+    - "Veo mark: cropped out on all 6 shots (bottom-right corner clean) — PASS"
+    - "fake text: none seen on contact sheet — PASS"
+    - "outro whispers (Whisper 4x on 1.0-1.67s tails): sh010 tail only the line, no 'Cảm ơn'; sh040 tail only 'Hai', no 'subscribe'; sh050 tail only the line, no 'subscribe'; sh060 tail silent — PASS. Note: a 0.5s 6x window on sh040 tail hallucinated 'Hãy subscribe' — re-tested on longer 4x windows on source clip + master, both clean; that was a Whisper artifact on a too-short amplified noise window."
+    - "laugh: audible 24.31-24.71s (rms 0.1909), gap 24.76-24.85s max 0.0003 (fully faded before sh060) — PASS"
+    - "loudness: I=-16.64 LUFS, TP=-2.44 dBTP, LRA=7.10 — PASS"
+    - "SRT: 6 cues match script verbatim, no overlaps, timings anchored to energy onsets — PASS"
+    - "corr(final, dialogue-mix) = 0.9968 — PASS"
+  known_defects_carried:
+    - "sparkle kept (see sparkle_note)"
+    - "sh050: extra leading syllable heard as 'Hơi' at clip-local 1.50s — NOT captioned, audible in master"
+    - "sh060 dub: cluster A drifts ~0.3-0.4s late vs native mouth; cluster C word 'nó' lands on nearly-closed mouth (~5.74s); overflow +0.52s tail (dub ends 6.26s, clip kept to 7.00s)"
+    - "sh040: door morphs into fairy lights, woman's hair/face intrudes top-right ~2s, Báo licks/chews slipper second half — approved 20:33 09/12 despite these"
+    - "sh040/sh050: Báo ngậm dép rách in mouth instead of chin rest; dép rách xám appears twice; Báo lies beside the pile, not on it — noted at 09/12 QC, accepted"

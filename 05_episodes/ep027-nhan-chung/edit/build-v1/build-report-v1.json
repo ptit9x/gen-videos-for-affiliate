@@ -1,0 +1,59 @@
+{
+  "episode": "ep027",
+  "version": "v1-nocap",
+  "total_video": 31.166667,
+  "total": 31.166667,
+  "offsets": {
+    "sh010": 0.0,
+    "sh020": 4.5,
+    "sh030": 9.366667,
+    "sh040": 14.233334,
+    "sh050": 20.166667,
+    "sh060": 24.166667
+  },
+  "voice_spans": {
+    "My sh010": [
+      0.30000000000000004,
+      4.44
+    ],
+    "My sh020": [
+      4.65,
+      9.24
+    ],
+    "My sh030": [
+      9.566666999999999,
+      13.766666999999998
+    ],
+    "My sh040": [
+      14.383334,
+      19.633334
+    ],
+    "My sh050": [
+      21.426667,
+      24.156667
+    ],
+    "My sh060": [
+      24.846667,
+      30.426667000000002
+    ]
+  },
+  "laugh_stem": 24.206667,
+  "laugh_slice": [
+    0.3,
+    0.85
+  ],
+  "sha256": "eb76f7f747b1a24eec02ba97c5dc24a886f75b16e1ecc2db26e4e12f258b3250",
+  "loudness": {
+    "input_i": "-16.64",
+    "input_tp": "-2.44",
+    "input_lra": "7.10",
+    "input_thresh": "-27.92",
+    "output_i": "-24.71",
+    "output_tp": "-10.90",
+    "output_lra": "4.50",
+    "output_thresh": "-35.94",
+    "normalization_type": "dynamic",
+    "target_offset": "0.71"
+  },
+  "crop": "crop=702:1248:9:0 (Veo mark only; white sparkle KEPT pending Richard re-decision)"
+}

@@ -130,3 +130,17 @@ Richard duyệt sh020 v3 (tin nhắn 18:46) — đã ghi episode.yaml (first_fra
 ## 09/12/2026 — Richard DUYỆT lồng sh060, đủ 6 shot (Bee)
 
 22:45 Richard duyệt bản lồng sh060. Đã ghi episode.yaml (sh060 take001 status approved, voice dubbed). Cả 6 shot ep027 đã duyệt xong: sh010/sh020 take003 native, sh030/sh040/sh050 take001 native, sh060 take001 dubbed. CÒN CHỐT TRƯỚC KHI DỰNG MASTER: đốm sáng trắng góc dưới phải — giữ hay crop (chưa quyết). Commit local sau (push vẫn lỗi SSH).
+
+## 09/12/2026 — Richard CHỐT crop đốm sáng (Bee)
+
+22:47 Richard: 'crop' → đốm sáng trắng góc dưới phải sẽ CROP khi dựng master (cùng vùng crop watermark Veo). Đủ điều kiện dựng master: 6 shot duyệt + lồng sh060 duyệt + chốt crop. Đang dựng master.
+
+## 09/12/2026 — Master v1 XONG, QC đạt, CHỜ Richard quyết lại vụ đốm sáng (Bee)
+
+23:00–23:20. Dựng master v1 từ 6 take duyệt (sh010/sh020 take003 native, sh030/sh040/sh050 take001 native, sh060 take001 dubbed clone ThaoMy, native tắt hẳn). Build: edit/build_ep027_master_v1.py (numpy mix, loudnorm I=-15.5, concat filter, hard cut, crop 702:1248:9:0 rồi scale 1080×1920, 30fps). Trim clip-local: sh010 0.50–4.97, sh020 0.10–5.00, sh030 0.30–5.20, sh040 0.20–6.10, sh050 1.30–5.33, sh060 0.00–7.00. Tổng 31.17s. SFX duy nhất: Laugh Track 1 (LittleRainySeasons, CC BY, Freesound 395410) 24.21–24.76s sau twist sh050, fade hẳn trước sh060 (gap 24.76–24.85s max 0.0003). Phụ đề Boxed Remotion (4 chunk 285/285/285/80 frames, 1 worker, muted, mean Y 110–114, không chunk đen) + SRT riêng 6 cue khớp kịch bản.
+
+QC: ffprobe 31.166667s 1080×1920 30fps H.264 yuv420p AAC 48kHz; A/V drift 0.0007s; loudness I=-16.64 LUFS TP=-2.44 dBTP; clip_qa.py ok (onset 0.31s, sync +0.000s, a/v +0.001s); contact sheet 6/6 caption hiện; watermark Veo đã crop hết; outro thì thầm đã cắt (Whisper 4x tail sạch — lưu ý: cửa sổ 0.5s 6x ở tail sh040 ảo giác 'Hãy subscribe', kiểm lại bằng cửa sổ dài 4x trên clip gốc + master đều sạch, đó là artifact Whisper). corr(final, dialogue-mix) 0.9968.
+
+ĐỐM SÁNG — LỆCH SO VỚI LỆNH 'crop' 22:47: đốm sáng VẪN CÒN trong master. Đã chứng minh crop 9:16 sạch không tồn tại (crop kiểu ep026 608:1080:40:0 xóa cả đống đồ); delogo/patch/inpaint đều để vệt (bằng chứng ~/workspace/ep027-qc/frames/). Master chỉ crop watermark Veo (702:1248:9:0). KHÔNG trình master là bản final cho tới khi Richard chọn: (a) giữ đốm sáng, (b) crop dưới mất đống đồ, (c) inpaint có vệt mờ. Chi tiết edit/manifest.yaml.
+
+Giao: delivery/ep027-master-1080p.mp4 (sha 537bbae8…, 31.17s) + delivery/ep027-subtitles.srt (sha 8bfdadc3…); bản v1 cùng tên giữ trong delivery/; nocap edit/master-v1-nocap.mp4 (sha eb76f7f7…). Đã ghi episode.yaml (master block + editorial_status master_built) + edit/manifest.yaml. Lệch còn tồn tại: đốm sáng; sh050 âm 'Hơi' thừa; sh060 dub tràn +0.52s, cụm A lệch ~0.3–0.4s, từ 'nó' trên miệng khép; sh040 cửa biến thành đèn fairy + tóc/mặt lạ góc trên phải + Báo liếm dép. Git push vẫn lỗi SSH — commit local, chưa push được.
