@@ -169,3 +169,11 @@ Giao: delivery/ep027-master-1080p.mp4 (sha 537bbae8…, 31.17s) + delivery/ep027
 ## 10/12/2026 — Richard DUYỆT master v2 (Bee)
 
 00:05 Richard: 'duyệt' → master v2 APPROVED. Đã ghi episode.yaml (master status approved, approved_at 00:05 10/12). SỬA HỒ SƠ: srt_file v2 ghi sai tên (ep027-subtitles-v2.srt) — file thật là delivery/ep027-master-v2.srt, sha khớp 95eb01e2…, đã sửa. CHƯA hẹn đăng — chờ Richard chốt caption + giờ đăng. Commit local sau (push vẫn lỗi SSH).
+
+## 10/12/2026 — Richard CHỐT caption + hẹn đăng ep027 (Bee)
+
+00:37 Richard: 'chốt' → caption 'Mất đồ 4 lần trong tháng, trộm là người trong nhà. 🐶', hẹn 19:00 T7 12/12 cả TikTok + Facebook Page Chuyện Nhà Thảo My (nối sau ep025 10/12 và ep026 11/12, đúng luật 1 video/ngày). Đang hẹn đăng cả 2 bên bằng master v2 (31.10s). Chờ post ID về rồi ghi hồ sơ + hẹn kiểm chứng 19:20 12/12.
+
+## 10/12/2026 — TikTok ĐÃ HẸN, Facebook đang hẹn (Bee)
+
+00:40 TikTok XONG: post 7717360434323590418, hẹn 19:00 T7 12/12, caption đúng chữ, nhãn AI BẬT, bìa 00:04 mặt My đứng ở cửa; đã xác minh trong Posts list (thumbnail + caption + giờ + Everyone + 0 view). Facebook đang hẹn qua Business Suite (trình duyệt trên máy Richard), chưa có kết quả. Kiểm chứng lên sóng 19:20 12/12 cả 2 bên + share story TikTok tay sau lên sóng.
