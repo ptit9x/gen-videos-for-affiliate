@@ -3,7 +3,7 @@ episode_id: ep022
 revision: 1
 title: Lau Quanh
 editorial_status: script_approved
-flow_project: null
+flow_project: https://flow.google.com/project/37ac68f1-c9f2-44ab-a132-aaa2bf73f7c7
 generation:
   mode: frames
   agent: false
@@ -23,7 +23,7 @@ export:
 target_duration_seconds: 20
 shots:
 - shot_id: sh010
-  approved_for_generation: false
+  approved_for_generation: true
   dialogue: 'Báo, dịch ra chị lau cái nào. [My ngoài hình — ghép clone ThaoMy ở hậu kỳ]'
   image_prompt:
     path: input/prompts/sh010-image.txt
@@ -36,30 +36,48 @@ shots:
     sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
   - path: input/references/living-room-empty-v001.png
     sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
-  first_frame: null
-  frame_status: missing_local
-  flow_image_asset_id: null
-  takes: []
+  first_frame:
+    path: input/frames/sh010-frame-v1.png
+    sha256: 57d3c1787235bce639082908e6f15f29198a783e6a564e0f2a4ac351a56e337e
+  frame_status: approved
+  flow_image_asset_id: 939c89d5-e7cb-49cf-9d4d-98145bb5dbe7
+  takes:
+    - take_id: take001
+      clip_id: c021b8f7-f7b3-472a-8602-ae484ffcb286
+      status: accepted_editorial
+      file:
+        path: generated/sh010-take001.mp4
+        sha256: 43b70c41450549dea078cb251f912e38821245b2c80c336aaf711feb0aa2134d
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Credit 210 -> 200. First frame aHash 4/256 vs approved frame; tail wag visible at t=4s.'
 - shot_id: sh020
-  approved_for_generation: false
+  approved_for_generation: true
   dialogue: 'Lau quanh. [Báo — native tắt hẳn, lồng clone BaoClone ở hậu kỳ]'
   image_prompt:
     path: input/prompts/sh020-image.txt
     sha256: 0ac23cd989e0e0aa41312f35dbb4a60f1f289876c6a250b5fa6aea44500b9c61
   motion_prompt:
     path: input/prompts/sh020-motion.txt
-    sha256: afbb7173bd7392286f1529c87035297634cb649bbd219bc5603eede0261b80e8
+    sha256: e88144d9f693d9706a9629769681245c2cd246d82b149e929ac4288ad6ad45f1
   image_sources:
   - path: input/references/ghost-golden-front-v001.webp
     sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
   - path: input/references/living-room-empty-v001.png
     sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
-  first_frame: null
-  frame_status: missing_local
-  flow_image_asset_id: null
-  takes: []
+  first_frame:
+    path: input/frames/sh020-frame-v2.png
+    sha256: 256414f8ed39e35f707e3352922ba60b29b6b4504ef771b1235e1debac7f93eb
+  frame_status: approved
+  flow_image_asset_id: 22f0622f-c82b-46ae-ae4d-b6b54cb3c621
+  takes:
+    - take_id: take001
+      clip_id: dd1fcd4e-bfb3-4264-aa63-8f4731f538d0
+      status: accepted_editorial
+      file:
+        path: generated/sh020-take001.mp4
+        sha256: c8947a6572d8ac536630ae726967bdeb8c58864c76bac9e99c9e597e9a77c84d
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.85s, 1080x1920 (download 1080p upscale), 24fps, NO AUDIO. Credit 230 -> 220. First frame aHash 2/256 vs approved frame; mouth opens wide ~t=4s (tongue visible), head turns to off-frame woman, stays lying down. Gen 12:20-12:30 06/12 after 2 audio failures — no-audio setting fixed it. Richard DUYỆT 12:32 06/12.'
 - shot_id: sh030
-  approved_for_generation: false
+  approved_for_generation: true
   dialogue: ''
   image_prompt:
     path: input/prompts/sh030-image.txt
@@ -74,10 +92,19 @@ shots:
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
   - path: input/references/living-room-empty-v001.png
     sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
-  first_frame: null
-  frame_status: missing_local
-  flow_image_asset_id: null
-  takes: []
+  first_frame:
+    path: input/frames/sh030-frame-v2-a.png
+    sha256: 741e02065b75611335203d25c7cb39a8350a49362837829dd47ea5c0f010749f
+  frame_status: approved
+  flow_image_asset_id: 6c95bcca-63bd-478a-a98f-90256fb68d90
+  takes:
+    - take_id: take001
+      clip_id: 688b64e8-7b84-45e3-89b4-08a22db0da03
+      status: accepted_editorial
+      file:
+        path: generated/sh030-take001.mp4
+        sha256: 4a4615b726624bf0e1a8c496a4bc83686283117eb774301872a9ba3a92216fdb
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. Credit 200 -> 190 (sh020 failure refunded in full). First frame aHash 1/256 vs approved frame; sigh + shoulders drop visible at t=4s.'
 - shot_id: sh040
   approved_for_generation: false
   dialogue: ''
@@ -90,7 +117,9 @@ shots:
     sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
   - path: input/references/living-room-empty-v001.png
     sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
-  first_frame: null
-  frame_status: missing_local
-  flow_image_asset_id: null
+  first_frame:
+    path: input/frames/sh040-frame-v1.png
+    sha256: e623ddda3eb8d3fb7436074b299345b59a3cfedb5f38044adce8212935c4d5f9
+  frame_status: approved
+  flow_image_asset_id: 47c46852-a192-4f33-8e49-3ad8e470c017
   takes: []

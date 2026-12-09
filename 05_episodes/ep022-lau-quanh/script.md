@@ -36,7 +36,7 @@ Cú chốt: cắt từ mặt My sang góc cao thấy chị đã “lau quanh” 
 ## Quyết định CHỐT 05/12 (Richard, sau review r01)
 
 - Thời lượng **18–20s** chấp nhận — tập gag ngắn, phá chuẩn 25–40s có chủ đích.
-- Wardrobe: **THỬ 2 bộ cherry** (thay quyết định áo thun xanh nhạt + quần kem lúc 14:27) — A: bộ pijama trắng họa tiết cherry đỏ (ảnh 11/12); B: váy lụa trắng họa tiết cherry xanh (ảnh 01/12). Chưa chốt bộ nào — dựng 2 frame sh030, Richard chọn sau khi xem.
+- Wardrobe: **CHỐT bộ A — pijama trắng họa tiết cherry đỏ** (15:03 05/12); bộ B váy lụa cherry LOẠI. Trước đó thử 2 bộ theo lệnh 14:35–14:36.
 - Text **"Dọn nhà: 99%"** duyệt làm fallback ở hậu kỳ nếu ảnh không thể hiện rõ tương phản khô/ướt — KHÔNG đưa vào prompt Flow.
 - Location: phòng khách ep021, ban ngày; frame duyệt trước khi gen theo luật frame-first.
 - Hook giữ như bản nháp (chỉ Báo + đầu lau, My ngoài hình).

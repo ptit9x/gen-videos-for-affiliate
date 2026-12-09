@@ -82,3 +82,17 @@ lần sau không phải mò lại và không vô tình upload nhầm ảnh gây 
   bước nào — nhưng đó là may mắn, không phải cách làm an toàn. Fallback nếu
   Nam bị chặn ở acc mới: chỉ dùng ảnh ref làm nguồn sửa frame như cách làm
   của Bằng, video vẫn đi Frames trực tiếp, không tạo Ingredient.
+
+## Hồ sơ acc milo (từ 2026-12-07)
+
+- ThaoMy002 trên acc **milo.lemur@gmail.com**: character ID
+  `754b388c-4784-43ac-9004-8edd76a8ce27`, tạo 2026-12-08 trong project
+  `CNTM · EP026 · Về Muộn` (https://flow.google.com/project/9a3c3fb6-508d-4570-acb7-55a2a8a7c078)
+  từ đúng file mặt v002 (0 credit). Dùng lần đầu cho clip sh090 ep026
+  take001 — clip bị REJECT (frame đầu lệch aHash 135/256: sai đồ + sai bối
+  cảnh; chữ giả cháy trên hình; outro lạ 'subscribe Ghiền Mì Gõ' rất nhỏ
+  ở đuôi) — lỗi ở lần gen, không phải ở nhân vật (mặt giống v002 ở mức
+  chấp nhận được). Nhân vật vẫn dùng được cho lần gen lại.
+- ThaoMy002 trên acc tinphim: character ID `fa848d9d...` (project ep024
+  `https://flow.google.com/project/78d11379-edda-42ea-8135-8df064d941ea`),
+  đã dùng cho ep024 sh010/sh030 take003 (duyệt 7/12).

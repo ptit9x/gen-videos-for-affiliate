@@ -14,7 +14,7 @@ Mục tiêu dựng khoảng **32–36 giây**, 5 clip Flow nguồn ~8 giây. M�
 |---|---|---|---|---|---|
 | sh010 | My: “Chị làm thêm đến 10 giờ, được cộng 450 nghìn. Đừng nhìn chị như thế.” | My vừa đặt túi xuống cửa thì khựng lại; Báo ngồi trên thảm nhìn chằm chằm. | Cận vừa My, máy tĩnh | 0–7s | Mặt/body My + bối cảnh/đạo cụ nhất quán |
 | sh020 | My: “Chị đi làm thêm, không phải đi chơi. Sao mày hỏi bằng mắt thế?” | My khoanh tay; Báo vẫn nhìn, không chớp. | Cận vừa My, máy tĩnh | 7–14s | Mặt/body My + bối cảnh/đạo cụ nhất quán |
-| sh030 | My: “Cái nhìn một là đi đâu, hai là với ai. Cái thứ ba đòi mùi thịt.” | Báo khẽ ngẩng mũi về phía My; My tránh mắt. | Cận vừa My, máy tĩnh | 14–21s | Mặt/body My + bối cảnh/đạo cụ nhất quán |
+| sh030 | My: “Một là đi đâu, hai là với ai. Ba là đòi mùi thịt.” | Báo khẽ ngẩng mũi về phía My; My nhìn xuống Báo mà nói. | Cận vừa My, máy tĩnh | 14–21s | Mặt/body My + bối cảnh/đạo cụ nhất quán |
 | sh040 | My: “Rồi. Tiền tăng ca hôm nay mua gân bò. Đừng nói ai cả.” | Báo vẫy đuôi lần đầu tiên, đập nhẹ thảm; My dịu xuống, cúi về phía Báo. | Cận vừa My, máy tĩnh | 21–29s | Mặt/body My + bối cảnh/đạo cụ nhất quán |
 | sh050 | My: “Tiền làm thêm đầu tiên — bạn tiêu cho mình, hay cho đứa chờ mình về?” | My nhìn thẳng máy, tay chỉ về Báo đang vẫy đuôi. | Cận vừa My nhìn máy, máy tĩnh | 29–35s | Mặt/body My + bối cảnh/đạo cụ nhất quán |
 

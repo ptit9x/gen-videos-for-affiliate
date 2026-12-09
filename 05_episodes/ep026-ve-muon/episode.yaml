@@ -2,8 +2,8 @@ schema_version: 2
 episode_id: ep026
 revision: 1
 title: "Về Muộn"
-editorial_status: script_approved
-flow_project: null
+editorial_status: ready_to_publish
+flow_project: https://flow.google.com/project/9a3c3fb6-508d-4570-acb7-55a2a8a7c078
 generation:
   mode: frames
   agent: false
@@ -23,7 +23,7 @@ export:
 target_duration_seconds: 35
 shots:
   - shot_id: sh010
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Chị làm thêm đến 10 giờ, được cộng 450 nghìn. Đừng nhìn chị như thế."
     image_prompt:
       path: input/prompts/sh010-image.txt
@@ -42,12 +42,21 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-white-maxi-ref.webp
         sha256: "b16dae2e50afd2d2cfac0a09715986d779ed7c711136a19331a8da42bbd9baf4"
-    first_frame: null
-    frame_status: missing_local
-    flow_image_asset_id: null
-    takes: []
+    first_frame:
+      path: input/frames/sh010-frame-v1.png
+      sha256: 71567a36fb3da35aea82d2712e7ace196a3f7ca43796452c66d3d3e19f95fa55
+    frame_status: approved
+    flow_image_asset_id: 79e9747d-e747-4f80-b8a3-c7cfdc48928e
+    takes: 
+    - take_id: take001
+      clip_id: 27780870-7a5d-4c84-8750-565b621d5006
+      status: accepted_editorial
+      file:
+        path: generated/sh010-take001.mp4
+        sha256: f46ff4f4fb452dc508f44445644c77582f13b478f5822c69571833c7af2a9240
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. AAC mean -19.0 dB. First frame aHash 6/256 vs approved frame. QC Bee 00:12 09/12: hinh khop frame duyet (cua/tham/tui/cho), My noi + cu chi tay, khong chu gia, khong dau AI. Whisper base: dung thoai goc (450 nghin, dung nhin chi nhu the). Tail 6.4-7.9s khu ech dai 4x: im, khong outro la. DUYET 00:26 09/12 (Richard): clip on, lay giong native.'
   - shot_id: sh020
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Chị đi làm thêm, không phải đi chơi. Sao mày hỏi bằng mắt thế?"
     image_prompt:
       path: input/prompts/sh020-image.txt
@@ -66,19 +75,35 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-white-maxi-ref.webp
         sha256: "b16dae2e50afd2d2cfac0a09715986d779ed7c711136a19331a8da42bbd9baf4"
-    first_frame: null
-    frame_status: missing_local
-    flow_image_asset_id: null
-    takes: []
+    first_frame:
+      path: input/frames/sh020-frame-v1.png
+      sha256: e13d9063867fc52b040fe925db500668f82359c8049b8904e0a8943303dec8a7
+    frame_status: approved
+    flow_image_asset_id: 5848f206-9d7d-43a5-99f7-5e423b3da163
+    takes: 
+    - take_id: take001
+      clip_id: fc734b35-504d-4ea2-8518-06c4f08d958d
+      status: rejected_editorial
+      file:
+        path: generated/sh020-take001.mp4
+        sha256: 0836cc8cec6d993acdde446365299d9fa153e778070e8a51cd72cb176bc0e6e0
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. AAC mean -20.2 dB. FRAME MISMATCH: first frame aHash 87/256 vs approved frame — Veo khong giu frame dau (phong khac: rem/sofa/gia giay thay cua mo/hanh lang, tui khac), cung dang khoanh tay + vay trang. Clip tu nhat quan trong 8s. Whisper base nghe them? 2 lan (base), tiny nghe the dung 2 lan — thoai dung, loi base. Tail im. Dang gen lai take002 cung frame + prompt (10cr). REJECT 00:26 09/12 (Richard): chap nhan take002 thay the (le ch frame, take002 khop + thoai dung).'
+    - take_id: take002
+      clip_id: c72907e8-d55f-4933-bed2-de3e76687426
+      status: accepted_editorial
+      file:
+        path: generated/sh020-take002.mp4
+        sha256: 379d16701007a69d2f1b9ee7de4f03e24ab504f8d04805683ba473e2fc8c982b
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. AAC mean -20.5 dB. FRAME MISMATCH LAP LAI: first frame aHash 85/256 vs approved frame — giong het take001 (aHash 87/256, 2 take gan nhu cung 1 khung dau sai: phong rem/sofa/gia giay thay cua mo/hanh lang, tui canvas thay duffel olive). 2 lan cung frame + prompt cho ra cung 1 phong sai → khong phai loi chon tile lan luot, Veo on dinh bo qua frame nay. Thoai DUNG (Whisper base: di lam them, khong phai di choi the? Sao may hoi bang mat the?). Tail im. DUYET 00:26 09/12 (Richard): sh020 on (chap nhan take002, phong khac duoc bo qua).'
   - shot_id: sh030
-    approved_for_generation: false
-    dialogue: "Cái nhìn một là đi đâu, hai là với ai. Cái thứ ba đòi mùi thịt."
+    approved_for_generation: true
+    dialogue: "Một là đi đâu, hai là với ai. Ba là đòi mùi thịt."
     image_prompt:
       path: input/prompts/sh030-image.txt
       sha256: 204a98b42accfec180a43b8d8ef3848697446b601217f751468fbfa4400c9780
     motion_prompt:
       path: input/prompts/sh030-motion.txt
-      sha256: 73b10d6d90d1179fc3cf23794ae57e09be458c64c14ffb357c26a7f07eed80cb
+      sha256: 49227a5aff3947d8996c3ea33c0b198823153edaa4a793a774b7a3ebfea8e9ae
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
@@ -90,12 +115,63 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-white-maxi-ref.webp
         sha256: "b16dae2e50afd2d2cfac0a09715986d779ed7c711136a19331a8da42bbd9baf4"
-    first_frame: null
-    frame_status: missing_local
-    flow_image_asset_id: null
-    takes: []
+    first_frame:
+      path: input/frames/sh030-frame-v1.png
+      sha256: 364c4eecc9c8932e982fe92cca1672da5d0f7739da1d1dbd1fc1390ef2850231
+    frame_status: approved
+    flow_image_asset_id: 44742e05-9547-47b7-b219-b2cf92172ec0
+    takes: 
+    - take_id: take001
+      clip_id: 1bddb6e6-4c60-4dd2-aea3-4689547b8e7a
+      status: rejected_editorial
+      file:
+        path: generated/sh030-take001.mp4
+        sha256: 594bdc63322aaebfae856d0697e0cb922f14d3116e515c2c68fea6e2dd983383
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. AAC mean -20.0 dB. First frame aHash 3/256 vs approved frame. QC Bee 00:12 09/12: hinh khop (My quay mat di, Bao ngung mui ngui), khong chu gia, khong dau AI. CANH BAO THOAI: Whisper base + tiny deu nghe tu cuoi la that (muoi that / doi muoi that) thay vi thit — co the Veo noi sai tu punchline mui thit. CANH BAO TAIL: 6.4-7.9s khu ech dai 4x nghe ro outro la Hay subscribe cho kenh Ghien Mi Go (giong vu sh090 take001 cu) — tail se cat khi dung master (thoai het 5.54s). REJECT 00:26 09/12 (Richard): mat khong giong ThaoMy — gen lai take002.'
+    - take_id: take002
+      clip_id: 0582b5b2-ca50-426a-9fa1-4a2b77d0e4bb
+      status: rejected_editorial
+      file:
+        path: generated/sh030-take002.mp4
+        sha256: 3b9b73eb87d8f750b453dfef0e8365db0e0e5e884aa683539c876fdb46590800
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. AAC mean -20.8 dB. First frame aHash 4/256 vs approved frame. QC Bee 00:33 09/12: hinh khop (My quay mat di, Bao ngung mui ngui), khong chu gia, khong dau AI. Thoai: Whisper base nghe dung mui thit (tiny van nghe that) — co ve da sua duoc tu punchline. Tail 6.4-7.9s khu ech dai 4x: IM (take001 co outro Ghien Mi Go, take002 sach). REJECT 00:43 09/12 (Richard): mat van khong giong — lay frame sh010 gen thu take003.'
+    - take_id: take003
+      clip_id: f54b8dd2-5bcc-4e1d-b6e9-141b856e3cf5
+      status: rejected_editorial
+      file:
+        path: generated/sh030-take003.mp4
+        sha256: 1025bb5e5f4b5f56f599a79b87fdbb80bb266c82b2e97320dc26ebd201b9d1a9
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. AAC mean -19.2 dB. First frame DUNG FRAME SH010 (79e9747d, khong phai frame sh030) theo lenh Richard 00:43 09/12; aHash 6/256 vs frame sh010. QC Bee 00:52 09/12: hinh khop (My nhin xuong cho, Bao ngung mui ngui), khong chu gia, khong dau AI. Thoai: Whisper base nghe DUNG ca cau mui thit (tiny van nghe muoi that) — base dang tin hon. Tail 6.4-7.9s khu ech dai 4x: IM. REJECT 01:12 09/12 (Richard): mat van ko giong — quay ngang/ngua dau nhieu qua; lam lai take004, giu goc nhin vao Bao.'
+    - take_id: take004
+      clip_id: f6589248-f317-4f01-8f4b-881a734cc60e
+      status: rejected_editorial
+      file:
+        path: generated/sh030-take004.mp4
+        sha256: a394340f8808a267000de8f4a4792b30a7f54588869b64d8ec7930c71b4190cb
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. AAC mean -21.0 dB. First frame DUNG FRAME SH010 (79e9747d); aHash 6/256 vs frame sh010. Motion SUA theo lenh Richard 01:12 09/12: giu goc nhin xuong Bao, chi liếc mat nhe, khong quay ngang/ng ua dau. QC Bee 01:20 09/12: hinh khop, dau giu goc tot hon take003, khong chu gia, khong dau AI. Thoai: Whisper base nghe DUNG ca cau mui thit (tiny van nghe that). Tail 6.4-7.9s khu ech dai 4x: co tieng nho nghe nhu Cam on — cat khi dung master. REJECT 01:27 09/12 (Richard): mat van ko giong — gen lai take005 (cung frame sh010 + motion sua goc).'
+    - take_id: take005
+      clip_id: ec14e0fd-43a6-4f66-ab70-5703ce3e5b82
+      status: rejected_editorial
+      file:
+        path: generated/sh030-take005.mp4
+        sha256: ae2cec38718de66c4d6071eba959d819255d8d4e2ca0de1ffdf754945f792feb
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. AAC mean -19.9 dB. First frame DUNG FRAME SH010 (79e9747d); aHash 5/256 vs frame sh010. Motion giong take004 (giu goc nhin xuong Bao, chi liếc mat nhe, khong quay ngang/ng ua dau). QC Bee 01:32 09/12: hinh khop, dau giu goc tot, khong chu gia, khong dau AI. Thoai: Whisper base nghe DUNG ca cau mui thit (tiny van nghe muoi that). Tail 6.4-7.9s khu ech dai 4x: 2 tieng ngan nghe nhu hac, hac (khong phai outro) — cat khi dung master. REJECT 01:38 09/12 (Richard): gen lai — mat nhin vao Bao ma noi tu dau den cuoi (bo han cai liếc sang ben).'
+    - take_id: take006
+      clip_id: 5590ae8c-df1f-4639-a6f1-a45774c4e3e5
+      status: rejected_editorial
+      file:
+        path: generated/sh030-take006.mp4
+        sha256: 794e9e13bdd5e859ba8c9cbf24a489204fd193b355375ea2081424af96c944d5
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. AAC mean -17.9 dB. First frame DUNG FRAME SH010 (79e9747d); aHash 7/256 vs frame sh010. Motion theo lenh Richard 01:38 09/12: My nhin xuong Bao ma noi tu dau den cuoi, bo han cai liếc sang ben. QC Bee 01:42 09/12: hinh khop, My nhin Bao gan nhu suot clip (co 1 khoanh khac ~giay 5-6 mat huong ve phia camera luc noi), khong chu gia, khong dau AI. Thoai: Whisper base nghe DUNG ca cau mui thit (tiny van nghe that). Tail 6.4-7.9s khu ech dai 4x: IM. REJECT 01:48 09/12 (Richard): mat van ko giong — hoi cach khac + co noi ngan lai duoc khong.'
+    - take_id: take007
+      clip_id: e481afec-a19c-4f1c-bbdb-24d78b3eed51
+      status: accepted_editorial
+      file:
+        path: generated/sh030-take007.mp4
+        sha256: 6744bcd30979ae07b702d3515140644c2fe768f78b65521f90bce9423f2028a4
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. AAC mean -17.2 dB. First frame DUNG FRAME SH010 (79e9747d); aHash 6/256 vs frame sh010. CAU NGAN MOI theo lenh Richard 01:59 09/12: "Mot la di dau, hai la voi ai. Ba la doi mui thit." (13 tu). Motion giu goc nhin xuong Bao tu dau den cuoi. QC Bee 02:06 09/12: hinh khop, mieng mo nho hon han cac take truoc (cau ngan), dau giu goc tot, khong chu gia, khong dau AI. Thoai: Whisper base nghe DUNG ca cau moi (tiny nghe mui thiet ~ mui thit). Tail 6.4-7.9s khu ech dai 4x: IM. DUYET 02:08 09/12 (Richard): ok, duyet ca giong (native giu nguyen).'
   - shot_id: sh040
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Rồi. Tiền tăng ca hôm nay mua gân bò. Đừng nói ai cả."
     image_prompt:
       path: input/prompts/sh040-image.txt
@@ -114,12 +190,42 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-white-maxi-ref.webp
         sha256: "b16dae2e50afd2d2cfac0a09715986d779ed7c711136a19331a8da42bbd9baf4"
-    first_frame: null
-    frame_status: missing_local
-    flow_image_asset_id: null
-    takes: []
+    first_frame:
+      path: input/frames/sh040-frame-v1.png
+      sha256: 0da1753c8f5fd97716e19b249a7bcddc5aa93166e8c1d52771b3553f4178f35a
+    frame_status: approved
+    flow_image_asset_id: 48202ed0-3428-4f9a-916c-437659acfd1b
+    takes: 
+    - take_id: take001
+      clip_id: 6e33a88a-872a-4b96-a62e-2d68b05fa907
+      status: rejected_editorial
+      file:
+        path: generated/sh040-take001.mp4
+        sha256: ff1c572c1a3300c7effa34d6be05aa2e2f680b0471e688425aabcbbf3fdd47f7
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. AAC mean -19.1 dB. First frame aHash 5/256 vs approved frame. QC Bee 00:12 09/12: hinh khop (My cui xuong, Bao ha mieng vui, duoi vay), khong chu gia, khong dau AI. CANH BAO THOAI: Whisper base + tiny deu nghe gan bo thay vi gan bo (mua gan bo / mua gan bo) — co the Veo noi sai. Tail im. REJECT 00:26 09/12 (Richard): mat khong giong ThaoMy — gen lai take002.'
+    - take_id: take002
+      clip_id: 8f88c77e-272d-416f-8454-aa9a1d6f0971
+      status: rejected_editorial
+      file:
+        path: generated/sh040-take002.mp4
+        sha256: dfc0b2f493644063d3c0a40d3f8b028c0ccb962b075525cbd4712dff93a7f4fe
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. AAC mean -19.7 dB. First frame aHash 4/256 vs approved frame. QC Bee 00:33 09/12: hinh khop (My cui xuong, Bao ha mieng vui, duoi vay; cuoi clip My dua tay len mieng kieu dung noi ai ca), khong chu gia, khong dau AI. Thoai: tu gan van nghi ngo (base nghe dan bo, tiny nghe gen bo) — chua chac Veo noi dung gan. Tail 6.4-7.9s khu ech dai 4x: CO outro Hay subscribe cho kenh Ghien Mi Go (take001 im, take002 dinh) — tail se cat khi dung master (thoai het ~5.9s). REJECT 00:43 09/12 (Richard): mat van khong giong — lay frame sh020 gen thu take003.'
+    - take_id: take003
+      clip_id: 6abf7fe3-a6ed-49d1-8afe-942ce5fd86d7
+      status: rejected_editorial
+      file:
+        path: generated/sh040-take003.mp4
+        sha256: 1379b7e9c1e127b0c8315514157705877356bf199fb4b304ebd49d7c73acc749
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. AAC mean -19.5 dB. First frame DUNG FRAME SH020 (5848f206) theo lenh Richard 00:43 09/12; aHash 84/256 vs frame sh020 — Veo BO QUA frame sh020 LAN 3 (nhu sh020 take001/take002), clip ve phong rem/sofa/gia giay giong sh020 take002 da duyet. QC Bee 00:52 09/12: clip tu no coherent (My khoanh tay kho chiu -> bo tay, cui ve phia cho, cuoi; Bao ha mieng vui, duoi vay), khong chu gia, khong dau AI. Thoai: tu gan van chua nga ngu (base nghe gan bo, tiny nghe gan bo). Tail 6.4-7.9s khu ech dai 4x: 2 tieng ngan (khong phai outro Ghien Mi Go), cat khi dung master. REJECT 01:12 09/12 (Richard): mat van ko giong — quay ngang/ngua dau nhieu qua; lam lai take004, giu goc nhin vao Bao.'
+    - take_id: take004
+      clip_id: 8e4a0328-4b4e-4f80-9fa9-c1bf419f6446
+      status: accepted_editorial
+      file:
+        path: generated/sh040-take004.mp4
+        sha256: 5600b0d7af96e695f403b8bb9297960692030f273dc6addc76225ff13dcc988b
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. AAC mean -18.8 dB. First frame DUNG FRAME SH020 (5848f206); aHash 1/256 vs frame sh020 — LAN DAU Veo giu dung frame sh020 (3 lan truoc deu bo qua, 84-87/256), dung phong hanh lang nhu frame duyet. Motion SUA theo lenh Richard 01:12 09/12: giu goc nhin xuong Bao, cui nhe ve phia cho, khong ngua dau. QC Bee 01:20 09/12: hinh khop, dien bien khoanh tay -> cui xuong ro, dau giu goc tot, khong chu gia, khong dau AI. Thoai: tu gan van chua nga ngu (base gan bo, tiny ganh bo). Tail 6.4-7.9s khu ech dai 4x: co tieng cuoi Hahaha (co ve My cuoi cuoi clip), cat khi dung master. DUYET 01:27 09/12 (Richard): cat bot ~1.5s doan cuoi (cuoi) khi dung master.'
   - shot_id: sh050
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Tiền làm thêm đầu tiên — bạn tiêu cho mình, hay cho đứa chờ mình về?"
     image_prompt:
       path: input/prompts/sh050-image.txt
@@ -138,7 +244,16 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-white-maxi-ref.webp
         sha256: "b16dae2e50afd2d2cfac0a09715986d779ed7c711136a19331a8da42bbd9baf4"
-    first_frame: null
-    frame_status: missing_local
-    flow_image_asset_id: null
-    takes: []
+    first_frame:
+      path: input/frames/sh050-frame-v1.png
+      sha256: 3a89d2741d915290edcb35ddd97ddb94dae58a8f248379377973ca02044136d3
+    frame_status: approved
+    flow_image_asset_id: f34cfd2c-08e0-4b92-9bd3-d5ab9403dcc8
+    takes: 
+    - take_id: take001
+      clip_id: 2466f666-5a3e-44c7-b15e-cdc61220e480
+      status: accepted_editorial
+      file:
+        path: generated/sh050-take001.mp4
+        sha256: aa1ba89af6f52083f4477248f5ff6a15102531164ed18c103bd72e367c72d9e1
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. AAC mean -21.9 dB. First frame aHash 3/256 vs approved frame. QC Bee 00:12 09/12: hinh khop (My nhin ong kinh, chi ve phia Bao), khong chu gia, khong dau AI. CANH BAO THOAI: Whisper base + tiny deu nghe lech 2 cho — ban thanh hau mang / hau, manh; dua cho thanh nua tro / doi truong — co the Veo noi khong ro 2 cum nay. Tail im. DUYET 00:26 09/12 (Richard): clip ok, giu nguyen (thoai dung theo tai Richard, Whisper nghe lech).'
