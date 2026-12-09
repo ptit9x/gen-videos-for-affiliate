@@ -1,5 +1,9 @@
 # Work log — ep027-nhan-chung
 
+## 09/12/2026 — Chuẩn bị gói bàn giao Muse
+
+Theo yêu cầu Richard: không điều khiển Flow trực tiếp, chuẩn bị prompt + tài liệu để Muse làm. Đã lập: `episode.yaml` (schema 2, 6 shot, approved_for_generation=false, frame_status=pending_review, flow_project=null); 12 prompt `input/prompts/` (6 image + 6 motion, tiếng Việt, theo template ep026); references copy từ ep026 — 5 hash khớp 100% manifest ep026 (đối soát bằng shasum); `production/muse-handoff.md` (thứ tự dựng frame từ 5 frame ep026 đã duyệt 23:54 08/12, cổng duyệt luật 26/11, giới hạn sửa ảnh ~3 lượt); tracker thêm dòng ep027 `ready_for_muse`, chưa phân công Muse. LƯU Ý: validator `06_automation/validate_episode.py` chưa chạy được trên máy này (thiếu jsonschema/pyyaml, venv tạo không thành công) — cấu trúc mirror ep026 nhưng CHƯA qua validator. Chưa tạo frame/media.
+
 ## 09/12/2026 — Richard duyệt r04
 
 Richard duyệt trong chat sau khi xem cấu trúc r04 + hook siết. Trạng thái: thoại/premise đã duyệt; frame, trang phục-frame và gen chưa duyệt — bước tiếp theo tra sổ `00_docs/flow-frame-locations.csv` + `REGISTRY.md`, dựng/trình từng frame trước gen (luật 26/11). Chiến lược `00_docs/content-strategy-2026-12-09.md` vẫn ghi đề xuất (chưa có câu duyệt riêng cho tài liệu này).
