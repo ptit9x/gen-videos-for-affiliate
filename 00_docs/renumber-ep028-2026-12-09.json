@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-09",
+  "reason": "Richard xóa ep028-tan-lam (Tan Làm), các tập sau dịch số lên 1 bằng git mv",
+  "deleted": {
+    "ep028-tan-lam": "Tan Làm — xóa toàn bộ thư mục; r01–r03 còn trong git lịch sử"
+  },
+  "mapping": {
+    "ep029-nghe-chon-loc": "ep028-nghe-chon-loc",
+    "ep030-di-dao": "ep029-di-dao",
+    "ep031-anh-tu-nhien": "ep030-anh-tu-nhien",
+    "ep032-ai-goi": "ep031-ai-goi",
+    "ep033-choi-tron-tim": "ep032-choi-tron-tim",
+    "ep034-doi-vai": "ep033-doi-vai",
+    "ep035-chi-noi-khong-lam": "ep034-chi-noi-khong-lam",
+    "ep036-ngu-khong-ngay": "ep035-ngu-khong-ngay",
+    "ep037-nguoi-mot-tay": "ep036-nguoi-mot-tay",
+    "ep042-gym": "ep041-gym",
+    "ep043-cuop-dep-trai": "ep042-cuop-dep-trai"
+  },
+  "in_folder_updates": "script.md, episode.yaml, edit/manifest.yaml, input/references (text files), work-log header; prep/ và log lịch sử giữ nguyên",
+  "external_updates": "05_episodes/README.md (bảng mới), production-tracker.csv, content-strategy-2026-12-09.md, 02_characters/ghost/README.md, 02_characters/tuan/README.md + character.yaml, 00_docs/flow-frame-locations.csv (6 frame ep033-cuop-dep-trai cũ)",
+  "unaffected": "publications.csv, ep000–ep027, tên project/asset Flow thực tế"
+}

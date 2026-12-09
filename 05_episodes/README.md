@@ -117,3 +117,26 @@ Giữ khoảng trống số cũ giữa các tập lùi; không khôi phục tậ
 ## Phát triển kịch bản Báo r02 — 05/12/2026
 
 Sau khi pull origin/main tới `1951393`, đã phát triển ep025–034 theo yêu cầu Richard: tăng đối đáp, thêm phản đòn của My và chốt hài; mục tiêu khoảng 41–49 giây/tập tùy bản. Cả 10 bản r02 là nháp chờ duyệt, giữ slot; r01 lưu trong prep/before-r02 từng tập. Chưa gen media.
+
+## Xóa ep028 Tan Làm và dịch số — 09/12/2026 (ưu tiên hơn các bảng phía trên)
+
+Richard xóa ep028-tan-lam (Tan Làm, r03 cùng ngày chưa duyệt) sau đó các tập sau dịch số lên 1 bằng `git mv`. Bảng vận hành hiện tại:
+
+| Tập | Tên | Trạng thái | Ngay trước lần đổi này |
+|---|---|---|---|
+| [ep025-hang-moi](./ep025-hang-moi/script.md) | Hàng Mới | r02 đã duyệt 07/12 | Giữ nguyên |
+| [ep026-ve-muon](./ep026-ve-muon/script.md) | Về Muộn | r03 đã duyệt 08/12 | Giữ nguyên |
+| [ep027-nhan-chung](./ep027-nhan-chung/script.md) | Nhân Chứng | r04 đã duyệt 09/12; handoff Muse sẵn sàng | Giữ nguyên |
+| [ep028-nghe-chon-loc](./ep028-nghe-chon-loc/script.md) | Nghe Chọn Lọc | Nháp chờ duyệt | ep029 |
+| [ep029-di-dao](./ep029-di-dao/script.md) | Đi Dạo | Nháp chờ duyệt | ep030 |
+| [ep030-anh-tu-nhien](./ep030-anh-tu-nhien/script.md) | Ảnh Tự Nhiên | Nháp chờ duyệt | ep031 |
+| [ep031-ai-goi](./ep031-ai-goi/script.md) | Ai Gọi? | Nháp chờ duyệt | ep032 |
+| [ep032-choi-tron-tim](./ep032-choi-tron-tim/script.md) | Chơi Trốn Tìm | Nháp chờ duyệt | ep033 |
+| [ep033-doi-vai](./ep033-doi-vai/script.md) | Đổi Vai | Nháp chờ duyệt | ep034 |
+| [ep034-chi-noi-khong-lam](./ep034-chi-noi-khong-lam/script.md) | Chỉ Nói Không Làm | Giữ trạng thái script_approved | ep035 |
+| [ep035-ngu-khong-ngay](./ep035-ngu-khong-ngay/script.md) | Ngủ Không Ngáy | Giữ trạng thái duyệt hiện có | ep036 |
+| [ep036-nguoi-mot-tay](./ep036-nguoi-mot-tay/script.md) | Người Một Tay | Giữ trạng thái duyệt hiện có | ep037 |
+| [ep041-gym](./ep041-gym/script.md) | Gym | Giữ hồ sơ hiện có | ep042 |
+| [ep042-cuop-dep-trai](./ep042-cuop-dep-trai/script.md) | Cướp Đẹp Trai | Giữ hồ sơ/frames hiện có | ep043 |
+
+ep028-tan-lam (Tan Làm) đã xóa toàn bộ thư mục; r01–r03 vẫn tra cứu được trong git lịch sử. Log lịch sử các mục đổi số cũ giữ nguyên. Ánh xạ chi tiết: `../00_docs/renumber-ep028-2026-12-09.json`. Tên project/asset Flow thực tế giữ nguyên.

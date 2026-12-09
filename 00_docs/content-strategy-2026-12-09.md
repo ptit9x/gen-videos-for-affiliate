@@ -29,12 +29,12 @@ Ngày lập: 09/12/2026. Nguồn số liệu: `07_analytics/scan-2026-12-08-chuy
 ## 3. Đo lường và vòng lặp
 
 - Chu kỳ: giữ lịch đăng 19:00 hằng ngày; cuối tuần chạy review theo `07_analytics/weekly-review-instructions.md`, đối chiếu 4 chỉ số: views/video FB, % xem hết TikTok, comment/video, share.
-- **Thử nghiệm 3 tập (ep027–ep029) theo format mới** trước khi mở rộng: nếu views/video FB không tăng so với mốc 153,2 và % xem hết TikTok không vượt 16,7% → họp lại chiến lược thay vì làm tiếp dạng cũ.
+- **Thử nghiệm 3 tập (ep027–ep029) theo format mới** (sau đổi số 09/12: ep027 + ep028 + tập kế tiếp trong lineup) trước khi mở rộng: nếu views/video FB không tăng so với mốc 153,2 và % xem hết TikTok không vượt 16,7% → họp lại chiến lược thay vì làm tiếp dạng cũ.
 - Chỉ tiêu bước ngắn: views/video FB hướng tới ≥300 (tầm bài "đơn hàng bí ẩn"), comment ≥3/video, có 1 share đầu tiên. Mốc 1.000 views/video (TEST MỀM) giữ làm đích dài hạn; không ghi mục tiêu thành kết quả.
 
 ## 4. Hồ sơ kịch bản hiện có
 
-- ep028–ep037 đã có script nháp; **rà lại từng bản theo tiêu chí mục 2 trước khi sản xuất** (nhiều bản còn dạng Báo thoại — đúng dạng đang flop). Ưu tiên sửa tập kế tiếp trong lịch (ep028), các tập xa sửa khi đến lượt.
+- ep028–ep036 đã có script nháp (số sau đổi số 09/12); **rà lại từng bản theo tiêu chí mục 2 trước khi sản xuất** (nhiều bản còn dạng Báo thoại — đúng dạng đang flop). Ưu tiên sửa tập kế tiếp trong lịch (ep028), các tập xa sửa khi đến lượt.
 - Affiliate giữ preparation-only cho đến khi đủ TEST MỀM theo board; không gắn link công khai.
 
 ## 5. Việc đã làm theo đề xuất này (09/12)
