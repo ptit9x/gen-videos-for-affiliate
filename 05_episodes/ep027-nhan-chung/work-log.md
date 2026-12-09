@@ -114,3 +114,7 @@ Richard duyệt sh020 v3 (tin nhắn 18:46) — đã ghi episode.yaml (first_fra
 ## 09/12/2026 — Richard duyệt sh010 v4, lệnh gen cả 2 (Bee)
 
 21:58 Richard: 'duyệt sh010 v4 thôi'. 21:58:42 'gen cho cả hai đi' → gen sh010 take003 từ v4 (frame ĐÃ duyệt) + sh020 take003 từ v4 (frame CHƯA duyệt riêng — gen theo lệnh 'gen cả hai', duyệt frame sh020 v4 chờ xem clip). episode.yaml đã đổi first_frame cả 2 sang v4 (sh010 asset cee6fb09…, sh020 asset 3ea48cb7…). LƯU Ý: git pull/push đang lỗi SSH ('Please make sure you have the correct access rights') — commit local trước, push sau khi remote thông lại. Không phải lỗi repo local (HEAD vẫn a7413c9).
+
+## 09/12/2026 — take003 cả 2 về, QC GIỮ FRAME (chờ duyệt) (Bee)
+
+21:59–22:05, gen 20cr (Flow còn ~740cr). sh010 take003 (07953db1…, sha c6f71c10…, 7.93s): aHash frame 0 vs v4 3/256 — GIỮ FRAME (take001/002: 37/38). Thoại đủ 0–4.94s, nghe được số 4. Đuôi khuếch đại 4x nghe 'Cảm ơn' (outro Veo thì thầm, cắt khi dựng). sh020 take003 (ee2ee2a6…, sha 1cd655d9…, 7.93s): aHash 5/256 — GIỮ FRAME (take001/002: 24/24). Thoại đủ 2 câu 0–4.84s. Đuôi khuếch đại 4x nghe 'Hãy subscribe cho kênh Ghiền Mì Gõ' (outro Veo, cắt khi dựng). Cả 2: camera tĩnh, mặt ổn định, Báo nằm yên miệng trống, đống đủ 4 món, không chữ giả, góc trên phải sạch; còn đốm sáng trắng góc dưới phải + watermark Veo nhỏ (crop khi dựng). KẾT LUẬN: frame đối diện đã sửa được lỗi Veo bỏ frame. CHỜ Richard duyệt 2 clip + chọn giọng (nguyên/lồng) từng shot. Git push vẫn lỗi SSH — commit local sau.
