@@ -45,10 +45,10 @@ shots:
       - path: input/references/wardrobe-sanjoli-kem-maxi-ref.webp
         sha256: "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01"
     first_frame:
-      path: input/frames/sh010-frame-v3.png
-      sha256: 979f9d8f485ed42c3bd78538ffd675e1a4785656af48ede53550a12c621039c9
+      path: input/frames/sh010-frame-v4.png
+      sha256: 975cb49a68d4dc109089f0c37a6336b5dc2a34707c2a3795a53048cbc6cf2b41
     frame_status: approved
-    flow_image_asset_id: 3e15da7c-0ed4-4c4a-b3cb-0b830f7f186f
+    flow_image_asset_id: cee6fb09-1f7a-4343-8d8c-86a512facc31
     takes: 
     - take_id: take001
       clip_id: be5d5a86-fb2a-4b8a-b9da-1c48dcdc6daa
@@ -85,10 +85,10 @@ shots:
       - path: input/references/wardrobe-sanjoli-kem-maxi-ref.webp
         sha256: "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01"
     first_frame:
-      path: input/frames/sh020-frame-v3.png
-      sha256: f8a1fe108f6b123849378dd02a943cfea5ac39a6317ea4af2c4ed9d2e78291a5
-    frame_status: approved
-    flow_image_asset_id: 3e15da7c-0ed4-4c4a-b3cb-0b830f7f186f
+      path: input/frames/sh020-frame-v4.png
+      sha256: e0a6d9c3e6f0807f703926608cdcb68b97e4190c7f2d10abe154f17d41d025ad
+    frame_status: generation_authorized
+    flow_image_asset_id: 3ea48cb7-3c12-46c5-a41b-ba5dced0863e
     takes: 
     - take_id: take001
       clip_id: a5c6873c-5f71-455a-92ae-5da07e1bfe4b
