@@ -118,11 +118,11 @@ shots:
     takes: 
     - take_id: take001
       clip_id: c9211ff1-73f2-44b3-84c6-dc1e8ee476b1
-      status: needs_review
+      status: accepted_editorial
       file:
         path: generated/sh030-take001.mp4
         sha256: da36a8a1d9937877e1e544642bf38164130aab057b23c1e5b0a0ed00cc2d5177
-      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: aHash frame 0 vs frame chung sh050 v4: 1/256 — giu frame. Bao quay mat di dung prompt. Thoai du. Tail -30.1dB, khong outro. CHO Richard duyet.'
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: aHash frame 0 vs frame chung sh050 v4: 1/256 — giu frame. Bao quay mat di dung prompt. Thoai du. Tail -30.1dB, khong outro. CHO Richard duyet. DUYET 20:33 09/12 (Richard): clip on, lay giong native.'
   - shot_id: sh040
     approved_for_generation: true
     dialogue: "Chiếc này mới mua hôm qua. Một. Hai."
@@ -152,11 +152,11 @@ shots:
     takes: 
     - take_id: take001
       clip_id: 9aae9d8a-bc43-4296-af6c-e4e813f36fe2
-      status: rejected_editorial
+      status: accepted_editorial
       file:
         path: generated/sh040-take001.mp4
         sha256: 102e33aeb5996457f21a0ac94373e8ecdee69d9cfbf40c09859687cfea41b1af
-      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: aHash frame 0: 4/256 — giu frame luc dau, nhung nen troi thanh den nhay trong 1s dau + mat/toc nguoi la lot vao goc phai tren (~2s) + Bao nhai/liem dep nau o nua sau clip (prompt cam nhai). Thoai du, dem ket ~5.4s. Tail -33.3dB, khong outro. REJECT — can gen lai.'
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: aHash frame 0: 4/256 — giu frame luc dau, nhung nen troi thanh den nhay trong 1s dau + mat/toc nguoi la lot vao goc phai tren (~2s) + Bao nhai/liem dep nau o nua sau clip (prompt cam nhai). Thoai du, dem ket ~5.4s. Tail -33.3dB, khong outro. REJECT — can gen lai. DUYET 20:33 09/12 (Richard): clip on, lay giong native. Luu y: loi nen troi den nhay + mat nguoi la lot goc + Bao nhai dep van con trong take nay.'
   - shot_id: sh050
     approved_for_generation: true
     dialogue: "…Đây là dép rách chị định vứt tuần trước mà."
@@ -185,11 +185,11 @@ shots:
     takes: 
     - take_id: take001
       clip_id: d76ef3b8-5f44-4b29-8f40-6013b4c0c513
-      status: needs_review
+      status: accepted_editorial
       file:
         path: generated/sh050-take001.mp4
         sha256: 3f6ca1f885b4ab4d5c10f8d7728ebdeeb6a18fed1a3b63070f815efa74efab4d
-      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: aHash 1/256 — giu frame. Thoai thua am Hoi dau cau (Whisper 2 lan deu nghe thay). Tay My nhac dep rach len o giua clip (prompt chi khong tay, khong lay dep). Vet sao trang rat ro. Tail -32.4dB, khong outro. CHO Richard duyet (loi nho).'
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: aHash 1/256 — giu frame. Thoai thua am Hoi dau cau (Whisper 2 lan deu nghe thay). Tay My nhac dep rach len o giua clip (prompt chi khong tay, khong lay dep). Vet sao trang rat ro. Tail -32.4dB, khong outro. CHO Richard duyet (loi nho). DUYET 20:33 09/12 (Richard): clip on, lay giong native (chap nhan thua am Hoi + nhac dep giua clip).'
   - shot_id: sh060
     approved_for_generation: true
     dialogue: "Ờ. Kho này phê duyệt. Đồ của chị bị chó giữ — bạn lấy lại, hay cho hẳn nó?"
@@ -218,8 +218,8 @@ shots:
     takes: 
     - take_id: take001
       clip_id: 06d606fb-a649-4247-b903-65dcf0e4a096
-      status: rejected_editorial
+      status: accepted_editorial
       file:
         path: generated/sh060-take001.mp4
         sha256: 1a29a34a734dabe8ed8221d6796de28e7c44ab37e05b0227f48f2259696d4101
-      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: aHash frame 0 vs frame duyet 65/256 — Veo doi tu the (ngoi xom goi len thay vi ngoi xep chan) + them 1 tat trang (dong 2 tat). Thoai: cho bi cho giu — ban lay lai nghe nhoe ca 2 lan nghe (worker + Whisper). Tail -38.1dB, khong outro. REJECT — can gen lai.'
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: aHash frame 0 vs frame duyet 65/256 — Veo doi tu the (ngoi xom goi len thay vi ngoi xep chan) + them 1 tat trang (dong 2 tat). Thoai: cho bi cho giu — ban lay lai nghe nhoe ca 2 lan nghe (worker + Whisper). Tail -38.1dB, khong outro. REJECT — can gen lai. DUYET 20:33 09/12 (Richard): hinh on, GIONG LONG clone ThaoMy — tat tieng Veo, long clone o toc do tu nhien (khong keo qua 1.15x).'
