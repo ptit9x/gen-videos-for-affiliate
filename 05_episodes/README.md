@@ -1,6 +1,6 @@
 # Quản lý từng tập
 
-Dùng [skill thao-my-episode](/Users/richard/.codex/skills/thao-my-episode/SKILL.md) để tạo `05_episodes/epNNN-ten-tap/`; nếu đã có script thì chỉ thêm file thiếu, không copy đè. Quy trình chính ở [AGENTS.md](../AGENTS.md), lệnh kiểm tra ở [validator](../06_automation/README.md).
+Dùng [skill thao-my-episode](/Users/richard/.codex/skills/thao-my-episode/SKILL.md) để tạo `05_episodes/epNNN-ten-tap/`; nếu đã có script thì chỉ thêm file thiếu, không copy đè. Quy trình chính ở [AGENTS.md](../AGENTS.md); validator offline đã bỏ 09/12/2026.
 
 - `script.md`: ý tưởng, thoại, diễn xuất và storyboard để review.
 - `episode.yaml`: hồ sơ sản xuất duy nhất, schema v2; thứ tự `shots` là thứ tự cảnh. Revision nội dung độc lập với phiên bản schema.

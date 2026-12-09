@@ -25,7 +25,6 @@ Ba hội thoại trong `research/` là **nghiên cứu**, không phải toàn b�
 - [Lộ trình affiliate đề xuất](production-plan.md).
 - [Tổ chức từng tập](../05_episodes/README.md).
 - [skill thao-my-episode](/Users/richard/.codex/skills/thao-my-episode/SKILL.md): tạo kịch bản và hồ sơ tập, thay thư mục templates.
-- [Validator hồ sơ tập](../06_automation/README.md).
 
 ## Nguồn nghiên cứu
 
