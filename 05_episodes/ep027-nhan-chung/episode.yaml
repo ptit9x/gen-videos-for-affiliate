@@ -57,6 +57,13 @@ shots:
         path: generated/sh010-take001.mp4
         sha256: 8b0b8743200f883760cc5b9ef57be47b6978eefc9de24ffa0254ad4c146ca868
       note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: Veo BO QUA frame dau — aHash frame 0 vs frame duyet 37/256; canh khac han (My ngoi xom, dong co sneaker trang + dep navy, Bao ngam dep xam trong mieng). Thoai du (Whisper nghe du cau, so 4). Tail 6-7.93s -50.4dB, khong outro. REJECT — can gen lai.'
+    - take_id: take002
+      clip_id: 43dcba30-d685-462a-805b-ecccc1dc5244
+      status: rejected_editorial
+      file:
+        path: generated/sh010-take002.mp4
+        sha256: d45e105c1425584c5cf3832a468ea36ff4fad1b62fd4c0e0f802fd88ca0210de
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:46 09/12: Veo BO QUA frame dau LAN 2 — aHash 38/256 (take001: 37/256), canh y het take001 (ngoi xom, sneaker trang + dep navy, Bao ngam dep xam). Bao ben gen bao PASSED la SAI — mo ta cua no chinh la canh sai, khong phai frame duyet. Thoai du 1 lan (Whisper 0-4.22s); duoi 4.5-7.93s -43.1dB, KHONG co lan noi thu 2 nhu bao (do la loop player). REJECT.'
   - shot_id: sh020
     approved_for_generation: true
     dialogue: "Một dép, hai tất, ba cái lược. Mày mở cửa hàng đồ cũ à?"
@@ -90,6 +97,13 @@ shots:
         path: generated/sh020-take001.mp4
         sha256: 071e785b223e38734036bb98571f31bb4970116edd2c065c268a9cf56c527bba
       note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:11 09/12: Veo BO QUA frame dau — aHash 24/256; canh khac han giong sh010 (ngoi xom, sneaker + dep navy). Thoai du 2 cau, cau sau ket ~7s (tail -18.1dB la thoai, khong outro). REJECT — can gen lai.'
+    - take_id: take002
+      clip_id: 6aba3a81-3954-4663-b971-a427cc27ce15
+      status: rejected_editorial
+      file:
+        path: generated/sh020-take002.mp4
+        sha256: d40ee205d4b3ff63ebccd90fcd6d1d67fab944355809a09e7f422756376e47c1
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. QC Bee 20:46 09/12: Veo BO QUA frame dau LAN 2 — aHash 24/256 (take001: 24/256), canh y het take001. Thoai du 2 cau. REJECT.'
   - shot_id: sh030
     approved_for_generation: true
     dialogue: "Trả đủ đi. Tối nay chị vẫn tính phần gân bò cho mày."
