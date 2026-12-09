@@ -77,7 +77,7 @@ shots:
     flow_image_asset_id: 3e15da7c-0ed4-4c4a-b3cb-0b830f7f186f
     takes:
   - shot_id: sh030
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Trả đủ đi. Tối nay chị vẫn tính phần gân bò cho mày."
     image_prompt:
       path: input/prompts/sh030-image.txt
@@ -96,8 +96,11 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-kem-maxi-ref.webp
         sha256: "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01"
-    first_frame: null
-    frame_status: pending_review
+    first_frame:
+      path: input/frames/sh050-frame-v4.png
+      sha256: 9281aa5348832ce4bd5cf374d3cb0971da8c9dea38673b51a64272b93bddeef1
+    frame_status: approved
+    flow_image_asset_id: aff5417f-d467-45a0-bc2e-01f4e194fb8f
     takes:
   - shot_id: sh040
     approved_for_generation: false
