@@ -4,7 +4,7 @@ revision: 1
 title: "Nhân Chứng"
 editorial_status: script_approved
 script_revision: r04
-script_note: "Kịch bản r04 ĐÃ DUYỆT thoại/premise 09/12/2026 (Richard, chat). Trang phục váy SANJOLI trắng giữ nguyên ep026 (chốt 08/12, chỉ định giữ nguyên 09/12). Frame và gen CHƯA duyệt — Muse trình từng frame trước khi gen (luật 2026-11-26)."
+script_note: "Kịch bản r04 ĐÃ DUYỆT thoại/premise 09/12/2026 (Richard, chat). Trang phục váy SANJOLI màu kem, cùng kiểu ep026 đổi trắng sang kem (Richard chốt kem 09/12, thay chỉ định trắng trong r04). Frame và gen CHƯA duyệt — Muse trình từng frame trước khi gen (luật 2026-11-26)."
 flow_project: null
 generation:
   mode: frames
@@ -29,7 +29,7 @@ shots:
     dialogue: "Bị mất đồ bốn lần trong tháng. Trộm là người trong nhà."
     image_prompt:
       path: input/prompts/sh010-image.txt
-      sha256: da3e2790f4b205086ff07746eb7cd62a81f85b1ff47d97d4df4a0643fe6c4b08
+      sha256: 6294de387699a8abe0334c9510b14e2657edfa4ae429a19e0c58cda32fddc136
     motion_prompt:
       path: input/prompts/sh010-motion.txt
       sha256: 1a9b8740eb8749eeeb557a64b090d92c3816a366cbd184c7200447ff87b47f92
@@ -42,8 +42,8 @@ shots:
         sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
       - path: input/references/ghost-golden-front-v001.webp
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
-      - path: input/references/wardrobe-sanjoli-white-maxi-ref.webp
-        sha256: "b16dae2e50afd2d2cfac0a09715986d779ed7c711136a19331a8da42bbd9baf4"
+      - path: input/references/wardrobe-sanjoli-kem-maxi-ref.webp
+        sha256: "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01"
     first_frame: null
     frame_status: pending_review
     takes:
@@ -52,7 +52,7 @@ shots:
     dialogue: "Một dép, hai tất, ba cái lược. Mày mở cửa hàng đồ cũ à?"
     image_prompt:
       path: input/prompts/sh020-image.txt
-      sha256: 61fe2a522e4f2b18244c47846994246184bfa7680458accc5d906f4d2741f143
+      sha256: 8e04cd09386ceb2f11f84154f61dbb87db06830391f101fc3c0905186b3eda4a
     motion_prompt:
       path: input/prompts/sh020-motion.txt
       sha256: 8b2a8be24efa853743b9d4496085277190586c892a58e199fecd137786f048d7
@@ -65,8 +65,8 @@ shots:
         sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
       - path: input/references/ghost-golden-front-v001.webp
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
-      - path: input/references/wardrobe-sanjoli-white-maxi-ref.webp
-        sha256: "b16dae2e50afd2d2cfac0a09715986d779ed7c711136a19331a8da42bbd9baf4"
+      - path: input/references/wardrobe-sanjoli-kem-maxi-ref.webp
+        sha256: "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01"
     first_frame: null
     frame_status: pending_review
     takes:
@@ -75,7 +75,7 @@ shots:
     dialogue: "Trả đủ đi. Tối nay chị vẫn tính phần gân bò cho mày."
     image_prompt:
       path: input/prompts/sh030-image.txt
-      sha256: cc09d2b355635c4cbf1b5db7bf1c9f826e7e85de2a9dff31b81c4cf7490d1678
+      sha256: e64030eee25ef0e3430227c19e5df213dee2251fe2cfef040982c8edececa58b
     motion_prompt:
       path: input/prompts/sh030-motion.txt
       sha256: c56fa91f88fa930862715649005b2d88d28fe65c85b62ea03ffab9646c95f5d9
@@ -88,8 +88,8 @@ shots:
         sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
       - path: input/references/ghost-golden-front-v001.webp
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
-      - path: input/references/wardrobe-sanjoli-white-maxi-ref.webp
-        sha256: "b16dae2e50afd2d2cfac0a09715986d779ed7c711136a19331a8da42bbd9baf4"
+      - path: input/references/wardrobe-sanjoli-kem-maxi-ref.webp
+        sha256: "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01"
     first_frame: null
     frame_status: pending_review
     takes:
@@ -98,7 +98,7 @@ shots:
     dialogue: "Chiếc này mới mua hôm qua. Một. Hai."
     image_prompt:
       path: input/prompts/sh040-image.txt
-      sha256: bc166f034b626a5415a9965405b32a0f7ba7ff6ef28c15099b767461d71fb0c8
+      sha256: cb3bc19f9a965fc9dd058d06e613993cfd125f6ceca72e88ae3e30e06f77c23d
     motion_prompt:
       path: input/prompts/sh040-motion.txt
       sha256: 6cf7448e67e7b48528e0894b3903a49327065f4a42968fccc4f395be8d73ac93
@@ -111,8 +111,8 @@ shots:
         sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
       - path: input/references/ghost-golden-front-v001.webp
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
-      - path: input/references/wardrobe-sanjoli-white-maxi-ref.webp
-        sha256: "b16dae2e50afd2d2cfac0a09715986d779ed7c711136a19331a8da42bbd9baf4"
+      - path: input/references/wardrobe-sanjoli-kem-maxi-ref.webp
+        sha256: "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01"
     first_frame: null
     frame_status: pending_review
     frame_note: "Cận ngang tầm mắt Báo, Báo ôm cả đống đồ — KHÔNG dùng frame nằm im chung của shot khác; dựng riêng từ ref Báo + bối cảnh."
@@ -122,7 +122,7 @@ shots:
     dialogue: "…Đây là dép rách chị định vứt tuần trước mà."
     image_prompt:
       path: input/prompts/sh050-image.txt
-      sha256: 0b817b5882e2a2c438c463e909926cc4087676ff54885bcfd054cf56e58a0dd2
+      sha256: f6276aefa76c82e4d7604578f50bf75c46f3ea862bc3b153ccb664eed78d3dee
     motion_prompt:
       path: input/prompts/sh050-motion.txt
       sha256: 0ec60aeef4ee15da6abafde056b13701b5ee87cbcf6164cb5cf4fed8e1506f3d
@@ -135,8 +135,8 @@ shots:
         sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
       - path: input/references/ghost-golden-front-v001.webp
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
-      - path: input/references/wardrobe-sanjoli-white-maxi-ref.webp
-        sha256: "b16dae2e50afd2d2cfac0a09715986d779ed7c711136a19331a8da42bbd9baf4"
+      - path: input/references/wardrobe-sanjoli-kem-maxi-ref.webp
+        sha256: "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01"
     first_frame: null
     frame_status: pending_review
     takes:
@@ -145,7 +145,7 @@ shots:
     dialogue: "Ờ. Kho này phê duyệt. Đồ của chị bị chó giữ — bạn lấy lại, hay cho hẳn nó?"
     image_prompt:
       path: input/prompts/sh060-image.txt
-      sha256: bb8288699a5fa512cbc552a9a47e0de20735a742195b91b8543d301c3bddb484
+      sha256: bee44aa9530de054cf16bb2df1f2b1dcf72825210596129c7205dcfab90111ce
     motion_prompt:
       path: input/prompts/sh060-motion.txt
       sha256: 7da162d0e2520053bb00c29ac3e7600ec9ee92addb04b5812e9d40be2edb02f7
@@ -158,8 +158,8 @@ shots:
         sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
       - path: input/references/ghost-golden-front-v001.webp
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
-      - path: input/references/wardrobe-sanjoli-white-maxi-ref.webp
-        sha256: "b16dae2e50afd2d2cfac0a09715986d779ed7c711136a19331a8da42bbd9baf4"
+      - path: input/references/wardrobe-sanjoli-kem-maxi-ref.webp
+        sha256: "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01"
     first_frame: null
     frame_status: pending_review
     takes:

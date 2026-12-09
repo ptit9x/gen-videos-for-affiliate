@@ -10,7 +10,7 @@ Ngày lập: 09/12/2026. Tài liệu giao việc cho Muse điều hành UI Googl
 
 ## 1. Dựng frame — thứ tự và gốc sửa (Nano Banana, 0 credit/ảnh)
 
-**Bước tra trước:** qua picker "Chọn dự án", dùng lại ảnh đã có trong Flow — ưu tiên **5 frame ep026 đã Richard duyệt 23:54 08/12** (project `https://flow.google.com/project/9a3c3fb6-508d-4570-acb7-55a2a8a7c078`, tài khoản đã làm ep026): cùng bối cảnh cửa căn hộ tối, đèn vàng, váy trắng, Báo trên thảm. Không upload bản copy mới.
+**Bước tra trước:** qua picker "Chọn dự án", dùng lại ảnh đã có trong Flow — ưu tiên **5 frame ep026 đã Richard duyệt 23:54 08/12** (project `https://flow.google.com/project/9a3c3fb6-508d-4570-acb7-55a2a8a7c078`, tài khoản đã làm ep026): cùng bối cảnh cửa căn hộ tối, đèn vàng, váy kem (đổi màu so với ep026), Báo trên thảm. Không upload bản copy mới.
 
 | Shot | Gốc sửa đề xuất | Điểm phải có trong frame |
 |---|---|---|
