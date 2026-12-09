@@ -177,3 +177,7 @@ Giao: delivery/ep027-master-1080p.mp4 (sha 537bbae8…, 31.17s) + delivery/ep027
 ## 10/12/2026 — TikTok ĐÃ HẸN, Facebook đang hẹn (Bee)
 
 00:40 TikTok XONG: post 7717360434323590418, hẹn 19:00 T7 12/12, caption đúng chữ, nhãn AI BẬT, bìa 00:04 mặt My đứng ở cửa; đã xác minh trong Posts list (thumbnail + caption + giờ + Everyone + 0 view). Facebook đang hẹn qua Business Suite (trình duyệt trên máy Richard), chưa có kết quả. Kiểm chứng lên sóng 19:20 12/12 cả 2 bên + share story TikTok tay sau lên sóng.
+
+## 10/12/2026 — Facebook ĐÃ HẸN, đủ 2 bên (Bee)
+
+01:07 Facebook XONG: post 30019535190966258, hẹn 19:00 T7 12/12, caption đúng chữ, Public, không link, không boost; đã xác minh trong Planner + Scheduled list. LƯU Ý 2 điểm kiểm sau lên sóng: (1) story share đã bật trong composer + bật lại 2 lần nhưng toggle hiện OFF mỗi lần mở lại — KHÔNG xác minh được đã lưu; (2) composer không có nút nhãn AI — kiểm sau lên sóng. Lần thử đầu trên trình duyệt máy Richard bị kẹt upload 16+ phút rồi chuyển sang cloud browser, làm lại từ đầu thì xong trong <1 phút; không có bài trùng. ĐÃ HẸN đủ 2 bên. Kiểm chứng 19:20 12/12 cả 2 bên (lên sóng + nhãn AI Facebook + story Facebook + story TikTok share tay).
