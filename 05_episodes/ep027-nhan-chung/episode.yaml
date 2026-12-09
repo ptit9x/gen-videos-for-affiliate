@@ -124,7 +124,7 @@ shots:
     frame_note: "Cận ngang tầm mắt Báo, Báo ôm cả đống đồ — KHÔNG dùng frame nằm im chung của shot khác; dựng riêng từ ref Báo + bối cảnh."
     takes:
   - shot_id: sh050
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "…Đây là dép rách chị định vứt tuần trước mà."
     image_prompt:
       path: input/prompts/sh050-image.txt
@@ -143,11 +143,14 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-kem-maxi-ref.webp
         sha256: "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01"
-    first_frame: null
-    frame_status: pending_review
+    first_frame:
+      path: input/frames/sh050-frame-v4.png
+      sha256: 9281aa5348832ce4bd5cf374d3cb0971da8c9dea38673b51a64272b93bddeef1
+    frame_status: approved
+    flow_image_asset_id: aff5417f-d467-45a0-bc2e-01f4e194fb8f
     takes:
   - shot_id: sh060
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Ờ. Kho này phê duyệt. Đồ của chị bị chó giữ — bạn lấy lại, hay cho hẳn nó?"
     image_prompt:
       path: input/prompts/sh060-image.txt
@@ -166,6 +169,9 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-kem-maxi-ref.webp
         sha256: "214c8c456d13e79ac4ee8c47b30cff26f14574426deec7c1405586b420a11c01"
-    first_frame: null
-    frame_status: pending_review
+    first_frame:
+      path: input/frames/sh060-frame-v4.png
+      sha256: b35f1c7df57b85467f14e574601e62ccecefd44b785188f2f7b8b80fbbc96fc3
+    frame_status: approved
+    flow_image_asset_id: 43bb4743-dc19-418f-aeac-4bd619ae5793
     takes:
