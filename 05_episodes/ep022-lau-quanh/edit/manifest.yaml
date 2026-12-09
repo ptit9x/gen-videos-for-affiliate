@@ -1,10 +1,19 @@
 schema_version: 2
 episode_id: ep022
 revision: 1
-locked_duration_seconds: null
+locked_duration_seconds: 16.4
 planned_source_duration_seconds: 20
-selected_takes: []
-build_commands: []
+selected_takes:
+  - shot_id: sh010
+    take_id: take001
+  - shot_id: sh020
+    take_id: take001
+  - shot_id: sh030
+    take_id: take001
+build_commands:
+- 'python3 edit/build_ep022_dub.py'
+- 'python3 edit/build_ep022_master_v1.py'
+- 'python3 edit/build_ep022_master_v2.py'
 audio_plan:
   mute_veo_native: true
   engine: Colab-TTS-clone
@@ -23,12 +32,13 @@ audio_plan:
   note: >-
     Hồ sơ tiền sản xuất 05/12: kịch bản + 4 quyết định đã CHỐT
     (thời lượng 18–20s; text 'Dọn nhà: 99%' chỉ là fallback ở hậu kỳ, KHÔNG
-    đưa vào prompt Flow; location phòng khách ep021 ban ngày). Wardrobe ĐỔI
-    14:35–14:36 05/12 (Richard): bỏ bộ áo thun xanh nhạt + quần kem, THỬ 2 bộ
-    cherry — A pijama trắng họa tiết cherry đỏ (prompt sh030-image.txt, bản
-    chính trong episode.yaml), B váy lụa trắng họa tiết cherry xanh (prompt
-    sh030-image-b.txt, sha 09d2cd43…). Chưa chốt bộ nào — dựng 2 frame sh030,
-    Richard chọn sau khi xem; sau đó mới ghi first_frame vào episode.yaml.
+    đưa vào prompt Flow; location phòng khách ep021 ban ngày). Wardrobe CHỐT
+    15:03 05/12 (Richard): bộ A pijama trắng họa tiết cherry đỏ; bộ B váy lụa
+    cherry LOẠI (frame sh030-frame-v1-b.png giữ làm spare, không dùng).
+    Cây lau THỐNG NHẤT 15:03: dùng chổi lau dây cán gỗ trong frame sh010/sh040
+    làm chuẩn; sửa frame sh020 (cây lau phẳng cán xanh) và sh030-A (cây lau
+    phẳng cán trắng) về cùng cây lau dây — đang sửa bằng Nano Banana, trình
+    lại 2 frame sửa cho Richard duyệt trước khi gen clip.
     Hook giữ như bản nháp (chỉ Báo + đầu lau, My ngoài hình) theo chốt 05/12.
     sh040 là ẢNH TĨNH, không phải clip Flow: dựng bằng Nano Banana sửa từ frame
     sh010 đã duyệt, trình frame cho Richard duyệt trước khi dùng; giữ 6–8s
@@ -37,6 +47,48 @@ audio_plan:
     lộ sh040: chưa chọn file — chọn Freesound khi dựng, ghi URL/license/file
     vào đây. Không nhạc nền. Master CẮT SÁT theo luật 05/12. Crop watermark Veo
     trước lớp phụ đề nếu có.
+    v1 (06/12): master v1 dựng xong từ 3 clip đã duyệt + still sh040 (xem
+    build_commands; báo cáo edit/build1080p/build-report-v1.md). CẮT SÁT:
+    sh010 0.00-4.70s, sh020 3.30-5.50s, sh030 1.50-4.50s, sh040 still 8.10s
+    => video 18.00s; hard cut. Lồng 2 câu clone (My thaomy-sh010-t0.6 onset
+    0.20s, F0 254 Hz; Báo bao-sh020-t0.6 onset master 5.35s, F0 201 Hz),
+    0 atempo, tắt hẳn tiếng Veo (sh020 có burst native peak 1.28 dù gen
+    không tiếng — đã tắt hẳn). Khớp miệng sh020: cả 2 âm tiết "Lau quanh."
+    nằm trong cửa miệng mở rộng 5.40-6.40s (master). Crop Veo: sh010/sh030
+    crop=608:1080:40:0; sh020 crop=860:1529:0:391 (giữ nguyên chân trước —
+    crop tỷ lệ 912:1620:60:0 cắt chân giữa bàn, đã loại); sh040
+    crop=650:1156:118:0. Nối bằng concat FILTER (không demuxer+copy).
+    Text "Dọn nhà: 99%" KHÔNG DÙNG — tương phản khô/ướt trên ảnh sh040 đã
+    rõ, điều kiện fallback không kích hoạt. Laugh Track 1 (Freesound
+    395410, LittleRainySeasons, CC BY) file đặt 11.13-13.23s, tiếng cười
+    đầu tiên 11.40s (1.50s sau cut sh040). Phụ đề Remotion BasicCaptions
+    boxed (#F59E0B) + SRT 2 cue; word timings Whisper base (My 7 từ
+    whisper, Bao 2 từ even-split). File: delivery/ep022-master-1080p-v1.mp4
+    (sha cf2d0169…, 18.00s, 1080x1920, 30fps, loudness -14.50 LUFS,
+    TP -1.01). QC E1-E8 PASS. Validator: mặc định exit 0; generation +
+    edit exit 1 — CHỈ do sh040 là ảnh tĩnh không có take (gap đã biết của
+    tool, không chặn); lip_sync_qc đã ghi passed ở trên.
+    v2 (06/12, theo duyệt 13:26 của Richard — giọng lồng OK, đồng ý cắt
+    bớt đoạn cuối): CHỈ đổi hold sh040 8.10s -> 6.50s, tổng 18.00s ->
+    16.40s; sau laugh (dứt 13.50s) còn ~2.90s ảnh tĩnh im (v1: 4.50s).
+    Mọi thứ khác giữ nguyên v1: cùng điểm cắt/crop, cùng 2 câu lồng +
+    vị trí, Laugh Track 1 ở 11.13-13.23s, phụ đề Boxed, loudness -14.50
+    LUFS (không render lại). File: delivery/ep022-master-1080p-v2.mp4
+    (sha d2cd513c…, 16.40s, 1080x1920, 30fps, loudness -14.50 LUFS,
+    TP -1.01). QC E1-E8 PASS. Đối chiếu v1/v2: frame t=5.60-12.00s
+    giống hệt từng pixel; audio 2 cửa thoại + vùng laugh giống hệt
+    từng mẫu; frame sh010 t=1.20/2.35s lệch trung bình <1 mức sáng
+    (nhiễu encode lại x264 đa luồng, nội dung không đổi); Whisper
+    jitter 20ms ở 1 biên từ (dịch 1.34->1.36s). Báo cáo
+    edit/build1080p/build-report-v2.md, log build-run-v2.log.
+    Master v1 + .srt v1 giữ nguyên, không ghi đè.
+  lip_sync_qc: passed
+  sfx:
+  - file: ~/workspace/laugh-sfx/final/laugh-track-1-ccby.mp3
+    source: https://freesound.org/s/395410/ — Laugh Track 1 by LittleRainySeasons
+    license: CC BY (attribution required in descriptions)
+    placement: at the sh040 reveal — file placed 11.13-13.23s, first audible laugh 11.40s (1.50s after the sh040 cut at 9.90s)
+report_file: edit/build1080p/build-report-v2.md
 transition_plan: hard_cuts_only
 qc:
-  status: not_run
+  status: passed

@@ -1,24 +1,61 @@
 schema_version: 2
 episode_id: ep026
 revision: 1
-locked_duration_seconds: null
+locked_duration_seconds: 28.47
 planned_source_duration_seconds: 35
-selected_takes: []
-build_commands: []
+selected_takes:
+  - shot_id: sh010
+    take_id: take001
+  - shot_id: sh020
+    take_id: take002
+  - shot_id: sh030
+    take_id: take007
+  - shot_id: sh040
+    take_id: take004
+  - shot_id: sh050
+    take_id: take001
+build_commands:
+  - "python3 edit/build_ep026_master_v1.py  # trim+crop+concat+audio mix+loudnorm -> edit/master-v1-nocap.mp4, QC report edit/build-v1/build-report-v1.json"
+  - "python3 edit/build_captions.py  # Whisper word timings -> edit/build-v1/captions.json + delivery/ep026-master-v1.srt"
+  - "CI=true ./node_modules/.bin/remotion render src/index.ts Boxed out/chunk1.mp4 --frames=0-284 --muted --concurrency=1  # edit/remotion, local binary"
+  - "CI=true ./node_modules/.bin/remotion render src/index.ts Boxed out/chunk2.mp4 --frames=285-569 --muted --concurrency=1"
+  - "CI=true ./node_modules/.bin/remotion render src/index.ts Boxed out/chunk3.mp4 --frames=570-853 --muted --concurrency=1"
+  - "ffmpeg -i out/chunk1.mp4 -i out/chunk2.mp4 -i out/chunk3.mp4 -filter_complex \"[0:v][1:v][2:v]concat=n=3:v=1:a=0[v]\" -map \"[v]\" -c:v libx264 -crf 18 -pix_fmt yuv420p -r 30 out/video-only-joined.mp4"
+  - "ffmpeg -i out/video-only-joined.mp4 -i ../master-v1-nocap.mp4 -map 0:v -map 1:a -c:v copy -c:a copy -shortest ../../delivery/ep026-master-v1.mp4"
 audio_plan:
-  mute_veo_native: true
+  mute_veo_native: false
   engine: Colab-TTS-clone
   voice_preset: ThaoMy
   voice_status: locked_by_user_2026_11_18
   policy: >-
-    Toàn bộ thoại thuộc Thảo My, My trên hình nói ở cả 5 shot. Giữ tiếng gốc
-    Veo ở shot nào đúng giọng nữ miền Bắc; shot lệch giọng thì tắt tiếng gốc
-    và lồng clone ThaoMy (preset locked 18/11), kiểm tra từng shot lúc dựng.
-    Báo KHÔNG thoại (khác r02) — không cần mẫu clone Báo; native shot có tiếng
-    chó thì giữ tiếng ồn nền tự nhiên. SFX Freesound 1 file tại cú twist
-    sh040 (Báo vẫy đuôi lần đầu): chưa chọn file — chọn khi dựng, ghi
-    URL/license/tên file vào đây. Không nhạc nền. Câu hỏi kết sh050 burn-in
-    rõ, đủ thời gian đọc.
+    Giữ NGUYÊN tiếng gốc Veo ở cả 5 shot, KHÔNG lồng clone — Richard đã duyệt
+    giọng native từng clip (sh010 duyệt rõ, sh030 take007 "duyệt cả giọng
+    luôn", sh020 take002 / sh040 take004 / sh050 take001 duyệt theo clip).
+    Báo KHÔNG thoại. Ngoại lệ duy nhất: tiếng cười native ở đuôi sh040
+    take004 bị mute từ clip-local 6.28s (đoạn cười cuối Richard lệnh cắt),
+    thay bằng 1 burst tiếng cười Freesound (xem sfx bên dưới). Không nhạc nền.
+    Câu hỏi kết sh050 burn-in rõ, đủ thời gian đọc.
+  sfx:
+    file: ~/workspace/laugh-sfx/final/laugh-track-1-ccby.mp3
+    source: LittleRainySeasons — Laugh Track 1 (2.1s, mono, 48kHz)
+    url: https://freesound.org/s/395410/
+    license: CC BY (ghi nguồn khi đăng)
+    placement: burst 0.55s (slice 0.30-0.85s của file gốc), timeline 23.40-23.95s, ngay sau câu sh040 (kết 23.35s), fade-out 0.15s, tắt hẳn trước câu sh050 (bắt đầu 24.07s, margin 0.12s)
+  lip_sync_qc:
+    method: native Veo audio kept on all 5 shots — no dub, no re-sync needed; speech windows verified audible in final master (ffprobe + RMS per shot, build-report-v1.json E3)
+    sh010: 0.30-4.70s max 0.738 rms 0.125
+    sh020: 5.40-11.00s max 0.779 rms 0.094
+    sh030: 11.77-17.47s max 0.722 rms 0.127
+    sh040: 18.27-23.35s max 0.696 rms 0.104
+    sh050: 24.07-27.97s max 0.385 rms 0.089
+  crop_regions:
+    note: Veo watermark "Veo" góc dưới phải ở cùng vị trí trên cả 5 clip đã kiểm tra tại t=2s (x~655-710, y~1235-1270 trong 720x1280); góc trên phải sạch cả 5. Crop đồng nhất như ep025.
+    filter: crop=608:1080:40:0 (giữ x 40..648), sau đó lanczos scale 1080x1920, thực hiện TRƯỚC lớp phụ đề
+    applied_to: [sh010-take001, sh020-take002, sh030-take007, sh040-take004, sh050-take001]
+  final_duration_seconds: 28.47
+  master_clean: edit/master-v1-nocap.mp4 (sha256 97ea35ab80fc99119da7967ba940542256ab59c9610390d63458a24632e07dc3, 15.5 MB)
+  master_captioned: delivery/ep026-master-v1.mp4 (sha256 ed62dc3064b7c8e96f918222208ed4e04ae0592178cd85cf1b57f159910df1a1, 15.4 MB)
+  srt: delivery/ep026-master-v1.srt (sha256 409c97e40df10204fe6ce7c93506833c8e65d1161d833414ab63953a161e9f57)
   note: >-
     Hồ sơ tiền sản xuất 08/12: kịch bản r03 đã CHỐT nội dung (Richard 08/12),
     trang phục CHỐT 08/12: váy maxi lụa hai dây SANJOLI màu trắng (nguồn
@@ -31,4 +68,13 @@ audio_plan:
     giây đầu; kiểm tra câu hỏi kết rõ ràng.
 transition_plan: hard_cuts_only
 qc:
-  status: not_run
+  status: passed
+  detail: >-
+    Master v1 28.47s verified 2026-12-09 02:31: ffprobe 1080x1920 30fps H.264
+    yuv420p AAC 48kHz; loudness I=-15.78 LUFS TP=-2.17 dBTP LRA=4.30;
+    854 frames mean YAVG 119.2 min 109.1 (no black frames); Boxed captions
+    confirmed on frame grabs at 2.0/8.0/14.0/20.0/26.0s (all 5 dialogue
+    shots, accent #F59E0B); SRT 5 cues match script lines verbatim, no
+    overlaps; laugh burst 23.40-23.95s audible (rms 0.268) and faded before
+    sh050 line (gap rms 0.007); sh040 native laugh muted (rms 0.006);
+    corr(final, dialogue-mix) 0.9990. See work-log.md 2026-12-09 02:31.

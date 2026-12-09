@@ -178,3 +178,15 @@
 
 - "kệ đi ko xoá cũng đc" + "đăng bất chấp đi" → không xóa + hẹn lại Facebook. Bài Facebook giữ nguyên: post 1153966377510637, 19:00 CN 6/12, bìa Báo, caption không đổi. Lên sóng theo lịch đã hẹn.
 - TikTok đã đổi bìa My (mã mới 7715648974639746311). Cron kiểm tra 19:35 6/12 đã cập nhật: TikTok bìa My, Facebook bìa Báo.
+
+## 2026-12-06 19:35–19:42 — Kiểm chứng lên sóng (cron ep021-verify-1935-0612)
+
+- TikTok 7715648974639746311: LIVE, xem được, 0 view, nhãn AI 'Creator labeled as AI-generated', caption đúng chữ (hiển thị gộp 1 dòng, không ngắt dòng). **BÌA VẪN LÀ BÁO, không phải My** — bìa đổi 5/12 không lưu được (lúc hẹn lại poster trang video hiện My, nhưng live lại hiện Báo; cả thumbnail danh sách Studio hôm 5/12 cũng hiện Báo — dấu hiệu bìa chưa bao giờ đổi thật).
+- Facebook: bài live lúc 19:00, caption đúng 2 dòng, 2–6 view, không badge AI nhưng có dialog 'Likely made with AI'. **Story Facebook ĐÃ SHARE kèm (0 view, thumbnail Báo)** — lần này nút story chạy, khác các lần trước hiện OFF. Bìa Báo đúng chốt.
+- LƯU Ý ID: mã Facebook đã hẹn 1153966377510637 KHÔNG resolve (3 URL lỗi); reel live thực tế là 1811764536544796 — chưa xác minh 2 ID có phải cùng bài (có thể mã lúc hẹn khác mã lúc đăng).
+- Nhắc Richard: ghim ep021 bằng app TikTok (slot thứ 3) + share story TikTok bằng tay. Đang chờ Richard quyết có xóa + đăng lại TikTok để sửa bìa không (0 view nên chi phí thấp).
+
+## 2026-12-06 21:26 — Richard CHỐT để nguyên bìa Báo trên TikTok
+
+- Không xóa + đăng lại để sửa bìa. ep021 chốt xong: TikTok bìa Báo (mã 7715648974639746311), Facebook bìa Báo (post 1153966377510637 / reel live 1811764536544796), cả 2 đã live 19:00 6/12.
+- Bài học: đổi bìa TikTok qua web cover picker không đáng tin — preview hiện cùng 1 frame ở mọi vị trí, poster trang video hiện My nhưng live lại hiện Báo. Lần sau đổi bìa thì kiểm chứng bằng cách mở trang video công khai (không phải Studio) trước khi kết luận đã đổi được.

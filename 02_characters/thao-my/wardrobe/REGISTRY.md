@@ -39,6 +39,7 @@ Các đường dẫn tương đối tính từ gốc repository hiện tại; `~
 | Váy hoa tay bèo, nền kem hoa xanh lá (aff-0012) | Plan post tiệc vườn 28/11 | Ảnh mẫu: `02_characters/thao-my/wardrobe/inbox/garden-floral-dress-aff-0012/floral-ruffle-dress-green-reference.jpg` (sha `623c700a…`). Váy hoa tay bèo (Váy Na), nền kem hoa xanh lá, cổ vuông, tay bèo, dáng xòe A-line midi, giày Mary Jane trắng. Link https://s.shopee.vn/BVjQafmWH, chưa xác minh đích/giá (Shopee chặn login) | Chưa có trong Flow — gen ảnh Thảo My bằng pipeline ảnh trước, chưa làm frame |
 | Váy hoa hai dây cổ tim rút dây, nền trắng hoa xanh (aff-0013) | Plan post tiệc vườn 28/11 | Ảnh mẫu: `02_characters/thao-my/wardrobe/inbox/garden-floral-dress-blue-aff-0013-pending/floral-blue-dress-bench.jpg` (sha `b67cd840…`) + `floral-blue-dress-bookstore.jpg` (sha `56e75e96…`). Váy hoa hai dây (Váy Na), nền trắng/kem hoa xanh, cổ tim rút dây phía trước, ôm eo, dáng xòe A-line midi xẻ tà, sandal cao gót trắng. Link https://s.shopee.vn/3g5bjMDLFm, chưa xác minh đích/giá (Shopee chặn login) | Chưa có trong Flow — 3 ảnh đã gen bằng pipeline Bee 28/11, Richard duyệt aff0013-01/02, REJECT aff0013-03 |
 | Giày cao gót đen HA HUYEN CG2234 (aff-0014) | ep016 'Last Christmas' 29/11 | Ảnh mẫu: `02_characters/thao-my/wardrobe/inbox/ep016-high-heels/ha-huyen-cg2234-black-heels.jpg` (sha `9cf034bc…`). Mũi nhọn satin đen, quai đính đá, gót nhọn, mule hở gót. Link https://s.shopee.vn/7pvBLr338l, chưa xác minh đích/giá (Shopee chặn login) | Đã có trong Flow — project ep016 https://flow.google.com/project/32a1fa8f-d196-4f03-95db-decbfa184f07 (upload làm ingredient frame sh030 29/11) |
+| Pijama trắng họa tiết cherry đỏ (áo hai dây + quần short, nơ đỏ + viền ren) | ep022 'Lau Quanh' (CHỐT bộ A 15:03 5/12) | Ảnh ref: `05_episodes/ep022-lau-quanh/input/references/wardrobe-cherry-white-pajama-ref.jpg` (copy từ ảnh chúc ngủ ngon 11/12 `02_characters/thao-my/photo-series/2026-12-11-goodnight-cherry-white/cherry-white-01-lamp-flowers.jpg`, sha `39246150…`). Không có link affiliate cherry trong affiliate-links.csv (kiểm tra 5/12) | Project `CNTM · EP022 · Lau Quanh` (tinphim2016) — https://flow.google.com/project/37ac68f1-c9f2-44ab-a132-aaa2bf73f7c7. Frame sh030 v2-a `05_episodes/ep022-lau-quanh/input/frames/sh030-frame-v2-a.png` (sha `741e0206…`, asset `6c95bcca-63bd-478a-a98f-90256fb68d90`). Bộ B váy lụa cherry LOẠI 15:03 5/12, frame spare `sh030-frame-v1-b.png` (sha `3ae0969f…`, asset `1306eb2c-06d8-49fa-b1d5-d9bb2d372b55`), không dùng |
 
 ## 4. Nam — sơ mi trắng (aff-0005)
 
@@ -82,7 +83,7 @@ Lưu ý: aff-0006 áo sơ mi kẻ Aristino ALS618EDP01 (https://s.shopee.vn/3qOu
 
 ## Chưa có ref — đừng tìm trong bảng này
 
-- ep022: đồ ngủ kem (chưa chốt) + chàng trai chưa chốt — chưa gen ref.
+- ep022 'Lau Quanh': đã có ref — pijama cherry trắng bộ A, xem mục 3 (frame sh030 v2-a đã duyệt 5/12). Ghi chú cũ về 'Hoa Tự Mua' (đồ ngủ kem + chàng trai chưa chốt) hết hiệu lực từ khi ep022 bị thay bằng 'Lau Quanh' 5/12.
 - ep025: My sơ mi linen tím pastel LAHSTORE (`aff-0002`, từ ep010) + quần short trắng, Nam áo thun be + quần đen — kịch bản r02 & đồ đã chốt 02/12, chưa tạo project Flow / chưa gen frame.
 - ep026 (Về Muộn, r03): váy maxi lụa hai dây SANJOLI **màu trắng** (aff-0001) — CHỐT 08/12, thay trang phục cũ "áo thun be + quần xám" của bản r02. Ref trắng đã có trong Flow: dùng picker "Chọn dự án" từ project ep003 https://flow.google.com/project/ffee54dc-efb7-418c-9746-c8717e3f6441, KHÔNG upload bản copy (file local: `05_episodes/ep026-ve-muon/input/references/wardrobe-sanjoli-white-maxi-ref.webp`, sha `b16dae2e…`). Chưa gen frame/project ep026.
 - ep027: My áo hai dây kem + vòng cổ mảnh; Thảo giữ linen trắng ep021 — kịch bản duyệt rồi, chưa gen ref.
@@ -111,3 +112,34 @@ Chưa đối soát các asset lịch sử trên Flow trong lần cập nhật n�
   - sh040 (My): `~/workspace/browser_downloads/sess-1102776712/browser-download-20261124T000822.999576692Z-3-thao-my-face-front-v002.png_07e5913e.jpg` — sha `032da6f0adc307430a53a713b8f2523482c5efbf7b18a81b8989d19bc7790303`
 - Chưa đưa vào `05_episodes/ep011-noi-xau-ex/input/frames/` — chỉ đưa vào sau khi Richard duyệt frame, rồi mới map `first_frame` + SHA-256 vào `episode.yaml` và gen clip Veo 3.
 - Frame media-pipeline v1 (đã thay thế, KHÔNG dùng): `05_episodes/ep011-noi-xau-ex/input/frames/media-pipeline-v1-superseded/`.
+
+## 11. Frame ep026 'Về Muộn' — BẢN 10 SHOT CŨ (váy đỏ), đã bị thay thế tối 08/12
+
+Toàn bộ file frame/prompts/clip bản cũ đã chuyển vào `05_episodes/ep026-ve-muon/prep/before-r03/production/` sau khi Richard viết lại ep026 thành r03 mới 5 shot (My solo, váy trắng). Mục này chỉ còn là lịch sử.
+
+- Project EP026 (acc milo PRO): https://flow.google.com/project/9a3c3fb6-508d-4570-acb7-55a2a8a7c078. Sửa ảnh Nano Banana 2.1 trong Flow, frame sh010 1 edit từ ref mặt v002 + body v003 + 2 ref váy đỏ aff-0009 + mặt Báo, 0 credit.
+- 3 ref dùng lại qua picker từ EP025 Uploads (không upload mới): mặt v002, body v003, mặt Báo. 2 ref upload mới vào EP026: ep016-v002-copy5-mirror.png, aff0009-01-post.jpg (asset ID chưa ghi — bổ sung khi tra lại trên Flow).
+- Frame sh010 v1 (Richard DUYỆT 12:17 08/12): `05_episodes/ep026-ve-muon/prep/before-r03/production/input/frames/sh010-frame-v1.png` — sha `f1f33634641c62cda8abc2078318ca03e70de6dd40b1b9e0f135ec82e2544ea8`, 768×1376 PNG, 2,1MB, Flow asset `021f35b5-91ef-4147-8110-37c7639e10e0`.
+- Lưu ý frame: mặt cúi 3/4 (nốt ruồi không thấy), túi còn trên tay chưa chạm sàn, dấu sparkle trắng nhỏ ở sàn gần chân Báo — Richard duyệt kèm các lưu ý này.
+- sh020–sh100: prompt ảnh đã lập, sửa từ frame sh010 đã duyệt (khóa hành lang/cửa/đồng hồ/túi); đang làm, chưa duyệt, chưa gen clip.
+- sh020–sh090 v1 + sh100 v2 XONG 12:50, đã trình Richard duyệt (chưa duyệt). sh100 v1 REJECT (dấu AI cháy góc dưới phải trong file PNG — file giữ lại `prep/before-r03/production/input/frames/sh100-frame-v1-rejected-ai-badge.png`); v2 (sha `5bc0f1e1…`, asset `021f35b5…`) góc đã sạch, Bee tự soi crop phóng to. 9 frame v1 là version 2–10 của asset `8f837a82…` theo báo cáo worker 2 — mâu thuẫn với worker 3 (v2 nằm dưới asset sh010 `021f35b5…`); ghi cả hai theo báo cáo, file local + sha là chuẩn, lúc gen clip verify first frame bằng aHash như luật.
+- Richard DUYỆT 5 frame Chó 13:27 8/12 (sh020/sh040/sh060/sh080/sh100). 4 frame My v1 REJECT (mặt chưa giống tham chiếu) — đang gen lại v2 bằng cách đổi mặt từ đúng ảnh v002 (prompt kiểu ep024 v3, FIRST = frame v1, SECOND = mặt v002).
+- Đổi mặt v2 THẤT BẠI 14:38 (12 lần gen, Nano Banana giữ nguyên mặt v1). Richard CHỌN gen từ ảnh mặt v002 17:08 — đang gen 4 frame v3 (FIRST = mặt v002, SECOND = frame sh010 làm bối cảnh).
+- 4 frame v3 XONG 17:32 (sh050/sh070/sh090 tốt, đang chờ duyệt; sh030 v3 REJECT dấu AI cháy góc — đang gen lại v4).
+- sh030 v4 SẠCH 17:44 (góc đã verify không dấu AI); đã trình cả 4 frame My (sh030 v4 + sh050/sh070/sh090 v3) duyệt.
+- Richard 18:21: 'Mặt' — v3/v4 vẫn chưa giống tham chiếu. Chờ chọn hướng: thử từ ảnh body+face đã duyệt / Bee ghép mặt v002 bằng pipeline local / dùng ThaoMy002 gen thẳng clip.
+- Richard CHỌN thử từ ảnh body+face đã duyệt 19:23 — đang gen sh030 v5 + sh050/070/090 v4 (FIRST = ảnh body+face composite).
+- 4 frame mới XONG 19:40 (sh030 v5 0087e6be…; sh050 v4 a803296f…; sh070 v4 79e63d9f…; sh090 v4 9cd239e6…; asset 8f837a82…, history v31–v34). Góc đã verify không dấu AI; dấu sao trắng ✦ có trong file như frame sh010 đã duyệt (worker lại báo nhầm là overlay — lần 3). Mặt gần v002 hơn hẳn v3. Đã trình duyệt, chờ Richard.
+- Richard 20:04: sh070 + sh090 giống nhau (cùng cúi) — đang gen lại sh090 v5 ĐỨNG THẲNG, giữ sh070 cúi.
+- sh090 v5 về 20:10, đứng thẳng đúng ý nhưng DÍNH DẤU AI cháy trong file (lần 3 trong tập) — đã loại, đang gen lại sh090 v6 cùng prompt.
+- sh090 v6 XONG 20:14 (4eba8351…, history v37), góc đã verify SẠCH dấu AI, đứng thẳng khác hẳn sh070. Đã trình duyệt, chờ Richard.
+- Richard 20:28: sh070 DUYỆT, sh090 v6 REJECT (mặt nhìn kĩ vẫn không giống). sh030 v5 + sh050 v4 CHƯA được phán — đã hỏi lại. Chờ chọn hướng sửa sh090 (gen lại / Bee ghép mặt v002 / ThaoMy002 gen thẳng clip).
+- Richard CHỌN dùng ThaoMy002 gen thẳng clip sh090 20:28 — đang gen 1 clip 10cr (Frames-direct + nhân vật làm ref mặt, frame đầu = sh090 v6; nhân vật phải tạo lại trên acc milo). sh030/sh050 vẫn chưa phán — đã hỏi lại lần 2.
+- Clip sh090 take001 về 20:37 (8f26118a…, 7.93s, asset 82074e0a…) — REJECT: frame đầu lệch aHash 135/256 (áo len be + jean thay váy đỏ, hành lang khác), chữ giả cháy trên hình ('hồng thẹy', 'Đùi mặng xấu thưởi đội..'), đuôi clip có giọng lạ rất nhỏ 'subscribe kênh Ghiền Mì Gõ' (Whisper khuếch đại xác nhận). Thoại 6/6 từ 0–4.08s, mặt giống v002 ở mức tạm. ThaoMy002 đã tạo xong trên acc milo (754b388c…), dùng được cho lần gen lại. Chờ Richard chọn hướng tiếp.
+
+
+## 12. Frame ep026 r03 MỚI — váy trắng (08/12, đang chờ duyệt)
+
+- Project EP026 (acc milo PRO): https://flow.google.com/project/9a3c3fb6-508d-4570-acb7-55a2a8a7c078 (dùng lại project cũ, KHÔNG tạo mới; frame bản 10 shot cũ chỉ còn là lịch sử trong project). 5 frame v1 Nano Banana 2.1, 768×1376, 0 credit, về 23:44 08/12.
+- Ref: mặt v002 + living-room + mặt Báo dùng lại từ EP025 Uploads qua picker; body v003 dùng lại từ EP026; váy trắng upload file vào EP026 (project ep003 thuộc acc khác, không thấy trong picker của milo — trái chỉ dẫn cũ "không upload bản copy", asset ID chưa ghi).
+- sh010 v1 (sha 71567a36…, asset 79e9747d…), sh020 v1 (e13d9063…, 5848f206…), sh030 v1 (364c4eec…, 44742e05…), sh040 v1 (0da1753c…, 48202ed0… — attempt 2, attempt 1 cả 2 variant dính dấu AI, không tải), sh050 v1 (3a89d274…, f34cfd2c…). Góc dưới-phải cả 5 file đã verify trên disk: SẠCH dấu AI (chỉ còn dấu sao ✦ như mọi frame trước). Đang chờ Richard duyệt mặt từng frame trước gen clip.
