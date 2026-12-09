@@ -42,3 +42,19 @@ QC của Bee trên file: mặt đã xoay thẳng về máy cả 5 (mắt nhìn m
 ## 09/12/2026 — sh010 v3 thử xong (giữ góc 3/4, chỉ thay mặt) (Bee)
 
 v2 bị Richard reject 17:46 (mặt xoay về máy bị méo, không giống). Đổi cách: sh010 v3 làm từ v1 gốc, giữ nguyên góc 3/4 cúi xuống, chỉ thay mặt bằng mặt v002, không xoay — xong ngay lần đầu, 0cr, file input/frames/sh010-frame-v3.png (sha 979f9d8f…). QC của Bee: mặt nhìn tự nhiên, không méo, môi hồng nhạt + mặt dài hơn v1 (v1 son đỏ, mặt tròn hơn); đống đủ 4 món; góc trên phải sạch; vết sao góc dưới phải vẫn còn. 2 lưu ý: mắt My cúi gần như nhắm nên khó soi mắt; đầu Báo ngẩng lên nhìn My (v1 cúi xuống đống) — đổi nhỏ nhưng hợp cảnh phát hiện. Task thử lại sh060 v2 (cách xoay mặt cũ) đã dừng vì phương pháp đó bị reject — nếu Flow kịp gen 1 version thì cũng không dùng. CHỜ Richard xem mặt v3: đúng thì làm tiếp sh020/sh030/sh050/sh060 v3 cùng cách (sh040 không có mặt, giữ v2), sai thì dừng hẳn chờ hướng khác.
+
+## 09/12/2026 — 4 frame v3 về, sh020/sh030 sạch, sh050/sh060 thừa 1 món (Bee)
+
+18:25–18:36, 0cr/ảnh, cách v3 đã duyệt (giữ góc, chỉ thay mặt v002). File trong input/frames/ (sha khớp bản tải): sh020 v3 f8a1fe10…, sh030 v3 970affbf…, sh050 v3 080b8284…, sh060 v3 cfd8e0a8…. QC của Bee trên file (mặt do Richard quyết): mặt 4 shot nhất quán với sh010 v3, không méo; sh020/sh030 đống đủ 4 món, sạch. 2 lệch: (1) sh050 v3: gác cằm đúng, chỉ 1 dép rách, tay không chạm — NHƯNG tất trắng xuất hiện 2 chiếc (1 nằm dài + 1 vo tròn), đống thành 5 món (soi crop phóng to xác nhận, báo cáo worker ghi 'đủ 4' là sai); (2) sh060 v3: mặt giữ góc gần chính diện như v1, gác cằm đúng, chỉ 1 dép rách — NHƯNG trên thảm lòi thêm 1 chiếc dép xanh navy, đống thành 5 món. Vết sao góc dưới phải vẫn còn cả 4 (không xóa được bằng edit). CHỜ Richard: duyệt 4 cái này luôn, hay sửa tiếp 2 lỗi thừa món (1 lần sửa nhỏ mỗi cái, có rủi ro sửa lại làm hỏng mặt/gác cằm).
+
+## 09/12/2026 — sh020 v3 DUYỆT, 3 shot còn lại chưa ok (Bee)
+
+Richard duyệt sh020 v3 (tin nhắn 18:46) — đã ghi episode.yaml (first_frame v3, sha f8a1fe10…, asset 3e15da7c…) + commit/push 2190d40; sh020 v1 đã xóa local. sh030/sh050/sh060 CHƯA ok theo Richard — chưa rõ lỗi cụ thể ở sh030 (Bee thấy sạch); sh050 thừa 1 tất, sh060 thừa dép navy (đã biết). CHỜ Richard nói rõ chỗ chưa ok (mặt hay đống) rồi mới sửa tiếp. sh040 giữ v1, chưa trình riêng.
+
+## 09/12/2026 — Richard: gen lại 3 shot còn lại với máy đối diện My (Bee)
+
+18:47 Richard: 'Gen lại hoặc làm bối cảnh đối diện ThaoMy cho đỡ nhầm mặt' (sh030/sh050/sh060 vẫn chưa ok). Đang gen lại v4 cho 3 shot: máy quay đối diện My, mặt nhìn thẳng máy, dựng tươi từ ref v002 ngay từ đầu (KHÔNG xoay mặt từ frame 3/4 như v2 — cách đó đã méo). Giữ nguyên hành động + đống đúng 4 món + sh050/sh060 gác cằm 1 dép rách. sh040 (chỉ có chó) giữ v1, chưa trình riêng.
+
+## 09/12/2026 — 3 frame v4 về (máy đối diện), chờ duyệt (Bee)
+
+18:47–18:56, gen tươi 0cr/ảnh, dựng từ mặt v002 ngay từ đầu, máy đối diện My (không xoay mặt từ frame 3/4). File trong input/frames/ (sha khớp bản tải): sh030 v4 5df37126…, sh050 v4 9281aa53…, sh060 v4 b35f1c7d…. QC của Bee trên file (mặt do Richard quyết): mặt cả 3 nhìn thẳng máy, không méo, nhất quán với nhau; đống đủ 4 món cả 3; sh050/sh060 gác cằm đúng, chỉ 1 dép rách. Lưu ý: (1) sh030 v4 góc máy đổi hẳn sang đối diện (cửa sang phải, đống xếp thành hàng ngay ngắn trước mặt) — khác hẳn sh010/sh020 quay nghiêng, cắt sang sẽ thấy đổi góc; (2) sh050 v4 lược gỗ nằm rời dưới thảm, không nằm trong đống trên thảm; (3) vết sao trắng góc dưới phải vẫn còn ở sh030/sh050 (sh060 không thấy rõ). sh040 giữ v1, chưa trình riêng.
