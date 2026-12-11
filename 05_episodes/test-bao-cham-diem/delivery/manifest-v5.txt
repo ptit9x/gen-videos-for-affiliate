@@ -1,0 +1,146 @@
+Bao cham diem trai — single-angle test, master v5 (user feedback 06:35 11/12 + style pick 07:04 11/12)
+================================================================================
+Fixes vs v4, all four done: (1) My centered, (2) bigger title, (3) lowercase
+sentence-case captions, (4) caption style = white text, black outline, no box,
+whole sentence shown at once (user's pick "Chữ trắng viền đen, hiện cả câu").
+All native voice, no dubbing, no laugh track. v1/v2/v3/v4 NOT overwritten
+(SHAs re-verified below). Nothing published or scheduled.
+
+DELIVERABLES
+- delivery/master-v5.mp4 — 1080x1920, 30fps, H.264 yuv420p, AAC 48kHz, 30MB, 31.500s
+  sha256 3b95dcebe329e2c68c712f5fd5eca856e553cf871da9cf1c2d4fdf71a7f2ea47
+- delivery/master-v5.srt — identical content to v4 SRT (sha 37da1227dac110fe5c4fca768ac446cc2c07ed35d1a62155e6f72e29646fad95);
+  5 cues, sentence case, digits, Whisper segment spans, no title offset
+- edit5/master-nocap-v5.mp4 — uncaptioned assembly (concat filter output, NO title/captions)
+- edit5/captions-v5.ass — ASS caption file used for the burn
+- edit5/sheet-v5.png — 1fps contact sheet (32 frames)
+
+SOURCES — same 5 verified 1080p upscaled Flow downloads as v2/v3/v4 (all 1080x1920, 24fps, 7.85s),
+SHAs re-verified, identical to manifest-v2/v3/v4:
+- clip1 (54dcd243): sha 3ef8b000eb1d0dab1c445bc02a4afcc2994f7fcd1509e2a85bedcb57912195e7
+- clip2 (037baac2): sha 619f404aa83230dd72bfcc0b16020ed0ccb4708211dad5e3b052c2f38eb37e8a
+- clip3 (f2b6353f): sha b14de97e2db18dc854b364d0e9355fe707701f032f45d275527dcde1d4c1c5a9
+- clip4 (5fa2f0e8): sha 6923477b406e95780a1603ea9e138e49a069db00635d75b0170c3e2d59a766d5
+- clip5 (60e2a4f2): sha 2c8d67620817bea5c77706b9e8abcac2fec2f92c31a8325bbb1f242a16c70c6c
+
+1. CENTERING — MEASURED, not guessed
+- Face centre measured on full-res grid frames: clip1 t=2s face centre x~560
+  (face spans ~480-640, nose ~560); clips 2/3/5 at mid-trim: face centre x~560-565,
+  dog's nose also ~x560. Source frame centre is 540, so My sat ~20px right of
+  centre in the source — that is why symmetric crops (v3/v4) left her off-centre.
+- New crop x0 = 560 - 340 = 220, right edge 900. Output face centre verified on
+  the final master (t=1 frame with centre line drawn): the x=540 line passes
+  through the middle of her face (between eyes, nose bridge, mouth centre) and
+  through the dog's nose. Contact sheet confirms centring in all 32 frames.
+
+2. CROP — crop=680:1208:220:240 then scale 1080:1920 lanczos on every clip
+- Left cut 220, right cut 180 (right edge 900), top 240, bottom 1448.
+- Sparkle clearance: upper sparkle x930-985 (30px margin from edge 900), mid-right
+  sparkle x950-1070 (50px), lower sparkle y1700-1790 and Veo mark y1860-1900 are
+  below bottom 1448. No delogo attempted or needed.
+- Elbows: left elbow (viewer right) max x~870 -> 30px inside right edge, output
+  margin ~48px; right elbow min x~300 -> 80px inside left edge. Both elbows fully
+  in frame on the 1fps contact sheet.
+- Sharpness: 680px upscaled 1.59x (same as v4).
+
+3. TITLE — DEVIATION FROM THE BRIEF, with geometric proof
+- Brief/user suggestion: "crop bớt phần trên nhiều lên để chữ tiêu đề to hơn"
+  (crop MORE from the top so the title gets bigger). That is geometrically
+  incompatible with a bigger title above her hair: hair top is source y~400, so
+  more top crop pushes her head UP toward the frame edge and leaves NO wall band
+  for the title — e.g. top 380 leaves only 20 source px (~32 output px) above her
+  hair, while the title needs ~100px. Drawing the title pre-scale does not help
+  either (same overlap). So I did the opposite of the literal instruction and
+  REDUCED the top crop 340 -> 240, which pushes her head DOWN in the output
+  (hair top ~y254) and opens a clean wall band for the title. Visible outcome
+  achieved as the brief prioritised: big title, no overlap, hair intact.
+- Title: ffmpeg drawtext, DejaVu Sans Bold, fontsize 92, white, black border 3px
+  + black shadow, centred x=(w-text_w)/2, y=12, enable='lt(t,2)' (visible t<2s,
+  exactly 60 frames — v4's between(t,0,2) leaked the t=2.0 frame).
+- 92px not 100px: measured with PIL — "Báo chấm điểm trai" at 100px is 1096px
+  wide, wider than the 1080 frame; at 92px it is 1008px wide (36px margins).
+  Glyph height 85px. This is the largest size that fits on one line.
+- Verified: ~27,000 near-white pixels in top band y<130 at t=0,1; exactly 0 from
+  t=2 onward. Title sits in the wall band with a clear gap above her hair.
+
+4. CAPTIONS — new style, ASS subtitles filter (NOT Remotion)
+- Why ASS: Remotion BasicCaptions uppercases everything by default; ASS preserves
+  case exactly. Style: DejaVu Sans, 48px, Bold, white, BorderStyle=1 (outline),
+  Outline 2, Shadow 1, no box/background, Alignment 2 (bottom-centre),
+  MarginL/R 60, PlayResX=1080 / PlayResY=1920 (1:1, so FontSize is true pixels —
+  the repo lesson about PlayResY 384 scaling does not apply with explicit PlayRes).
+- Whole sentence per cue, shown for the full cue duration (not word pages):
+  1. 0.00-5.24 "Bạn trai tôi bị chó sa thải sau 15 phút phỏng vấn. Có biên bản hẳn hoi."
+  2. 5.40-11.88 "1, đến muộn 20 phút, bảo đường tắc. Báo check map, đường thoáng, trừ 20 điểm nói dối."
+  3. 12.07-18.41 "2, ngồi chỗ của Báo, uống nước bằng bát của Báo, còn chê nhạt. Trừ 30 điểm."
+  4. 18.57-24.85 "3, gọi Báo là con chó này, không gọi sếp. Trừ 50 điểm, còn âm điểm thái độ."
+  5. 25.07-31.45 "4, nó bảo chó ăn gì cũng được, rồi ăn hết gân bò. Không điểm, bênh thì nộp CV trước."
+  Timings = v3/v4 SRT (Whisper segment spans). SRT file = v4's file, byte-identical.
+- Position: MarginV 320 (raised from the first test value 200). At 200 the two
+  caption lines covered the dog's eyes and nose; at 320 they sit over the dog's
+  forehead/ears and My's hands, with the dog's eyes and nose fully visible and
+  My's face untouched. Still lower third (text bottom at y~1600/1920).
+  Longest cue (cue 2, 85 chars) wraps to 3 lines at 48px; the rest wrap to 2.
+
+TRIMS (same as v2/v3/v4; CRF 18, yuv420p, AAC 192k 48kHz, fps 30)
+- clip1: 0.35-5.75s -> 5.400s; clip2: 0.10-6.75s -> 6.667s; clip3: 0-6.50s -> 6.500s
+  (corrected trim kept — 4.5s would cut "Trừ ba mươi điểm."); clip4: 0-6.50s -> 6.500s;
+  clip5: 0.10-6.50s -> 6.400s. Sum of trims 31.467s.
+- Segment starts: clip1 0.000, clip2 5.400, clip3 12.066, clip4 18.566, clip5 25.066.
+
+ASSEMBLY
+- ffmpeg concat FILTER (not demuxer), hard cuts, 1080x1920, 30fps, H.264, AAC 48kHz.
+- Captions + title burned in ONE ffmpeg pass from the nocap master
+  (ass= filter, then drawtext); audio copied from nocap (no re-encode).
+- No loudnorm applied (not in task); master mean level not re-measured (v4: -16.0 dB,
+  same audio path).
+
+FIRST-PASS TRIM ERROR — caught by the duration check, fixed before render
+- The first trim run used input seeking (-ss before -i) with -t as if it were an
+  END time: t1 came out 5.766s (should be 5.400), t2 6.766s (6.667), t5 6.500s
+  (6.400) — nocap total 32.053s vs trim sum 31.467s (+0.586s). Re-did t1/t2/t5
+  with OUTPUT seeking (-ss/-to as source timestamps); durations then matched v4
+  exactly (5.400/6.667/6.400). Final drift 0.033s.
+
+WHISPER (timings reused from v2/v3, run on the same 2K trimmed clips)
+- One delivery per clip, word counts = script word counts (18/20/18/19/20), NO repeat,
+  NO subscribe outro in any clip. Caveats (same as v1-v4): Whisper ran with the script
+  as initial prompt (biased toward hearing the script) and base mishears tones; the
+  user must still judge by ear. Do NOT claim the audio is proven clean of repeats.
+
+QC — VERIFIED (all pass)
+- Duration: final 31.500s vs trim sum 31.467s (drift 0.033s). PASS.
+- A/V: video 31.467s vs audio 31.498s, diff 0.031s < 0.1s. PASS.
+- Brightness: 144.1-153.3 mean per second across all 32 seconds, no black frames.
+  (The 32nd tile of the 4x8 contact sheet is black padding — the sheet has 32 slots
+  for a 31.5s video; the t=31 frame itself is bright at 144.1.) PASS.
+- Title: visible t=0,1 only (60 frames), top-centre above her head, diacritics
+  correct, no overlap with hair. PASS.
+- Centring: face centre = frame centre (x=540 line through face/dog nose) on the
+  t=1 full-res check and visually on all 32 contact-sheet frames. PASS.
+- Captions: sentence case, digits present ("15", "20", "30", "50", "1,"-"4,"),
+  whole sentence visible, no box, on every clip; cue boundaries match the
+  contact sheet (cue 2 from t~6, cue 3 from t~12, cue 4 from t~19, cue 5 from
+  t~25). "Báo" reads as a name. PASS.
+- ELBOWS: both elbows fully in frame in all 32 contact-sheet frames. PASS.
+- Sparkles GONE — BY CROP ALONE, no delogo: right-edge band (x1000-1080) scan at
+  all 32 timestamps shows at most 55 near-white (>240) pixels, all clustered at
+  (x1049-1079, y1624-1646); 6x zoom of that region shows plain golden-fur texture
+  (a light fur highlight at the frame edge), NOT a 4-point sparkle and NOT the Veo
+  mark. No sparkle or Veo mark visible on the contact sheet. PASS.
+- Head/tail: first frame mid-speech with title + cue 1 caption; last frame (t=31)
+  My smiling at camera with cue 5 caption, no dead air, no ghost frame. PASS.
+- Ghost frames: clip2 ~7s and clip3 ~7s tails cut; none in final. PASS.
+
+QC — KNOWN / NOT FIXED (do not present as passing)
+- Clip5 mid-clip eyes-closed frame (~t=29-30s in the master, clip5 ~5s, My eyes
+  closed smiling) and a clip4 frame with eyes half-closed are in the master as
+  generated; not cut (single-angle continuity, no alternate take). Same as v1-v4.
+- The dog's body reaches the right frame edge at y~1100-1300 (source framing;
+  hindquarters cut, as approved).
+- Captions sit over the dog's forehead/ears and My's hands (see MarginV note
+  above) — the dog's eyes and nose stay visible, My's face untouched.
+- Title is 92px, not the ~100px target (100px text is 1096px wide > 1080 frame).
+
+NOT DONE
+- Nothing published or scheduled.

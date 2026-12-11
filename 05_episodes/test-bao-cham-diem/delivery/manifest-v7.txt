@@ -1,0 +1,170 @@
+Bao cham diem trai — single-angle test, master v7 (user feedback 09:57 + 10:02 11/12)
+================================================================================
+Three changes vs v6, all in this build:
+(1) Caption text "Không điểm" -> "0 điểm" (clip 5 line, digits rule) — on-screen
+    Boxed captions AND .srt. Spoken audio unchanged (she still says "Không điểm").
+(2) "trước" tail fix — user reported the final word "nộp CV trước" was clipped.
+    Clip5 trim extended 6.50s -> 6.90s (see measurement below).
+(3) Laugh track added at the very end (user request) — Track 1 only, once,
+    after the final punchline. Details below.
+All native voice, no dubbing. v1-v6 NOT overwritten (SHAs re-verified below).
+Nothing published or scheduled.
+
+DELIVERABLES
+- delivery/master-v7.mp4 — 1080x1920, 30fps, H.264 yuv420p, AAC 192k 48kHz stereo,
+  30MB, video 34.267s / audio 34.250s (A/V diff 0.017s)
+  sha256 5fb75853c5694957d4d0ef70a8a4d3c40513fe74d2e03420a88d7f9084cfe2f2
+- delivery/master-v7.srt — 5 cues, sentence case, digits; cues 1-4 byte-identical
+  to v6; cue 5 end updated 31.446 -> 31.866 (new clip5 segment end) and text
+  "Không điểm" -> "0 điểm"
+  sha256 20ddce0a2558d169c71891bbd17d00082e29a21bce507e36dc478793d5d1f800
+- edit7/master-nocap-v7.mp4 — uncaptioned assembly with extended clip5 (no title,
+  no captions, no laugh), video 31.900s / audio 31.904s
+  sha256 c5f7f920fd469aa5ee8eac5abab48b7f684e72329fa6ebef5ea6dab9833604ec
+- edit7/captions-v7.json — caption words used for the v7 render (90 words)
+  sha256 d9b234de97fbe29e01e00603ee9ef78d7d26cf2ef4c3d2ffc398c751b7d25452
+- edit7/sheet-v7.png — 1fps contact sheet (35 frames, t=0..34)
+
+SOURCES — same 5 verified 1080p upscaled Flow downloads as v2/v3/v4/v5/v6
+(all 1080x1920, 24fps, 7.85s), SHAs identical to manifest-v2/v3/v4/v5/v6:
+- clip1 (54dcd243): sha 3ef8b000eb1d0dab1c445bc02a4afcc2994f7fcd1509e2a85bedcb57912195e7
+- clip2 (037baac2): sha 619f404aa83230dd72bfcc0b16020ed0ccb4708211dad5e3b052c2f38eb37e8a
+- clip3 (f2b6353f): sha b14de97e2db18dc854b364d0e9355fe707701f032f45d275527dcde1d4c1c5a9
+- clip4 (5fa2f0e8): sha 6923477b406e95780a1603ea9e138e49a069db00635d75b0170c3e2d59a766d5
+- clip5 (60e2a4f2): sha 2c8d67620817bea5c77706b9e8abcac2fec2f92c31a8325bbb1f242a16c70c6c
+
+(1) CAPTION CHANGE — "Không điểm" -> "0 điểm"
+- edit7/captions-v7.json = remotion/public/captions-v3.json (90 words, merged-number
+  timings, no title offset) with the single token "Không" -> "0", same timing span
+  28906-29266ms (frames 867-878). Verified: only one "Không" in the file; the diff
+  vs captions-v3.json is exactly that one token.
+- The page is ["0", "điểm,", "bênh"] (frames 867-912). Smoke-rendered frames 860-885
+  first and inspected frame 870: "0 điểm, bênh" with "0" in the yellow box, sentence
+  case, no "Không" anywhere. Then rendered the full chunks.
+
+(2) "TRƯỚC" TAIL FIX — measurement and new trim
+- Diagnosis confirmed by fine RMS (0.05s bins) on the 2K clip5 audio: speech is
+  still loud in the 6.45-6.50s bin (-12.9 dB); energy collapses at 6.50s (-34.4 dB)
+  and falls to the room-tone floor -43 to -47 dB by 6.60-6.80s. Whisper puts the end
+  of "trước" at 6.380s clip-local (31.446s master), so the old 6.50s trim left only
+  ~20ms after the last loud bin — the final vowel decay was cut off.
+- New clip5 trim: 0.10-6.90s -> 6.800s (was 0.10-6.50s -> 6.400s), +0.40s. Word ends
+  ~6.48s; tail is 0.42s of room tone (small -31 to -35 dB bumps at 6.85-7.00s are
+  ambient noise, not speech).
+- Tail frame at 6.90s verified clean on the cropped output: My smiling at camera,
+  eyes open, both hands on Bao's head, Bao's eyes/nose visible, no ghost, no wider
+  shot, no sparkle. This frame is also the frozen frame held under the laugh.
+- New trims: clip1 0.35-5.75s (5.400s), clip2 0.10-6.75s (6.667s), clip3 0-6.50s
+  (6.500s, corrected trim kept), clip4 0-6.50s (6.500s), clip5 0.10-6.90s (6.800s).
+  Sum of trims 31.867s. Segment starts: clip1 0.000, clip2 5.400, clip3 12.066,
+  clip4 18.566, clip5 25.066; clip5 segment ends 31.866s (nocap format 31.904s,
+  drift 0.037s, under the 0.1s flag).
+- SRT cue 5 end updated to the new segment end: 25.066 -> 31.866.
+
+(3) LAUGH TRACK — final laugh only
+- File: ~/workspace/laugh-sfx/final/laugh-track-1-ccby.mp3 — Track 1, 2.100s, mono,
+  48kHz, 51,885 bytes. The standard episode closer used for ep001. CC BY
+  LittleRainySeasons — ATTRIBUTION REQUIRED when posting (note it in the caption
+  / credits; not burned into the video).
+- Laugh waveform: natural attack (first 0.2s ramps -55 to -43 dB), peak -9 to -12 dB
+  at 0.4-1.2s, decays to -30 to -37 dB in the last 0.3s — NO hard end, so NO fade
+  was applied (per task: fade only if the file has a hard end).
+- Placement: dialogue video ends 31.900s (frame 957); 0.25s gap of silence; laugh
+  starts 32.150s, ends 34.250s. Only ONE laugh, at the very end — no laughs after
+  the other clips.
+- Video under the laugh: the last frame (clip5 6.90s, My smiling at camera) is
+  FROZEN and held from 31.900s to the end (71 frames, 2.367s). No black tail.
+- Verified by waveform on the final master: dialogue audible through 31.4s
+  (-16.5 dB), -45.2 dB at 31.60s (word ended), near-silence 31.90-32.10s
+  (-88.8 / -62.4 dB), laugh ramps in at 32.20s (-30.2 dB), loud 32.30-33.50s
+  (-22 to -14 dB), decays to -41.1 dB at 34.20s. NO overlap with "trước". PASS.
+
+KEPT FROM v6, UNCHANGED
+- Crop: crop=680:1208:220:240 then scale 1080:1920 lanczos on every clip (My centered,
+  face centre x≈560 source; left cut 220, right cut 180, right edge 900, top 240,
+  bottom 1448). Both elbows fully in frame.
+- Title: ffmpeg drawtext, DejaVu Sans Bold 92px, white, black border 3px + black
+  shadow, centred x=(w-text_w)/2, y=12, enable='lt(t,2)' — visible t<2s, exactly
+  60 frames.
+- Captions: Remotion BasicCaptions "Boxed" (3-word pages, yellow #FFD400 highlight),
+  textTransform 'none' in remotion/src/styles/Boxed.tsx (v6 sentence-case fix, NOT
+  reverted). Word timings reused from captions-v3.json (+ the "0" token swap).
+- Native voice, no dubbing.
+
+RENDER NOTES (v7)
+- Chunks rendered with Remotion (Boxed composition, 1 worker, muted): c0 (frames
+  0-286), c287 (287-573), c574 (574-860) from the OLD nocap inputs, then the
+  background render job was SIGTERM-killed during chunk c861 (after ~8.7 min; cause
+  unknown, no partial file left). Re-rendered frames 861-956 as ONE 96-frame chunk
+  (edit7/c861.mp4) from the NEW nocap inputs. Reuse is valid: frames 0-944 are
+  byte-identical between the old and new nocap (the clip5 extension only adds
+  frames after 944), and captions are identical except the "0" token.
+- New composition: 957 frames (meta duration 31.904s). Chunks: 287+287+287+96 = 957.
+- Assembly: ffmpeg concat FILTER (not demuxer) of the 4 Remotion chunks + the
+  71-frame frozen-tail clip (video only), title drawtext in the same pass; audio =
+  dialogue from edit7/master-nocap-v7.mp4 mixed (amix, normalize=0) with the laugh
+  delayed adelay=32150:all=1 (both-channel form per the adelay lesson; the laugh is
+  mono). libx264 CRF 18, yuv420p, AAC 192k 48kHz stereo, 30fps.
+- Note: output -t 34.25 did not trim the final video frame (a frame starting at
+  34.233s is included), so the file is 34.267s video / 34.250s audio instead of
+  exactly 34.250s. Diff 0.017s, immaterial; reported as measured.
+- remotion/public/ inputs (cut.mp4, meta.json, captions.json) were RESTORED to the
+  v2 state after the render (verified: captions.json == backup, 95 words;
+  cut.mp4 33.504s; meta.json 33.504). v7 inputs preserved in edit7/ +
+  remotion/public/captions-v3.json (unchanged).
+
+WHISPER (timings reused from v2/v3, run on the same 2K trimmed clips)
+- One delivery per clip, word counts = script word counts (18/20/18/19/20), NO repeat,
+  NO subscribe outro in any clip. Caveats (same as v1-v6): Whisper ran with the script
+  as initial prompt (biased toward hearing the script) and base mishears tones; the user
+  must still judge by ear. Do NOT claim the audio is proven clean of repeats.
+
+QC — VERIFIED (all pass)
+- Duration: final video 34.267s / audio 34.250s (content 31.900s + frozen tail 2.367s;
+  audio = dialogue 31.904s + 0.246s gap + laugh 2.100s). A/V diff 0.017s < 0.1s. PASS.
+- Trim sum 31.867s vs nocap format 31.904s (drift 0.037s). PASS.
+- Brightness: 139.6-149.1 mean per second across all 35 seconds, no black frames.
+  (The half-black look of the last tile on the 7x5 contact sheet is a tile-layout
+  artefact: direct grabs at t=32/33/34/34.2 are identical full frames, mean 141.9.)
+  PASS.
+- Title: ~27,000 near-white pixels in top band y<130 at t=0,1; exactly 0 from t=2
+  onward (exactly 60 frames). Top-centre above her head, diacritics correct, no
+  overlap with hair. PASS.
+- Contact sheet 1fps (35 frames, edit7/sheet-v7.png): Boxed captions visible on
+  EVERY clip in sentence case; "0 điểm, bênh" page visible at t=29 with "0" in the
+  yellow box; "trước." at t=31; digits 15/1,/20/2,/30/3,/50/4, all present; "Báo"
+  reads as a name. Frozen smiling frame held t=32,33,34 with NO captions. PASS.
+- "trước" fully audible: waveform shows speech through ~31.6s and silence after;
+  the extended tail gives 0.42s of room tone after the word. PASS.
+- Laugh placement: starts 32.150s, ends 34.250s, no overlap with dialogue. PASS.
+- Centring: face centre = frame centre (v5 measurement, same crop/nocap). PASS.
+- Elbows: both elbows fully in frame on all contact-sheet frames. PASS.
+- Sparkles GONE — by crop alone, no delogo: right-edge band (x1000-1080) scan at all
+  35 integer timestamps shows 1089 near-white pixels at t=0,1 ONLY (the title text
+  reaching x~1044 in the top band) and 0 at t>=2 under the min-channel >235
+  threshold. No sparkle or Veo mark visible on the contact sheet. PASS.
+- Head/tail: first frame mid-speech with title + caption "Bạn trai tôi"; last frame
+  (t=34) the frozen smiling frame with the laugh decaying, no dead air before the
+  laugh gap, no ghost frame. PASS.
+- Ghost frames: clip2 ~7s and clip3 ~7s tails cut; none in final. PASS.
+- v1-v6 SHAs re-verified, all match their manifests (v1 5863f9b3…, v2 cbdccd1b…,
+  v3 dae241e6…, v4 5296f57c…, v5 3b95dceb…, v6 60617e14…). Nothing overwritten. PASS.
+
+QC — KNOWN / NOT FIXED (do not present as passing)
+- Clip5 mid-clip eyes-closed frame (~t=29-30s in the master, clip5 ~5s, My eyes closed
+  smiling) and a clip4 frame with eyes half-closed are in the master as generated;
+  not cut (single-angle continuity, no alternate take). Same as v1-v6.
+- The dog's body reaches the right frame edge at y~1100-1300 (source framing;
+  hindquarters cut, as approved).
+- Boxed captions sit over the dog's forehead/ears in most frames (the Boxed position,
+  same as v3/v4/v6) — the 3-word pages are small, so the dog's eyes and nose stay
+  visible; this is the style the user asked back for in v6.
+- Title is 92px, not ~100px (100px text is 1096px wide > 1080 frame).
+- The laugh is the file's own natural ending (no fade); its last 0.3s is quiet
+  (-30 to -37 dB) but not silent.
+- The video is 17ms longer than the 34.250s audio (see render note above).
+
+NOT DONE
+- Nothing published or scheduled.
+- Attribution for the laugh track (CC BY LittleRainySeasons) is NOT in the video;
+  it must go in the caption/credits when posting.

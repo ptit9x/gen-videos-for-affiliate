@@ -1,0 +1,110 @@
+Bao cham diem trai — single-angle test, master v2 (TRUE 2K)
+===============================================================
+Date: 2026-12-10. All native voice, no dubbing, no laugh track (not approved for this test).
+Title card 2s "BÁO CHẤM ĐIỂM TRAI" at the very start, then the 5 clips.
+Master v1 files NOT overwritten (delivery/master-v1.mp4/.srt/manifest.txt intact).
+
+DELIVERABLES
+- delivery/master-v2.mp4 — 1080x1920, 30fps, H.264 yuv420p, AAC 48kHz, 25.5MB, 33.50s
+  sha256 cbdccd1ba6371ac9effe007dd7a592a03779655b6cf8520749ef2a92b56dffb3
+- delivery/master-v2.srt — 5 cues, one per clip, script text, timings = Whisper segment spans +2s title offset
+  (title card has NO cue — stated, not an omission)
+- edit2/master-nocap-v2.mp4 — uncaptioned assembly (concat filter output, incl. title)
+- remotion/public/captions.json — 95 words, script text + faster-whisper base word timings (+2000ms)
+  (v1 remotion public files backed up to remotion/public-v1/)
+
+SOURCES — 1080p upscaled Flow downloads (all verified 1080x1920, 24fps, 7.85s), copies in src2/, originals untouched
+- clip1 (54dcd243): browser-download-20261210T132009.493598001Z-0-Woman_speaking_to_camera_with_2cdefd3d_1080p.mp4
+  sha 3ef8b000eb1d0dab1c445bc02a4afcc2994f7fcd1509e2a85bedcb57912195e7
+- clip2 (037baac2): browser-download-20261210T133233.931496074Z-1-Woman_speaking_with_dog_on_f128badb_1080p.mp4
+  sha 619f404aa83230dd72bfcc0b16020ed0ccb4708211dad5e3b052c2f38eb37e8a
+- clip3 (f2b6353f): browser-download-20261210T134456.409456526Z-2-Woman_petting_dog_on_sofa_140fe379_1080p.mp4
+  sha b14de97e2db18dc854b364d0e9355fe707701f032f45d275527dcde1d4c1c5a9
+- clip4 (5fa2f0e8): browser-download-20261210T135709.983412191Z-3-Woman_holding_golden_retriever_o__87a87289_1080p.mp4
+  sha 6923477b406e95780a1603ea9e138e49a069db00635d75b0170c3e2d59a766d5
+- clip5 (60e2a4f2): browser-download-20261210T140931.408024397Z-4-Woman_speaking_with_dog_on_04d813a8_1080p.mp4
+  sha 2c8d67620817bea5c77706b9e8abcac2fec2f92c31a8325bbb1f242a16c70c6c
+
+TITLE CARD
+- edit2/title-2s.mp4 — ffmpeg lavfi color #141414 1080x1920 30fps, drawtext DejaVu Sans Bold 82px
+  "BÁO CHẤM ĐIỂM TRAI", white, centered, silent (anullsrc) audio, exactly 2.000s. Frame verified visually.
+
+SPARKLE MEASUREMENT (on the 2K files, before crop)
+- Main lower-right sparkle: leftmost extent x=856 (clip5, bright core >232, t=2.0; x856-935, y1703-1785).
+  Faint sparkle in clips 1-4 at same spot, left edge ~860 (visual, below the 242 threshold).
+- Clip5 extra sparkles (2K only, flicker): mid-right x964-1061 y1480-1598; upper-right x~975 y~540;
+  tiny upper-right x978 y678. All x>=856.
+- "Veo" watermark bottom-right, y~1870, x~1020-1070.
+- Dog nose/head bottom (dark pixels): y max 1476-1480; chin fur ~1440-1450. Dress hem/shins and dog
+  hind paws extend to the right/bottom edges (cut is user-approved).
+
+CROP (aggressive, user-approved even if it cuts Bao's hind paws and My's dress hem/shins)
+- crop=840:1493:0:0 then scale 1080:1920 lanczos, applied to every clip before concat.
+  Right edge 840 is 16px left of the leftmost measured sparkle (x=856); bottom 1493 keeps the dog's
+  nose/chin (y<=1480). My's face/torso and Bao's head/body (front) stay in frame; Bao's hindquarters
+  and hind paws, My's shins/feet and dress hem are cut — as approved.
+- No delogo/boxblur attempted (repo lesson 2026-12-06: it left worse streaks; task authorised crop only).
+
+TRIMS (re-measured on the 2K files — RMS gaps match the 720p profiles exactly; 7.85s vs 7.93s is tail only)
+- clip1: 0.35-5.75s → t1.mp4 5.400s (speech 0.5-3.75, gap, 4.25-5.5, silence after 5.75)
+- clip2: 0.10-6.75s → t2.mp4 6.666s (speech 0.25-6.75, silence after 6.75; ghost frame ~7s cut)
+- clip3: 0-6.50s → t3.mp4 6.500s — CORRECTED trim kept (4.5s would cut off "Trừ ba mươi điểm.",
+  spoken 5.5-6.25s; Whisper confirms)
+- clip4: 0-6.50s → t4.mp4 6.500s (speech 0.5-3.25, gap, 4.0-6.5, silence after 6.5)
+- clip5: 0.10-6.50s → t5.mp4 6.400s (speech 0.25-3.5, gap, 4.0-4.75, gap, 5.0-6.5, silence after 6.5)
+- All re-encoded libx264 CRF 18, yuv420p, AAC 192k 48kHz, fps 30.
+- Segment starts in master: title 0.000, clip1 2.000, clip2 7.400, clip3 14.066, clip4 20.566, clip5 27.066.
+  Sum of segments 33.466s; nocap format duration 33.504s (drift 0.038s, under 0.1s flag).
+
+CAPTIONS
+- Method: Remotion BasicCaptions "Boxed" (3-word pages, yellow highlight on active word),
+  rendered in 4 chunks of <=287 frames (0-286, 287-573, 574-860, 861-1004), 1 worker, muted,
+  video parts joined with concat filter, audio muxed back from the nocap master. (NOT ffmpeg drawtext.)
+  Title prop left empty in Remotion (the title card is a separate video segment, not an overlay).
+- Caption text: script lines (never transcript). Word timings: faster-whisper base
+  (local model ~/MoneyPrinterTurbo/models/whisper-base — passed by path; the default "base" id
+  fails to load here because hf_hub/httpx chokes on the [::1] entry in NO_PROXY) on the trimmed
+  clips, script as initial prompt, script words aligned in order, +2000ms title offset. 95 words total.
+- SRT cues use the same 5 script lines with Whisper segment spans +2000ms.
+
+ASSEMBLY
+- ffmpeg concat FILTER (not demuxer), hard cuts, 1080x1920, 30fps, H.264, AAC 48kHz.
+- No loudnorm applied (not in task); native Veo levels, master mean -16.3 dB (same as nocap).
+
+WHISPER (on the 2K trimmed clips)
+- One delivery per clip, word counts = script word counts (18/20/18/19/20), NO repeat, NO subscribe
+  outro in any clip. Segment ends: 5.24 / 6.48 / 6.34 / 6.28 / 6.38s.
+- Caveats (same as v1): Whisper ran with the script as initial prompt (biased toward hearing the
+  script) and base mishears tones ("Báo" as "Bảo", "tắc" as "tắt"); the user must still judge by ear.
+  Do NOT claim the audio is proven clean of repeats.
+
+QC — VERIFIED (all pass)
+- Duration: final 33.500s vs segment sum 33.466s (nocap format 33.504s, drift 0.038s). PASS.
+- A/V: video 33.500s vs audio 33.493s, diff 0.007s < 0.1s. PASS.
+- Brightness: seconds 0-1 mean 6.4 (the dark title card, BY DESIGN); content seconds 2-33 mean
+  157.9-165.5, no black frames in content. PASS.
+- Contact sheet 1fps (34 frames): title card shows exactly 2s (frames 0-1), no captions on title;
+  Boxed captions visible on EVERY clip, all 5 script lines present, highlight tracks speech. PASS.
+- Sparkles GONE: full-res visual check of cropped frames at the worst timestamps (clip5 t=1,2,3,6;
+  clip1/2 t=2) — no sparkle, no Veo mark. Targeted scan of the final master: ZERO near-white
+  (>240) pixels in the right-edge band (x1000-1080, y100-1450, where any surviving sliver would sit)
+  at 27 sampled timestamps across the whole content. PASS.
+- "Veo" watermark: gone in every checked frame (cropped out). PASS.
+- Head/tail: first frame title card; t=2.5 clip1 mid-speech with caption "BẠN TRAI TÔI"; last frame
+  (t=33) My smiling at camera with caption "THÌ NỘP CV", no dead air, no ghost frame. PASS.
+- Ghost frames: clip2 ~7s and clip3 ~7s tails cut; none in final. PASS.
+- One earlier "tiny speck" sighting on the wall (crop-c5-t3 at ~x280 y502) did NOT reproduce: two
+  zoomed crops of that exact region (clip5 t=2 and t=3, clip1 t=2) show clean wall. Treated as a
+  downscale-preview artefact, not a real mark. The 1fps contact sheet shows no speck there either.
+
+QC — KNOWN / NOT FIXED (do not present as passing)
+- Clip5 mid-clip eyes-closed frame (~t=29-30s in master, clip5 ~5s, My eyes closed smiling) and a
+  clip4 frame with eyes half-closed are in the master as generated; not cut (single-angle continuity,
+  no alternate take). Same as v1.
+- A faint 1px vertical line at the extreme left edge (x=5) of some source frames was seen in the
+  pre-crop >242 scan; the crop starts at x=0 so it is technically kept, but it is 1px wide at the
+  frame edge and invisible at normal viewing (not visible on the 1fps contact sheet). Not verified
+  frame-by-frame in the final master; noted, not hidden.
+
+NOT DONE
+- Nothing published or scheduled.

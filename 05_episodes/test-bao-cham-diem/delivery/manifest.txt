@@ -1,0 +1,92 @@
+Bao cham diem trai — single-angle test, master v1
+==================================================
+Date: 2026-12-10. All native voice, no dubbing, no laugh track (not approved for this test).
+
+DELIVERABLES
+- delivery/master-v1.mp4 — 1080x1920, 30fps, H.264 yuv420p, AAC 48kHz, 19MB
+- delivery/master-v1.srt — 5 cues, one per clip, script text, timings = Whisper word spans
+- edit/master-nocap.mp4 — uncaptioned assembly (concat filter output)
+- remotion/public/captions.json — 95 words, script text + faster-whisper base word timings
+
+SOURCES (copies in src/, originals untouched)
+- clip1: browser-download-20261210T092943.329784876Z-1-Woman_speaking_to_camera_with_2cdefd3d.mp4
+  sha 6caa6dbef827056d30356ddc6ed95bc77f493c75d2660de3c79df814e41bd16d
+- clip2: browser-download-20261210T093436.352050400Z-2-Woman_speaking_with_dog_on_f128badb.mp4
+  sha 5215d48bb429ebe195a3bd713fe8ade96ed5dc03a15e44f306acab6a5823ac49
+- clip3: browser-download-20261210T094102.135051374Z-3-Woman_petting_dog_on_sofa_140fe379.mp4 (ORIGINAL 7.93s)
+  sha 1ba281d5c30e868a91538dd11883826c2e90a04950acf92bfa6053cdccc1709c
+  (src/clip3.mp4 was the pre-trimmed 4.5s copy, sha 476e7d0c56cb689705e29afd9c97f4faa0c7c5dc26ee7682b82f060847d6e8b2)
+- clip4: clip4-trim-6.5s.mp4
+  sha c7e2f306450c1be7f6d024716a6ea5c3bf5505dd3039abd7b43884d2bee349ad
+- clip5: browser-download-20261210T101738.000900089Z-0-Woman_speaking_with_dog_on_04d813a8.mp4
+  sha ad7bcf092d18466fbf838cad2f213f24743791fec65d72395f81cb6f10c515d9
+
+TRIMS (all re-encoded libx264 CRF 18, yuv420p, AAC 192k 48kHz)
+- clip1: 0.35-5.75s = 5.433s (leading 0.5s silence cut to 0.15s head; tail silence after 5.75s cut)
+- clip2: 0.10-6.75s = 6.700s (0.15s head; ghost frame at ~7s cut)
+- clip3: 0-6.50s = 6.500s — CORRECTION vs task (see below)
+- clip4: 0-6.50s = 6.506s (as delivered)
+- clip5: 0.10-6.50s = 6.433s (0.15s head; silence after 6.5s cut)
+- Sum of trims 31.572s; nocap master format duration 31.566s (drift 0.006s); final master video 31.533s / audio 31.461s (A/V diff 0.072s, under 0.1s flag)
+
+CLIP3 TRIM CORRECTION (deviation from task, with evidence)
+- Task said use the pre-trimmed 4.5s clip3 as-is. Whisper base (word timestamps, run on the disk files)
+  shows the 4.5s cut ENDS the line at "còn chê nhạt." (last word 4.10s) and the punchline clause
+  "Trừ ba mươi điểm." is spoken at 4.50s ("Trừ"), 5.72s ("30"), 6.00s ("điểm") in the original
+  7.93s file — i.e. the 4.5s trim cut off the punchline. The tail contains NO subscribe outro
+  and NO repeat (Whisper no-prompt on 4.5-7.93s: only "trừ 30 điểm"). So clip3 was re-trimmed
+  from the ORIGINAL to 0-6.50s. Frame at 6.4s verified clean (no ghost, My facing camera).
+  The 4.5s pre-trim is kept in src/ for reference.
+
+CROP
+- crop=700:1244:10:0 then scale 1080:1920 lanczos, applied to every clip before concat.
+- Removes the small "Veo" watermark (bottom-right corner, y~1255-1278 in 720x1280). Verified gone
+  in first frame, last frame and full 1fps contact sheet.
+- Does NOT remove the white AI sparkle marks (see QC failure below).
+
+CAPTIONS
+- Method: Remotion BasicCaptions "Boxed" (3-word pages, yellow highlight on active word),
+  rendered in 4 chunks of <=287 frames (0-279, 280-559, 560-839, 840-945), 1 worker, muted,
+  video parts joined with concat filter, audio muxed back from the nocap master.
+  (NOT ffmpeg drawtext — Remotion worked.)
+- Caption text: script lines (never transcript). Word timings: faster-whisper base on the trimmed
+  clips (venv ~/MoneyPrinterTurbo/.venv, model whisper-base), script words aligned in order.
+  95 words total. SRT cues use the same 5 script lines with Whisper segment spans.
+
+ASSEMBLY
+- ffmpeg concat FILTER (not demuxer), hard cuts, 1080x1920, 30fps, H.264, AAC 48kHz.
+- No loudnorm applied (not in task); native Veo levels, clip means -15.9 to -18.6 dB.
+
+QC — VERIFIED
+- Duration: final 31.533s vs trim sum 31.572s (nocap format 31.566s, drift 0.006s). PASS.
+- A/V: video 31.533s vs audio 31.461s, diff 0.072s < 0.1s. PASS.
+- Brightness: 155.6-160.1 mean per second across all 32 seconds, no black frames. PASS.
+- Contact sheet 1fps (32 frames): Boxed captions visible on every clip, all 5 script lines present,
+  word highlight tracks speech. PASS.
+- Head/tail: first frame mid-speech with caption "BẠN TRAI TÔI", last frame "TRƯỚC." with My smiling
+  at camera, no dead air, no ghost frame. PASS.
+- "Veo" watermark: gone in every checked frame. PASS.
+- Ghost frames: clip2 ~7s and clip3 ~7s tails cut; none in final. PASS.
+
+QC — FAILED / UNVERIFIED (do not present as passing)
+- WHITE AI SPARKLES REMAIN. A small white 4-point sparkle is visible in most frames at lower right
+  (720x1280 coords approx x 625-700, y 990-1180; in 1080x1920 approx x 950-1080, y 1500-1820),
+  plus a fainter one upper right in some clip5 frames and a tiny one top-left in clip5 t=2s.
+  Why not cropped: the sparkles flicker and move between clips/frames (clip5 shows two at different
+  spots/times), and a fixed 9:16 crop removing the main lower-right sparkle (x>=625) would cut
+  Bao's hindquarters/hind paw at the right frame edge (dog body extends to x~720) and My's
+  dress hem/shins (bottom crop to y<=1130). Per the task, this is reported, not guessed.
+  A delogo/boxblur pass was NOT attempted (repo lesson 2026-12-06: it left worse streaks on fur;
+  task authorised crop only).
+- DIALOGUE REPEATS / OUTRO — corrected by Whisper, ear still decider: faster-whisper base on the
+  disk files finds ONE delivery per clip (word counts = script word counts: 18/20/18/19/20) and
+  NO subscribe outro in any clip. The Flow player-transcript "repeats" and clip3's reported
+  subscribe outro were player-loop artefacts / misreads, NOT in the files. Caveats: Whisper was
+  run with the script as initial prompt (biased toward hearing the script) and base model mishears
+  tones (e.g. "Báo" as "Bảo", "tắc" as "tắt"); the user must still judge by ear. Do NOT claim
+  the audio is proven clean of repeats.
+- Clip5 mid-clip eyes-closed frame (~5s, My eyes closed smiling) and clip4 frame with eyes
+  half-closed are in the master as generated; not cut (single-angle continuity, no alternate take).
+
+NOT DONE
+- Nothing published or scheduled.

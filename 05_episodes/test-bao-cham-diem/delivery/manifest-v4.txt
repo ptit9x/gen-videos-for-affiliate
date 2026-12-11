@@ -1,0 +1,109 @@
+Bao cham diem trai — single-angle test, master v4 (user feedback 22:26 10/12)
+================================================================================
+User: "crop lại giữ khuỷu tay phải nữa" — re-crop to keep the elbow v3 clipped
+(her left elbow, viewer-right side). All native voice, no dubbing, no laugh track.
+Master v1/v2/v3 files NOT overwritten (SHAs re-verified below).
+
+DELIVERABLES
+- delivery/master-v4.mp4 — 1080x1920, 30fps, H.264 yuv420p, AAC 48kHz, 28MB, 31.509s
+  sha256 5296f57c7a5f4cb7346a5b81b85e3295823c20c44635e10ca9e0d3ff83f6e5be
+- delivery/master-v4.srt — same 5 digit lines + timings as v3 (identical timeline)
+- edit4/master-nocap-v4.mp4 — uncaptioned assembly (concat filter output, NO title overlay)
+- remotion/public/captions-v3.json — 90 words, digit text, faster-whisper base word timings
+- Remotion public/ inputs were RESTORED to v2 state after the render (same convention as v3).
+
+SOURCES — same 5 verified 1080p upscaled Flow downloads as v2/v3 (all 1080x1920, 24fps, 7.85s),
+SHAs re-verified, identical to manifest-v2/v3:
+- clip1 (54dcd243): sha 3ef8b000eb1d0dab1c445bc02a4afcc2994f7fcd1509e2a85bedcb57912195e7
+- clip2 (037baac2): sha 619f404aa83230dd72bfcc0b16020ed0ccb4708211dad5e3b052c2f38eb37e8a
+- clip3 (f2b6353f): sha b14de97e2db18dc854b364d0e9355fe707701f032f45d275527dcde1d4c1c5a9
+- clip4 (5fa2f0e8): sha 6923477b406e95780a1603ea9e138e49a069db00635d75b0170c3e2d59a766d5
+- clip5 (60e2a4f2): sha 2c8d67620817bea5c77706b9e8abcac2fec2f92c31a8325bbb1f242a16c70c6c
+
+MEASUREMENTS (on the 2K files, 1fps frames inside the trim ranges, full-res grid crops)
+- Left elbow (viewer right): max x ~870, y ~1030-1090 — worst frames clip1-01,
+  clip2-01, clip3-03, clip5-03 all 855-870. Right elbow (viewer left) stays in with
+  left cut 240 (v3) and even more so with 200.
+- Sparkles (source 1080x1920 coords):
+  * lower sparkle: extent x~838-920, y~1700-1790 (centre ~880,1745) — clips 1-4 + clip5
+  * mid-right sparkle (clip5 f3 only): x~950-1070, y~1470-1600
+  * upper sparkle (clip5 f2 only): x~930-985, y~620-700
+  * "Veo" watermark: x~1010-1070, y~1860-1900
+- VERDICT: no crop can keep the elbow (x<=870) AND exclude the lower sparkle by X
+  alone (sparkle left edge 838 < 870) — BUT the lower sparkle sits at y1700-1790,
+  below any 9:16 crop bottom that keeps hair (y~400) + Bao's nose (y~1228). So a
+  wider symmetric crop DOES keep both elbows and exclude every sparkle:
+  right edge 880 clears the upper (x930+, 50px margin) and mid (x950+, 70px margin)
+  sparkles by X; bottom 1548 clears the lower sparkle (y1700+) and the Veo mark by Y.
+
+CROP — SYMMETRIC, wider than v3 (NO delogo needed, NO delogo attempted)
+- Applied: crop=680:1208:200:340 then scale 1080:1920 lanczos on every clip.
+  Left cut 200 = right cut 200 (right edge 880), width 680, height 1208 (9:16).
+  Top 340 (not 350: gives the title a ~19px output gap above her hair, hair top
+  source y~400 -> output y~95); bottom 1548 keeps hair, face, torso, Bao's
+  nose/mouth/eyes/chin and front paws. Bao's hindquarters/hind paws and My's
+  shins/feet/dress hem are cut, as approved. Dog's body now reaches the right
+  frame edge at y~1100-1300 (it does in the source too).
+- Sharpness: 680px upscaled 1.59x (v3 was 600px, 1.8x) — v4 is slightly SHARPER than v3.
+
+TRIMS (same as v2/v3, re-encoded from src2 with the new crop; CRF 18, yuv420p, AAC 192k 48kHz, fps 30)
+- clip1: 0.35-5.75s -> 5.400s; clip2: 0.10-6.75s -> 6.667s; clip3: 0-6.50s -> 6.500s
+  (corrected trim kept — 4.5s would cut "Trừ ba mươi điểm."); clip4: 0-6.50s -> 6.500s;
+  clip5: 0.10-6.50s -> 6.400s. Sum of trims 31.467s.
+- Segment starts: clip1 0.000, clip2 5.400, clip3 12.066, clip4 18.566, clip5 25.066.
+
+TITLE OVERLAY (ffmpeg drawtext, NOT a separate segment, NOT a Remotion overlay)
+- Same as v3: drawtext DejaVu Sans Bold 64px, white, black border (3px) + black shadow,
+  centred x=(w-text_w)/2, y=12, enable='between(t,0,2)'. Text "Báo chấm điểm trai".
+  Visible on frames t=0,1 and the frame at exactly t=2.0 (61 frames, 2.03s — between()
+  is inclusive at t=2.0); gone from t=2.03s on. Within the user's "tầm 1-2s" spec.
+  Verified: near-white pixels in top band y<100: 12595-12612 at t=0,1,2; 0 from t=3
+  (12 stray pixels at t=17, 2 at t=22 — wall noise, same class as v3's 4 at t=16).
+  Title sits in the wall band above her hair with a ~19px gap, no overlap with face.
+
+CAPTIONS (digits, same as v3)
+- Method: Remotion BasicCaptions "Boxed" (3-word pages, yellow highlight on active word),
+  rendered in 4 chunks of <=287 frames (0-286, 287-573, 574-860, 861-944), 1 worker, muted,
+  video parts joined with concat filter, audio muxed back from the nocap master, then the
+  title drawtext pass. (NOT ffmpeg drawtext for captions.)
+- Caption text: the 5 v3 digit lines (15 / 1, / 20 / 2, / 30 / 3, / 50 / 4,); word timings
+  from remotion/public/captions-v3.json (faster-whisper base, 90 words). SRT = v3's file,
+  identical timeline. Spoken audio unchanged (still says the words).
+
+ASSEMBLY
+- ffmpeg concat FILTER (not demuxer), hard cuts, 1080x1920, 30fps, H.264, AAC 48kHz.
+- No loudnorm applied (not in task); master mean -16.0 dB.
+
+WHISPER (timings reused from v2/v3, run on the same 2K trimmed clips)
+- One delivery per clip, word counts = script word counts (18/20/18/19/20), NO repeat, NO subscribe
+  outro in any clip. Caveats (same as v1/v2/v3): Whisper ran with the script as initial prompt
+  (biased toward hearing the script) and base mishears tones; the user must still judge by ear.
+  Do NOT claim the audio is proven clean of repeats.
+
+QC — VERIFIED (all pass)
+- Duration: final 31.509s vs trim sum 31.467s (drift 0.042s). PASS.
+- A/V: video 31.500s vs audio 31.509s, diff 0.009s < 0.1s. PASS.
+- Brightness: 140.4-150.3 mean per second across all 32 seconds, no black frames. PASS.
+- Title: visible t=0,1,2.0 only, top-centre above her head, diacritics correct, no overlap. PASS.
+- Contact sheet 1fps (32 frames): Boxed captions visible on EVERY clip, all 5 digit lines
+  present ("15", "1,", "20", "2,", "30", "3,", "50", "4,"). PASS.
+- ELBOWS: both elbows fully in frame in all 32 contact-sheet frames and on the full-res
+  t=1 check (left elbow tip output x~1040-1064, ~15-40px margin to the right edge;
+  right elbow ~x90). PASS.
+- Sparkles GONE — BY CROP ALONE, no delogo: targeted scan of the final master — ZERO
+  near-white (>240) pixels in the rightmost 80px band (x1000-1080) at all 32 sampled
+  timestamps; no sparkle or "Veo" mark visible on the 1fps contact sheet. PASS.
+- Head/tail: first frame mid-speech with title + caption "BẠN TRAI TÔI"; last frame (t=31)
+  My smiling at camera with caption "TRƯỚC.", no dead air, no ghost frame. PASS.
+- Ghost frames: clip2 ~7s and clip3 ~7s tails cut; none in final. PASS.
+
+QC — KNOWN / NOT FIXED (do not present as passing)
+- Clip5 mid-clip eyes-closed frame (~t=29-30s in the master, clip5 ~5s, My eyes closed smiling)
+  and a clip4 frame with eyes half-closed are in the master as generated; not cut (single-angle
+  continuity, no alternate take). Same as v1/v2/v3.
+- The dog's body reaches the right frame edge at y~1100-1300 (source framing; hindquarters cut).
+- Title shows on the frame at exactly t=2.0 (61 frames total, 2.03s) because between(t,0,2)
+  is inclusive; within the "tầm 1-2s" spec, noted here rather than re-rendered.
+
+NOT DONE
+- Nothing published or scheduled.
