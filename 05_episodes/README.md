@@ -127,9 +127,9 @@ Richard xóa ep028-tan-lam (Tan Làm, r03 cùng ngày chưa duyệt) sau đó c�
 | [ep025-hang-moi](./ep025-hang-moi/script.md) | Hàng Mới | r02 đã duyệt 07/12 | Giữ nguyên |
 | [ep026-ve-muon](./ep026-ve-muon/script.md) | Về Muộn | r03 đã duyệt 08/12 | Giữ nguyên |
 | [ep027-nhan-chung](./ep027-nhan-chung/script.md) | Nhân Chứng | r04 đã duyệt 09/12; handoff Muse sẵn sàng | Giữ nguyên |
-| [ep028-nghe-chon-loc](./ep028-nghe-chon-loc/script.md) | Nghe Chọn Lọc | Nháp chờ duyệt | ep029 |
-| [ep029-di-dao](./ep029-di-dao/script.md) | Đi Dạo | Nháp chờ duyệt | ep030 |
-| [ep030-anh-tu-nhien](./ep030-anh-tu-nhien/script.md) | Ảnh Tự Nhiên | Nháp chờ duyệt | ep031 |
+| [ep028-nghe-chon-loc](./ep028-nghe-chon-loc/script.md) | Bạn Vay Tiền | r08 đã duyệt 10/12; handoff Muse sẵn sàng | ep029 |
+| [ep029-di-dao](./ep029-di-dao/script.md) | Con Nhà Người Ta | r07 đã duyệt 10/12; handoff Muse sẵn sàng | ep030 |
+| [ep030-anh-tu-nhien](./ep030-anh-tu-nhien/script.md) | Thiệp Cưới | r06 đã duyệt 10/12; handoff Muse sẵn sàng | ep031 |
 | [ep031-ai-goi](./ep031-ai-goi/script.md) | Ai Gọi? | Nháp chờ duyệt | ep032 |
 | [ep032-choi-tron-tim](./ep032-choi-tron-tim/script.md) | Chơi Trốn Tìm | Nháp chờ duyệt | ep033 |
 | [ep033-doi-vai](./ep033-doi-vai/script.md) | Đổi Vai | Nháp chờ duyệt | ep034 |
@@ -140,3 +140,26 @@ Richard xóa ep028-tan-lam (Tan Làm, r03 cùng ngày chưa duyệt) sau đó c�
 | [ep042-cuop-dep-trai](./ep042-cuop-dep-trai/script.md) | Cướp Đẹp Trai | Giữ hồ sơ/frames hiện có | ep043 |
 
 ep028-tan-lam (Tan Làm) đã xóa toàn bộ thư mục; r01–r03 vẫn tra cứu được trong git lịch sử. Log lịch sử các mục đổi số cũ giữ nguyên. Ánh xạ chi tiết: `../00_docs/renumber-ep028-2026-12-09.json`. Tên project/asset Flow thực tế giữ nguyên.
+
+
+## Chèn ep028 Báo Chấm Điểm Trai và dịch số — 11/12/2026 (ưu tiên hơn các bảng phía trên)
+
+Đưa `test-bao-cham-diem` (master v7 đã duyệt, hẹn đăng 08:00 CN 13/12 ngay sau `ep027-nhan-chung`) vào slot chính thức `ep028-bao-cham-diem`; dịch các tập từ `ep028` cũ trở đi lùi 1 số bằng `git mv` và chuẩn hóa tên thư mục 3 tập talking-head (`ep029-ban-vay-tien`, `ep030-con-nha-nguoi-ta`, `ep031-thiep-cuoi`). Bảng vận hành hiện tại:
+
+| Tập | Tên | Trạng thái | Ngay trước lần đổi này |
+|---|---|---|---|
+| [ep027-nhan-chung](./ep027-nhan-chung/script.md) | Nhân Chứng | Master v2 duyệt; hẹn đăng 19:00 T7 12/12 | Giữ nguyên |
+| [ep028-bao-cham-diem](./ep028-bao-cham-diem/script.md) | Báo Chấm Điểm Trai | Master v7 duyệt; hẹn đăng 08:00 CN 13/12 | test-bao-cham-diem |
+| [ep029-ban-vay-tien](./ep029-ban-vay-tien/script.md) | Bạn Vay Tiền | r09 đã duyệt 10/12; handoff Muse sẵn sàng | ep028-nghe-chon-loc |
+| [ep030-con-nha-nguoi-ta](./ep030-con-nha-nguoi-ta/script.md) | Con Nhà Người Ta | r07 đã duyệt 10/12; handoff Muse sẵn sàng | ep029-di-dao |
+| [ep031-thiep-cuoi](./ep031-thiep-cuoi/script.md) | Thiệp Cưới | r06 đã duyệt 10/12; handoff Muse sẵn sàng | ep030-anh-tu-nhien |
+| [ep032-ai-goi](./ep032-ai-goi/script.md) | Ai Gọi? | Nháp chờ duyệt | ep031-ai-goi |
+| [ep033-choi-tron-tim](./ep033-choi-tron-tim/script.md) | Chơi Trốn Tìm | Nháp chờ duyệt | ep032-choi-tron-tim |
+| [ep034-doi-vai](./ep034-doi-vai/script.md) | Đổi Vai | Nháp chờ duyệt | ep033-doi-vai |
+| [ep035-chi-noi-khong-lam](./ep035-chi-noi-khong-lam/script.md) | Chỉ Nói Không Làm | Giữ trạng thái script_approved | ep034-chi-noi-khong-lam |
+| [ep036-ngu-khong-ngay](./ep036-ngu-khong-ngay/script.md) | Ngủ Không Ngáy | Giữ trạng thái duyệt hiện có | ep035-ngu-khong-ngay |
+| [ep037-nguoi-mot-tay](./ep037-nguoi-mot-tay/script.md) | Người Một Tay | Giữ trạng thái duyệt hiện có | ep036-nguoi-mot-tay |
+| [ep042-gym](./ep042-gym/script.md) | Gym | Giữ hồ sơ hiện có | ep041-gym |
+| [ep043-cuop-dep-trai](./ep043-cuop-dep-trai/script.md) | Cướp Đẹp Trai | Giữ hồ sơ/frames hiện có | ep042-cuop-dep-trai |
+
+Ánh xạ chi tiết: `../00_docs/renumber-ep028-2026-12-11.json`. Tên project/asset Flow thực tế và log lịch sử giữ nguyên.

@@ -1,0 +1,134 @@
+schema_version: 2
+episode_id: ep035
+revision: 2
+title: Chỉ Nói Không Làm
+editorial_status: script_approved
+flow_project: null
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: '9:16'
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 40
+shots:
+- shot_id: sh010
+  approved_for_generation: false
+  dialogue: Em ơi, cho anh xin phép được nắm tay em nhé?
+  image_prompt:
+    path: input/prompts/sh010-image.txt
+    sha256: 2690913cd80821a96b4f0a173bc2fe01908aa8226a19cf07322b1f8cfdf640aa
+  motion_prompt:
+    path: input/prompts/sh010-motion.txt
+    sha256: 49e13bc40f711e7625690eb7b34e214b11a4cea1fec64025422bc2484f16dd93
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/nam-front-v002.jpg
+    sha256: 340a246d8119201bc28bd18721fede3cb2a14a44fac1e003efae2ca3b92a0d1f
+  - path: input/references/lahstore-linen-shirt-2026-11-19.jpg
+    sha256: c5b3cb9af2daa86bf651416053faa664a928cc9f5e65e56c7736feb228e4e6ac
+  first_frame: null
+  frame_status: missing_local
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh020
+  approved_for_generation: false
+  dialogue: Thế... em có thể cấp phép cho anh ôm một cái không?
+  image_prompt:
+    path: input/prompts/sh020-image.txt
+    sha256: 431b1f7860c7620f8544402977bd9f6011dea076ade11e8f346355912d5532bc
+  motion_prompt:
+    path: input/prompts/sh020-motion.txt
+    sha256: d7668b0bad073b9bb113bfc5a58ff0cfde2b63b66c19d0f9224bfcd8e7587f0e
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/nam-front-v002.jpg
+    sha256: 340a246d8119201bc28bd18721fede3cb2a14a44fac1e003efae2ca3b92a0d1f
+  - path: input/references/lahstore-linen-shirt-2026-11-19.jpg
+    sha256: c5b3cb9af2daa86bf651416053faa664a928cc9f5e65e56c7736feb228e4e6ac
+  first_frame: null
+  frame_status: missing_local
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh030
+  approved_for_generation: false
+  dialogue: Vậy cho anh xin duyệt nốt bước hôn má một cái được không?
+  image_prompt:
+    path: input/prompts/sh030-image.txt
+    sha256: 202b84d8134da830dfc04aaed4b552191836a5f011332bf5c295ad64f6bbc2e2
+  motion_prompt:
+    path: input/prompts/sh030-motion.txt
+    sha256: dd6c9b5c060c129d76c74c16f934641857e5ff926e0ebfa13ff8ae82530ee523
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/nam-front-v002.jpg
+    sha256: 340a246d8119201bc28bd18721fede3cb2a14a44fac1e003efae2ca3b92a0d1f
+  - path: input/references/lahstore-linen-shirt-2026-11-19.jpg
+    sha256: c5b3cb9af2daa86bf651416053faa664a928cc9f5e65e56c7736feb228e4e6ac
+  first_frame: null
+  frame_status: missing_local
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh040
+  approved_for_generation: false
+  dialogue: Ơ kìa, sao anh hỏi nãy giờ mà em cứ im thin thít?
+  image_prompt:
+    path: input/prompts/sh040-image.txt
+    sha256: ab3815598ebda7560e88913024678a51562b84579828a29f4f2f5b95751c1f98
+  motion_prompt:
+    path: input/prompts/sh040-motion.txt
+    sha256: 31973107a1cd63e37301246d641441bb237d59e1d4d74082aae3a0b404263713
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/nam-front-v002.jpg
+    sha256: 340a246d8119201bc28bd18721fede3cb2a14a44fac1e003efae2ca3b92a0d1f
+  - path: input/references/lahstore-linen-shirt-2026-11-19.jpg
+    sha256: c5b3cb9af2daa86bf651416053faa664a928cc9f5e65e56c7736feb228e4e6ac
+  first_frame: null
+  frame_status: missing_local
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh050
+  approved_for_generation: false
+  dialogue: Em im là để anh làm đấy. Ai bảo anh đọc hết quy trình hành chính?
+  image_prompt:
+    path: input/prompts/sh050-image.txt
+    sha256: bf05101f0f45bc1e900eac58c4f8f50f7aab2601fb89380bca87db93dcaafe03
+  motion_prompt:
+    path: input/prompts/sh050-motion.txt
+    sha256: 4b4490eb55c5d2d71f2f74e441e1e282ce86994bc859b02c148c2a37d1fb461c
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/nam-front-v002.jpg
+    sha256: 340a246d8119201bc28bd18721fede3cb2a14a44fac1e003efae2ca3b92a0d1f
+  - path: input/references/lahstore-linen-shirt-2026-11-19.jpg
+    sha256: c5b3cb9af2daa86bf651416053faa664a928cc9f5e65e56c7736feb228e4e6ac
+  first_frame: null
+  frame_status: missing_local
+  takes: []
+  flow_image_asset_id: null

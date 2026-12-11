@@ -42,3 +42,24 @@ Ngày lập: 09/12/2026. Nguồn số liệu: `07_analytics/scan-2026-12-08-chuy
 - Viết lại ep027 thành r03 theo format mới (My solo, 6 shot, hook số tiền, câu hỏi hai vế); r02 lưu tại `05_episodes/ep027-nhan-chung/prep/before-r03/script.md`.
 - Lập `05_episodes/ep027-nhan-chung/wardrobe.md` giữ bộ ep026 (váy SANJOLI trắng) theo chỉ định Richard.
 - Kịch bản r03 và chiến lược này **chờ Richard duyệt** trước khi chuẩn bị frame.
+
+## 6. Chuyển đổi format talking-head một góc máy — duyệt hướng 09/12
+
+Richard duyệt hướng trong chat 09/12 sau phân tích kênh "Đào Dũng | Hanoi" (119K followers, 1 góc máy, đăng 2 lần/ngày, funnel quiz → email). Áp dụng cho ep028–ep030 (kịch bản viết lại cùng ngày, nháp chờ duyệt):
+
+1. **Format mới:** My kể chuyện trực tiếp vào máy, một góc cố định, máy tĩnh, cận vừa; cùng một frame nền cho cả tập (chỉ đổi đạo cụ/tư thế tay); Báo nằm nền im, không thoại, một tư thế. Mục tiêu 36–44 giây, 5–6 clip Flow. Trang phục giữ nguyên "đồng phục" kênh (váy SANJOLI đen, đã chỉ định cho ep028) tạo nhận diện trong feed.
+2. **Công thức tiêu đề lặp lại của kênh** (vai trò "Vợ tôi..chỉ vì.." của kênh đối chứng): **"[Ai] vừa [hành động bất ngờ + con số], chỉ [vì/bằng] một [chi tiết giấu]."** Chủ thể lặp theo trụ: tiền/công việc = Công ty/Kế toán/Sếp/Bạn vay; chuyện nhà = Chủ nhà/Báo/Hàng xóm. Bắt buộc có số (tiền/tháng/giờ). Đuôi giấu lý do gây tò mò, không spoil twist. Banner vàng cliffhanger đè giữa khung là lớp Remotion hậu kỳ, không gen chữ. Ba bản áp dụng: "Công ty chuyển nhầm 25 triệu cho tôi, chỉ vì một email." (ep028) / "Chủ nhà miễn tiền điện tháng này, chỉ vì một lần đo điện." (ep029) / "Sếp giữ lời tăng lương tháng thứ tư, chỉ bằng một tấm banner." (ep030).
+3. **Giữ nguyên các chốt 07–08/12:** hook số/vấn đề 2 giây đầu; kết bằng một câu hỏi hai vế; trả lời comment trong 24 giờ; lịch 19:00. Sau khi format qua thử nghiệm, cân nhắc tăng lên 2 lần/ngày (08:35 + 19:00/20:35) như kênh đối chứng.
+4. **Funnel tầng sau — KHÔNG làm ngay:** quiz lead magnet kiểu "Bản đồ" → email chỉ mở khi đạt TEST MỀM (≥1.000 views/video FB); affiliate vẫn preparation-only, link chỉ gắn comment sau đăng (luật 30/11).
+5. **Thử nghiệm 3 tập ep028–ep030 theo format mới** thay thế nhóm thử nghiệm cũ; đo cùng 4 chỉ số mục 3. Không tăng so với mốc 153,2 views → họp lại chiến lược.
+
+Việc đã làm: viết lại ep028 r05 "Nhầm Lương", ep029 r04 "Tiền Điện", ep030 r03 "Banner Xuất Sắc" (đề xuất đổi tên folder ep028-nham-luong / ep029-tien-dien / ep030-banner-xuat-sac, chờ duyệt). Handoff Muse cũ của ep028 (r04) bất hoạt khi r05 được duyệt; cần handoff mới theo spec talking-head. Tracker đã cập nhật.
+
+### Cơ chế lấy comment — bổ sung sau phản hồi Richard 09/12
+
+Richard chê bản kịch bản đầu (r05/r04/r03): kể chuyện khép kín, khán giả không có phe để chọn, câu hỏi kết trả lời được mà không cần dừng lại. Bổ sung quy tắc viết mới (áp cho mọi tập talking-head về sau, không viết lại các quy tắc đã ghi ở trên):
+
+1. **Mỗi tập My phải làm một điều mà khoảng nửa khán giả sẽ chê** (đợi tiền lạ xem có ai đòi; "diễu" đồng đo trước cửa kho thay vì hỏi; đòi lương bị sếp cười xòa) — người xem phải chọn vế để bào chữa, đó là comment.
+2. **Kết để hở một điểm khán giả muốn sửa** — câu chốt không giải quyết gọn; thứ khán giả muốn dạy đời chính là comment dài.
+3. **Câu hỏi kết hỏi chuyện của người xem, không hỏi chuyện của My** — hai vế có lý riêng, không phe nào đúng giáo trình; caption kèm lời mời kể chuyện bản thân (tiền lạ / chủ nhà kỳ nhất / phần thưởng kỳ lạ nhất).
+4. Revisions hiện hành sau bổ sung: ep028 r06, ep029 r05, ep030 r04 — tất cả nháp chờ duyệt.
