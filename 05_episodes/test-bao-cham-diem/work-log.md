@@ -50,8 +50,11 @@ chạy upscale (toast), phải tải lại bằng download-capture mới có fil
 ## Đăng
 
 - Hẹn 08:00 CN 13/12 cả 2 bên (đổi từ 19:00 sang 8h sáng theo yêu cầu 10:41 11/12).
-  Đang hẹn lúc commit này (TikTok + Facebook Business Suite, trình duyệt); mã bài chưa có —
-  cập nhật sau khi hẹn xong, đối soát publications.csv sau lên sóng.
+  TikTok ĐÃ HẸN: mã 7717887377145974023, nhãn AI bật, bìa 00:03, caption đúng.
+  Facebook ĐÃ HẸN: mã 1859658715250834, story bật, caption đúng.
+  Lưu ý Facebook: nhãn AI không có chỗ bật lúc hẹn (kiểm sau lên sóng);
+  bìa không chọn được khung 00:03 (thumbnail không tải) nhưng preview hiện mặt My + tiêu đề.
+  Kiểm lên sóng ~08:20 13/12 cả 2 bên; đối soát publications.csv sau lên sóng.
 - Caption chốt: "Báo là con chó nhà tôi. Nó chấm bạn trai tôi trượt vì 4 lý do này 🐶 Ai cãi thì nuôi nó đi"
 - Luật mới 11/12 10:41: 1 ngày 2 videos để đo lường, thay ảnh/post text — luật 1 video/ngày (5/12) bỏ.
 - Tiếng cười Track 1: ~/workspace/laugh-sfx/final/laugh-track-1-ccby.mp3, CC BY LittleRainySeasons.
