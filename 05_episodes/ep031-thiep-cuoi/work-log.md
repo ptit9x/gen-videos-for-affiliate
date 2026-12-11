@@ -1,0 +1,37 @@
+# Work log — ep031-thiep-cuoi
+
+## 05/12/2026 — Kịch bản và slot
+
+Richard yêu cầu bổ sung kịch bản Báo và gán số tiếp theo, lùi nhóm các anh trai. Đã lưu script r01, số tập đã xếp; thoại/trang phục/frame còn chờ duyệt. Chưa phân công tài khoản Muse; chưa tạo media/Flow hoặc đăng bài.
+
+## 05/12/2026 — Phát triển r02 sau pull
+
+Đã pull origin/main tới 1951393 trước khi sửa tiếp. Theo yêu cầu Richard phát triển hài và cho phép dài hơn: 10 shot thoại, mục tiêu dự kiến 42s; thêm đối đáp, phản đòn và cú chốt. R02 nháp chờ duyệt; lưu r01 trong prep/before-r02. Cập nhật ghi chú mẫu giọng Báo theo repository mới, chưa gen media.
+
+## 09/12/2026 — Đổi số theo yêu cầu Richard
+
+Xóa ep028-tan-lam (Tan Làm), các tập sau dịch số lên 1. Đổi slot ep031-anh-tu-nhien → ep030-anh-tu-nhien bằng git mv; sửa số trong script.md, episode.yaml, edit/manifest.yaml và input/references; giữ nguyên thoại, revision, trạng thái duyệt, prep và log lịch sử. Không gen media.
+
+## 09/12/2026 — R03: viết lại thành talking-head một góc máy (chuyển đổi format mới)
+
+Richard duyệt hướng chuyển đổi format talking-head trong chat 09/12. R03 "Banner Xuất Sắc": trụ tiền/công việc (sếp hứa tăng lương), My kể vào máy 1 góc cố định, 6 clip ~44s cùng 1 frame nền, Báo nằm nền im, hook mốc tháng 9→12, twist banner "Nhân viên xuất sắc quý IV" thay lương + mẹ gửi 3 group họ hàng, câu hỏi hai vế nhận tiếng/đòi tiền. Ảnh banner không gen chữ, chèn đồ họa hậu kỳ. Tiêu đề theo công thức lặp lại: "Sếp giữ lời tăng lương tháng thứ tư, chỉ bằng một tấm banner." Đề xuất đổi tên folder → ep030-banner-xuat-sac, chờ duyệt. Lưu r02 tại prep/before-r03/script.md. R03 nháp chờ duyệt; chưa tạo prompt/frame/media.
+
+## 09/12/2026 — R04: viết lại sau phản hồi "không hay, làm sao lấy được comment"
+
+Richard chê r03 vì thiếu cơ chế lấy comment. R04: thêm cú rage-bait — My đòi tiền lịch sự, sếp cười xòa "hài hước đấy", My trả tre "chờ quý sau, tôi cũng hài hước lại" (khán giả giận thay My, vào comment góp kế); câu hỏi "đòi tiếp hay đợi quý sau" hai vế không phe nào đúng giáo trình; caption mời kể chuyện thưởng kỳ lạ. Hook chốt "bằng giấy, không bằng tiền". Giữ format 1 frame nền, tiêu đề công thức, ảnh banner không gen chữ, spec như r03. Lưu r03 tại prep/before-r04/script.md. Chưa duyệt, chưa gen.
+
+## 10/12/2026 — R05 "Xuất Sắc Theo Lương": viết lại sau phản hồi "quá nhạt, cần viral"
+
+Richard chê r04 nhạt. Chẩn đoán: My chỉ là nạn nhân, mọi người cùng phe → không cãi; trả tre yếu. R05: giữ banner + ba group họ hàng, thêm phản đòn gây chia rẽ — My làm đúng bằng lương cũ (5 giờ tắt máy); sếp phê "sa sút", My đáp "xuất sắc đúng bằng mức lương ạ"; banner cliffhanger "nhân sự hẹn lên phòng"; câu hỏi "đứng về phía tôi hay phía sếp". Đề xuất đổi folder ep030-xuat-sac-theo-luong. Lưu r04 tại prep/before-r05/script.md. Chưa duyệt, chưa gen.
+
+## 10/12/2026 — R06 "Thiệp Cưới": đổi tình huống theo phản hồi "chưa đủ đời, chưa phổ thông"
+
+R06: bạn cũ 7 năm không nói chuyện gửi thiệp cưới; My không đi, mừng 500 nghìn; bị xóa bạn; hôm nay kết bạn lại kèm thiệp đầy tháng con. Đánh mùa cưới cuối năm; câu hỏi "vẫn mừng hay seen rồi để đó". Đề xuất folder ep030-thiep-cuoi. Lưu r05 tại prep/before-r06. Chưa duyệt, chưa gen.
+
+## 10/12/2026 — Richard duyệt r06 + lập gói bàn giao Muse
+
+Richard duyệt kịch bản r06 "Thiệp Cưới" trong chat. Đã cập nhật `script.md` thành đã duyệt, tạo đủ bộ hồ sơ bàn giao Muse: `wardrobe.md` (đề xuất váy SANJOLI đen, chờ chốt cùng frame đầu), `input/references/` (5 file ref chuẩn), 12 prompt tại `input/prompts/` (`sh010`–`sh060`), `episode.yaml` (schema 2, revision 1, 6 shot, SHA-256 đầy đủ), `production/muse-handoff.md`. Tracker chuyển `ready_for_muse`. Chưa tạo project Flow, chưa gen frame/clip.
+
+## 11/12/2026 — Đổi số ep030-anh-tu-nhien → ep031-thiep-cuoi
+
+Đưa `test-bao-cham-diem` vào slot chính thức `ep028-bao-cham-diem`, dịch các tập sau lùi 1 số bằng `git mv`. Cập nhật số tập trong `script.md`, `episode.yaml`, `wardrobe.md`, `production/muse-handoff.md`, `edit/manifest.yaml` (nếu có); giữ nguyên thoại, revision, trạng thái duyệt, `prep/` và log lịch sử.

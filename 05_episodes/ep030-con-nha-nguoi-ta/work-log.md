@@ -1,0 +1,44 @@
+# Work log — ep030-con-nha-nguoi-ta
+
+## 05/12/2026 — Kịch bản và slot
+
+Richard yêu cầu bổ sung kịch bản Báo và gán số tiếp theo, lùi nhóm các anh trai. Đã lưu script r01, số tập đã xếp; thoại/trang phục/frame còn chờ duyệt. Chưa phân công tài khoản Muse; chưa tạo media/Flow hoặc đăng bài.
+
+## 05/12/2026 — Phát triển r02 sau pull
+
+Đã pull origin/main tới 1951393 trước khi sửa tiếp. Theo yêu cầu Richard phát triển hài và cho phép dài hơn: 10 shot thoại, mục tiêu dự kiến 41s; thêm đối đáp, phản đòn và cú chốt. R02 nháp chờ duyệt; lưu r01 trong prep/before-r02. Cập nhật ghi chú mẫu giọng Báo theo repository mới, chưa gen media.
+
+## 08/12/2026 — r03: đổi 'cún tầng dưới' thành Nam (Richard duyệt)
+
+Theo hướng gatekeeper chốt 7/12 (Báo làm sếp phá đám + quay lại arc hẹn hò), Richard tap duyệt trong chat scan kênh.
+- sh030 My: "Thế chị xuống chơi với Nam tầng dưới." (8 từ, 1 câu).
+- Nam chỉ được nhắc tên, không xuất hiện. Các câu còn lại giữ nguyên, vẫn khớp cớ mới: sh060 "Giờ phải trông chị. Chị dễ bị dụ lắm.", sh070 "Người ta ngồi, bắt tay được. Ngoan lắm." Tình huống + continuity đã sửa theo.
+- Bản r02 lưu tại `prep/before-r03/script.md`. Chưa làm: episode.yaml, wardrobe.md, frame. Không commit/push.
+
+## 09/12/2026 — Đổi số theo yêu cầu Richard
+
+Xóa ep028-tan-lam (Tan Làm), các tập sau dịch số lên 1. Đổi slot ep030-di-dao → ep029-di-dao bằng git mv; sửa số trong script.md, episode.yaml, edit/manifest.yaml và input/references; giữ nguyên thoại, revision, trạng thái duyệt, prep và log lịch sử. Không gen media.
+
+## 09/12/2026 — R04: viết lại thành talking-head một góc máy (chuyển đổi format mới)
+
+Richard duyệt hướng chuyển đổi format talking-head trong chat 09/12. R04 "Tiền Điện": trụ chuyện nhà (chủ nhà), My kể vào máy 1 góc cố định, 6 clip ~44s cùng 1 frame nền, Báo nằm nền im, hook hóa đơn 2 triệu 850, twist chủ nhà miễn tiền điện đúng sau khi My đo điện, câu hỏi hai vế ở tiếp/hỏi cho rõ. Tiêu đề theo công thức lặp lại: "Chủ nhà miễn tiền điện tháng này, chỉ vì một lần đo điện." Đề xuất đổi tên folder → ep029-tien-dien, chờ duyệt. Lưu r03 tại prep/before-r04/script.md. R04 nháp chờ duyệt; chưa tạo prompt/frame/media.
+
+## 09/12/2026 — R05: viết lại sau phản hồi "không hay, làm sao lấy được comment"
+
+Richard chê r04 vì thiếu cơ chế lấy comment. R05: My có hành động chơi sạch gây tranh cãi — cầm đồng đo đứng trước cửa kho cho chủ nhà thấy, thay vì hỏi thẳng (khán giả chia phe khen/chê); câu hỏi kết "hỏi cho rõ hay nhận và giả vờ không biết" hai vế có lý riêng; hook thêm nhãn "kẻ ăn theo không đóng tiền"; caption mời kể chuyện chủ nhà kỳ nhất. Punch mới: "chữ thương của người ta có con số đằng sau lắm" gộp vào twist sh050. Giữ format 1 frame nền, tiêu đề công thức, spec như r04. Lưu r04 tại prep/before-r05/script.md. Chưa duyệt, chưa gen.
+
+## 10/12/2026 — R06 "Giá Điện Trọ": viết lại sau phản hồi "quá nhạt, cần viral"
+
+Richard chê r05 nhạt. Chẩn đoán: logic đồng đo/phòng kho quá nhiều bước, kết có hậu không ai cần cãi. R06: chủ trọ tính điện 4 nghìn/số (quy định chưa tới 3 nghìn — tra nhanh 10/12, cần Richard xác nhận), cớ "con chó nằm điều hòa", My dán quy định ở cầu thang, chủ trọ tăng tiền phòng 500 → cả dãy lỗ 200 và ghét My. Hook nghịch lý; câu hỏi "lên tiếng cho đúng hay im cho cả dãy yên thân". Đề xuất đổi folder ep029-gia-dien-tro. Lưu r05 tại prep/before-r06/script.md. Chưa duyệt, chưa gen.
+
+## 10/12/2026 — R07 "Con Nhà Người Ta": đổi tình huống theo phản hồi "chưa đủ đời, chưa phổ thông"
+
+R07: My gửi mẹ 3 triệu, mẹ so sánh con hàng xóm gửi 10 triệu; My dỗi nhắn "mẹ nhận con bà ấy làm con đi"; mẹ gửi ảnh sổ tiết kiệm tên My, đủ từng tháng chưa rút, "để dành cho mày lấy chồng". Twist cảm xúc; câu hỏi "bạn gửi tiền về cho bố mẹ hay bố mẹ vẫn gửi cho bạn". Đề xuất folder ep029-con-nha-nguoi-ta. Lưu r06 tại prep/before-r07. Chưa duyệt, chưa gen.
+
+## 10/12/2026 — Richard duyệt r07 + lập gói bàn giao Muse
+
+Richard duyệt kịch bản r07 "Con Nhà Người Ta" trong chat. Đã cập nhật `script.md` thành đã duyệt, tạo đủ bộ hồ sơ bàn giao Muse: `wardrobe.md` (đề xuất váy SANJOLI đen, lưu ý cảnh ăn cơm có thể đổi đồ ở nhà khi duyệt frame), `input/references/` (5 file ref chuẩn), 12 prompt tại `input/prompts/` (`sh010`–`sh060`), `episode.yaml` (schema 2, revision 1, 6 shot, SHA-256 đầy đủ), `production/muse-handoff.md`. Tracker chuyển `ready_for_muse`. Chưa tạo project Flow, chưa gen frame/clip.
+
+## 11/12/2026 — Đổi số ep029-di-dao → ep030-con-nha-nguoi-ta
+
+Đưa `test-bao-cham-diem` vào slot chính thức `ep028-bao-cham-diem`, dịch các tập sau lùi 1 số bằng `git mv`. Cập nhật số tập trong `script.md`, `episode.yaml`, `wardrobe.md`, `production/muse-handoff.md`, `edit/manifest.yaml` (nếu có); giữ nguyên thoại, revision, trạng thái duyệt, `prep/` và log lịch sử.

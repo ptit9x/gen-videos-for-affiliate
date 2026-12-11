@@ -1,0 +1,165 @@
+schema_version: 2
+episode_id: ep029
+revision: 3
+title: "Bạn Vay Tiền"
+editorial_status: script_approved
+script_revision: r09
+script_note: "Kịch bản r09 ĐÃ DUYỆT 10/12/2026 (Richard, chat — sửa từ r08: đổi story→đăng bài, chỉnh câu hỏi kết chia phe, sửa đạo cụ sh020, gọn nhịp sh050). Format talking-head 1 góc máy cố định, 6 shot. Trang phục đề xuất váy SANJOLI đen (chờ Richard chốt cùng frame đầu). Frame và gen CHƯA duyệt — Muse trình từng frame trước khi gen (luật 2026-11-26)."
+flow_project: null
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: "9:16"
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 40
+shots:
+  - shot_id: sh010
+    approved_for_generation: false
+    dialogue: "Đứa bạn mười năm vay tôi năm triệu, hứa tuần sau trả. Hôm qua tròn tám tháng."
+    image_prompt:
+      path: input/prompts/sh010-image.txt
+      sha256: bdc090f45f4f489a395f95b5ba9c7d8f4a5bb4253b583cbcde50f72ad44968cc
+    motion_prompt:
+      path: input/prompts/sh010-motion.txt
+      sha256: fafcb3ec3794ffb59a950d1d34f2f82956cb8167554c356df45423260e54f9bf
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
+        sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
+    first_frame: null
+    frame_status: pending_review
+    takes:
+  - shot_id: sh020
+    approved_for_generation: false
+    dialogue: "Tối qua nó đăng bài khoe iPhone mới, ghi: 'tự thưởng cho bản thân'."
+    image_prompt:
+      path: input/prompts/sh020-image.txt
+      sha256: 1853fafbe9283c3fcad685a0f53841ae57234d54d8bf34395b7db9b9de8d2f5e
+    motion_prompt:
+      path: input/prompts/sh020-motion.txt
+      sha256: 8ebefce7fb8a6230be735310f28b56bbe081831f393db8e7e07097f2275be8fa
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
+        sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
+    first_frame: null
+    frame_status: pending_review
+    frame_note: "Giữ đúng góc nền của sh010, chỉ đổi tư thế tay cầm điện thoại tầm ngực hướng về phía mình (không quay màn hình ra máy quay, không lộ chữ)."
+    takes:
+  - shot_id: sh030
+    approved_for_generation: false
+    dialogue: "Tôi nhắn hỏi khéo. Nó bảo: 'Dạo này tao kẹt lắm, mày thông cảm.'"
+    image_prompt:
+      path: input/prompts/sh030-image.txt
+      sha256: 95030c0c4ac5728b158f22ae5e973c3d44686ef8d758ec95f409cb982417277f
+    motion_prompt:
+      path: input/prompts/sh030-motion.txt
+      sha256: 3f54241a4389c3914e85be1f75f497a03b4bac48c848097c2f317f435fc6582f
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
+        sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
+    first_frame: null
+    frame_status: pending_review
+    takes:
+  - shot_id: sh040
+    approved_for_generation: false
+    dialogue: "Tôi vào bình luận thẳng dưới bài: 'Máy đẹp quá. Có phần năm triệu của tao không?'"
+    image_prompt:
+      path: input/prompts/sh040-image.txt
+      sha256: a4dbf225fdfa305f5f54c56ad553d49861d3d92395e4d72a79646981722594ca
+    motion_prompt:
+      path: input/prompts/sh040-motion.txt
+      sha256: 087d12d334048dc9653d73715588e3ea23a7a41bd4d3c794ebb87d5fbcaefc1d
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
+        sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
+    first_frame: null
+    frame_status: pending_review
+    takes:
+  - shot_id: sh050
+    approved_for_generation: false
+    dialogue: "Sáng nay nó trả đủ, ghi đúng câu: 'Trả cho đứa tính toán', rồi chặn tôi."
+    image_prompt:
+      path: input/prompts/sh050-image.txt
+      sha256: 0b02737b52842a99616eae9de581812d09d31e5d2e858d1faa2e2e7ee58bc870
+    motion_prompt:
+      path: input/prompts/sh050-motion.txt
+      sha256: b7fcb42db5a7815603e8c13dbfde285a99f22d0f3bfb5dc27ec28d91676f8ff2
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
+        sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
+    first_frame: null
+    frame_status: pending_review
+    takes:
+  - shot_id: sh060
+    approved_for_generation: false
+    dialogue: "Bạn thân nợ mà khoe đồ mới — bạn đòi công khai như tôi, hay nhắn riêng cho êm?"
+    image_prompt:
+      path: input/prompts/sh060-image.txt
+      sha256: 63fb49f72ed334c1edd31de2299640d77473b711f90210e92ab52207edff10ba
+    motion_prompt:
+      path: input/prompts/sh060-motion.txt
+      sha256: 450b5edb9050896311603760848c858eaeee04c55b1cb7e264d6401f9acf53a2
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
+        sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
+    first_frame: null
+    frame_status: pending_review
+    takes:

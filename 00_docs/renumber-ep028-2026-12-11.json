@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "reason": "Pull origin/main (fcc560c), đưa test-bao-cham-diem (đã hẹn đăng 08:00 CN 13/12) vào slot chính thức ep028-bao-cham-diem, dịch các tập sau lùi 1 số và chuẩn hóa slug 3 tập talking-head bằng git mv",
+  "mapping": {
+    "test-bao-cham-diem": "ep028-bao-cham-diem",
+    "ep028-nghe-chon-loc": "ep029-ban-vay-tien",
+    "ep029-di-dao": "ep030-con-nha-nguoi-ta",
+    "ep030-anh-tu-nhien": "ep031-thiep-cuoi",
+    "ep031-ai-goi": "ep032-ai-goi",
+    "ep032-choi-tron-tim": "ep033-choi-tron-tim",
+    "ep033-doi-vai": "ep034-doi-vai",
+    "ep034-chi-noi-khong-lam": "ep035-chi-noi-khong-lam",
+    "ep035-ngu-khong-ngay": "ep036-ngu-khong-ngay",
+    "ep036-nguoi-mot-tay": "ep037-nguoi-mot-tay",
+    "ep041-gym": "ep042-gym",
+    "ep042-cuop-dep-trai": "ep043-cuop-dep-trai"
+  },
+  "in_folder_updates": "script.md, episode.yaml, wardrobe.md, production/muse-handoff.md, edit/manifest.yaml, work-log.md header + log mới; prep/, delivery/ và log lịch sử giữ nguyên",
+  "external_updates": "05_episodes/README.md, 00_docs/production-tracker.csv, 00_docs/flow-frame-locations.csv, 02_characters/tuan/README.md",
+  "unaffected": "publications.csv, ep000–ep027, tên project/asset Flow thực tế"
+}
