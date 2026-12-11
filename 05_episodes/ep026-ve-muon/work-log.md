@@ -340,3 +340,10 @@ Richard duyệt trong 2 chat sáng 8/12: chat review ep026 ("Đổi sang đi ăn
 - Facebook Business Suite: post 1719623302910334, hen 19:00 T6 11/12 (hien Asia/Jakarta UTC+7 = gio ICT). Caption dung y, khong link Shopee. Share to Facebook Story: ON ("Facebook story • Public", da xac nhan dialog; story se tao khi reel len song). Cover mac dinh (Business Suite khong co cover picker cho reel hen gio). Khong co nut nhan AI trong composer — kiem sau len song.
 - TikTok post 7717122843518979336 + Facebook post 1719623302910334 — ca 2 ben hen xong 19:00 11/12.
 - Kiem chung 19:20 11/12: ca 2 ben live + caption + nhan AI + story; TikTok story share tay sau len song.
+
+## 11/12/2026 — KIEM CHUNG LEN SONG 19:20 (cron ep026-verify-1920-1112)
+
+- TikTok LIVE ~19:00: video 7717122843518979336 (trung ID hen), caption dung, khong link Shopee, nhan AI CO, video 0:28 khop master v1. BIA: mat My + vay trang + Bao dung, chi lech chu tren man hinh ('NHU THE.' thay vi khung 'GAN BO.' ~00:04 luc hen). 0 view luc 19:26 (3 view sau luot phat cua Bee), 0 like. Profile 201 followers. (Luc dau TikTok chan slider CAPTCHA; dong + refresh thi load binh thuong.)
+- Facebook LIVE ~19:01: reel that 1139109958905751 (KHAC ID hen 1719623302910334, dung pattern cu), caption dung, khong link Shopee, nhan AI KHONG (Facebook khong tu gan — giong ep024/ep025). Story DA share ~19:23 ('Story card 2 of 2'). Video 0:28 khop master. 16 view luc 19:21, 0 share, chua comment.
+- Tieng cuoi sau cau sh040: verify qua file master local (RMS 24-26s 0.07-0.09, khop vi tri burst) — CO trong video da dang.
+- Con tay Richard: share story TikTok + ghim TikTok bang tay.
