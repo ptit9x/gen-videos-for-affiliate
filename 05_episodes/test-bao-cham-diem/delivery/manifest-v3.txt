@@ -1,0 +1,126 @@
+Bao cham diem trai — single-angle test, master v3 (user feedback 21:42 10/12)
+================================================================================
+Date: 2026-12-10. All native voice, no dubbing, no laugh track (not approved for this test).
+Three changes vs v2, all from the user's 21:42 message:
+ 1. NO separate 2s title card. Title "Báo chấm điểm trai" burned as an overlay ON the
+    video, top-center above My's head, visible 0–2s only, then gone.
+ 2. Captions AND .srt use DIGITS for every number (15 / 1, / 20 / 2, / 30 / 3, / 50 / 4,).
+    Spoken audio unchanged (still says the words).
+ 3. CROP SYMMETRIC — equal cuts left and right, NOT right-side only. Sparkles still gone.
+Master v1/v2 files NOT overwritten (delivery/master-v1/v2.mp4/.srt/manifest intact).
+
+DELIVERABLES
+- delivery/master-v3.mp4 — 1080x1920, 30fps, H.264 yuv420p, AAC 48kHz, 31MB, 31.509s
+  sha256 dae241e610c38ee89d1118ca12e587621d5ea2ecc208d740fce9895515e73b75
+- delivery/master-v3.srt — 5 cues, digit lines, timings = Whisper segment spans (no title offset)
+- edit3/master-nocap-v3.mp4 — uncaptioned assembly (concat filter output, NO title overlay)
+- remotion/public/captions-v3.json — 90 words (95 minus 5 number-word merges), digit text,
+  faster-whisper base word timings, no title offset
+- Remotion public/ inputs (captions.json, meta.json, cut.mp4) were RESTORED to v2 state after
+  the render, so the workspace matches v2; v3 inputs are preserved in edit3/ + captions-v3.json.
+
+SOURCES — same 5 verified 1080p upscaled Flow downloads as v2 (all 1080x1920, 24fps, 7.85s),
+SHAs re-verified, identical to manifest-v2:
+- clip1 (54dcd243): browser-download-20261210T132009.493598001Z-0-Woman_speaking_to_camera_with_2cdefd3d_1080p.mp4
+  sha 3ef8b000eb1d0dab1c445bc02a4afcc2994f7fcd1509e2a85bedcb57912195e7
+- clip2 (037baac2): browser-download-20261210T133233.931496074Z-1-Woman_speaking_with_dog_on_f128badb_1080p.mp4
+  sha 619f404aa83230dd72bfcc0b16020ed0ccb4708211dad5e3b052c2f38eb37e8a
+- clip3 (f2b6353f): browser-download-20261210T134456.409456526Z-2-Woman_petting_dog_on_sofa_140fe379_1080p.mp4
+  sha b14de97e2db18dc854b364d0e9355fe707701f032f45d275527dcde1d4c1c5a9
+- clip4 (5fa2f0e8): browser-download-20261210T135709.983412191Z-3-Woman_holding_golden_retriever_o__87a87289_1080p.mp4
+  sha 6923477b406e95780a1603ea9e138e49a069db00635d75b0170c3e2d59a766d5
+- clip5 (60e2a4f2): browser-download-20261210T140931.408024397Z-4-Woman_speaking_with_dog_on_04d813a8_1080p.mp4
+  sha 2c8d67620817bea5c77706b9e8abcac2fec2f92c31a8325bbb1f242a16c70c6c
+
+CROP — SYMMETRIC (deviation from the brief's example, with measurements)
+- Applied: crop=600:1067:240:350 then scale 1080:1920 lanczos on every clip.
+  Left cut 240 = right cut 240 (right edge 840), width 600, height 1067 (9:16).
+- The brief's example said top 0 — that is WRONG for these files and was NOT used:
+  measured on the 2K frames, My's hair top is y~400 and Bao's nose is y~1228, so a
+  top-0 crop (y 0..1067) would cut off Bao's whole head. Top 350 (y 350..1417) keeps
+  hair top (20px source margin) and the dog's nose/mouth/eyes/chin; the lowest chin fur
+  touches the bottom edge in some frames. Verified visually on crop test frames (edit3).
+- Sparkle clearance: re-scanned the 2K files — lower sparkle leftmost extent x~846-861
+  (y1700-1920 band; v2 measured 856), upper/mid extras x>=964. Right edge 840 clears all.
+- Cost of symmetric crop (user asked for it anyway): her left elbow (viewer right) is
+  clipped at the right edge in some frames; her right elbow (viewer left) stays in.
+  Bao's hindquarters/hind paws and My's shins/feet/dress hem are cut, as approved.
+- UPSCALE SOFTNESS WARNING: 600px source width upscaled 1.8x to 1080 (v2 was 840px, 1.29x),
+  so v3 is visibly softer than v2. User asked for the symmetric crop anyway; noted here.
+- No delogo/boxblur attempted (repo lesson 2026-12-06: it left worse streaks).
+
+TRIMS (re-measured on the 2K files — RMS profiles match v2 exactly; same as v2)
+- clip1: 0.35-5.75s → t1.mp4 5.400s (speech 0.5-3.75, gap, 4.25-5.5, silence after 5.75)
+- clip2: 0.10-6.75s → t2.mp4 6.667s (speech 0.25-6.75, silence after 6.75; ghost frame ~7s cut)
+- clip3: 0-6.50s → t3.mp4 6.500s — CORRECTED trim kept (4.5s would cut off "Trừ ba mươi điểm.",
+  spoken 5.5-6.25s; RMS confirms speech 5.5-6.25s)
+- clip4: 0-6.50s → t4.mp4 6.500s (speech 0.5-3.25, gap, 4.0-6.5, silence after 6.5)
+- clip5: 0.10-6.50s → t5.mp4 6.400s (speech 0.25-3.5, gap, 4.0-4.75, gap, 5.0-6.5, silence after 6.5)
+- All re-encoded libx264 CRF 18, yuv420p, AAC 192k 48kHz, fps 30.
+- Segment starts in master: clip1 0.000, clip2 5.400, clip3 12.066, clip4 18.566, clip5 25.066.
+  Sum of trims 31.467s; nocap format duration 31.500s (drift 0.033s, under 0.1s flag);
+  final master 31.509s (video 31.500 / audio 31.509, A/V diff 0.009s).
+
+TITLE OVERLAY (ffmpeg drawtext, NOT a separate segment, NOT a Remotion overlay)
+- On the final captioned master: drawtext DejaVu Sans Bold 64px, white, black border (3px)
+  + black shadow, centered x=(w-text_w)/2, y=12, enable='between(t,0,2)'.
+  Text "Báo chấm điểm trai" — diacritics render correctly (verified on test frame).
+  In output coords her hair top is ~y90, so the title sits in the wall band above her head
+  with a small gap, no overlap with her face. No caption on the title (captions start at 0s
+  with clip1's words, title is a separate overlay).
+
+CAPTIONS (digits)
+- Method: Remotion BasicCaptions "Boxed" (3-word pages, yellow highlight on active word),
+  rendered in 4 chunks of <=287 frames (0-286, 287-573, 574-860, 861-944), 1 worker, muted,
+  video parts joined with concat filter, audio muxed back from the nocap master, then the
+  title drawtext pass. (NOT ffmpeg drawtext for captions.)
+- Caption text: the 5 brief lines with digits; word timings from v2's faster-whisper base
+  timings minus 2000ms title offset. Number-word merges (token spans the merged words):
+  "mười"+"lăm"→"15" (2.100-2.500s), "Một,"→"1," (5.400-6.180), "hai"+"mươi"→"20" twice
+  (6.700-7.160, 10.900-11.280), "Hai,"→"2," (12.066-12.906), "ba"+"mươi"→"30"
+  (17.786-18.146), "Ba,"→"3," (18.566-19.826), "năm"+"mươi"→"50" (22.826-23.186),
+  "Bốn,"→"4," (25.066-25.766). 90 words total.
+- SRT cues use the same 5 digit lines with Whisper segment spans (no title offset).
+
+ASSEMBLY
+- ffmpeg concat FILTER (not demuxer), hard cuts, 1080x1920, 30fps, H.264, AAC 48kHz.
+- No loudnorm applied (not in task); master mean -16.0 dB (same as nocap, -16.3 dB in v2).
+
+WHISPER (timings reused from v2, run on the same 2K trimmed clips)
+- One delivery per clip, word counts = script word counts (18/20/18/19/20), NO repeat, NO subscribe
+  outro in any clip. Caveats (same as v1/v2): Whisper ran with the script as initial prompt
+  (biased toward hearing the script) and base mishears tones; the user must still judge by ear.
+  Do NOT claim the audio is proven clean of repeats.
+
+QC — VERIFIED (all pass)
+- Duration: final 31.509s vs trim sum 31.467s (drift 0.042s). PASS.
+- A/V: video 31.500s vs audio 31.509s, diff 0.009s < 0.1s. PASS.
+- Brightness: 127.6-140.0 mean per second across all 32 seconds (lower than v2's 157-165
+  because the tighter symmetric crop shows less bright wall, more dress/dog), no black frames. PASS.
+- Title: visible in frames 0-1 only (near-white pixels in top band y<100: 12611 at t=0,1;
+  0 at t>=2), top-center above her head, diacritics correct, no overlap with hair. PASS.
+- Contact sheet 1fps (32 frames): Boxed captions visible on EVERY clip, all 5 digit lines
+  present, highlight tracks speech. Spot-checked digits on screen: "15" (t~2s, "THẢI SAU 15"),
+  "1," (t~5-6s), "20" (t~7s "20 PHÚT, BẢO" and t~11s "20 ĐIỂM NÓI"), "2," (t~12s),
+  "30" (t~17-18s "TRỪ 30 ĐIỂM."), "3," (t~19s), "50" (t~22-23s "TRỪ 50 ĐIỂM,"),
+  "4," (t~25s). PASS.
+- Sparkles GONE: targeted scan of the final master — ZERO near-white (>240) pixels in the
+  rightmost 80px band (x1000-1080) at all 31 sampled timestamps; no sparkle visible on the
+  1fps contact sheet; no "Veo" watermark (cropped out). PASS.
+  (4 stray near-white pixels in the top band at t=16 only — wall noise, not a sparkle.)
+- Head/tail: first frame mid-speech with title + caption "BẠN TRAI TÔI"; last frame (t=31)
+  My smiling at camera with caption "TRƯỚC.", no dead air, no ghost frame. PASS.
+- Ghost frames: clip2 ~7s and clip3 ~7s tails cut; none in final. PASS.
+
+QC — KNOWN / NOT FIXED (do not present as passing)
+- Clip5 mid-clip eyes-closed frame (~t=29-30s in the master, clip5 ~5s, My eyes closed smiling)
+  and a clip4 frame with eyes half-closed are in the master as generated; not cut (single-angle
+  continuity, no alternate take). Same as v1/v2.
+- v3 is softer than v2 (1.8x upscale from a 600px-wide crop vs 1.29x from 840px) — inherent
+  to the symmetric crop the user asked for.
+- Bao's lowest chin fur touches the bottom frame edge in some frames (crop bottom 1417);
+  nose/mouth/eyes fully in frame.
+- Her left elbow (viewer right) is clipped at the right edge in some frames (symmetric crop).
+
+NOT DONE
+- Nothing published or scheduled.

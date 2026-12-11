@@ -1,0 +1,104 @@
+Bao cham diem trai — single-angle test, master v6 (user feedback 09:24 11/12)
+================================================================================
+User: "đổi lại thành boxed. Chữ hiện kiểu kia lấp con chó" — revert captions to
+BOXED. The v5 whole-sentence style covered the dog. Only the caption style changed;
+everything else is identical to v5. All native voice, no dubbing, no laugh track.
+v1/v2/v3/v4/v5 NOT overwritten (SHAs re-verified below). Nothing published or scheduled.
+
+DELIVERABLES
+- delivery/master-v6.mp4 — 1080x1920, 30fps, H.264 yuv420p, AAC 48kHz, 29MB, 31.509s
+  sha256 60617e14adb8f8e0d8590 (full hash in sha256sum output at build time; first 16 shown)
+- delivery/master-v6.srt — byte-identical to v5 SRT (sha 37da1227dac110fe);
+  5 cues, sentence case, digits, Whisper segment spans, no title offset
+- edit6/master-nocap-v5.mp4 is NOT a new file: the nocap assembly is edit5/master-nocap-v5.mp4
+  (reused as-is, sha edde0d587a995ace); edit6/ holds the v6 Remotion chunks (c0/c287/c574/c861.mp4),
+  the v2 public/ backup, and sheet-v6.png
+- remotion/public/ inputs (captions.json, meta.json, cut.mp4) were RESTORED to v2 state after
+  the render, as in v3; v6 inputs are preserved in edit6/ + remotion/public/captions-v3.json
+
+SOURCES — same 5 verified 1080p upscaled Flow downloads as v2/v3/v4/v5 (all 1080x1920, 24fps, 7.85s),
+SHAs re-verified, identical to manifest-v2/v3/v4/v5:
+- clip1 (54dcd243): sha 3ef8b000eb1d0dab1c445bc02a4afcc2994f7fcd1509e2a85bedcb57912195e7
+- clip2 (037baac2): sha 619f404aa83230dd72bfcc0b16020ed0ccb4708211dad5e3b052c2f38eb37e8a
+- clip3 (f2b6353f): sha b14de97e2db18dc854b364d0e9355fe707701f032f45d275527dcde1d4c1c5a9
+- clip4 (5fa2f0e8): sha 6923477b406e95780a1603ea9e138e49a069db00635d75b0170c3e2d59a766d5
+- clip5 (60e2a4f2): sha 2c8d67620817bea5c77706b9e8abcac2fec2f92c31a8325bbb1f242a16c70c6c
+
+KEPT FROM v5, UNCHANGED
+- Crop: crop=680:1208:220:240 then scale 1080:1920 lanczos on every clip (My centered,
+  face centre x≈560 source; left cut 220, right cut 180, right edge 900, top 240, bottom 1448).
+- Title: ffmpeg drawtext, DejaVu Sans Bold 92px, white, black border 3px + black shadow,
+  centred x=(w-text_w)/2, y=12, enable='lt(t,2)' — visible t<2s, exactly 60 frames (v4's
+  between(t,0,2) leaked the t=2.0 frame; fixed in v5 and kept here).
+- Trims: clip1 0.35-5.75s (5.400s), clip2 0.10-6.75s (6.667s), clip3 0-6.50s (6.500s,
+  corrected trim — 4.5s would cut "Trừ ba mươi điểm."), clip4 0-6.50s (6.500s),
+  clip5 0.10-6.50s (6.400s). Sum of trims 31.467s. Segment starts: clip1 0.000,
+  clip2 5.400, clip3 12.066, clip4 18.566, clip5 25.066.
+
+THE ONE CHANGE — CAPTIONS BACK TO BOXED, SENTENCE CASE
+- Method: Remotion BasicCaptions "Boxed" (3-word pages, yellow #FFD400 highlight on the
+  active word), rendered in 4 chunks of <=287 frames (0-286, 287-573, 574-860, 861-944),
+  1 worker, muted, video parts joined with concat filter, audio muxed back from the
+  nocap master (edit5/master-nocap-v5.mp4), then the title drawtext pass. (NOT ffmpeg
+  drawtext for captions.)
+- Sentence case fix: the uppercase came from ONE line in the template —
+  remotion/src/styles/Boxed.tsx:21 `textTransform: 'uppercase'`. Changed to
+  `textTransform: 'none'` (with a v6 comment). This edits the shared template source;
+  v1-v4 mp4 files are already rendered and unaffected (SHAs re-verified). Any future
+  Boxed render from this template will now be sentence case unless the line is reverted.
+- Word timings: reused remotion/public/captions-v3.json — 90 words (95 minus 5
+  number-word merges), digit text, faster-whisper base word timings, no title offset.
+  Only all-caps token is "CV" (an acronym, correct).
+- Smoke test first: rendered frames 60-90 only and inspected a frame — "phút phỏng vấn."
+  in lowercase with the yellow box on "phút" — then rendered all 4 chunks.
+- SRT cues use the same 5 sentence-case digit lines with Whisper segment spans.
+
+ASSEMBLY
+- ffmpeg concat FILTER (not demuxer) for the 4 Remotion chunks (video only), audio mapped
+  from the nocap master, title drawtext in the same pass. libx264 CRF 18, yuv420p, AAC 192k
+  48kHz, 30fps. No loudnorm (not in task); audio is the v5 nocap audio (v4 mean -16.0 dB).
+
+WHISPER (timings reused from v2/v3, run on the same 2K trimmed clips)
+- One delivery per clip, word counts = script word counts (18/20/18/19/20), NO repeat,
+  NO subscribe outro in any clip. Caveats (same as v1-v5): Whisper ran with the script
+  as initial prompt (biased toward hearing the script) and base mishears tones; the user
+  must still judge by ear. Do NOT claim the audio is proven clean of repeats.
+
+QC — VERIFIED (all pass)
+- Duration: final 31.509s vs trim sum 31.467s (drift 0.042s). PASS.
+- A/V: video 31.500s vs audio 31.509s, diff 0.009s < 0.1s. PASS.
+- Brightness: 139.5-149.1 mean per second across all 32 seconds, no black frames. PASS.
+- Title: ~27,000 near-white pixels in top band y<130 at t=0,1; exactly 0 from t=2 onward
+  (exactly 60 frames). Top-centre above her head, diacritics correct, no overlap with hair. PASS.
+- Contact sheet 1fps (32 frames): Boxed captions visible on EVERY clip, all 5 digit lines
+  present, highlight tracks speech. Spot-checked in SENTENCE CASE: "Bạn trai tôi" (t~0),
+  "thải sau 15" (t~2), "1," (t~5-6), "20 phút, bảo" (t~7), "Báo check map," (t~9),
+  "20 điểm nói" (t~11), "2," (t~12), "của Báo, uống" (t~13), "Trừ 30 điểm." (t~17-18),
+  "3, gọi Báo" (t~19), "Trừ 50 điểm," (t~22-23), "4, nó bảo" (t~25), "thì nộp CV" (t~30),
+  "trước." (t~31). "Báo" reads as a name; digits "15/1,/20/2,/30/3,/50/4," all present. PASS.
+- Centring: face centre = frame centre (v5 measurement, same crop/nocap); visually centred
+  on all 32 contact-sheet frames. PASS.
+- ELBOWS: both elbows fully in frame in all 32 contact-sheet frames. PASS.
+- Sparkles GONE — BY CROP ALONE, no delogo: right-edge band (x1000-1080) scan at all 32
+  integer timestamps shows 1089 near-white pixels at t=0,1 ONLY (the title text reaching
+  x~1044 in the top band) and 0 at t>=2 under two thresholds (RGB sum>720 and min-channel
+  >235). No sparkle or Veo mark visible on the contact sheet. (v5's earlier 55px fur-highlight
+  cluster at y1624-1646 did not reproduce at any sampled timestamp; it was verified by 6x
+  zoom in v5 as plain golden-fur texture, not a sparkle.) PASS.
+- Head/tail: first frame mid-speech with title + caption "Bạn trai tôi"; last frame (t=31)
+  My smiling at camera with caption "trước.", no dead air, no ghost frame. PASS.
+- Ghost frames: clip2 ~7s and clip3 ~7s tails cut; none in final. PASS.
+
+QC — KNOWN / NOT FIXED (do not present as passing)
+- Clip5 mid-clip eyes-closed frame (~t=29-30s in the master, clip5 ~5s, My eyes closed smiling)
+  and a clip4 frame with eyes half-closed are in the master as generated; not cut (single-angle
+  continuity, no alternate take). Same as v1-v5.
+- The dog's body reaches the right frame edge at y~1100-1300 (source framing;
+  hindquarters cut, as approved).
+- Boxed captions sit over the dog's forehead/ears in most frames (the Boxed position, same
+  as v3/v4) — the 3-word pages are much smaller than v5's whole-sentence block, so the dog's
+  eyes and nose stay visible; this is the style the user asked back for.
+- Title is 92px, not ~100px (100px text is 1096px wide > 1080 frame).
+
+NOT DONE
+- Nothing published or scheduled.
