@@ -2,7 +2,7 @@ schema_version: 2
 episode_id: ep030
 revision: 2
 title: "Con Nhà Người Ta"
-editorial_status: master_v1_pending_review
+editorial_status: master_v2_pending_review
 script_revision: r08
 script_note: "Kịch bản r07 ĐÃ DUYỆT 10/12/2026; r08 (12/12) gộp thoại tối đa 17 từ/shot, giữ nguyên sh050, thêm 2 beat Báo không thoại (ngẩng đầu sh020, gác cằm sh050). Richard 11:16 12/12 chốt trang phục giữ nguyên như tập trước (váy kem ep028/ep029), frame không cần gen — dùng lại frame v4 ep028 đã duyệt, làm video luôn. Caption 1 dòng, nhãn AI gắn lúc đăng, chưa đăng/hẹn."
 flow_project: https://flow.google.com/project/5e51abba-d3ef-4b8a-9bd5-d8d9118049c3
@@ -29,9 +29,10 @@ publication:
   music_credit: "Gymnopedie No. 1, Kevin MacLeod (incompetech.com), CC BY — ghi credit o comment khi dang"
   status: not_scheduled
 master:
-  version: v1
-  file: delivery/ep030-master-v1.mp4
-  sha256: 82779451fe41748a4cad11c9f4e914dd85ebf7328d0d8e3ec5b294a7aceff5db
+  version: v2
+  file: delivery/ep030-master-v2.mp4
+  sha256: 9c0d1212e13590b8e847bac448f9f4239cdecda3f23003f12da52c345378ecdd
+  previous_version: "v1 delivery/ep030-master-v1.mp4 sha 82779451fe41748a4cad11c9f4e914dd85ebf7328d0d8e3ec5b294a7aceff5db - Richard 13:20 12/12 nhac hoi nho, v2 chi tang nhac +6dB"
   cover_file: delivery/ep030-cover.png
   cover_sha256: 5f15ae196573a2eead811fd497deb707ab418c1a431805e8252c0242a0a1700b
   srt_file: delivery/ep030-master-v1.srt
@@ -39,11 +40,11 @@ master:
   duration_seconds: 37.30
   crop: "crop=897:1596:84:0 ca 6 shot (tuong duong ep029 crop=598:1064:56:0 tren nguon 720; sparkle top y~1620 + chu Veo y~1860 do tren disk ca 6 clip)"
   trims: "sh010 0.40-7.10; sh020 0.30-5.30; sh030 1.00-7.20 (Richard cat ~1s dau); sh040 0.40-4.80; sh050 dubbed 0.00-7.50; sh060 0.80-5.80 + dong bang frame cuoi 2.50s cho hop cau hoi"
-  music: "Gymnopedie No. 1 (Erik Satie, Kevin MacLeod, CC BY) vao tu sh040 17.90s fade in 2s, -22dB duoi thoai, dang +5dB sau cau De danh cho may lay chong (29.35s), giu qua sh060 + hop cau hoi, fade out 2.5s cuoi; nua dau khong nhac, khong laugh track"
-  loudness: "I=-15.59 LUFS, TP=-1.00 dBTP"
+  music: "Gymnopedie No. 1 (Erik Satie, Kevin MacLeod, CC BY) vao tu sh040 17.90s fade in 2s, -16dB duoi thoai (v1 -22dB, Richard 13:20 12/12 nhac hoi nho, v2 tang +6dB ca doan nen lan doan dang, ti le dang x1.8 giu nguyen), dang +5dB sau cau De danh cho may lay chong (29.35s), giu qua sh060 + hop cau hoi, fade out 2.5s cuoi; nua dau khong nhac, khong laugh track"
+  loudness: "I=-15.66 LUFS, TP=-1.31 dBTP (v1 -15.59/-1.00)"
   caption_note: "Boxed chu thuong + digit, bottom inset 144 ho mat Bao nhu ep029 v2; cue sh060 rut khoi burn-in + SRT (5 cue); hop cau hoi trang nen den 34.30-37.30s tren frame dong bang"
   title_note: "Con nha nguoi ta, chu den 132px Noto Sans Display ExtraCondensed Black (ban thuong 132px tran khung 1182px) tren pill vang #FFD400 x41-1039 y172-370, hien 2s dau, khong che mat; bia t=0.7s co title"
-  qc: "ffprobe 1080x1920 30fps 1119 frames 37.300s A/V bang nhau; do sang 143.4-156.1/giay khong khung den; Whisper base transcript du 6 cau, khong outro; nhac o hop cau hoi RMS -40.7dB, thoai RMS ~-15.5dB"
+  qc: "ffprobe 1080x1920 30fps 1119 frames 37.300s A/V bang nhau; do sang 143.4-156.1/giay khong khung den; Whisper base transcript du 6 cau, khong outro; v2 chi sua audio: video stream copy tu v1, streamhash sha256 7b74bd4c... identical tuyet doi; nhac chi-nhac 35.0-36.5s RMS -36.8dB (v1 -42.8, dung +6.0dB), thoai sh010 RMS -19.1dB khong doi, thoai+nhac sh050 -20.3dB (v1 -20.4) nhac khong at thoai"
   status: pending_review
   built_at: "12/12/2026"
 shots:
