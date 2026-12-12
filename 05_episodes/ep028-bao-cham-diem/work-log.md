@@ -71,3 +71,29 @@ chạy upscale (toast), phải tải lại bằng download-capture mới có fil
 ## 11/12/2026 — Đánh số chính thức ep028-bao-cham-diem
 
 Đổi thư mục `test-bao-cham-diem` → `ep028-bao-cham-diem` bằng `git mv` theo lịch đăng 08:00 CN 13/12 (ngay sau `ep027-nhan-chung`); các tập sau dịch lùi 1 số. Giữ nguyên manifest/master/SRT và tên project Flow thực tế.
+
+## 12/12/2026 — Master v8 (crop rộng hơn + title pill vàng), hẹn lại
+
+- 10:44 Richard chê master v7 mờ. Nguồn không phải vấn đề (5 clip đã tải bản 2K
+  upscale 1080×1920 trước khi dựng, chỉ v1 dùng 720p); mờ do crop 680×1208
+  phóng ~1,59× lên 1080×1920.
+- Master v8 xong 13:06: crop **712:1266:226:170**, phóng **1,517×**. Rộng 800+
+  không làm được mà vẫn sạch dấu sao + cân mặt: 3 dấu sao cố định phía phải
+  (trên-phải x966–1075/y518–673, quầng từ x941; giữa-phải x970–1074/y1460–1660;
+  dưới x846–937/y1680–1860) và tâm mặt thật x≈592 (số 560 cũ đo sai, v7 mặt
+  lệch phải ~54px). Trần rộng ~712–720; chọn 712 (mép phải 938, đáy 1436,
+  mặt ra x≈555, 2 khuỷu tay trong khung). Nét hơn khiêm tốn (~4,5% ít phóng).
+- Title kiểu ep029: chữ đen Noto Sans Display Black 100px trên pill vàng
+  #FFD400 bo góc, pill 1027×176 y145–321 (cách mép trên 145px, không chạm tóc),
+  hiện 2s đầu. Bìa delivery/ep028-cover-v8.png (t=0,2s, title hiện ở thumbnail).
+- Còn lại identical v7 (trim, giọng native, Boxed chữ thường + số, laugh Track 1
+  cuối). Quét dấu sao sạch cả 34 khung 1fps, không delogo. SHA master-v8
+  c652be72… (1080×1920, 30fps, 34,30s, 67,4MB — encode ultrafast CRF19 vì
+  encode medium bị tranh CPU; mp4 vẫn không vào git theo quy tắc 2026-12-08).
+- Richard DUYỆT v8 13:18. Bài hẹn v7 cũ: Richard tự xóa (TikTok xóa thật;
+  Facebook 1859658715250834 vẫn còn trong Planner lúc kiểm 13:20, Bee cho xóa).
+- Caption rút ngắn theo luật caption ngắn 12/12: "Báo chấm bạn trai tôi trượt
+  vì 4 lý do này 🐶" (thay caption chốt 11/12).
+- **Hẹn lại 08:00 CN 13/12 cả 2 bên**: TikTok 7718300441972329736 (nhãn AI bật,
+  bìa title upload); Facebook 1023627763540278 (story ON, bìa title upload;
+  nhãn AI không có nút lúc hẹn — kiểm/bật sau lên sóng). Kiểm lên sóng 08:20 13/12.

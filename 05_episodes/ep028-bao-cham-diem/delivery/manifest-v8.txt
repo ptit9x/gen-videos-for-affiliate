@@ -1,0 +1,124 @@
+Bao cham diem trai — single-angle test, master v8 (user feedback 12/12: v7 blurry,
+title too close to top edge; title treatment matched to ep029 approved pill)
+================================================================================
+Changes vs v7, all in this build:
+(1) WIDER CROP for sharpness: crop=712:1266:226:170 (was 680:1208:220:240),
+    scale 1080:1920 lanczos. Upscale factor 1.517x (was 1.588x).
+(2) TITLE restyled to ep029 treatment: BLACK bold text on YELLOW (#FFD400)
+    rounded pill, pulled down from the top edge (details below).
+Everything else identical to v7: same sources, trims, native voice, Boxed
+captions sentence case + digits incl. "0 điểm", laugh Track 1 at the end.
+v1-v7 NOT overwritten (SHAs re-verified, all OK). Nothing published or
+scheduled — user must approve v8 before re-scheduling.
+
+DELIVERABLES
+- delivery/master-v8.mp4 — 1080x1920, 30fps, H.264 yuv420p, AAC 192k 48kHz
+  stereo, 67.4MB, duration 34.300s, 1029 frames
+  sha256 c652be72d3640e1a9bd119caaf76e29d84fa3fa8516034f57197e8bf2706cda7
+- delivery/master-v8.srt — byte-identical to master-v7.srt (trims unchanged)
+  sha256 20ddce0a2558d169c71891bbd17d00082e29a21bce507e36dc478793d5d1f800
+- delivery/ep028-cover-v8.png — cover still at t=0.2s, title pill visible,
+  face calm/eyes open (for thumbnail when re-scheduling)
+  sha256 b8186d1529907cc04bf3c8b5b68c1d69ce61d0d9e4a7af62617061ef974785d4
+- edit8/master-nocap-v8-pad.mp4 — uncaptioned assembly, 957 frames, 31.9s
+  sha256 fe91f0387f30397f80e9cb32759b8aff88759cda6c1bbf596161ab4935158d2c
+- edit8/sheet-v8.png — 1fps contact sheet (34 frames)
+- edit8/v7-vs-v8-t3.png — side-by-side stills v7 (left) vs v8 (right) at t=3s
+
+SOURCES — same 5 verified 1080p upscaled Flow downloads as v2-v7
+(all 1080x1920, 24fps, 7.85s), SHAs re-verified identical to manifest-v7:
+- clip1 (54dcd243): sha 3ef8b000eb1d0dab1c445bc02a4afcc2994f7fcd1509e2a85bedcb57912195e7
+- clip2 (037baac2): sha 619f404aa83230dd72bfcc0b16020ed0ccb4708211dad5e3b052c2f38eb37e8a
+- clip3 (f2b6353f): sha b14de97e2db18dc854b364d0e9355fe707701f032f45d275527dcde1d4c1c5a9
+- clip4 (5fa2f0e8): sha 6923477b406e95780a1603ea9e138e49a069db00635d75b0170c3e2d59a766d5
+- clip5 (60e2a4f2): sha 2c8d67620817bea5c77706b9e8abcac2fec2f92c31a8325bbb1f242a16c70c6c
+
+(1) CROP — measurements and why 712 is the widest possible
+Sparkles are animated overlays at FIXED positions, opacity pulsing (brightest
+in clip5 ~t=1.0s). Measured on the 2K sources (bright-neutral pixel scans +
+zoomed visual inspection, frames at t=1/3/5 all clips + clip5 t=0.3-2.2):
+- Sparkle C (upper right): bright core x966-1075, y518-673; faint glow from
+  x941; centre ~(1040,590). Only pulses bright briefly (clip5 t~1s).
+- Sparkle A (mid right): bright core x970-1074, y1460-1660, centre ~(1012,1525).
+- Sparkle B (lower): core x846-937, y1680-1860, top tip ~y1660-1680.
+- "Veo" text bottom-right x~1035-1075, y~1880-1910.
+Face centre measured x~592 (eye centres ~524/662, skin centroid ~594) — NOT
+560 as recorded in v5; v7 therefore had the face ~54px right of output centre.
+Elbows (visual, grid frame): left ~x265, right ~x875. Hair top y~394-413.
+Constraints: right edge must stay <941 (sparkle C glow) and face centred
+±20px output. With face at x592 that caps width at ~712-720; 800+ is
+impossible without including sparkle C or decentring the face. Chosen:
+crop=712:1266:226:170 -> right edge 938 (3px clear of glow, 28px clear of
+bright core), bottom 1436 (above sparkle A top tip ~1445 and B top ~1660,
+so A/B excluded vertically as well), face output centre x~555 (+15px, within
+±20), both elbows in frame (margins ~39px left / ~63px right, source px).
+Upscale 1080/712 = 1.517x vs v7 1.588x. Sharpness gain is real but modest
+(~4.5% less magnification); the binding constraint is sparkle C + face
+position, stated plainly rather than traded away silently.
+
+(2) TITLE — ep029 pill treatment
+- Text "Báo chấm điểm trai", Noto Sans Display Black 100px, BLACK on
+  #FFD400 rounded pill (radius 44, soft drop shadow), one line.
+  (ep029 reference: 132px, pill 960x204 at y172-375, padding ~55/32.
+  Our title is longer, so 100px is the largest that fits one line with
+  comfortable padding; pill 1027x176, padding x36/y44.)
+- Pill position: x26-1053, y145-321. Top margin 145px (v7 title was at
+  y=12). Pill bottom 321 vs hair top output ~340-349: clear gap, no hair
+  or face overlap.
+- Visible only t<2s (overlay enable='lt(t,2)'), exactly as v7.
+- Rendered as transparent PNG overlay (edit8/title/title-pill-overlay.png).
+
+KEPT FROM v7, UNCHANGED
+- Trims: clip1 0.35-5.75s, clip2 0.10-6.75s, clip3 0-6.50s, clip4 0-6.50s,
+  clip5 0.10-6.90s ("trước" complete). Segment starts identical.
+- Captions: Remotion Boxed, captions-v7.json reused verbatim (90 words,
+  "0 điểm"), sentence case + digits.
+- Native voice, no dubbing. Laugh Track 1 (2.100s) once at the end:
+  starts 32.150s after silence gap, frozen last frame held under it
+  (71 frames), adelay=32150:all=1, amix normalize=0.
+- remotion/public inputs restored to v2 state after render.
+
+RENDER NOTES (v8)
+- Nocap assembly from 2K sources (crop+scale lanczos, fps30, concat filter),
+  954 frames, padded +3 cloned frames (tpad clone, brightness-verified not
+  black) to 957 frames matching v7 structure.
+- Remotion Boxed chunks c0/c287/c574/c861 (287+287+287+96=957), 1 worker,
+  muted. Final assembly: concat chunks + 71-frame frozen tail + title pill
+  overlay + audio mix, libx264 CRF19 preset ultrafast maxrate 16M,
+  AAC 192k 48kHz, faststart. (CRF18 medium/superfast encodes were abandoned
+  after ~50+60 min under heavy CPU contention; ultrafast CRF19 finished in
+  ~70s. File 67.4MB vs v7 30MB — wider crop retains more texture detail.)
+- Output 1029 frames / 34.300s (v7: 1028 / 34.267s; 1-frame boundary diff).
+
+QC — VERIFIED (all pass)
+- ffprobe: 1080x1920, 30fps, H.264, AAC 48kHz stereo, 34.300s. PASS.
+- Sparkles GONE by crop alone, no delogo: near-white pixel scan (min>235,
+  low saturation) on all 34 one-second frames — right band x1000-1080 = 0,
+  left band x0-60 = 0, top band y0-120 = 0 in every frame. Bottom-band
+  whites are dress-hem highlights only. Contact sheet shows no sparkle or
+  Veo mark in any clip. PASS.
+- Title pill: yellow pixels present t=0,1 frames, zero from t=2 onward;
+  pill y145-321, top margin 145px, above hair with clear gap, diacritics
+  correct. PASS.
+- Centring: face output centre ~x555 (+15px). Elbows in frame on contact
+  sheet all clips. PASS.
+- Captions: Boxed sentence case + digits on every clip; "0 điểm, bênh"
+  visible ~t=29, "trước." ~t=31; frozen tail t=32,33 no captions. PASS.
+- Audio RMS: dialogue through 31.5s, silence 32.0s (-59dB), laugh
+  32.25-34.0s decaying, no overlap with "trước". PASS.
+- v1-v7 mp4+srt SHAs re-verified against baseline, all OK, nothing
+  overwritten. PASS.
+
+QC — KNOWN / NOT FIXED (same as v7)
+- Clip5 eyes-closed smiling frame (~t=29-30s) and clip4 half-closed-eyes
+  frame remain as generated.
+- Dog's body reaches the right frame edge mid-clip (source framing).
+- Boxed captions sit over the dog's forehead/ears (style as approved).
+- Sharpness improvement over v7 is modest (1.517x vs 1.588x upscale);
+  wider was blocked by sparkle C + face position (see crop section).
+- Laugh track CC BY LittleRainySeasons; attribution decision is the user's
+  (previously ordered dropped).
+
+NOT DONE
+- Nothing published, scheduled, deleted, or touched on any platform.
+  Awaiting user approval of v8 before re-scheduling.
