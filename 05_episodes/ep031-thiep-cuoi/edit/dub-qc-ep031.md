@@ -29,3 +29,11 @@ Nguyên tắc: tiếng gốc tắt hẳn (mute, không ducking, không bed, khô
 - QC: Whisper bản lồng đủ 13/13 từ: "Bạn cú chỉ nhắn khi có thiệp mừng hay sinh rồi để đó." Corr L/R = 0,050/0,050 (bao hình cùng nhịp; vùng lặng = 0, outro native sau 5,3s đã tắt). Peak −7,7dB, mean −26,4dB.
 
 Chờ Richard duyệt 4 bản lồng bằng tai trước khi dựng master. Chưa sửa episode.yaml, chưa commit, chưa dựng master.
+
+## sh030 cụm B — gen lại 12/12 (Richard nghe "năm trăm" thành "500GB")
+
+Richard duyệt lồng sh040/sh050/sh060, riêng sh030 cụm B bị díu "năm trăm". Gen lại chỉ cụm B: Colab session `ep031-dub-sh030b` (đã stop, `colab sessions` trống), script `~/workspace/colab-t4-test/ep031_dub_sh030_bfix.py`, wav `~/workspace/colab-t4-test/ep031-dub-sh030b/`. 8 take text gốc "chuyển khoản năm trăm ghi" + 4 take variant ngắt nhịp "chuyển khoản, năm trăm, ghi" (variant span 2,26–2,56s, cần atempo 1,49–1,68 > cap nên loại, không dùng). Whisper base nghe take lẻ đều méo "năm trăm"→"nằm/năm chăm" (kể cả take cũ) nên chọn bằng Whisper nguyên câu sau khi ghép thử 4 ứng viên: bfix8 "truyền khoảng 500 ghi" (đủ 500 + ghi), bfix2 "chuyển khoảng 500 đi", bfix6 "500 mì", bfix4 "5% đi".
+
+- Chọn **bfix8**: span 1,50s, atempo 1,00, đặt 2,22–3,77 đúng cửa sổ cũ, tràn 0. Cụm A (a2, 0,04–0,95) và C (c2, atempo 1,15, 4,55–6,60 tràn +0,26) giữ nguyên hệt bản v1. Build `~/workspace/ep031-qc/rebuild_sh030_bfix.py`.
+- File mới: `generated/sh030/sh030-take001-dubbed.mp4` sha256 `499fbbf665936f8014c7ed8a3155c5ecd1ea6f83cff25e8c14621929706f0093`; bản cũ giữ tại `generated/sh030/sh030-take001-dubbed-v1.mp4` (sha `1bafda1c…`).
+- QC: Whisper nguyên câu đủ 15/15 từ: "Trời không đi, truyền khoảng 500 ghi, chúc 2 bạn 100 năm hạnh phúc." (Trời/Tôi, truyền/chuyển, khoảng/khoản là artifact quen thuộc). Corr dubbed-vs-native L/R = 0,011/0,011, vùng lặng ngoài cụm = 0,0, peak −9,4dB, mean −24,8dB, WAV trung gian float32 tag 3 read-back diff 0. Chờ Richard nghe lại cụm B.
