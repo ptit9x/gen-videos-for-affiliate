@@ -1,10 +1,10 @@
 schema_version: 2
 episode_id: ep031
-revision: 1
+revision: 2
 title: "Thiệp Cưới"
 editorial_status: script_approved
 script_revision: r06
-script_note: "Kịch bản r06 ĐÃ DUYỆT 10/12/2026 (Richard, chat). Format talking-head 1 góc máy cố định, 6 shot. Trang phục đề xuất váy SANJOLI đen (chờ Richard chốt cùng frame đầu). Frame và gen CHƯA duyệt — Muse trình từng frame trước khi gen (luật 2026-11-26)."
+script_note: "Kịch bản r06 ĐÃ DUYỆT 10/12/2026 (Richard, chat). Format talking-head 1 góc máy cố định, 6 shot. Trang phục đề xuất váy SANJOLI đen (chờ Richard chốt cùng frame đầu). Frame và gen CHƯA duyệt — Muse trình từng frame trước khi gen (luật 2026-11-26). 12/12 review xong (CẦN SỬA nhỏ), đã xóa câu cấm chữ khỏi 6 motion prompt; Richard chốt làm frame sh010 trình duyệt."
 flow_project: null
 generation:
   mode: frames
@@ -32,7 +32,7 @@ shots:
       sha256: ec2df3139ff66b4b8474751c96617bdddf1efd6a632b8456a7ea460b3790fefc
     motion_prompt:
       path: input/prompts/sh010-motion.txt
-      sha256: e8f5a6ebdab1cb795d20f68e07cab2e055b658a46d05630fe29acdbc626fb063
+      sha256: 0b32915b43c211b69d396c3b8f1a8c249e5a3c6fbdb792e1d178d344c93d8bcd
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
@@ -55,7 +55,7 @@ shots:
       sha256: 12975673e2467492c2fcbd40c56fbcee0230ac6462be5036cd98d65f1546be31
     motion_prompt:
       path: input/prompts/sh020-motion.txt
-      sha256: f02207bab55108372ef2eac873ba3ea1b61421b6617d78b92aad2e20f2742026
+      sha256: b81d849377e60100d5da80200d8da474bbb7ed89578e4fa57e1d8bd9ecd0dfb5
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
@@ -78,7 +78,7 @@ shots:
       sha256: 8421545ce63023b9e9a30e70dfe8af11dbf7e46dffbdabb34c63347200ea2773
     motion_prompt:
       path: input/prompts/sh030-motion.txt
-      sha256: da4e40fc606524cf349e9e2d07fc26e3d7be0a7786cd6f8975c48127fa0ac1ec
+      sha256: 0c05f4d5d51827df42b0dfc213d929b3f73cbb3baec58d65df587ebd5475091f
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
@@ -101,7 +101,7 @@ shots:
       sha256: d8e9534e72e6ab2a3a46fa72848a376c385821a5d285bda2f94465d783f1c671
     motion_prompt:
       path: input/prompts/sh040-motion.txt
-      sha256: 691f0814288c36277c2ae49c66450b9adacb03527086adfe0f6c1fafa6956885
+      sha256: aefe4daabd9c97dca4a20b8a4f5e59a3712c1f326915d868f14b5ebae92ea8df
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
@@ -124,7 +124,7 @@ shots:
       sha256: 919a0a8504b7ea4d46cd841932925d8fffa29d6d1144f9a1f894df73f3814bc1
     motion_prompt:
       path: input/prompts/sh050-motion.txt
-      sha256: ea1673188ee0510d3a14fdb72dc510c7595cf1550d9d4580982ed91e04ba98d0
+      sha256: 70cc337d4e3197b513450b3b3e9f1ba5941c31bf80aed442bec9b047509d4d28
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
@@ -148,7 +148,7 @@ shots:
       sha256: fd4850f9f5f312e8e5c8ae9f95330dd4e5f2296f44a0c5ae6c60aa784b5e175b
     motion_prompt:
       path: input/prompts/sh060-motion.txt
-      sha256: 8f9b41e3a06f7338d1efd5334251675759e92d781dbb2c33167cb20f560d65db
+      sha256: af0ed1c02e62f8b36c895b52d9553cc89b6898a0d4ff7947d94b1e50da99574f
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
