@@ -1,21 +1,20 @@
 # ep030 — Con Nhà Người Ta — Wardrobe
 
-Trạng thái: **ĐỀ XUẤT theo kịch bản r07 đã duyệt 10/12/2026: đầm maxi lụa hai dây SANJOLI màu đen.** Lưu ý từ script r07: cảnh ăn cơm có thể cần đồ ở nhà — chờ Richard chốt khi duyệt frame đầu (luật 26/11).
+Trạng thái: **CHỐT 12/12/2026 (Richard 11:16): trang phục giữ nguyên như tập trước, frame không cần gen, làm video luôn.**
 
-## Thảo My — đầm maxi lụa hai dây SANJOLI màu đen (đề xuất)
+## Thảo My — váy kem như ep028/ep029
 
-- Nguồn ref: `02_characters/thao-my/wardrobe/sanjoli-maxi-dress-black-reference.png` (SHA-256 `c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0`, copy nguyên byte tại `input/references/wardrobe-sanjoli-black-maxi-ref.png`). Flow project ep006 có asset sẵn — tra qua picker "Chọn dự án" trước khi upload bản copy.
-- Ảnh chỉ tham chiếu trang phục; không lấy mặt, vóc dáng hay phụ kiện người mẫu.
-- Khóa nhận diện khi dựng frame: son đỏ vừa, móng tự nhiên, nốt ruồi cằm trái giữ nguyên, tóc nâu tối mái thưa xõa tự nhiên cả 6 shot.
+- Trang phục nằm sẵn trong frame v4 ep028 đã duyệt: váy kem, My nhìn thẳng máy, Báo nằm trên đùi. Không đổi váy SANJOLI đen như đề xuất r07 nữa.
+- Frame dùng lại: `input/frames/sh010-frame-v4-reused-from-ep028.png` (copy nguyên byte từ `05_episodes/ep028-bao-cham-diem/input/references/frame-v4-approved.png`, SHA-256 `119b2b4fd536caffb9ab8882f4cde0f4b54028ca5b7cc8fe7ec80834b15975f3`).
+- Flow: project gốc `https://flow.google.com/project/44c7d05d-1a17-447c-bf52-81ee1e496cda`, asset `6a103505-6e06-451b-b7bb-e6e0322e71be`, acc milo.lemur@gmail.com (PRO). Sang project EP030 mới qua picker "Chọn dự án", verify asset ID trong URL — không tin vị trí strip khi có frame trùng tên.
+- Khóa nhận diện: mặt/tóc/son/móng/nốt ruồi giữ nguyên frame v4 cả 6 shot.
 - Không gắn affiliate trong ep030.
 
 ## Bối cảnh / đạo cụ
 
-- Bối cảnh: góc bàn ăn trong căn hộ buổi tối, đèn vàng ấm — tái sử dụng không gian `03_locations/thao-my-apartment/living-room/` (`living-room-empty-v001.png`, trạng thái location vẫn `pending_user_review`). Format talking-head dùng **một frame nền chung** cho cả 6 shot.
-- Đạo cụ:
-  - **Bát cơm và đôi đũa** trên bàn ăn trước mặt My (sh010 đặt trên bàn, sh020 cầm trên tay, sh030 đặt xuống bàn).
-  - **Điện thoại thông minh** (sh030–sh050; màn hình tắt hoặc trơn mờ, tuyệt đối không gen chữ). Ảnh cuốn sổ tiết kiệm sẽ chèn bằng đồ họa ở hậu kỳ Remotion.
-- Báo: `02_characters/ghost/approved/ghost-golden-front-v001.webp`, Golden Retriever trưởng thành, lông vàng mật ong, nằm im trên sàn phía sau làm nền suốt 6 shot, không thoại, không đồ mặc.
+- Bối cảnh + góc máy: nguyên frame v4 ep028 (talking-head đối diện, phòng khách đèn vàng), một frame chung cho cả 6 shot.
+- Đạo cụ: điện thoại sh030–sh050, màn hình quay về phía My, không lộ chữ. Không bịa bát đũa (frame v4 không có bát; "đang ăn cơm" chỉ là lời kể).
+- Báo: Golden nằm trên đùi My; beat không thoại sh020 ngẩng đầu nhìn My, sh050 gác cằm lên đùi My.
 
 ## Affiliate
 

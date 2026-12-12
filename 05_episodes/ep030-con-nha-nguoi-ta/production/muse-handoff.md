@@ -1,39 +1,27 @@
-# ep030 "Con Nhà Người Ta" — Giao việc Muse Spark
+# ep030 "Con Nhà Người Ta" — Giao việc gen Flow + dựng master (r08)
 
-Ngày lập: 10/12/2026. Tài liệu giao việc cho Muse điều hành UI Google Flow. Kịch bản r07 **đã Richard duyệt 10/12/2026** (`script.md`); format talking-head một góc máy cố định tại bàn ăn, 6 shot. **Trang phục đề xuất:** đầm maxi lụa hai dây SANJOLI màu đen (`wardrobe.md`, lưu ý cảnh ăn cơm có thể cần đồ ở nhà — chờ Richard chốt cùng frame đầu). **Frame và gen chưa duyệt.** Quy trình gốc: `00_docs/production-workflow.md`.
+Ngày cập nhật: 12/12/2026. Richard 11:16 12/12 chốt: **trang phục giữ nguyên như tập trước (váy kem ep028/ep029), frame không cần gen, làm video luôn.** Thoại r08 trong `episode.yaml` + `script.md`; motion prompt `input/prompts/sh*-motion.txt` dùng nguyên văn (đã xóa câu cấm chữ — không thêm lại).
 
-## 0. Thông số gen (không đổi)
+## Frame + project
 
-- Frames trực tiếp, **TẮT Agent**; dọc 9:16, 8 giây, đúng 1 output, Veo 3.1 Lite = 10 credit/clip. 6 shot → 60 credit.
-- Prompt video NGẮN đã soạn sẵn trong `input/prompts/sh*-motion.txt` — dùng nguyên văn, không thêm bớt.
-- Thoại nguyên văn theo từng shot trong `episode.yaml`. Lưu ý sh010/sh050 có số ("ba triệu", "mười triệu"): kiểm tra phát âm khi QC, Veo đọc sai hoặc lệch giọng thì tắt tiếng gốc lồng clone ThaoMy; giọng nữ miền Bắc đúng thì giữ native.
+- Frame chung 6 shot: frame v4 ep028 đã duyệt, local `input/frames/sh010-frame-v4-reused-from-ep028.png`, sha256 `119b2b4fd536caffb9ab8882f4cde0f4b54028ca5b7cc8fe7ec80834b15975f3`.
+- Flow acc milo.lemur@gmail.com (PRO). Tạo project mới `CNTM · EP030 · Con Nhà Người Ta`, lấy frame qua picker "Chọn dự án" từ project gốc https://flow.google.com/project/44c7d05d-1a17-447c-bf52-81ee1e496cda, asset `6a103505-6e06-451b-b7bb-e6e0322e71be`. Verify asset ID trong URL — không tin vị trí strip khi có frame trùng tên.
+- Ghi project URL vào `episode.yaml` (`flow_project`) + tracker ngay khi tạo xong.
 
-## 1. Dựng frame — Nano Banana (0 credit/ảnh), giữ 1 frame nền chung
+## Gen 6 clip
 
-**Bước tra trước:** qua picker "Chọn dự án", kiểm tra xem tài khoản Flow đang dùng đã có sẵn ref mặt/body/phòng khách/Báo/váy đen (ep006) chưa; không upload trùng nếu đã có.
+- Frames-direct, Agent TẮT, Veo 3.1 Lite, 8s, 9:16, 1 output, 10cr/clip (~60cr tổng; verify credit trước/sau, số dư kỳ vọng ~670cr sau ep029).
+- Gen sh010 trước làm trial, QC xong mới gen tiếp. Clip lỗi thoại/mặt/outro: gen lại tối đa 1 lần/shot với 1 thay đổi duy nhất. Bị chặn celebrity/policy: dừng báo, không vòng qua, credit thường được hoàn.
+- Upscale 1080p + tải bản 2K về TRƯỚC khi dựng. Toast "đã tải" không phải bằng chứng: verify file trên disk bằng find + ffprobe; click thường không ra file thì dùng download-capture của trình duyệt trên đúng mục menu đó.
 
-- **Điểm cốt lõi format talking-head:** cả 6 shot dùng **cùng một góc máy cận vừa tại bàn ăn, ánh sáng đèn vàng buổi tối, Báo nằm im trên thảm sàn phía sau**. Dựng chuẩn frame sh010 trước, trình Richard duyệt mặt/trang phục/bối cảnh; sau khi sh010 được duyệt, dùng chính frame sh010 làm gốc sửa Nano Banana cho các shot `sh020`–`sh060`.
+## QC từng clip (trên file disk, không tin preview)
 
-| Shot | Gốc sửa đề xuất | Điểm phải có trong frame |
-|---|---|---|
-| sh010 | 5 ref trong `input/references/` | My ngồi bàn ăn nhìn thẳng máy, tay giơ 3 ngón; trên bàn có bát cơm + đũa + điện thoại úp; Báo nằm im phía sau |
-| sh020 | frame sh010 (đã duyệt) | My cầm bát cơm và đũa khựng giữa chừng, nhìn thẳng máy |
-| sh030 | frame sh010 | Bát đũa đã đặt xuống bàn; My cầm điện thoại 2 tay gõ mạnh (màn hình tắt trơn, không chữ), mặt cáu nhẹ |
-| sh040 | frame sh010 | My nhìn xuống điện thoại (không lộ chữ màn hình), mặt chùng xuống trầm lắng |
-| sh050 | frame sh010 | My hạ điện thoại, mắt hơi rưng nhẹ (`eyes glistening, small trembling smile`), cười méo |
-| sh060 | frame sh010 | My đưa tay lau nhẹ khóe mắt, nhìn thẳng máy mỉm cười ấm áp |
+aHash frame đầu vs frame v4; Whisper đủ từ; onset; mean volume; soi dấu AI cháy trong file tải về; khuếch đại đuôi clip tìm outro lạ "subscribe kênh Ghiền Mì Gõ" (cắt ở master); chữ giả. Giọng native giữ nếu nữ miền Bắc; lệch rõ thì flag cho Richard quyết lồng clone, không tự lồng (giọng nam/hỏng hẳn thì báo rõ).
 
-- Kiểm tra cổng: **mặt và tóc My giữ nguyên `thao-my-face-front-v002.png`**, lệch mặt là dừng. Tải từng frame về `input/frames/shNNN-frame-v1.png`, tính SHA-256, điền `episode.yaml`.
+## Master (treatment ep029 v4)
 
-## 2. Cổng duyệt (bắt buộc, luật 26/11)
+1080×1920/30fps; title "Con nhà người ta" chữ đen to đậm trên pill vàng #FFD400, lùi khỏi mép trên, không che mặt My, trích ảnh bìa có title; phụ đề Boxed chữ thường + số, lùi xuống hở mặt Báo; câu hỏi kết rút khỏi phụ đề, hiện hộp chữ trắng nền đen cuối ~3s (đóng băng frame cuối nếu cần); KHÔNG laugh track; SFX nhẹ sh050 chỉ khi có sẵn file phù hợp. Crop giữ My cân giữa + đủ khuỷu tay + bỏ dấu sao AI/watermark Veo, tránh crop quá chặt gây mờ (lỗi ep028 v7) — báo rõ crop đã dùng.
 
-1. **MỖI frame** phải trình Richard duyệt **trước khi gen clip** tương ứng. Chưa duyệt = chưa gen.
-2. Frame trình duyệt kèm kiểm tra góc phải-trên sạch icon/badge AI.
-3. Richard duyệt frame → gen clip theo `sh*-motion.txt`. Bấm 1 lần; không qua Agent.
-4. Clip về `generated/shNNN-takeNNN.mp4`, ghi take/clip ID vào `episode.yaml`, QC theo `sitcom-flow-assembly`. Không tự đăng bài.
+Caption (chỉ ghi hồ sơ, KHÔNG đăng/hẹn): "Gửi mẹ 3 triệu, mẹ kể con hàng xóm gửi 10 triệu. 🐶" Nhãn AI gắn cả 2 bên lúc đăng.
 
-## 3. Hậu kỳ & những gì KHÔNG làm
-
-- Chưa phân công tài khoản Muse (Richard giao); tạo project Flow khi bắt đầu, tên `CNTM · EP030 · Con Nhà Người Ta`.
-- Hậu kỳ Remotion: chèn ảnh cuốn sổ tiết kiệm ở `sh040`/`sh050`, giữ 1 SFX nhẹ ở twist `sh050`, BasicCaptions boxed + SRT + banner vàng, câu hỏi kết burn-in `sh060` giữ 1,5s cuối. Crop icon Veo trước lớp chữ.
-- Không chỉ định affiliate; không tự sửa thoại đã duyệt. Mục tiêu dựng: 38–44 giây.
+Xong: commit + push chỉ file ep030 (push bằng `GIT_SSH_COMMAND='ssh -F /home/hatch/.ssh/config'`), báo master + bìa + thời lượng + credit + QC từng shot + commit hash.

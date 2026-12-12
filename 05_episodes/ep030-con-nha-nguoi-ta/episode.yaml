@@ -1,10 +1,10 @@
 schema_version: 2
 episode_id: ep030
-revision: 1
+revision: 2
 title: "Con Nhà Người Ta"
 editorial_status: script_approved
-script_revision: r07
-script_note: "Kịch bản r07 ĐÃ DUYỆT 10/12/2026 (Richard, chat). Format talking-head 1 góc máy cố định tại bàn ăn, 6 shot. Trang phục đề xuất váy SANJOLI đen (lưu ý cảnh ăn cơm có thể cần đồ ở nhà — chờ Richard chốt cùng frame đầu). Frame và gen CHƯA duyệt — Muse trình từng frame trước khi gen (luật 2026-11-26)."
+script_revision: r08
+script_note: "Kịch bản r07 ĐÃ DUYỆT 10/12/2026; r08 (12/12) gộp thoại tối đa 17 từ/shot, giữ nguyên sh050, thêm 2 beat Báo không thoại (ngẩng đầu sh020, gác cằm sh050). Richard 11:16 12/12 chốt trang phục giữ nguyên như tập trước (váy kem ep028/ep029), frame không cần gen — dùng lại frame v4 ep028 đã duyệt, làm video luôn. Caption 1 dòng, nhãn AI gắn lúc đăng, chưa đăng/hẹn."
 flow_project: null
 generation:
   mode: frames
@@ -23,16 +23,20 @@ export:
   height: 1920
   fps: 30
 target_duration_seconds: 42
+publication:
+  caption: "Gửi mẹ 3 triệu, mẹ kể con hàng xóm gửi 10 triệu. 🐶"
+  ai_label: "gắn nhãn AI cả Facebook + TikTok lúc đăng (TikTok bật lúc hẹn; Facebook kiểm/bật sau lên sóng)"
+  status: not_scheduled
 shots:
   - shot_id: sh010
-    approved_for_generation: false
-    dialogue: "Mỗi tháng tôi gửi mẹ ba triệu. Con bà hàng xóm gửi mười triệu. Mẹ kể cả tuần."
+    approved_for_generation: true
+    dialogue: "Mỗi tháng tôi gửi mẹ ba triệu, con hàng xóm gửi mười triệu, mẹ kể cả tuần."
     image_prompt:
       path: input/prompts/sh010-image.txt
       sha256: 6e2bba40b97d8ed7ab96e9280d85a6cfddfa55d68e009ad460056d77f5d99eec
     motion_prompt:
       path: input/prompts/sh010-motion.txt
-      sha256: 17b711c72d8d33e3845106ba8130b4c4dfa8e6eab6e0de07730f72f6d8ed22ab
+      sha256: 90fd74104c077cce70aa5bd2f7808fa463d00ccbfa05eb8d6fb6b7dd18404ab4
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
@@ -44,18 +48,20 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
-    first_frame: null
-    frame_status: pending_review
+    first_frame:
+      path: input/frames/sh010-frame-v4-reused-from-ep028.png
+      sha256: 119b2b4fd536caffb9ab8882f4cde0f4b54028ca5b7cc8fe7ec80834b15975f3
+    frame_status: approved
     takes:
   - shot_id: sh020
-    approved_for_generation: false
-    dialogue: "'Nó còn mua cho mẹ nó cái xe máy mới.' Mẹ nói đúng lúc tôi đang ăn cơm."
+    approved_for_generation: true
+    dialogue: "Mẹ còn kể nó mua xe máy mới cho mẹ nó, đúng lúc tôi đang ăn cơm."
     image_prompt:
       path: input/prompts/sh020-image.txt
       sha256: c1264a59319411e6789c8f8fa4af6d26a491f5fa42b85cdfed6593777a0bb978
     motion_prompt:
       path: input/prompts/sh020-motion.txt
-      sha256: bff9612ca8770826416bec8fb8347a390602cfb1c8fac7187a8e736360e9f041
+      sha256: 3bf499488f6419336206921ed6d4b5ef4dd5c7005d9b83707e694c045a57b5b6
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
@@ -67,18 +73,20 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
-    first_frame: null
-    frame_status: pending_review
+    first_frame:
+      path: input/frames/sh010-frame-v4-reused-from-ep028.png
+      sha256: 119b2b4fd536caffb9ab8882f4cde0f4b54028ca5b7cc8fe7ec80834b15975f3
+    frame_status: approved
     takes:
   - shot_id: sh030
-    approved_for_generation: false
-    dialogue: "Tôi cáu, tháng này không gửi nữa. Nhắn mẹ: 'Mẹ sang nhận con bà ấy làm con đi.'"
+    approved_for_generation: true
+    dialogue: "Tháng này tôi không gửi nữa, nhắn mẹ sang nhận con bà ấy làm con đi."
     image_prompt:
       path: input/prompts/sh030-image.txt
       sha256: 02cb2aee357ee4127c4308b94aa8dd521cc7ef5845ff59514ed7e5d0c1f171a8
     motion_prompt:
       path: input/prompts/sh030-motion.txt
-      sha256: 2b3a2f49e5714e8fd451532b6804d03de05c12488f17b8bdd563d31b52d75126
+      sha256: a24dfd01c3217990d32fb0a1b959597e017490bf5df04a28ba2e1a77eae04918
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
@@ -90,18 +98,20 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
-    first_frame: null
-    frame_status: pending_review
+    first_frame:
+      path: input/frames/sh010-frame-v4-reused-from-ep028.png
+      sha256: 119b2b4fd536caffb9ab8882f4cde0f4b54028ca5b7cc8fe7ec80834b15975f3
+    frame_status: approved
     takes:
   - shot_id: sh040
-    approved_for_generation: false
-    dialogue: "Mẹ không trả lời. Ba hôm sau, mẹ gửi tôi ảnh một cuốn sổ tiết kiệm."
+    approved_for_generation: true
+    dialogue: "Mẹ im ba hôm, rồi gửi tôi ảnh một cuốn sổ tiết kiệm."
     image_prompt:
       path: input/prompts/sh040-image.txt
       sha256: 396e38c7dbe737dd566066a1a9657246cfed9683e02c58b9422293c1326c3121
     motion_prompt:
       path: input/prompts/sh040-motion.txt
-      sha256: 2311eefd1d4d8afb87b183b611ccaef4030ecb7286b660ab7eb124166798c296
+      sha256: af26d2d88af4488563bfeb640cf59347dd0696d3f0d2161f8d0c836ef303d9e5
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
@@ -113,18 +123,20 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
-    first_frame: null
-    frame_status: pending_review
+    first_frame:
+      path: input/frames/sh010-frame-v4-reused-from-ep028.png
+      sha256: 119b2b4fd536caffb9ab8882f4cde0f4b54028ca5b7cc8fe7ec80834b15975f3
+    frame_status: approved
     takes:
   - shot_id: sh050
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Tên tôi. Đủ từng tháng ba triệu, chưa rút đồng nào. 'Để dành cho mày lấy chồng.'"
     image_prompt:
       path: input/prompts/sh050-image.txt
       sha256: 1c6611044d40aa2cc6385fa959a3df31ba66736582f6037acdcf1f82bb757e20
     motion_prompt:
       path: input/prompts/sh050-motion.txt
-      sha256: d5c0d3a07a63c992d48ede30f8593ad75c66fb3f92628e2b25b9043cbf658e49
+      sha256: b73d2b4e7d60bec7a9173ddd7d1a1cc6f7a307489e48c324c52a839aa75f12fe
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
@@ -136,19 +148,21 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
-    first_frame: null
-    frame_status: pending_review
-    frame_note: "Diễn mắt đỏ/rưng nhẹ (eyes glistening, small trembling smile) — chấp nhận bản tiết chế, không khóc to."
+    first_frame:
+      path: input/frames/sh010-frame-v4-reused-from-ep028.png
+      sha256: 119b2b4fd536caffb9ab8882f4cde0f4b54028ca5b7cc8fe7ec80834b15975f3
+    frame_status: approved
+    frame_note: "Diễn mắt rưng nhẹ, cười méo, dừng nhịp trước câu của mẹ; Báo gác cằm lên đùi My (beat Báo 2). Chấp nhận bản tiết chế, không khóc to."
     takes:
   - shot_id: sh060
-    approved_for_generation: false
-    dialogue: "Còn bạn — bạn đang gửi tiền về cho bố mẹ, hay bố mẹ vẫn đang gửi cho bạn?"
+    approved_for_generation: true
+    dialogue: "Còn bạn, bạn gửi tiền về cho bố mẹ hay bố mẹ vẫn gửi cho bạn?"
     image_prompt:
       path: input/prompts/sh060-image.txt
       sha256: 0b1ecd7d14b58d4b46bae6f4c396c0dde18033638aa74cfc5079941872763a57
     motion_prompt:
       path: input/prompts/sh060-motion.txt
-      sha256: c59e558ffaa02636ec007eb39e6b2c6c0b69499446d2bbc45554d8bf0e5358a1
+      sha256: 757326a70e2a0d1c89a32f67ef5015a6e486b7479d1d8639b7ccb8e0faba2c88
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
@@ -160,6 +174,8 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
-    first_frame: null
-    frame_status: pending_review
+    first_frame:
+      path: input/frames/sh010-frame-v4-reused-from-ep028.png
+      sha256: 119b2b4fd536caffb9ab8882f4cde0f4b54028ca5b7cc8fe7ec80834b15975f3
+    frame_status: approved
     takes:
