@@ -12,8 +12,8 @@ Cuối năm là **mùa cưới**: ai cũng đang méo mặt vì thiệp, ai cũn
 
 Bạn cấp ba bảy năm không nói chuyện, tin nhắn đầu tiên là ảnh thiệp cưới, kèm "không đến là giận đấy". Tháng này My có bốn đám. My không đi, chuyển khoản 500 nghìn kèm lời chúc. Nó xem, không trả lời, hôm sau xóa kết bạn. Hôm nay nó kết bạn lại, tin nhắn đầu tiên: thiệp đầy tháng con.
 
-**Hook:** "Bảy năm không nói chuyện. Tin nhắn đầu tiên nó gửi tôi: ảnh thiệp cưới."
-**Câu hỏi kết:** "Bạn cũ chỉ nhắn khi có thiệp — bạn vẫn mừng, hay seen rồi để đó?"
+**Hook:** "Bảy năm không nói chuyện, tin đầu tiên nó gửi tôi: ảnh thiệp cưới."
+**Câu hỏi kết:** "Bạn cũ chỉ nhắn khi có thiệp — mừng hay seen rồi để đó?"
 
 Mục tiêu dựng **34–40 giây**, 6 clip ~8 giây cùng một frame nền.
 
@@ -21,12 +21,12 @@ Mục tiêu dựng **34–40 giây**, 6 clip ~8 giây cùng một frame nền.
 
 | Shot | Thoại nguyên văn (My nói vào máy) | Một hành động chính | Góc máy | Nhịp | Ghi chú |
 |---|---|---|---|---|---|
-| sh010 | “Bảy năm không nói chuyện. Tin nhắn đầu tiên nó gửi tôi: ảnh thiệp cưới.” | Giơ điện thoại về phía máy, mặt không cảm xúc. | Cận vừa, máy tĩnh | 0–6s | **Hook**; ảnh thiệp chèn Remotion |
-| sh020 | “Kèm câu: ‘Nhớ đến nha, không đến là giận đấy.’ Tháng này tôi có bốn đám.” | Giơ bốn ngón tay, thở dài. | Cận vừa, máy tĩnh | 6–13s | **Cười #1**, nỗi chung mùa cưới |
-| sh030 | “Tôi không đi. Chuyển khoản năm trăm, ghi: ‘Chúc hai bạn trăm năm hạnh phúc.’” | Gõ điện thoại, gật đầu tự hài lòng. | Cận vừa, máy tĩnh | 13–20s | **Điểm cãi**: không đi mà 500 là nhiều hay ít |
-| sh040 | “Nó xem, không trả lời. Hôm sau tôi bị xóa khỏi danh sách bạn bè.” | Nhướng mày, mím môi nhìn máy. | Cận vừa, máy tĩnh | 20–27s | Khán giả giận thay |
-| sh050 | “Hôm nay nó kết bạn lại. Tin nhắn đầu tiên: thiệp đầy tháng con.” | Giơ điện thoại lên lần nữa, đứng hình. | Cận vừa, máy tĩnh | 27–33s | **Twist + SFX duy nhất**; lặp hành động sh010 làm cú callback |
-| sh060 | “Bạn cũ chỉ nhắn khi có thiệp — bạn vẫn mừng, hay seen rồi để đó?” | Khoanh tay, nhìn thẳng máy chờ. | Cận vừa, máy tĩnh | 33–40s | Câu hỏi burn-in, giữ 1,5s cuối |
+| sh010 | “Bảy năm không nói chuyện, tin đầu tiên nó gửi tôi: ảnh thiệp cưới.” | Giơ điện thoại về phía máy, mặt không cảm xúc. | Cận vừa, máy tĩnh | 0–6s | **Hook**; ảnh thiệp chèn Remotion |
+| sh020 | “Kèm câu nhớ đến nha, không đến là giận đấy — tháng này tôi có bốn đám.” | Giơ bốn ngón tay, thở dài. | Cận vừa, máy tĩnh | 6–13s | **Cười #1**, nỗi chung mùa cưới |
+| sh030 | “Tôi không đi, chuyển khoản năm trăm ghi: ‘Chúc hai bạn trăm năm hạnh phúc.’” | Gõ điện thoại, gật đầu tự hài lòng. | Cận vừa, máy tĩnh | 13–20s | **Điểm cãi**: không đi mà 500 là nhiều hay ít |
+| sh040 | “Nó xem rồi im luôn, hôm sau tôi bị xóa khỏi danh sách bạn bè.” | Nhướng mày, mím môi nhìn máy. | Cận vừa, máy tĩnh | 20–27s | Khán giả giận thay |
+| sh050 | “Hôm nay nó kết bạn lại, tin đầu tiên là thiệp đầy tháng con.” | Giơ điện thoại lên lần nữa, đứng hình. | Cận vừa, máy tĩnh | 27–33s | **Twist + SFX duy nhất**; lặp hành động sh010 làm cú callback |
+| sh060 | “Bạn cũ chỉ nhắn khi có thiệp — mừng hay seen rồi để đó?” | Khoanh tay, nhìn thẳng máy chờ. | Cận vừa, máy tĩnh | 33–40s | Câu hỏi burn-in, giữ 1,5s cuối |
 
 Giọng khô, tỉnh, ngán ngẩm. Nhấn "bảy năm", "bốn đám", "năm trăm", "đầy tháng".
 

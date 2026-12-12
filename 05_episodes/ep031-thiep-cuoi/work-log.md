@@ -43,3 +43,7 @@ Review verdict CẦN SỬA nhỏ (6 motion prompt phạm luật cấm chữ, 5/6
 ## 12/12/2026 — Frame sh010 v2 (vòng một đầy đặn hơn)
 
 Richard xem v1: "ngực hơi bé" + hỏi tư thế giơ điện thoại có hợp lý không (chưa chốt giữ/đổi). Gen lại cùng prompt + câu "Vòng một đầy đặn, dáng người nữ tính quyến rũ tự nhiên": v2 (asset cee8050f, 768×1376) vòng một đầy đặn hơn, điện thoại chuyển tay trái My, Báo nền phải, nốt ruồi cằm trái thấy được. Dấu sao AI vẫn cháy góc dưới phải nhưng trên sàn gỗ cạnh váy (soi crop file thật) — hậu kỳ vá/crop được, không nằm trên người như v1. Chờ Richard duyệt mặt/dáng + chốt tư thế điện thoại.
+
+## 12/12/2026 — Richard duyệt frame sh010 v2, chốt gen thử + áp mặc định review
+
+Richard: "ok thử gen đi" — duyệt frame sh010 v2 làm gốc, giữ tư thế giơ điện thoại. Áp mặc định đề xuất review 12/12: gộp thoại sh010–sh050 thành 1 câu/shot, rút sh060 còn 13 từ ("mừng hay seen rồi để đó?"), thêm beat Báo ngẩng đầu/tai dựng/nhìn máy ở sh050 (image + motion prompt) + biểu cảm My mắt mở to/miệng hơi hé, overlay chuyển khoản 500.000đ sh030 để hậu kỳ. Đồng bộ dialogue script.md + episode.yaml + motion prompt, hash lại (yaml rev5). Gen thử clip sh010 Frames-direct Veo 3.1 Lite 10cr từ frame v2.
