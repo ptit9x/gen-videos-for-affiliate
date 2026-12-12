@@ -1,6 +1,6 @@
 schema_version: 2
 episode_id: ep031
-revision: 12
+revision: 13
 title: "Thiệp Cưới"
 editorial_status: script_approved
 script_revision: r06
@@ -125,7 +125,7 @@ shots:
         file:
           path: generated/sh030/sh030-take001.mp4
           sha256: 2d885b251a51d064b3b923f9cb0adbcba8bb871ba2289a98bce785b916f49b65
-        note: "Frames-direct Veo Lite 10cr, 8s 720x1280. QC Bee 12/12: aHash 3/256; thoai du 15/15 tu 0-6.42s, nam tram doc ro; go dien thoai cuoi tu hai long. DEFECT duoi: ghost dissolve tu ~7.25s, doi canh ~7.75s - CAT truoc 6.8s. Prompt thieu dong camera tinh nhung may van tinh. Richard duyet hinh 12/12, long clone xong: generated/sh030/sh030-take001-dubbed.mp4 sha 1bafda1c, Whisper 15/15, atempo max 1.15."
+        note: "Frames-direct Veo Lite 10cr, 8s 720x1280. QC Bee 12/12: aHash 3/256; thoai du 15/15 tu 0-6.42s, nam tram doc ro; go dien thoai cuoi tu hai long. DEFECT duoi: ghost dissolve tu ~7.25s, doi canh ~7.75s - CAT truoc 6.8s. Prompt thieu dong camera tinh nhung may van tinh. Richard duyet hinh 12/12, long clone xong: generated/sh030/sh030-take001-dubbed.mp4 sha 1bafda1c, Whisper 15/15, atempo max 1.15. Richard nghe cum B thanh "500GB" - gen lai cum B cho ro "nam tram", chua duyet ban long."
   - shot_id: sh040
     approved_for_generation: true
     dialogue: "Nó xem rồi im luôn, hôm sau tôi bị xóa khỏi danh sách bạn bè."
@@ -159,7 +159,7 @@ shots:
         file:
           path: generated/sh040/sh040-take001.mp4
           sha256: 4b62a343c11c323ee0a50ee796bd2e18ddde0d74d63f7651370da4da9524c814
-        note: "Frames-direct Veo Lite 10cr, 8s 720x1280. QC Bee 12/12: aHash 2/256; thoai du 15/15 tu 0.82-5.50s. NIT: dien thoai bien mat khoi tay tu ~2s (dao cu nho, o thap). Khong chu gia, may tinh. Richard duyet hinh 12/12; cat master >=6.1s (dub ket ~6.1s, cat 5.8s cu se cut duoi thoai). Ban long: generated/sh040/sh040-take001-dubbed.mp4 sha 70ddf7bd, Whisper nghe nham nhieu nhat bo - tai Richard quyet ro chu."
+        note: "Frames-direct Veo Lite 10cr, 8s 720x1280. QC Bee 12/12: aHash 2/256; thoai du 15/15 tu 0.82-5.50s. NIT: dien thoai bien mat khoi tay tu ~2s (dao cu nho, o thap). Khong chu gia, may tinh. Richard duyet hinh 12/12; cat master >=6.1s (dub ket ~6.1s, cat 5.8s cu se cut duoi thoai). Ban long: generated/sh040/sh040-take001-dubbed.mp4 sha 70ddf7bd, Whisper nghe nham nhieu nhat bo - Richard nghe duyet ban long 12/12."
   - shot_id: sh050
     approved_for_generation: true
     dialogue: "Hôm nay nó kết bạn lại, tin đầu tiên là thiệp đầy tháng con."
@@ -193,7 +193,7 @@ shots:
         file:
           path: generated/sh050/sh050-take001.mp4
           sha256: 1a0042d5e62aeaac3f326b9959c6491993b9f2f1cb89fcf493654ec11c302300
-        note: "Frames-direct Veo Lite 10cr, 8s 720x1280, prompt du. QC Bee 12/12: aHash 9/256; thoai du 14/14 tu 0-4.72s; dien thoai giu yen man hinh toi tron 0-5s, Bao ngẩng dau tai dung suot clip (beat dat), ~6s ha dien thoai nhin xuong; dau sao AI nhan doi o goc duoi phai mot so frame - va/crop vung rong hon. Duoi sach khong outro. Richard duyet hinh 12/12, long clone xong: generated/sh050/sh050-take001-dubbed.mp4 sha fc7925e2, Whisper 14/14 nguyen van; cat ~5.5s."
+        note: "Frames-direct Veo Lite 10cr, 8s 720x1280, prompt du. QC Bee 12/12: aHash 9/256; thoai du 14/14 tu 0-4.72s; dien thoai giu yen man hinh toi tron 0-5s, Bao ngẩng dau tai dung suot clip (beat dat), ~6s ha dien thoai nhin xuong; dau sao AI nhan doi o goc duoi phai mot so frame - va/crop vung rong hon. Duoi sach khong outro. Richard duyet hinh 12/12, long clone xong: generated/sh050/sh050-take001-dubbed.mp4 sha fc7925e2, Whisper 14/14 nguyen van, Richard nghe duyet ban long 12/12; cat ~5.5s."
   - shot_id: sh060
     approved_for_generation: true
     dialogue: "Bạn cũ chỉ nhắn khi có thiệp — mừng hay seen rồi để đó?"

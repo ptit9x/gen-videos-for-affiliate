@@ -75,3 +75,7 @@ Richard: "sh020 ổn giữ giọng native, những sh khác duyệt lồng giọ
 ## 12/12/2026 — Lồng clone xong sh030–sh060, chờ Richard nghe duyệt
 
 Clone ThaoMyVeo (Colab session ep031-dub đã stop, không orphan), mute tiếng gốc, căn cụm envelope, atempo ≤1,15, vùng lặng ngoài cụm = 0 (không lọt giọng/outro). sh030 Whisper 15/15; sh050 14/14 nguyên văn; sh060 kết 4,61s, "seen" nghe "sinh"; sh040 Whisper nghe nhầm nhiều nhất ("hôm sau"→"không sao", "danh sách bạn bè" méo) — tai Richard quyết, không rõ thì gen lại cụm B. Điểm cắt master sh040 đổi ≥6,1s (dub kết ~6,1s). QC: edit/dub-qc-ep031.md.
+
+## 12/12/2026 — Richard nghe duyệt lồng: sh040/sh050/sh060 duyệt, sh030 gen lại cụm B
+
+Richard duyệt bản lồng sh040, sh050, sh060. sh030 cụm B "chuyển khoản năm trăm ghi" nghe thành "500GB" — gen lại cụm B cho rõ "năm trăm" (giữ nguyên thoại, chưa thêm "nghìn"), dựng lại file lồng sh030, trình nghe lại.
