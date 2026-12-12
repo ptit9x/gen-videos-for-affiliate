@@ -43,6 +43,7 @@ Thứ tự: `00_docs` → `01_brand` → `02_characters` → `03_locations` → 
 
 - Người thật điện ảnh, hài đời sống/cà khịa bằng thoại và diễn xuất; 25–40 giây, dọc 9:16.
 - **Hook (2026-12-07):** mở thẳng bằng câu thoại/xung đột mạnh nhất; kết bằng một câu hỏi cụ thể gắn tình huống. Áp dụng cho bản mới, không sửa bài đã đăng.
+- **Caption đăng bài ngắn (2026-12-12):** caption Facebook/TikTok chỉ 1 dòng ngắn (hook/outcome + 🐶). Caption dài phủ lên đáy video, che nội dung và phụ đề. Câu hỏi kết để trong video, không lặp dài ở caption.
 - Mỗi clip ~8 giây là đơn vị độc lập: một người nói, một câu trọn ý (12–18 từ), một hành động chính. Quá dài thì tách clip. Cấu trúc tham khảo Hook → Tình huống → Cà khịa → Chốt hài; cho phép clip phản ứng không thoại.
 - Mỗi clip ghi người nói, thoại, hành động, góc máy, ảnh tham chiếu, thời lượng. Ưu tiên góc đơn, cắt qua lại; chữ trên điện thoại/đồ họa thêm ở hậu kỳ. Video chỉ nhận một frame cảnh đầu đã duyệt.
 
