@@ -181,3 +181,7 @@ Giao: delivery/ep027-master-1080p.mp4 (sha 537bbae8…, 31.17s) + delivery/ep027
 ## 10/12/2026 — Facebook ĐÃ HẸN, đủ 2 bên (Bee)
 
 01:07 Facebook XONG: post 30019535190966258, hẹn 19:00 T7 12/12, caption đúng chữ, Public, không link, không boost; đã xác minh trong Planner + Scheduled list. LƯU Ý 2 điểm kiểm sau lên sóng: (1) story share đã bật trong composer + bật lại 2 lần nhưng toggle hiện OFF mỗi lần mở lại — KHÔNG xác minh được đã lưu; (2) composer không có nút nhãn AI — kiểm sau lên sóng. Lần thử đầu trên trình duyệt máy Richard bị kẹt upload 16+ phút rồi chuyển sang cloud browser, làm lại từ đầu thì xong trong <1 phút; không có bài trùng. ĐÃ HẸN đủ 2 bên. Kiểm chứng 19:20 12/12 cả 2 bên (lên sóng + nhãn AI Facebook + story Facebook + story TikTok share tay).
+
+## 12/12/2026 — ep027 LÊN SÓNG 19:00 cả 2 bên, đã kiểm chứng 19:20 (Bee)
+
+TikTok live 19:00 ID 7717360434323590418, caption đúng, không Shopee, nhãn AI BẬT, 00:31; bìa lưới không kiểm được do captcha. Facebook live 19:00 reel 1549382918257417 (khác ID hẹn 30019535190966258, đúng pattern ID hẹn khác ID public), caption đúng, không Shopee, bìa mặt My, 00:31, 2 view; story CÓ xuất hiện dù toggle hiện OFF; nhãn AI KHÔNG hiển thị. Còn tay Richard: share story TikTok + ghim TikTok.

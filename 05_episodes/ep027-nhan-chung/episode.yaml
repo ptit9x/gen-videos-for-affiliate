@@ -31,14 +31,17 @@ publication:
     url: https://www.tiktok.com/@chuyennhathaomy/video/7717360434323590418
     ai_label: true
     cover: "00:04, My dung o cua, mat nhin thang may"
-    status: scheduled
+    status: live
     scheduled_at: "00:40 10/12/2026"
+    verified: "19:20 12/12/2026 — live 19:00, caption dung, khong Shopee, nhan AI BAT, 00:31; bia luoi KHONG kiem duoc do captcha"
   facebook:
     post_id: "30019535190966258"
-    status: scheduled
+    reel_id: "1549382918257417"
+    status: live
     scheduled_at: "01:07 10/12/2026"
-    story_share: "ON trong composer + bat lai 2 lan, NHUNG toggle hien OFF moi lan mo lai — KHONG xac minh duoc da luu, kiem tra story sau len song"
-    ai_label: "khong co nut trong composer — kiem sau len song"
+    verified: "19:20 12/12/2026 — live 19:00, caption dung, khong Shopee, bia mat My, 00:31, 2 view, story CO xuat hien du toggle OFF, nhan AI KHONG hien thi"
+    story_share: "ON trong composer + bat lai 2 lan, toggle hien OFF moi lan mo lai — story van xuat hien sau len song"
+    ai_label: "khong co nut trong composer, khong hien thi sau len song"
 master:
   version: v2
   file: delivery/ep027-master-v2.mp4
