@@ -46,3 +46,9 @@ Richard duyệt kịch bản r07 "Con Nhà Người Ta" trong chat. Đã cập n
 ## 12/12/2026 — R08 + lệnh làm video luôn (Richard 11:16)
 
 Richard chốt: trang phục giữ nguyên như tập trước (váy kem ep028/ep029), frame không cần gen (dùng lại frame v4 ep028 đã duyệt, sha 119b2b4f…, asset 6a103505…), làm video luôn. Hồ sơ lên r08: thoại gộp ≤17 từ/shot (giữ nguyên sh050), 2 beat Báo không thoại (ngẩng đầu sh020, gác cằm sh050), xóa câu cấm chữ khỏi cả 6 motion prompt, caption 1 dòng "Gửi mẹ 3 triệu, mẹ kể con hàng xóm gửi 10 triệu. 🐶", title pill vàng "Con nhà người ta". Frame copy vào `input/frames/sh010-frame-v4-reused-from-ep028.png`. Chưa gen clip, chưa đăng/hẹn.
+
+## 12/12/2026 — Gen 6 clip + duyệt giọng + lồng sh050
+
+Gen 6 clip Frames-direct Veo 3.1 Lite từ frame v4 ep028 (project Flow `CNTM · EP030 · Con Nhà Người Ta` https://flow.google.com/project/5e51abba-d3ef-4b8a-9bd5-d8d9118049c3, credit 670 → 610), upscale + tải bản 1080p về `generated/sh0X0/sh0X0-take001-1080p.mp4`. Richard duyệt từng clip: sh030 cắt ~1s đầu khi dựng master (điện thoại xuất hiện sau, file gốc không sửa); sh050 lồng clone ThaoMy; sh010/sh020/sh030/sh040/sh060 giữ giọng native.
+
+Lồng sh050: VieNeu v3 Turbo Colab T4 session `ep030-dub-sh050` (đã stop, không orphan), clone ThaoMyVeo từ ref-clip2.wav. File `generated/sh050/sh050-take001-dubbed.mp4` (sha `9ccdb7f9…`, 8.00s, 1080×1920, mono 48kHz), native tắt hẳn (corr L/R −0,0030/−0,0029), Whisper base đủ 17/17 từ, onset A 0,04 / B 1,78 / C 3,52 / D 5,42, atempo 1,00/1,08/1,10/1,15, tràn đuôi lớn nhất D +0,35s. Biên bản: `edit/dub-qc-ep030-sh050.md`. Chờ Richard duyệt bản lồng bằng tai; chưa dựng master, chưa đăng/hẹn.
