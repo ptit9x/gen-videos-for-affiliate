@@ -1,6 +1,6 @@
 schema_version: 2
 episode_id: ep031
-revision: 6
+revision: 7
 title: "Thiệp Cưới"
 editorial_status: script_approved
 script_revision: r06
@@ -52,12 +52,12 @@ shots:
     takes:
       - take_id: take001
         clip_id: 3cf4ba59-10ec-41cb-a9c0-2c18ef9273fe
-        status: pending_review
+        status: accepted_editorial
         voice: native
         file:
           path: generated/sh010/sh010-take001.mp4
           sha256: f0dc2e8cac7a8226dbf9d25e00775773855bf572686615e9d5ccb345d05deddd
-        note: "Frames-direct tu frame v2, Veo 3.1 Lite, 10cr (610->600), 8.00s, 720x1280, 24fps. QC Bee 12/12: aHash frame dau vs v2 7/256; thoai du 14/14 tu (Whisper nghe nham tin/thiep - artifact), thoai 0-5.12s, nghi ~0.96s truoc anh thiep cuoi; mean -18.6dB; duoi 5.3-8s khuech dai 4x khong co outro. Man hinh dien thoai toi tron suot clip, khong chu gia, dien thoai dung yen 0-6s, ~7s My ha dien thoai nhin xuong; Bao nam im nen phai; dau sao AI goc duoi phai tren san. Mat/giong Bac cho Richard duyet; dung 0-~6.5s luc dung master."
+        note: "Frames-direct tu frame v2, Veo 3.1 Lite, 10cr (610->600), 8.00s, 720x1280, 24fps. QC Bee 12/12: aHash frame dau vs v2 7/256; thoai du 14/14 tu (Whisper nghe nham tin/thiep - artifact), thoai 0-5.12s, nghi ~0.96s truoc anh thiep cuoi; mean -18.6dB; duoi 5.3-8s khuech dai 4x khong co outro. Man hinh dien thoai toi tron suot clip, khong chu gia, dien thoai dung yen 0-6s, ~7s My ha dien thoai nhin xuong; Bao nam im nen phai; dau sao AI goc duoi phai tren san. Richard duyet mat + giong native 12/12 (khong long clone); dung 0-~6.5s luc dung master."
   - shot_id: sh020
     approved_for_generation: false
     dialogue: "Kèm câu nhớ đến nha, không đến là giận đấy — tháng này tôi có bốn đám."

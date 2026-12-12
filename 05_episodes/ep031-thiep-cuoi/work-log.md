@@ -51,3 +51,7 @@ Richard: "ok thử gen đi" — duyệt frame sh010 v2 làm gốc, giữ tư th�
 ## 12/12/2026 — Clip sh010 take001 (gen thử)
 
 Frames-direct từ frame v2, Veo 3.1 Lite 10cr (610→600), clip 3cf4ba59, 8.00s 720×1280. QC file thật: aHash frame đầu 7/256; thoại đủ 14/14 từ 0–5,12s (Whisper nghe nhầm tin/thiệp), nghỉ ~0,96s trước "ảnh thiệp cưới"; đuôi khuếch đại 4× không outro; màn hình điện thoại tối trơn suốt clip không chữ giả, điện thoại đứng yên 0–6s, ~7s My hạ điện thoại nhìn xuống; Báo nằm im; dấu sao AI góc dưới phải trên sàn. Chờ Richard duyệt mặt/giọng. Đoạn dùng khi dựng: 0–~6,5s.
+
+## 12/12/2026 — Richard duyệt clip sh010 take001, giữ giọng native
+
+Richard: "ổn giọng lấy đc luôn" — mặt + giọng native duyệt, không lồng clone. Làm tiếp 5 frame sh020–sh060 sửa Nano Banana từ frame v2 đã duyệt, trình duyệt từng frame trước khi gen clip (luật 26/11).
