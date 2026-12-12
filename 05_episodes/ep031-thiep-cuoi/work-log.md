@@ -39,3 +39,7 @@ Richard duyệt kịch bản r06 "Thiệp Cưới" trong chat. Đã cập nhật
 ## 12/12/2026 — Review 06:30 + frame sh010 v1
 
 Review verdict CẦN SỬA nhỏ (6 motion prompt phạm luật cấm chữ, 5/6 shot 2 câu, sh060 vượt nhịp, Báo không beat, "năm trăm" vô hình). Đã xóa câu cấm chữ khỏi 6 motion prompt, hash lại yaml (commit df0ca12). Richard chốt làm frame. Tạo project Flow "CNTM · EP031 · Thiệp Cưới" acc milo (https://flow.google.com/project/a0d8ec71-af47-44ca-9d0e-0223947d2866): tái dùng mặt/body/phòng khách/Báo qua picker, upload ref váy đen SANJOLI (acc không có project ep006). Frame sh010 v1 Nano Banana (asset c16b6f2d, 768×1376, 0 credit) tải về input/frames/sh010-frame-v1.png — My váy đen giơ điện thoại màn hình tắt trơn, Báo nằm nền trái; dấu sao AI cháy góc dưới phải trên tay trái (soi crop file thật). Chờ Richard duyệt mặt/váy/bố cục + quyết dấu sao. Thoại gộp/rút sh060/beat Báo/overlay 500k: mặc định theo đề xuất review, áp sau khi frame duyệt.
+
+## 12/12/2026 — Frame sh010 v2 (vòng một đầy đặn hơn)
+
+Richard xem v1: "ngực hơi bé" + hỏi tư thế giơ điện thoại có hợp lý không (chưa chốt giữ/đổi). Gen lại cùng prompt + câu "Vòng một đầy đặn, dáng người nữ tính quyến rũ tự nhiên": v2 (asset cee8050f, 768×1376) vòng một đầy đặn hơn, điện thoại chuyển tay trái My, Báo nền phải, nốt ruồi cằm trái thấy được. Dấu sao AI vẫn cháy góc dưới phải nhưng trên sàn gỗ cạnh váy (soi crop file thật) — hậu kỳ vá/crop được, không nằm trên người như v1. Chờ Richard duyệt mặt/dáng + chốt tư thế điện thoại.

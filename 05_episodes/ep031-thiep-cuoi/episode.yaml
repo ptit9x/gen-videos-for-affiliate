@@ -1,6 +1,6 @@
 schema_version: 2
 episode_id: ep031
-revision: 3
+revision: 4
 title: "Thiệp Cưới"
 editorial_status: script_approved
 script_revision: r06
@@ -45,10 +45,10 @@ shots:
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
     first_frame:
-      path: input/frames/sh010-frame-v1.png
-      sha256: 344f901dbf18eaa51a187bb7fb67cba1fb82a167a7f5f727f5fae883e965bb85
+      path: input/frames/sh010-frame-v2.png
+      sha256: 8f25cd9473e30f5ea96f7efb3a73c0680ecedd047123f973293841fc9c0d86b7
     frame_status: pending_review
-    frame_note: "Frame v1 Nano Banana 12/12 (asset c16b6f2d, acc milo, project ep031; 768x1376). Dấu sao AI cháy góc dưới phải trên tay trái My — đã soi crop file tải về, chờ Richard quyết giữ/crop/gen lại. Mặt/váy/bố cục chờ Richard duyệt."
+    frame_note: "Frame v2 Nano Banana 12/12 (asset cee8050f, acc milo, project ep031; 768x1376) — gen lại theo ý Richard vòng một đầy đặn hơn v1. Điện thoại tay trái My, Báo nền phải. Dấu sao AI cháy góc dưới phải trên sàn gỗ cạnh váy (soi crop file thật) — hậu kỳ vá sàn/crop được. Mặt/dáng/váy/bố cục chờ Richard duyệt; tư thế giơ điện thoại chờ Richard chốt giữ hay đổi."
     takes:
   - shot_id: sh020
     approved_for_generation: false
