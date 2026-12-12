@@ -79,3 +79,7 @@ Clone ThaoMyVeo (Colab session ep031-dub đã stop, không orphan), mute tiếng
 ## 12/12/2026 — Richard nghe duyệt lồng: sh040/sh050/sh060 duyệt, sh030 gen lại cụm B
 
 Richard duyệt bản lồng sh040, sh050, sh060. sh030 cụm B "chuyển khoản năm trăm ghi" nghe thành "500GB" — gen lại cụm B cho rõ "năm trăm" (giữ nguyên thoại, chưa thêm "nghìn"), dựng lại file lồng sh030, trình nghe lại.
+
+## 12/12/2026 — Lồng lại cụm B sh030
+
+Gen 8 take text gốc + 4 take variant ngắt nhịp (variant loại vì atempo vượt cap), chọn bfix8: Whisper nguyên câu nghe đủ "500 ghi", atempo 1,00 đúng cửa sổ 2,22–3,77, cụm A/C giữ nguyên. File lồng mới sha 499fbbf6, bản cũ giữ sh030-take001-dubbed-v1.mp4. Colab session đã stop. Chờ Richard nghe lại.
