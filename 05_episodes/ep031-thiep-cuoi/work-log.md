@@ -71,3 +71,7 @@ Gen Frames-direct Veo Lite. Sự cố: prompt sh020 bị Enter submit 2 lần �
 ## 12/12/2026 — Richard duyệt clip: sh020 native, sh030–sh060 lồng clone
 
 Richard: "sh020 ổn giữ giọng native, những sh khác duyệt lồng giọng" (sh010 đã duyệt native trước đó). Lồng clone ThaoMyVeo 4 shot sh030/sh040/sh050/sh060 theo pipeline ep030 (VieNeu v3 Turbo Colab, mute tiếng gốc, căn cụm theo envelope, atempo ≤1,15). Xong trình từng bản lồng Richard nghe duyệt trước khi dựng master.
+
+## 12/12/2026 — Lồng clone xong sh030–sh060, chờ Richard nghe duyệt
+
+Clone ThaoMyVeo (Colab session ep031-dub đã stop, không orphan), mute tiếng gốc, căn cụm envelope, atempo ≤1,15, vùng lặng ngoài cụm = 0 (không lọt giọng/outro). sh030 Whisper 15/15; sh050 14/14 nguyên văn; sh060 kết 4,61s, "seen" nghe "sinh"; sh040 Whisper nghe nhầm nhiều nhất ("hôm sau"→"không sao", "danh sách bạn bè" méo) — tai Richard quyết, không rõ thì gen lại cụm B. Điểm cắt master sh040 đổi ≥6,1s (dub kết ~6,1s). QC: edit/dub-qc-ep031.md.
