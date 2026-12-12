@@ -67,3 +67,7 @@ Richard: "duyệt". Gen sh020–sh060 Frames-direct Veo 3.1 Lite 10cr/clip (tổ
 ## 12/12/2026 — 5 clip sh020–sh060 take001 + QC
 
 Gen Frames-direct Veo Lite. Sự cố: prompt sh020 bị Enter submit 2 lần → sh020 gen trùng, tổng 60cr (600→540), clip trùng nằm trong project làm take dự phòng; dòng "Camera tĩnh. Không nhạc nền." thiếu trong prompt sh020–sh040 (máy vẫn tĩnh, không nghe nhạc nền trong khoảng lặng). QC file thật: aHash 2–9/256 cả 5; thoại đủ từ cả 5 (sh020 0,78–5,30s; sh030 0–6,42s; sh040 0,82–5,50s; sh050 0–4,72s; sh060 0–4,48s); màn hình điện thoại tối trơn không chữ giả; beat Báo ngẩng đầu sh050 đạt. Defect đuôi cắt khi dựng: sh030 ghost dissolve từ ~7,25s (cắt <6,8s), sh060 outro "để không bỏ lỡ" sau 5,3s (cắt ~5,0s + freeze), sh040 điện thoại biến mất từ ~2s (nit), sh050 dấu sao nhân đôi góc dưới phải. Chờ Richard duyệt mặt/giọng cả bộ.
+
+## 12/12/2026 — Richard duyệt clip: sh020 native, sh030–sh060 lồng clone
+
+Richard: "sh020 ổn giữ giọng native, những sh khác duyệt lồng giọng" (sh010 đã duyệt native trước đó). Lồng clone ThaoMyVeo 4 shot sh030/sh040/sh050/sh060 theo pipeline ep030 (VieNeu v3 Turbo Colab, mute tiếng gốc, căn cụm theo envelope, atempo ≤1,15). Xong trình từng bản lồng Richard nghe duyệt trước khi dựng master.
