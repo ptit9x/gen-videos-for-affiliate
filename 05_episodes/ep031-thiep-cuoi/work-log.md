@@ -95,3 +95,7 @@ delivery/ep031-master-v1.mp4: 37,90s, 1080×1920/30fps, -15,68 LUFS. Cắt: sh01
 ## 12/12/2026 — Richard chê vá inpaint, dựng lại v2 bằng crop
 
 Richard: "vá không đẹp, vẫn crop thì hơn" — master v2 bỏ inpaint, crop khung loại dấu sao AI rồi phóng lại 1080×1920 (kiểu ep028 v8), giữ nguyên cắt/phụ đề/overlay/SFX. Chưa chốt lịch đăng.
+
+## 12/12/2026 — Master v2: crop thay vá + 2 sửa của Richard
+
+delivery/ep031-master-v2.mp4 37,90s 1080×1920 -15,68 LUFS (audio nguyên v1). Crop chung 882×1568 tại x=92 (sao lõi x≥816/y≥1600, glow tới x771/y1583 — crop 90% vẫn dính), upscale ×1,2245, khung chặt kiểu ep028 v8; cụt mông/chân Báo + váy dưới hông, mặt Báo sh010/sh030 sát mép phải. Khung chuyển khoản lùi top=132 khỏi mặt. Thiệp cưới/đầy tháng track optical flow từng frame + warp perspective + glare/dịu sáng/bo góc, bám điện thoại. Bìa ep031-cover-v2.png, SRT v2. Chờ Richard duyệt + chốt lịch (đề xuất T2 14/12 19:00 hoặc T3 15/12 08:00).

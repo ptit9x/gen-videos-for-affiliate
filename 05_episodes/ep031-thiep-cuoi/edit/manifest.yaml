@@ -100,3 +100,62 @@ Tổng 37.90s (1137 frames @30fps, khớp tổng segment, A/V đều 37.900s).
 ## Không làm
 
 - Không schedule, không publish. Không sửa episode.yaml / work-log.md.
+
+## v2 (12/12/2026) — CROP thay vá + 2 sửa của Richard
+
+Richard xem v1: "vá không đẹp, vẫn crop thì hơn"; khung chuyển khoản
+lấp mặt; thiệp gắn điện thoại chưa tự nhiên. v2 giữ nguyên trim,
+phụ đề, title, laugh, freeze, audio (copy stream từ nocap v1,
+loudness -15.68 LUFS y hệt). Không inpaint/delogo ở bất cứ đâu.
+
+### Crop xóa dấu sao
+
+- Đo lại trên disk (quét lõi trắng nghiêm ngặt cả 6 shot, mọi frame):
+  lõi sao x>=816, y>=1600; glow tới ~x771, y1583. Crop 90% góc
+  trên-trái vẫn dính sao nên cửa sổ phải kết thúc trên vùng sao.
+- Crop một cửa sổ cho cả 6 shot: 882x1568 tại x=92, y=0 (81,7%
+  chiều ngang, đáy 1568 — trên glow 15px, trên lõi 32px), lanczos
+  upscale 1080x1920 (x1,2245). Khung chặt hơn kiểu ep028 v8.
+- Giữ: mặt/thân/tay My, điện thoại + ngón tay, mặt Báo (sh050/sh060
+  trọn mặt; sh010/sh030 mặt Báo sát mép phải). Cụt: mông/chân Báo,
+  váy dưới hông, điện thoại hạ thấp ở đuôi sh020/sh040 ra khỏi khung.
+- QC: corner crop 6 shot (edit/qc-v2/corner-*.png) không sao, không
+  vệt vá mờ, thảm/lông Báo tự nhiên; contact sheet 1fps sạch.
+
+### Thiệp track điện thoại
+
+- LK optical flow trên feature viền điện thoại/ngón tay/bàn tay từ
+  frame ref t=2,0s (track xuôi + ngược, affine partial từng frame
+  nguồn, làm mượt median+gaussian). sh010: tâm quad chạy x831-888
+  y892-944, xoay +0,02..+1,72 độ; sh050: x853-887 y874-981,
+  xoay -0,98..+0,83 độ. Thẻ warp perspective lên quad màn hình
+  (sh050 hiệu chỉnh quad -24,+8px vì màn hình lệch trái hơn sh010,
+  đo bằng dark-run: sh010 x772-951, sh050 x752-920).
+- Thật hơn: thẻ dịu sáng ấm (tint phòng ấm, vignette), vệt glare
+  chéo nhẹ, bo góc khớp màn hình, blur nhẹ + noise hạt, fade-in
+  0,3s như bật màn hình. Bake vào nocap (build_ep031_master_v2.py),
+  Remotion không còn render InvitationCard tĩnh.
+- QC grab sh010 t=1/3/5,5 và sh050 t=25,4/27,4/29,4: thẻ bám trong
+  màn hình, ngón cái/ngón tay không bị che.
+
+### Khung chuyển khoản dời lên
+
+- TransferCard: top 600 -> 132, left 56 -> 44 (vùng rèm trên đầu,
+  trái). Grab sh030 t=14,8: đáy khung ~y350, tóc/đỉnh đầu dưới hẳn,
+  không chạm mặt/tóc.
+
+### Render v2
+
+- Nocap: edit/build_ep031_master_v2.py -> edit/master-v2-nocap.mp4
+  (37,90s, sha 8d930e84...). Captions/title/question như v1;
+  Remotion 4 chunk <=287 frames concurrency 1, brightness 100-111,
+  không chunk đen. Final: edit/build_final_v2.py.
+- delivery/ep031-master-v2.mp4: 37,900s, 1080x1920, 30fps, H.264
+  yuv420p, AAC 48kHz, 26,3 MB, sha 1d51497c..., loudness -15,68
+  LUFS TP -1,00 (A/V đều 37,900s, drift 0).
+- Bìa delivery/ep031-cover-v2.png (sha 7c3e069c..., khung t=1,0
+  title pill hiện, không che mặt). SRT delivery/ep031-master-v2.srt
+  (giống v1, timing không đổi). QC: edit/qc-v2/.
+- Nit còn: mặt Báo sh010/sh030 sát mép phải do crop; phụ đề sh030
+  ghi "500 nghìn" thoại "năm trăm" (như v1, chờ Richard chốt);
+  sh040 điện thoại biến mất từ ~2s (đã biết, nay ngoài khung crop).
