@@ -60,3 +60,7 @@ Dựng `delivery/ep030-master-v1.mp4` (37,30s, 1080×1920, 30fps, 1119 frames, s
 ## 12/12/2026 — Master v2 (Richard 13:20 "nhạc hơi nhỏ")
 
 Chỉ tăng nhạc Gymnopédie +6dB (gain 0,1232 → 0,2458, −22dB → −16dB dưới thoại; tỉ lệ dâng x1,8 và fade giữ nguyên), thoại/hình identical v1 (video stream copy, streamhash `7b74bd4c…` khớp cả hai bản). `delivery/ep030-master-v2.mp4` 37,30s, sha `9c0d1212…`; RMS chỉ-nhạc 35,0–36,5s −42,8 → −36,8dB, thoại sh010 RMS −19,1dB không đổi, loudness −15,66 LUFS TP −1,31. Biên bản `edit/build-v2/build-report-v2.md`. Chờ Richard duyệt v2; chưa đăng/hẹn.
+
+## 12/12/2026 — Richard duyệt master v2, hẹn đăng 08:00 thứ Hai 14/12
+
+Richard duyệt master v2, chọn sáng thứ Hai. Đã hẹn **08:00 14/12/2026 cả 2 bên**, caption "Gửi mẹ 3 triệu, mẹ kể con hàng xóm gửi 10 triệu. 🐶". TikTok @chuyennhathaomy: mã `7718301414639881490`, nhãn AI bật, bìa `ep030-cover.png` upload được (mép trên pill hơi bị crop trong thumbnail danh sách), Public. Facebook Page Chuyện Nhà Thảo My qua Business Suite: hẹn 08:00 14/12, share story ON, Public, không hiện mã hẹn; bìa upload **thất bại** (mục Thumbnail kẹt placeholder, không nút upload) nên thumbnail tự động; nhãn AI không có nút lúc hẹn — kiểm/bật sau lên sóng. Kiểm lên sóng đã đặt lịch **08:20 14/12**. Việc tay sau lên sóng: share story TikTok, ghim comment TikTok, gắn comment credit nhạc Gymnopédie No.1 Kevin MacLeod CC BY cả 2 bên.
