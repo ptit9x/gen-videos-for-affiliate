@@ -5,7 +5,7 @@ title: "Con Nhà Người Ta"
 editorial_status: script_approved
 script_revision: r08
 script_note: "Kịch bản r07 ĐÃ DUYỆT 10/12/2026; r08 (12/12) gộp thoại tối đa 17 từ/shot, giữ nguyên sh050, thêm 2 beat Báo không thoại (ngẩng đầu sh020, gác cằm sh050). Richard 11:16 12/12 chốt trang phục giữ nguyên như tập trước (váy kem ep028/ep029), frame không cần gen — dùng lại frame v4 ep028 đã duyệt, làm video luôn. Caption 1 dòng, nhãn AI gắn lúc đăng, chưa đăng/hẹn."
-flow_project: null
+flow_project: https://flow.google.com/project/5e51abba-d3ef-4b8a-9bd5-d8d9118049c3
 generation:
   mode: frames
   agent: false
@@ -53,6 +53,48 @@ shots:
       sha256: 119b2b4fd536caffb9ab8882f4cde0f4b54028ca5b7cc8fe7ec80834b15975f3
     frame_status: approved
     takes:
+      - take_id: take001
+        status: accepted_editorial
+        voice: native
+        file:
+          path: generated/sh060/sh060-take001-1080p.mp4
+          sha256: 24c467964ce8f6763f80a18badf6e82edb136174e604623160e847d69b7a318a
+        note: "Frames-direct Veo 3.1 Lite 10cr 8.00s 1080x1920 24fps upscale. Richard duyet giu giong native 11:57 12/12."
+      - take_id: take001
+        status: accepted_editorial
+        voice: dubbed
+        file:
+          path: generated/sh050/sh050-take001-dubbed.mp4
+          sha256: 9ccdb7f9b6d4217565d87273939f41440b51236b5057ab3f30c1b48fff3abf18
+        note: "Richard lenh long clone ThaoMy 11:57 12/12. Dub VieNeu v3 Turbo Colab T4 session ep030-dub-sh050 ThaoMyVeo tu ref-clip2.wav; native tat han (corr dubbed-vs-native L/R -0.0030/-0.0029); Whisper base du 17/17 tu dung thu tu; onset cum A 0.04 B 1.78 C 3.52 D 5.42; atempo A 1.00 B 1.08 C 1.10 D 1.15; tran duoi B +0.12 C +0.07 D +0.35s. File native goc generated/sh050/sh050-take001-1080p.mp4 sha 12579baa86bd46405530d00a554a7c97a300b3ff0a92161a309afa0a3edbe5e7. QC edit/dub-qc-ep030-sh050.md. Cho Richard duyet bang tai."
+      - take_id: take001
+        status: accepted_editorial
+        voice: native
+        file:
+          path: generated/sh040/sh040-take001-1080p.mp4
+          sha256: 8ecb6835f4168b487aa2af1d6ab036a8352af1b5bebd4a0e8145833db3876c30
+        note: "Frames-direct Veo 3.1 Lite 10cr 8.00s 1080x1920 24fps upscale. Richard duyet giu giong native 11:57 12/12."
+      - take_id: take001
+        status: accepted_editorial
+        voice: native
+        file:
+          path: generated/sh030/sh030-take001-1080p.mp4
+          sha256: 55d210cc51f00fd911e4a14bcbece9acbbeaefaa0af4444cd55653f4bb4d23bb
+        note: "Frames-direct Veo 3.1 Lite 10cr 8.00s 1080x1920 24fps upscale. Richard duyet giu giong native 11:57 12/12. TRIM khi dung master: cat khoang 1s dau (dien thoai xuat hien sau, Richard 11:56 12/12) - file goc khong sua."
+      - take_id: take001
+        status: accepted_editorial
+        voice: native
+        file:
+          path: generated/sh020/sh020-take001-1080p.mp4
+          sha256: cb69a418b8f5f8df1b8f65c38dc1d4c35dccdee3646677c5a2d9f85ff429ceda
+        note: "Frames-direct Veo 3.1 Lite 10cr 8.00s 1080x1920 24fps upscale. Richard duyet giu giong native 11:57 12/12."
+      - take_id: take001
+        status: accepted_editorial
+        voice: native
+        file:
+          path: generated/sh010/sh010-take001-1080p.mp4
+          sha256: 5083ad0bda8d2810f236c56ef9ac53c7dc07bfe152903494ff5f4e59b4d88acb
+        note: "Frames-direct Veo 3.1 Lite 10cr 8.00s 1080x1920 24fps upscale. Richard duyet giu giong native 11:57 12/12."
   - shot_id: sh020
     approved_for_generation: true
     dialogue: "Mẹ còn kể nó mua xe máy mới cho mẹ nó, đúng lúc tôi đang ăn cơm."
