@@ -87,3 +87,7 @@ Gen 8 take text gốc + 4 take variant ngắt nhịp (variant loại vì atempo 
 ## 12/12/2026 — Richard duyệt lồng sh030, lệnh dựng master
 
 Richard: "ổn, cắt 1s cuối tự nhiên chuyển qua cảnh khác" — duyệt bản lồng sh030 mới, dựng master với đuôi mỗi clip cắt gọn ~1s, chuyển cảnh hard cut tự nhiên. Lấy bản 1080p 6 clip từ Flow để dựng (bản 720p đã duyệt nội dung), mux lại audio lồng sh030–sh060.
+
+## 12/12/2026 — Master v1 xong, chờ Richard duyệt
+
+delivery/ep031-master-v1.mp4: 37,90s, 1080×1920/30fps, -15,68 LUFS. Cắt: sh010 0–6,50; sh020 0,45–5,75; sh030 0–6,80; sh040 0,55–6,35; sh050 0–5,50; sh060 0–5,00 + freeze 3,0s hộp câu hỏi. Title pill vàng "Thiệp Cưới" 2s đầu + bìa; Boxed captions chữ thường + số; thiệp cưới/đầy tháng dán màn hình điện thoại; overlay 500.000đ sh030; 1 laugh track sau twist sh050; dấu sao AI + chữ Veo inpaint sạch cả 6 shot. Gain cân từng shot (native to gấp đôi clone). Nit: mép thảm dưới Báo hơi mờ do vá; thẻ thiệp tĩnh điện thoại trôi nhẹ ±20px; phụ đề sh030 ghi "500 nghìn" trong khi thoại "năm trăm". Bìa delivery/ep031-cover-v1.png, SRT delivery/ep031-master-v1.srt, manifest edit/manifest.yaml.
