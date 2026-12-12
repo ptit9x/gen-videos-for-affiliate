@@ -1,0 +1,102 @@
+# ep031 "Thiệp Cưới" — manifest v1 (master v1)
+
+Kịch bản r06 (Richard duyệt 10/12/2026). Talking-head 1 góc cố định,
+My solo + Báo nền. Master v1 dựng 12/12/2026, chờ Richard duyệt.
+Lệnh dựng: cắt ~1s đuôi chết mỗi clip, chuyển cảnh cắt thẳng tự nhiên.
+
+## Nguồn (SHA-256, 8 ký tự đầu)
+
+| Shot | Hình 1080p | SHA | Tiếng | SHA |
+|---|---|---|---|---|
+| sh010 | generated/sh010/sh010-take001-1080p.mp4 | cdc2af15… | native (file 1080p) | — |
+| sh020 | generated/sh020/sh020-take001-1080p.mp4 | 0e30b5ae… | native (file 1080p) | — |
+| sh030 | generated/sh030/sh030-take001-1080p.mp4 | f04cfd2d… | clone ThaoMyVeo | 499fbbf6… |
+| sh040 | generated/sh040/sh040-take001-1080p.mp4 | 69d39a72… | clone ThaoMyVeo | 70ddf7bd… |
+| sh050 | generated/sh050/sh050-take001-1080p.mp4 | 9b8ce680… | clone ThaoMyVeo | fc7925e2… |
+| sh060 | generated/sh060/sh060-take001-1080p.mp4 | d44bfb62… | clone ThaoMyVeo | c5670d4e… |
+
+Hình 1080×1920 24fps 8.00s (Flow upscale, không tốn credit);
+tiếng lồng lấy từ file dubbed 720p, mux lên hình 1080p, tiếng gốc
+đã tắt hẳn trong track lồng.
+
+## Trim dựng (clip-local, giây) + offset master
+
+| Shot | Trim | Dài | Offset | Thoại (clip-local) |
+|---|---|---|---|---|
+| sh010 | 0.00–6.50 | 6.50 | 0.00 | 0.05–5.12 |
+| sh020 | 0.45–5.75 | 5.30 | 6.50 | 0.82–5.30 |
+| sh030 | 0.00–6.80 | 6.80 | 11.80 | 0.04–6.60 (dub) |
+| sh040 | 0.55–6.35 | 5.80 | 18.60 | 0.90–6.08 (dub) |
+| sh050 | 0.00–5.50 | 5.50 | 24.40 | 0.04–4.72 (dub) |
+| sh060 | 0.00–5.00 + freeze 3.0 | 8.00 | 29.90 | 0.10–4.61 (dub) |
+
+Tổng 37.90s (1137 frames @30fps, khớp tổng segment, A/V đều 37.900s).
+- Đầu sh020 cắt 0.45 (onset 0.82), sh040 cắt 0.55 (onset dub 0.90)
+  để chuyển cảnh tự nhiên, chừa ~0.35s dẫn.
+- sh030 cắt 6.80: ghost dissolve từ ~7.25s. sh060 cắt 5.00: outro
+  Veo sau 5.3s bị loại; freeze khung cuối 3.0s cho hộp câu hỏi.
+
+## Xóa dấu sao AI + chữ Veo (trước lớp chữ)
+
+- Đo trên disk: sao x771–1079, y1583–1919 (to nhất sh050, sao đôi).
+- Vá từng frame bằng OpenCV inpaint trên vùng crop x700–1080/y1500–1920
+  (mask pixel sáng: gray>150 dưới y1600, >210 băng y1540–1605, dilate,
+  hộp chữ Veo góc; inpaint nửa độ phân giải + blend chỉ vùng mask).
+  Delogo bị vệt dọc, dải sàn gương dính tay ma — đã loại 2 cách đó.
+- QC grab: sao + chữ Veo hết cả 6 shot; mép thảm dưới Báo hơi mờ
+  (vùng vá), Báo/tay nguyên vẹn.
+
+## Âm thanh
+
+- Mix numpy đặt theo mẫu (không adelay). Cân gain từng shot vì native
+  rms ~0.15 gấp đôi clone ~0.07: sh010 ×0.68, sh020 ×0.66, sh030 ×1.56,
+  sh040 ×1.30, sh050 ×1.39, sh060 ×1.56 → rms thoại đều 0.106–0.115.
+- Laugh Track 1 duy nhất: slice 0.30–0.85s, stem 29.17s (cuối câu
+  twist sh050 + 0.05), kết 29.72s, trước sh060 (29.90s), khoảng lặng
+  sau burst giống hệt bản không laugh. Không nhạc nền.
+- Loudnorm I=-15.5:TP=-1.0:LRA=11 → đo lại I=-15.68 LUFS,
+  TP=-1.00 dBTP, LRA=4.40.
+- License (CHỈ ghi nội bộ): Laugh Track 1, Freesound 395410,
+  LittleRainySeasons, CC BY.
+
+## Phụ đề + đồ họa (Remotion, edit/remotion/)
+
+- Boxed 3 từ/trang, highlight #F59E0B, bottomInset 144 (tiền lệ
+  ep029 v2, tránh mặt Báo). Chữ thường + số: "7 năm", "4 đám",
+  "500 nghìn" (thoại "năm trăm", overlay 500.000đ), "trăm năm" giữ chữ.
+  74 từ sh010–sh050; sh060 chỉ hiện trong hộp câu hỏi freeze.
+- SRT delivery/ep031-master-v1.srt, 6 cue, khớp câu trên màn hình.
+- Title pill: "Thiệp Cưới" đen Noto Sans Black 132px trên pill vàng
+  #FFD400 x125–954 y172–370, hiện t<2s, không che mặt; bìa lấy khung
+  t=1.0 có title.
+- Thiệp cưới (sh010, frames 15–194) + thiệp đầy tháng (sh050, frames
+  747–896) dán lên màn hình điện thoại x775–945 y745–1075 (đo màn hình
+  tối; điện thoại trôi ±20px, thẻ nằm trong màn hình). Không tên/ngày bịa.
+- Overlay chuyển khoản sh030 (frames 384–557): thẻ trắng nổi trái
+  "500.000đ" + "Chúc hai bạn trăm năm hạnh phúc", hiện từ +1.0s.
+- Hộp câu hỏi freeze (frames 1047–1136): "bạn cũ chỉ nhắn khi có
+  thiệp — mừng hay seen rồi để đó?" hộp đen bo tròn kiểu ep029.
+
+## Render
+
+- Nocap: edit/build_ep031_master_v1.py → edit/master-v1-nocap.mp4
+  (37.90s, sha 11928c91…). Captions: edit/build_captions_v1.py.
+  Title: edit/make_title.py.
+- Remotion Boxed 1 worker, muted, CRF 18, 4 chunk ≤287 frames:
+  0–286, 287–573, 574–860, 861–1136. Brightness chunk 88–103,
+  không chunk đen.
+- Ghép chunk concat filter + title overlay + audio copy từ nocap
+  (edit/build_final_v1.py) → delivery/ep031-master-v1.mp4
+  (sha 28283d6d…, 37.900s, 1080×1920, 30fps, H.264 yuv420p,
+  AAC 48kHz, 24.3 MB). Bìa delivery/ep031-cover-v1.png (sha 7cc2a00b…).
+- QC grabs: edit/qc-v1/master-*.png + contact sheet 1fps.
+
+## NIT đã biết
+
+- sh040 điện thoại biến mất khỏi tay từ ~2s clip-local (ở thấp).
+- Mép thảm dưới Báo hơi mờ do vùng vá dấu sao.
+- Thẻ thiệp tĩnh trong khi điện thoại trôi nhẹ ±20px.
+
+## Không làm
+
+- Không schedule, không publish. Không sửa episode.yaml / work-log.md.

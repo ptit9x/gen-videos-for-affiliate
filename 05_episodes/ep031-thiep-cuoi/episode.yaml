@@ -1,10 +1,10 @@
 schema_version: 2
 episode_id: ep031
-revision: 15
+revision: 16
 title: "Thiệp Cưới"
 editorial_status: script_approved
 script_revision: r06
-script_note: "Kịch bản r06 ĐÃ DUYỆT 10/12/2026 (Richard, chat). Format talking-head 1 góc máy cố định, 6 shot. Trang phục đề xuất váy SANJOLI đen (chờ Richard chốt cùng frame đầu). Frame và gen CHƯA duyệt — Muse trình từng frame trước khi gen (luật 2026-11-26). 12/12 review xong (CẦN SỬA nhỏ), đã xóa câu cấm chữ khỏi 6 motion prompt; Richard duyệt frame sh010 v2 + chốt gen thử clip sh010 12/12. Đã áp mặc định review: gộp thoại 5 shot 1 câu, rút sh060 13 từ, beat Báo ngẩng đầu sh050, overlay chuyển khoản 500k sh030 (hậu kỳ)."
+script_note: "Kịch bản r06 ĐÃ DUYỆT 10/12/2026 (Richard, chat). Format talking-head 1 góc máy cố định, 6 shot. Trang phục đề xuất váy SANJOLI đen (chờ Richard chốt cùng frame đầu). Frame và gen CHƯA duyệt — Muse trình từng frame trước khi gen (luật 2026-11-26). 12/12 review xong (CẦN SỬA nhỏ), đã xóa câu cấm chữ khỏi 6 motion prompt; Richard duyệt frame sh010 v2 + chốt gen thử clip sh010 12/12. Đã áp mặc định review: gộp thoại 5 shot 1 câu, rút sh060 13 từ, beat Báo ngẩng đầu sh050, overlay chuyển khoản 500k sh030 (hậu kỳ). Master v1 xong 12/12: delivery/ep031-master-v1.mp4 37.90s 1080x1920 -15.68 LUFS, bìa ep031-cover-v1.png, SRT kèm; chờ Richard duyệt master."
 flow_project: https://flow.google.com/project/a0d8ec71-af47-44ca-9d0e-0223947d2866
 generation:
   mode: frames
