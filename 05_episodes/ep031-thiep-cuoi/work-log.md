@@ -47,3 +47,7 @@ Richard xem v1: "ngực hơi bé" + hỏi tư thế giơ điện thoại có h�
 ## 12/12/2026 — Richard duyệt frame sh010 v2, chốt gen thử + áp mặc định review
 
 Richard: "ok thử gen đi" — duyệt frame sh010 v2 làm gốc, giữ tư thế giơ điện thoại. Áp mặc định đề xuất review 12/12: gộp thoại sh010–sh050 thành 1 câu/shot, rút sh060 còn 13 từ ("mừng hay seen rồi để đó?"), thêm beat Báo ngẩng đầu/tai dựng/nhìn máy ở sh050 (image + motion prompt) + biểu cảm My mắt mở to/miệng hơi hé, overlay chuyển khoản 500.000đ sh030 để hậu kỳ. Đồng bộ dialogue script.md + episode.yaml + motion prompt, hash lại (yaml rev5). Gen thử clip sh010 Frames-direct Veo 3.1 Lite 10cr từ frame v2.
+
+## 12/12/2026 — Clip sh010 take001 (gen thử)
+
+Frames-direct từ frame v2, Veo 3.1 Lite 10cr (610→600), clip 3cf4ba59, 8.00s 720×1280. QC file thật: aHash frame đầu 7/256; thoại đủ 14/14 từ 0–5,12s (Whisper nghe nhầm tin/thiệp), nghỉ ~0,96s trước "ảnh thiệp cưới"; đuôi khuếch đại 4× không outro; màn hình điện thoại tối trơn suốt clip không chữ giả, điện thoại đứng yên 0–6s, ~7s My hạ điện thoại nhìn xuống; Báo nằm im; dấu sao AI góc dưới phải trên sàn. Chờ Richard duyệt mặt/giọng. Đoạn dùng khi dựng: 0–~6,5s.
