@@ -27,7 +27,13 @@ publication:
   caption: "Gửi mẹ 3 triệu, mẹ kể con hàng xóm gửi 10 triệu. 🐶"
   ai_label: "gắn nhãn AI cả Facebook + TikTok lúc đăng (TikTok bật lúc hẹn; Facebook kiểm/bật sau lên sóng)"
   music_credit: "Gymnopedie No. 1, Kevin MacLeod (incompetech.com), CC BY — ghi credit o comment khi dang"
-  status: not_scheduled
+  status: scheduled
+  approved_master: "v2 (Richard duyet, chon sang thu Hai)"
+  scheduled_at: "2026-12-14 08:00 Asia/Ho_Chi_Minh"
+  tiktok: "ma 7718301414639881490, nhan AI bat, bia ep030-cover.png upload duoc (mep tren pill hoi bi crop trong thumbnail danh sach), Public"
+  facebook: "Page Chuyen Nha Thao My qua Business Suite, hen 08:00 14/12/2026, share story ON, Public, khong hien ma hen; bia upload THAT BAI (muc Thumbnail ket placeholder, khong nut upload) nen thumbnail tu dong; nhan AI khong co nut luc hen — kiem/bat sau len song"
+  airing_check: "08:20 14/12/2026"
+  manual_after_airing: "share story TikTok, ghim comment TikTok, gan comment credit nhac Gymnopedie No.1 Kevin MacLeod CC BY ca 2 ben, kiem/bat nhan AI Facebook"
 master:
   version: v2
   file: delivery/ep030-master-v2.mp4
@@ -45,7 +51,7 @@ master:
   caption_note: "Boxed chu thuong + digit, bottom inset 144 ho mat Bao nhu ep029 v2; cue sh060 rut khoi burn-in + SRT (5 cue); hop cau hoi trang nen den 34.30-37.30s tren frame dong bang"
   title_note: "Con nha nguoi ta, chu den 132px Noto Sans Display ExtraCondensed Black (ban thuong 132px tran khung 1182px) tren pill vang #FFD400 x41-1039 y172-370, hien 2s dau, khong che mat; bia t=0.7s co title"
   qc: "ffprobe 1080x1920 30fps 1119 frames 37.300s A/V bang nhau; do sang 143.4-156.1/giay khong khung den; Whisper base transcript du 6 cau, khong outro; v2 chi sua audio: video stream copy tu v1, streamhash sha256 7b74bd4c... identical tuyet doi; nhac chi-nhac 35.0-36.5s RMS -36.8dB (v1 -42.8, dung +6.0dB), thoai sh010 RMS -19.1dB khong doi, thoai+nhac sh050 -20.3dB (v1 -20.4) nhac khong at thoai"
-  status: pending_review
+  status: approved
   built_at: "12/12/2026"
 shots:
   - shot_id: sh010
