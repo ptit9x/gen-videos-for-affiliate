@@ -42,3 +42,7 @@ Richard duyệt kịch bản r07 "Con Nhà Người Ta" trong chat. Đã cập n
 ## 11/12/2026 — Đổi số ep029-di-dao → ep030-con-nha-nguoi-ta
 
 Đưa `test-bao-cham-diem` vào slot chính thức `ep028-bao-cham-diem`, dịch các tập sau lùi 1 số bằng `git mv`. Cập nhật số tập trong `script.md`, `episode.yaml`, `wardrobe.md`, `production/muse-handoff.md`, `edit/manifest.yaml` (nếu có); giữ nguyên thoại, revision, trạng thái duyệt, `prep/` và log lịch sử.
+
+## 12/12/2026 — R08 + lệnh làm video luôn (Richard 11:16)
+
+Richard chốt: trang phục giữ nguyên như tập trước (váy kem ep028/ep029), frame không cần gen (dùng lại frame v4 ep028 đã duyệt, sha 119b2b4f…, asset 6a103505…), làm video luôn. Hồ sơ lên r08: thoại gộp ≤17 từ/shot (giữ nguyên sh050), 2 beat Báo không thoại (ngẩng đầu sh020, gác cằm sh050), xóa câu cấm chữ khỏi cả 6 motion prompt, caption 1 dòng "Gửi mẹ 3 triệu, mẹ kể con hàng xóm gửi 10 triệu. 🐶", title pill vàng "Con nhà người ta". Frame copy vào `input/frames/sh010-frame-v4-reused-from-ep028.png`. Chưa gen clip, chưa đăng/hẹn.
