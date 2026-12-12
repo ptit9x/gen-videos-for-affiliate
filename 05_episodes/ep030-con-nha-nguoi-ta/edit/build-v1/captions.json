@@ -1,0 +1,562 @@
+[
+ {
+  "text": "mỗi",
+  "startMs": 300,
+  "endMs": 480,
+  "timestampMs": 300,
+  "confidence": 0.0
+ },
+ {
+  "text": "tháng",
+  "startMs": 480,
+  "endMs": 820,
+  "timestampMs": 480,
+  "confidence": 0.0
+ },
+ {
+  "text": "tôi",
+  "startMs": 820,
+  "endMs": 1020,
+  "timestampMs": 820,
+  "confidence": 0.0
+ },
+ {
+  "text": "gửi",
+  "startMs": 1020,
+  "endMs": 1260,
+  "timestampMs": 1020,
+  "confidence": 0.0
+ },
+ {
+  "text": "mẹ",
+  "startMs": 1260,
+  "endMs": 1420,
+  "timestampMs": 1260,
+  "confidence": 0.0
+ },
+ {
+  "text": "3",
+  "startMs": 1420,
+  "endMs": 1820,
+  "timestampMs": 1420,
+  "confidence": 0.0
+ },
+ {
+  "text": "triệu,",
+  "startMs": 1820,
+  "endMs": 2660,
+  "timestampMs": 1820,
+  "confidence": 0.0
+ },
+ {
+  "text": "con",
+  "startMs": 2660,
+  "endMs": 2780,
+  "timestampMs": 2660,
+  "confidence": 0.0
+ },
+ {
+  "text": "hàng",
+  "startMs": 2780,
+  "endMs": 3100,
+  "timestampMs": 2780,
+  "confidence": 0.0
+ },
+ {
+  "text": "xóm",
+  "startMs": 3100,
+  "endMs": 3580,
+  "timestampMs": 3100,
+  "confidence": 0.0
+ },
+ {
+  "text": "gửi",
+  "startMs": 3580,
+  "endMs": 3940,
+  "timestampMs": 3580,
+  "confidence": 0.0
+ },
+ {
+  "text": "10",
+  "startMs": 3940,
+  "endMs": 4200,
+  "timestampMs": 3940,
+  "confidence": 0.0
+ },
+ {
+  "text": "triệu,",
+  "startMs": 4200,
+  "endMs": 5240,
+  "timestampMs": 4200,
+  "confidence": 0.0
+ },
+ {
+  "text": "mẹ",
+  "startMs": 5240,
+  "endMs": 5380,
+  "timestampMs": 5240,
+  "confidence": 0.0
+ },
+ {
+  "text": "kể",
+  "startMs": 5380,
+  "endMs": 5700,
+  "timestampMs": 5380,
+  "confidence": 0.0
+ },
+ {
+  "text": "cả",
+  "startMs": 5700,
+  "endMs": 5860,
+  "timestampMs": 5700,
+  "confidence": 0.0
+ },
+ {
+  "text": "tuần.",
+  "startMs": 5860,
+  "endMs": 6400,
+  "timestampMs": 5860,
+  "confidence": 0.0
+ },
+ {
+  "text": "mẹ",
+  "startMs": 7000,
+  "endMs": 7160,
+  "timestampMs": 7000,
+  "confidence": 0.0
+ },
+ {
+  "text": "còn",
+  "startMs": 7160,
+  "endMs": 7340,
+  "timestampMs": 7160,
+  "confidence": 0.0
+ },
+ {
+  "text": "kể",
+  "startMs": 7340,
+  "endMs": 8080,
+  "timestampMs": 7340,
+  "confidence": 0.0
+ },
+ {
+  "text": "nó",
+  "startMs": 8080,
+  "endMs": 8160,
+  "timestampMs": 8080,
+  "confidence": 0.0
+ },
+ {
+  "text": "mua",
+  "startMs": 8160,
+  "endMs": 8400,
+  "timestampMs": 8160,
+  "confidence": 0.0
+ },
+ {
+  "text": "xe",
+  "startMs": 8400,
+  "endMs": 8520,
+  "timestampMs": 8400,
+  "confidence": 0.0
+ },
+ {
+  "text": "máy",
+  "startMs": 8520,
+  "endMs": 8700,
+  "timestampMs": 8520,
+  "confidence": 0.0
+ },
+ {
+  "text": "mới",
+  "startMs": 8700,
+  "endMs": 8900,
+  "timestampMs": 8700,
+  "confidence": 0.0
+ },
+ {
+  "text": "cho",
+  "startMs": 8900,
+  "endMs": 9080,
+  "timestampMs": 8900,
+  "confidence": 0.0
+ },
+ {
+  "text": "mẹ",
+  "startMs": 9080,
+  "endMs": 9280,
+  "timestampMs": 9080,
+  "confidence": 0.0
+ },
+ {
+  "text": "nó,",
+  "startMs": 9280,
+  "endMs": 9900,
+  "timestampMs": 9280,
+  "confidence": 0.0
+ },
+ {
+  "text": "đúng",
+  "startMs": 9900,
+  "endMs": 10080,
+  "timestampMs": 9900,
+  "confidence": 0.0
+ },
+ {
+  "text": "lúc",
+  "startMs": 10080,
+  "endMs": 10280,
+  "timestampMs": 10080,
+  "confidence": 0.0
+ },
+ {
+  "text": "tôi",
+  "startMs": 10280,
+  "endMs": 10440,
+  "timestampMs": 10280,
+  "confidence": 0.0
+ },
+ {
+  "text": "đang",
+  "startMs": 10440,
+  "endMs": 10560,
+  "timestampMs": 10440,
+  "confidence": 0.0
+ },
+ {
+  "text": "ăn",
+  "startMs": 10560,
+  "endMs": 10780,
+  "timestampMs": 10560,
+  "confidence": 0.0
+ },
+ {
+  "text": "cơm.",
+  "startMs": 10780,
+  "endMs": 11200,
+  "timestampMs": 10780,
+  "confidence": 0.0
+ },
+ {
+  "text": "tháng",
+  "startMs": 13800,
+  "endMs": 14000,
+  "timestampMs": 13800,
+  "confidence": 0.0
+ },
+ {
+  "text": "này",
+  "startMs": 14000,
+  "endMs": 14100,
+  "timestampMs": 14000,
+  "confidence": 0.0
+ },
+ {
+  "text": "tôi",
+  "startMs": 14100,
+  "endMs": 14220,
+  "timestampMs": 14100,
+  "confidence": 0.0
+ },
+ {
+  "text": "không",
+  "startMs": 14220,
+  "endMs": 14380,
+  "timestampMs": 14220,
+  "confidence": 0.0
+ },
+ {
+  "text": "gửi",
+  "startMs": 14380,
+  "endMs": 14640,
+  "timestampMs": 14380,
+  "confidence": 0.0
+ },
+ {
+  "text": "nữa,",
+  "startMs": 14640,
+  "endMs": 15200,
+  "timestampMs": 14640,
+  "confidence": 0.0
+ },
+ {
+  "text": "nhắn",
+  "startMs": 15200,
+  "endMs": 15440,
+  "timestampMs": 15200,
+  "confidence": 0.0
+ },
+ {
+  "text": "mẹ",
+  "startMs": 15440,
+  "endMs": 15640,
+  "timestampMs": 15440,
+  "confidence": 0.0
+ },
+ {
+  "text": "sang",
+  "startMs": 15640,
+  "endMs": 16220,
+  "timestampMs": 15640,
+  "confidence": 0.0
+ },
+ {
+  "text": "nhận",
+  "startMs": 16220,
+  "endMs": 16320,
+  "timestampMs": 16220,
+  "confidence": 0.0
+ },
+ {
+  "text": "con",
+  "startMs": 16320,
+  "endMs": 16540,
+  "timestampMs": 16320,
+  "confidence": 0.0
+ },
+ {
+  "text": "bà",
+  "startMs": 16540,
+  "endMs": 16680,
+  "timestampMs": 16540,
+  "confidence": 0.0
+ },
+ {
+  "text": "ấy",
+  "startMs": 16680,
+  "endMs": 16820,
+  "timestampMs": 16680,
+  "confidence": 0.0
+ },
+ {
+  "text": "làm",
+  "startMs": 16820,
+  "endMs": 16960,
+  "timestampMs": 16820,
+  "confidence": 0.0
+ },
+ {
+  "text": "con",
+  "startMs": 16960,
+  "endMs": 17200,
+  "timestampMs": 16960,
+  "confidence": 0.0
+ },
+ {
+  "text": "đi.",
+  "startMs": 17200,
+  "endMs": 17600,
+  "timestampMs": 17200,
+  "confidence": 0.0
+ },
+ {
+  "text": "mẹ",
+  "startMs": 18200,
+  "endMs": 18420,
+  "timestampMs": 18200,
+  "confidence": 0.0
+ },
+ {
+  "text": "im",
+  "startMs": 18420,
+  "endMs": 18640,
+  "timestampMs": 18420,
+  "confidence": 0.0
+ },
+ {
+  "text": "ba",
+  "startMs": 18640,
+  "endMs": 18880,
+  "timestampMs": 18640,
+  "confidence": 0.0
+ },
+ {
+  "text": "hôm,",
+  "startMs": 18880,
+  "endMs": 19800,
+  "timestampMs": 18880,
+  "confidence": 0.0
+ },
+ {
+  "text": "rồi",
+  "startMs": 19800,
+  "endMs": 20040,
+  "timestampMs": 19800,
+  "confidence": 0.0
+ },
+ {
+  "text": "gửi",
+  "startMs": 20040,
+  "endMs": 20340,
+  "timestampMs": 20040,
+  "confidence": 0.0
+ },
+ {
+  "text": "tôi",
+  "startMs": 20340,
+  "endMs": 20440,
+  "timestampMs": 20340,
+  "confidence": 0.0
+ },
+ {
+  "text": "ảnh",
+  "startMs": 20440,
+  "endMs": 20680,
+  "timestampMs": 20440,
+  "confidence": 0.0
+ },
+ {
+  "text": "một",
+  "startMs": 20680,
+  "endMs": 20840,
+  "timestampMs": 20680,
+  "confidence": 0.0
+ },
+ {
+  "text": "cuốn",
+  "startMs": 20840,
+  "endMs": 21020,
+  "timestampMs": 20840,
+  "confidence": 0.0
+ },
+ {
+  "text": "sổ",
+  "startMs": 21020,
+  "endMs": 21280,
+  "timestampMs": 21020,
+  "confidence": 0.0
+ },
+ {
+  "text": "tiết",
+  "startMs": 21280,
+  "endMs": 21540,
+  "timestampMs": 21280,
+  "confidence": 0.0
+ },
+ {
+  "text": "kiệm.",
+  "startMs": 21540,
+  "endMs": 21800,
+  "timestampMs": 21540,
+  "confidence": 0.0
+ },
+ {
+  "text": "tên",
+  "startMs": 22340,
+  "endMs": 22600,
+  "timestampMs": 22340,
+  "confidence": 0.0
+ },
+ {
+  "text": "tôi.",
+  "startMs": 22600,
+  "endMs": 24080,
+  "timestampMs": 22600,
+  "confidence": 0.0
+ },
+ {
+  "text": "đủ",
+  "startMs": 24080,
+  "endMs": 24360,
+  "timestampMs": 24080,
+  "confidence": 0.0
+ },
+ {
+  "text": "từng",
+  "startMs": 24360,
+  "endMs": 24660,
+  "timestampMs": 24360,
+  "confidence": 0.0
+ },
+ {
+  "text": "tháng",
+  "startMs": 24660,
+  "endMs": 24860,
+  "timestampMs": 24660,
+  "confidence": 0.0
+ },
+ {
+  "text": "3",
+  "startMs": 24860,
+  "endMs": 25140,
+  "timestampMs": 24860,
+  "confidence": 0.0
+ },
+ {
+  "text": "triệu,",
+  "startMs": 25140,
+  "endMs": 25820,
+  "timestampMs": 25140,
+  "confidence": 0.0
+ },
+ {
+  "text": "chưa",
+  "startMs": 25820,
+  "endMs": 26100,
+  "timestampMs": 25820,
+  "confidence": 0.0
+ },
+ {
+  "text": "rút",
+  "startMs": 26100,
+  "endMs": 26350,
+  "timestampMs": 26100,
+  "confidence": 0.0
+ },
+ {
+  "text": "đồng",
+  "startMs": 26350,
+  "endMs": 26600,
+  "timestampMs": 26350,
+  "confidence": 0.0
+ },
+ {
+  "text": "nào.",
+  "startMs": 26600,
+  "endMs": 27720,
+  "timestampMs": 26600,
+  "confidence": 0.0
+ },
+ {
+  "text": "để",
+  "startMs": 27720,
+  "endMs": 28000,
+  "timestampMs": 27720,
+  "confidence": 0.0
+ },
+ {
+  "text": "dành",
+  "startMs": 28000,
+  "endMs": 28250,
+  "timestampMs": 28000,
+  "confidence": 0.0
+ },
+ {
+  "text": "cho",
+  "startMs": 28250,
+  "endMs": 28450,
+  "timestampMs": 28250,
+  "confidence": 0.0
+ },
+ {
+  "text": "mày",
+  "startMs": 28450,
+  "endMs": 28650,
+  "timestampMs": 28450,
+  "confidence": 0.0
+ },
+ {
+  "text": "lấy",
+  "startMs": 28650,
+  "endMs": 28900,
+  "timestampMs": 28650,
+  "confidence": 0.0
+ },
+ {
+  "text": "chồng.",
+  "startMs": 28900,
+  "endMs": 29350,
+  "timestampMs": 28900,
+  "confidence": 0.0
+ }
+]
