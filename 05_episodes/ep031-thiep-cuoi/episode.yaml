@@ -51,46 +51,6 @@ shots:
     frame_note: "Frame v2 Nano Banana 12/12 (asset cee8050f, acc milo, project ep031; 768x1376) — gen lại theo ý Richard vòng một đầy đặn hơn v1. Điện thoại tay trái My, Báo nền phải. Dấu sao AI cháy góc dưới phải trên sàn gỗ cạnh váy (soi crop file thật) — hậu kỳ vá sàn/crop được. Mặt/dáng/váy/bố cục chờ Richard duyệt; tư thế giơ điện thoại chờ Richard chốt giữ hay đổi."
     takes:
       - take_id: take001
-        clip_id: 67ad9c27-7025-4562-83f9-d45601ddc908
-        status: pending_review
-        voice: native
-        file:
-          path: generated/sh060/sh060-take001.mp4
-          sha256: 861ab10743232ef610c40f87fef480999f405efcc17feaba0c682108651f4c9a
-        note: "Frames-direct Veo Lite 10cr, 8s 720x1280, prompt du. QC Bee 12/12: aHash 4/256; thoai du 13/13 tu 0-4.48s; khoanh tay suot clip, Bao ngẩng dau ~6-7s. DEFECT duoi: outro Veo de khong bo lo tu sau 5.3s (khuech dai nghe ro) - CAT ~5.0s + freeze frame cho hop cau hoi. Mat/giong cho Richard duyet."
-      - take_id: take001
-        clip_id: e587820d-ef5a-483d-afc6-82e78f5caf06
-        status: pending_review
-        voice: native
-        file:
-          path: generated/sh050/sh050-take001.mp4
-          sha256: 1a0042d5e62aeaac3f326b9959c6491993b9f2f1cb89fcf493654ec11c302300
-        note: "Frames-direct Veo Lite 10cr, 8s 720x1280, prompt du. QC Bee 12/12: aHash 9/256; thoai du 14/14 tu 0-4.72s; dien thoai giu yen man hinh toi tron 0-5s, Bao ngẩng dau tai dung suot clip (beat dat), ~6s ha dien thoai nhin xuong; dau sao AI nhan doi o goc duoi phai mot so frame - va/crop vung rong hon. Duoi sach khong outro. Mat/giong cho Richard duyet; cat ~5.5s."
-      - take_id: take001
-        clip_id: 2058664d-45af-4488-b7cb-419badd4916f
-        status: pending_review
-        voice: native
-        file:
-          path: generated/sh040/sh040-take001.mp4
-          sha256: 4b62a343c11c323ee0a50ee796bd2e18ddde0d74d63f7651370da4da9524c814
-        note: "Frames-direct Veo Lite 10cr, 8s 720x1280. QC Bee 12/12: aHash 2/256; thoai du 15/15 tu 0.82-5.50s. NIT: dien thoai bien mat khoi tay tu ~2s (dao cu nho, o thap). Khong chu gia, may tinh. Mat/giong cho Richard duyet; cat ~5.8s."
-      - take_id: take001
-        clip_id: c08b3055-65ac-4fa8-b636-14d74bb973df
-        status: pending_review
-        voice: native
-        file:
-          path: generated/sh030/sh030-take001.mp4
-          sha256: 2d885b251a51d064b3b923f9cb0adbcba8bb871ba2289a98bce785b916f49b65
-        note: "Frames-direct Veo Lite 10cr, 8s 720x1280. QC Bee 12/12: aHash 3/256; thoai du 15/15 tu 0-6.42s, nam tram doc ro; go dien thoai cuoi tu hai long. DEFECT duoi: ghost dissolve tu ~7.25s, doi canh ~7.75s - CAT truoc 6.8s. Prompt thieu dong camera tinh nhung may van tinh. Mat/giong cho Richard duyet."
-      - take_id: take001
-        clip_id: b0965a03-6b92-4eb8-b99c-be6e91f32820
-        status: pending_review
-        voice: native
-        file:
-          path: generated/sh020/sh020-take001.mp4
-          sha256: 49dbe69c27f430c903cd7fc8d3d9fef253604368430156eff30900a76451b945
-        note: "Frames-direct Veo Lite 10cr, 8s 720x1280. QC Bee 12/12: aHash 2/256; thoai du 16/16 tu 0.78-5.30s (Whisper nghe nham vai tu); giu 4 ngon 0-3s roi ha tay, Bao ngẩng dau ~7s; khong chu gia, may tinh du prompt thieu dong camera tinh. Prompt bi thieu dong cuoi do Enter submit. Con 1 clip sh020 trung trong project (gen 2 lan do Enter, ton them 10cr) lam take du phong. Mat/giong cho Richard duyet; cat ~5.6s."
-      - take_id: take001
         clip_id: 3cf4ba59-10ec-41cb-a9c0-2c18ef9273fe
         status: accepted_editorial
         voice: native
@@ -124,6 +84,14 @@ shots:
     frame_status: approved
     frame_note: "Frame v1 sua Nano Banana tu frame sh010 v2 da duyet (768x1376, 0cr). Gio 4 ngon tay, dien thoai ha thap man hinh toi tron, mat ngan ngam, Bao nam im. Dau sao AI goc duoi phai tren san. Luu y picker: frame la version trong History cua asset cee8050f, chon dung version sh020 khi gen. Richard duyet 12/12."
     takes:
+      - take_id: take001
+        clip_id: b0965a03-6b92-4eb8-b99c-be6e91f32820
+        status: pending_review
+        voice: native
+        file:
+          path: generated/sh020/sh020-take001.mp4
+          sha256: 49dbe69c27f430c903cd7fc8d3d9fef253604368430156eff30900a76451b945
+        note: "Frames-direct Veo Lite 10cr, 8s 720x1280. QC Bee 12/12: aHash 2/256; thoai du 16/16 tu 0.78-5.30s (Whisper nghe nham vai tu); giu 4 ngon 0-3s roi ha tay, Bao ngẩng dau ~7s; khong chu gia, may tinh du prompt thieu dong camera tinh. Prompt bi thieu dong cuoi do Enter submit. Con 1 clip sh020 trung trong project (gen 2 lan do Enter, ton them 10cr) lam take du phong. Mat/giong cho Richard duyet; cat ~5.6s."
   - shot_id: sh030
     approved_for_generation: true
     dialogue: "Tôi không đi, chuyển khoản năm trăm ghi: 'Chúc hai bạn trăm năm hạnh phúc.'"
@@ -150,6 +118,14 @@ shots:
     frame_status: approved
     frame_note: "Frame v1 sua Nano Banana tu frame sh010 v2 da duyet (768x1376, 0cr). Dien thoai tam nguc go chuyen khoan khong lo chu, cuoi tu hai long, Bao nam im. Dau sao AI goc duoi phai tren san. Luu y picker: version trong History cua asset cee8050f, chon dung version sh030 khi gen. Richard duyet 12/12."
     takes:
+      - take_id: take001
+        clip_id: c08b3055-65ac-4fa8-b636-14d74bb973df
+        status: pending_review
+        voice: native
+        file:
+          path: generated/sh030/sh030-take001.mp4
+          sha256: 2d885b251a51d064b3b923f9cb0adbcba8bb871ba2289a98bce785b916f49b65
+        note: "Frames-direct Veo Lite 10cr, 8s 720x1280. QC Bee 12/12: aHash 3/256; thoai du 15/15 tu 0-6.42s, nam tram doc ro; go dien thoai cuoi tu hai long. DEFECT duoi: ghost dissolve tu ~7.25s, doi canh ~7.75s - CAT truoc 6.8s. Prompt thieu dong camera tinh nhung may van tinh. Mat/giong cho Richard duyet."
   - shot_id: sh040
     approved_for_generation: true
     dialogue: "Nó xem rồi im luôn, hôm sau tôi bị xóa khỏi danh sách bạn bè."
@@ -176,6 +152,14 @@ shots:
     frame_status: approved
     frame_note: "Frame v1 sua Nano Banana tu frame sh010 v2 da duyet (768x1376, 0cr). Dien thoai ha xuong, nhuong may mim moi chan nan, Bao nam im. Dau sao AI goc duoi phai tren san. Luu y picker: version trong History cua asset cee8050f, chon dung version sh040 khi gen. Richard duyet 12/12."
     takes:
+      - take_id: take001
+        clip_id: 2058664d-45af-4488-b7cb-419badd4916f
+        status: pending_review
+        voice: native
+        file:
+          path: generated/sh040/sh040-take001.mp4
+          sha256: 4b62a343c11c323ee0a50ee796bd2e18ddde0d74d63f7651370da4da9524c814
+        note: "Frames-direct Veo Lite 10cr, 8s 720x1280. QC Bee 12/12: aHash 2/256; thoai du 15/15 tu 0.82-5.50s. NIT: dien thoai bien mat khoi tay tu ~2s (dao cu nho, o thap). Khong chu gia, may tinh. Mat/giong cho Richard duyet; cat ~5.8s."
   - shot_id: sh050
     approved_for_generation: true
     dialogue: "Hôm nay nó kết bạn lại, tin đầu tiên là thiệp đầy tháng con."
@@ -202,6 +186,14 @@ shots:
     frame_status: approved
     frame_note: "Frame v1 sua Nano Banana tu frame sh010 v2 da duyet (768x1376, 0cr). Gio dien thoai lai nhu sh010 man hinh toi tron, dung hinh mat mo to mieng hoi he, Bao ngẩng dau tai dung nhin may (beat chot 12/12). Dau sao AI goc duoi phai tren san. Luu y picker: version trong History cua asset cee8050f, chon dung version sh050 khi gen. Richard duyet 12/12."
     takes:
+      - take_id: take001
+        clip_id: e587820d-ef5a-483d-afc6-82e78f5caf06
+        status: pending_review
+        voice: native
+        file:
+          path: generated/sh050/sh050-take001.mp4
+          sha256: 1a0042d5e62aeaac3f326b9959c6491993b9f2f1cb89fcf493654ec11c302300
+        note: "Frames-direct Veo Lite 10cr, 8s 720x1280, prompt du. QC Bee 12/12: aHash 9/256; thoai du 14/14 tu 0-4.72s; dien thoai giu yen man hinh toi tron 0-5s, Bao ngẩng dau tai dung suot clip (beat dat), ~6s ha dien thoai nhin xuong; dau sao AI nhan doi o goc duoi phai mot so frame - va/crop vung rong hon. Duoi sach khong outro. Mat/giong cho Richard duyet; cat ~5.5s."
   - shot_id: sh060
     approved_for_generation: true
     dialogue: "Bạn cũ chỉ nhắn khi có thiệp — mừng hay seen rồi để đó?"
@@ -228,3 +220,11 @@ shots:
     frame_status: approved
     frame_note: "Frame v1 sua Nano Banana tu frame sh010 v2 da duyet (768x1376, 0cr). Khoanh tay truoc nguc khong cam dien thoai, nhin thang may cho, Bao nam im. Dau sao AI goc duoi phai tren san. Luu y picker: version trong History cua asset cee8050f, chon dung version sh060 khi gen. Richard duyet 12/12."
     takes:
+      - take_id: take001
+        clip_id: 67ad9c27-7025-4562-83f9-d45601ddc908
+        status: pending_review
+        voice: native
+        file:
+          path: generated/sh060/sh060-take001.mp4
+          sha256: 861ab10743232ef610c40f87fef480999f405efcc17feaba0c682108651f4c9a
+        note: "Frames-direct Veo Lite 10cr, 8s 720x1280, prompt du. QC Bee 12/12: aHash 4/256; thoai du 13/13 tu 0-4.48s; khoanh tay suot clip, Bao ngẩng dau ~6-7s. DEFECT duoi: outro Veo de khong bo lo tu sau 5.3s (khuech dai nghe ro) - CAT ~5.0s + freeze frame cho hop cau hoi. Mat/giong cho Richard duyet."
