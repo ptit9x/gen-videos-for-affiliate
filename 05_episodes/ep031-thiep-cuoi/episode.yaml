@@ -1,6 +1,6 @@
 schema_version: 2
 episode_id: ep031
-revision: 7
+revision: 8
 title: "Thiệp Cưới"
 editorial_status: script_approved
 script_revision: r06
@@ -78,8 +78,11 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
-    first_frame: null
+    first_frame:
+      path: input/frames/sh020-frame-v1.png
+      sha256: bbb461353f5cd33428824787d209068c79937ac1f5521287a720a4be59bdcdd5
     frame_status: pending_review
+    frame_note: "Frame v1 sua Nano Banana tu frame sh010 v2 da duyet (768x1376, 0cr). Gio 4 ngon tay, dien thoai ha thap man hinh toi tron, mat ngan ngam, Bao nam im. Dau sao AI goc duoi phai tren san. Luu y picker: frame la version trong History cua asset cee8050f, chon dung version sh020 khi gen. Cho Richard duyet."
     takes:
   - shot_id: sh030
     approved_for_generation: false
@@ -101,8 +104,11 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
-    first_frame: null
+    first_frame:
+      path: input/frames/sh030-frame-v1.png
+      sha256: fd7f7caf4f8afe67bb79a186fd76aa4b9421bf0d756d80f249308c82314dfe09
     frame_status: pending_review
+    frame_note: "Frame v1 sua Nano Banana tu frame sh010 v2 da duyet (768x1376, 0cr). Dien thoai tam nguc go chuyen khoan khong lo chu, cuoi tu hai long, Bao nam im. Dau sao AI goc duoi phai tren san. Luu y picker: version trong History cua asset cee8050f, chon dung version sh030 khi gen. Cho Richard duyet."
     takes:
   - shot_id: sh040
     approved_for_generation: false
@@ -124,8 +130,11 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
-    first_frame: null
+    first_frame:
+      path: input/frames/sh040-frame-v1.png
+      sha256: 04e6c9bea42be80865b583750011856d13a8c4958e0ae3528f8a9a2b46e50e10
     frame_status: pending_review
+    frame_note: "Frame v1 sua Nano Banana tu frame sh010 v2 da duyet (768x1376, 0cr). Dien thoai ha xuong, nhuong may mim moi chan nan, Bao nam im. Dau sao AI goc duoi phai tren san. Luu y picker: version trong History cua asset cee8050f, chon dung version sh040 khi gen. Cho Richard duyet."
     takes:
   - shot_id: sh050
     approved_for_generation: false
@@ -147,9 +156,11 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
-    first_frame: null
+    first_frame:
+      path: input/frames/sh050-frame-v1.png
+      sha256: bdf1512747b9c4debe0567d74f7c71393bc1272a0912eaaa031b76a99eadb27c
     frame_status: pending_review
-    frame_note: "Callback hành động sh010 (giơ điện thoại) — có thể dùng lại frame sh010 đã duyệt nếu biểu cảm đứng hình khớp."
+    frame_note: "Frame v1 sua Nano Banana tu frame sh010 v2 da duyet (768x1376, 0cr). Gio dien thoai lai nhu sh010 man hinh toi tron, dung hinh mat mo to mieng hoi he, Bao ngẩng dau tai dung nhin may (beat chot 12/12). Dau sao AI goc duoi phai tren san. Luu y picker: version trong History cua asset cee8050f, chon dung version sh050 khi gen. Cho Richard duyet."
     takes:
   - shot_id: sh060
     approved_for_generation: false
@@ -171,6 +182,9 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
-    first_frame: null
+    first_frame:
+      path: input/frames/sh060-frame-v1.png
+      sha256: e8a9cb1a8591f82b7ced2a92c33c432f1cf06d270341e810222d41394fcc57e6
     frame_status: pending_review
+    frame_note: "Frame v1 sua Nano Banana tu frame sh010 v2 da duyet (768x1376, 0cr). Khoanh tay truoc nguc khong cam dien thoai, nhin thang may cho, Bao nam im. Dau sao AI goc duoi phai tren san. Luu y picker: version trong History cua asset cee8050f, chon dung version sh060 khi gen. Cho Richard duyet."
     takes:

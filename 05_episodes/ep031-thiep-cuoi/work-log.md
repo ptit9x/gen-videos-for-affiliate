@@ -55,3 +55,7 @@ Frames-direct từ frame v2, Veo 3.1 Lite 10cr (610→600), clip 3cf4ba59, 8.00s
 ## 12/12/2026 — Richard duyệt clip sh010 take001, giữ giọng native
 
 Richard: "ổn giọng lấy đc luôn" — mặt + giọng native duyệt, không lồng clone. Làm tiếp 5 frame sh020–sh060 sửa Nano Banana từ frame v2 đã duyệt, trình duyệt từng frame trước khi gen clip (luật 26/11).
+
+## 12/12/2026 — 5 frame sh020–sh060 v1
+
+Sửa Nano Banana từ frame sh010 v2 đã duyệt (mỗi frame sửa từ bản gốc v2, 0cr, 768×1376): sh020 giơ 4 ngón ngán ngẩm; sh030 gõ chuyển khoản cười tự hài lòng; sh040 nhướng mày mím môi; sh050 giơ điện thoại đứng hình + Báo ngẩng đầu tai dựng nhìn máy; sh060 khoanh tay chờ. QC Bee soi contact sheet: cùng phòng/váy/khung, màn hình điện thoại tối trơn không chữ, dấu sao AI góc dưới phải trên sàn cả 5 (vá/crop hậu kỳ). Lưu ý: 5 frame là version xếp trong History của asset cee8050f — gen clip phải chọn đúng version từng shot, verify bằng hình. Chờ Richard duyệt 5 frame.
