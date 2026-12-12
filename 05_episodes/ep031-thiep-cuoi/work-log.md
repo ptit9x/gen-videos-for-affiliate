@@ -103,3 +103,7 @@ delivery/ep031-master-v2.mp4 37,90s 1080×1920 -15,68 LUFS (audio nguyên v1). C
 ## 12/12/2026 — Richard duyệt master v2, chốt hẹn T2 14/12 19:00
 
 Richard duyệt master v2 (tiêu đề pill vàng 2s đầu đã có sẵn), chốt hẹn thứ Hai 14/12 19:00 cả Facebook + TikTok. Caption: "7 năm không nói chuyện, nó nhắn tôi đúng 2 lần đều là thiệp. 🐶" Bìa ep031-cover-v2.png, nhãn AI TikTok bật lúc hẹn, Facebook story ON + kiểm nhãn AI sau lên sóng ~19:20 14/12.
+
+## 12/12/2026 — Đã hẹn ep031 T2 14/12 19:00 cả 2 bên
+
+TikTok 7718361839624572167: caption đúng, bìa title upload, nhãn AI bật, hẹn Dec 14 7:00 PM GMT+7. Facebook Business Suite: reel hẹn 14/12 19:00 Asia/Saigon, caption đúng, bìa title upload, Share to Story ON, Public; không hiện ID bài hẹn. Kiểm lên sóng ~19:20 14/12: Facebook nhãn AI + story, TikTok live; còn tay Richard: share story + ghim TikTok.
