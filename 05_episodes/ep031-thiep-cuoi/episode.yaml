@@ -1,6 +1,6 @@
 schema_version: 2
 episode_id: ep031
-revision: 14
+revision: 15
 title: "Thiệp Cưới"
 editorial_status: script_approved
 script_revision: r06
@@ -125,7 +125,7 @@ shots:
         file:
           path: generated/sh030/sh030-take001.mp4
           sha256: 2d885b251a51d064b3b923f9cb0adbcba8bb871ba2289a98bce785b916f49b65
-        note: "Frames-direct Veo Lite 10cr, 8s 720x1280. QC Bee 12/12: aHash 3/256; thoai du 15/15 tu 0-6.42s, nam tram doc ro; go dien thoai cuoi tu hai long. DEFECT duoi: ghost dissolve tu ~7.25s, doi canh ~7.75s - CAT truoc 6.8s. Prompt thieu dong camera tinh nhung may van tinh. Richard duyet hinh 12/12, long clone xong: generated/sh030/sh030-take001-dubbed.mp4 sha 1bafda1c, Whisper 15/15, atempo max 1.15. Richard nghe cum B thanh '500GB' - da gen lai cum B take bfix8 (text goc, atempo 1.00, Whisper nguyen cau nghe du 500 ghi), file long moi sha 499fbbf6, cho Richard nghe lai."
+        note: "Frames-direct Veo Lite 10cr, 8s 720x1280. QC Bee 12/12: aHash 3/256; thoai du 15/15 tu 0-6.42s, nam tram doc ro; go dien thoai cuoi tu hai long. DEFECT duoi: ghost dissolve tu ~7.25s, doi canh ~7.75s - CAT truoc 6.8s. Prompt thieu dong camera tinh nhung may van tinh. Richard duyet hinh 12/12, long clone xong: generated/sh030/sh030-take001-dubbed.mp4 sha 1bafda1c, Whisper 15/15, atempo max 1.15. Richard nghe cum B thanh '500GB' - da gen lai cum B take bfix8 (text goc, atempo 1.00, Whisper nguyen cau nghe du 500 ghi), file long moi sha 499fbbf6, Richard nghe duyet ban long 12/12, lenh cat ~1s cuoi moi clip chuyen canh tu nhien khi dung master."
   - shot_id: sh040
     approved_for_generation: true
     dialogue: "Nó xem rồi im luôn, hôm sau tôi bị xóa khỏi danh sách bạn bè."
