@@ -83,3 +83,7 @@ Richard duyệt bản lồng sh040, sh050, sh060. sh030 cụm B "chuyển khoả
 ## 12/12/2026 — Lồng lại cụm B sh030
 
 Gen 8 take text gốc + 4 take variant ngắt nhịp (variant loại vì atempo vượt cap), chọn bfix8: Whisper nguyên câu nghe đủ "500 ghi", atempo 1,00 đúng cửa sổ 2,22–3,77, cụm A/C giữ nguyên. File lồng mới sha 499fbbf6, bản cũ giữ sh030-take001-dubbed-v1.mp4. Colab session đã stop. Chờ Richard nghe lại.
+
+## 12/12/2026 — Richard duyệt lồng sh030, lệnh dựng master
+
+Richard: "ổn, cắt 1s cuối tự nhiên chuyển qua cảnh khác" — duyệt bản lồng sh030 mới, dựng master với đuôi mỗi clip cắt gọn ~1s, chuyển cảnh hard cut tự nhiên. Lấy bản 1080p 6 clip từ Flow để dựng (bản 720p đã duyệt nội dung), mux lại audio lồng sh030–sh060.
