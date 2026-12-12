@@ -35,3 +35,7 @@ Richard duyệt kịch bản r06 "Thiệp Cưới" trong chat. Đã cập nhật
 ## 11/12/2026 — Đổi số ep030-anh-tu-nhien → ep031-thiep-cuoi
 
 Đưa `test-bao-cham-diem` vào slot chính thức `ep028-bao-cham-diem`, dịch các tập sau lùi 1 số bằng `git mv`. Cập nhật số tập trong `script.md`, `episode.yaml`, `wardrobe.md`, `production/muse-handoff.md`, `edit/manifest.yaml` (nếu có); giữ nguyên thoại, revision, trạng thái duyệt, `prep/` và log lịch sử.
+
+## 12/12/2026 — Review 06:30 + frame sh010 v1
+
+Review verdict CẦN SỬA nhỏ (6 motion prompt phạm luật cấm chữ, 5/6 shot 2 câu, sh060 vượt nhịp, Báo không beat, "năm trăm" vô hình). Đã xóa câu cấm chữ khỏi 6 motion prompt, hash lại yaml (commit df0ca12). Richard chốt làm frame. Tạo project Flow "CNTM · EP031 · Thiệp Cưới" acc milo (https://flow.google.com/project/a0d8ec71-af47-44ca-9d0e-0223947d2866): tái dùng mặt/body/phòng khách/Báo qua picker, upload ref váy đen SANJOLI (acc không có project ep006). Frame sh010 v1 Nano Banana (asset c16b6f2d, 768×1376, 0 credit) tải về input/frames/sh010-frame-v1.png — My váy đen giơ điện thoại màn hình tắt trơn, Báo nằm nền trái; dấu sao AI cháy góc dưới phải trên tay trái (soi crop file thật). Chờ Richard duyệt mặt/váy/bố cục + quyết dấu sao. Thoại gộp/rút sh060/beat Báo/overlay 500k: mặc định theo đề xuất review, áp sau khi frame duyệt.
