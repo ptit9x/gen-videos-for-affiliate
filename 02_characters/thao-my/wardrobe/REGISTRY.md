@@ -14,7 +14,7 @@ Các đường dẫn tương đối tính từ gốc repository hiện tại; `~
 | Trắng | ep003 | `02_characters/thao-my/wardrobe/inbox/sanjoli-color-variants/vn-11134207-81ztc-mthrovmm4g02e7.webp` | ep003 — https://flow.google.com/project/ffee54dc-efb7-418c-9746-c8717e3f6441 |
 | Xanh dương | ep005 | `02_characters/thao-my/wardrobe/inbox/sanjoli-color-variants/vn-11134207-81ztc-mthrovmo9p8l76.webp` | ep005 — https://flow.google.com/project/3c6a1998-de57-4187-9ee7-82f9bf3157e9 |
 | Hồng | ep004 | `02_characters/thao-my/wardrobe/inbox/sanjoli-color-variants/vn-11134207-81ztc-mthrovmxsft48d.webp` | ep004 — https://flow.google.com/project/b19785af-f9bc-4736-a615-c8ca2bdf6ae7 |
-| Đen | ep006 | `02_characters/thao-my/wardrobe/sanjoli-maxi-dress-black-reference.png` | ep006 — https://flow.google.com/project/c9fd3958-630c-47e1-8020-6d1db947a4b1 |
+| Đen | ep006 | `02_characters/thao-my/wardrobe/sanjoli-maxi-dress-black-reference.png` | ep006 — https://flow.google.com/project/c9fd3958-630c-47e1-8020-6d1db947a4b1; ep031 (acc milo, upload 12/12) — https://flow.google.com/project/a0d8ec71-af47-44ca-9d0e-0223947d2866 |
 | Be | ep009 | `02_characters/thao-my/wardrobe/inbox/ep009-sanjoli-be/sanjoli-be-dress-reference-v001.jpg` (ghost mannequin, gen 22/11; lưu ý có xẻ tà nhỏ ở gấu phải, ảnh gốc không rõ) | ep009 — https://flow.google.com/project/3de63f40-b914-4aea-b513-6433db75e874 |
 
 ## 2. Thảo My — áo dài (bộ 4, Ngày Văn hóa Việt Nam 24/11)
