@@ -1,8 +1,10 @@
 schema_version: 2
 episode_id: ep042
-revision: 2
+revision: 4
 title: Gym
 editorial_status: draft
+script_revision: r04
+script_note: "14/12/2026 (r04): Làm lại mở đầu sh010 vào thẳng xung đột hẹn hò gọi sẵn ức gà/chê dáng trong 2s đầu, đổi 'buổi PT' thành 'buổi tập' ở sh040, thêm sh050 câu hỏi kết 2 vế kiểu bài ảnh, đồng bộ trang phục couple-08-side.jpg + mặt Tuấn vào input/references/ và lập đủ 10 prompt."
 flow_project: null
 generation:
   mode: frames
@@ -24,56 +26,110 @@ target_duration_seconds: 32
 shots:
 - shot_id: sh010
   approved_for_generation: false
-  dialogue: Hai phần ức gà luộc, bốn lòng trắng trứng, không gia vị nhé em.
-  image_prompt: null
-  motion_prompt: null
+  dialogue: "Đi hẹn hò anh gọi sẵn ức gà luộc rồi, bụng em ăn phở sao siết được dáng."
+  image_prompt:
+    path: input/prompts/sh010-image.txt
+    sha256: 6a398554995e4132c2980c98d116f50216a25ed368e2afee9d5ee1b769e0cb26
+  motion_prompt:
+    path: input/prompts/sh010-motion.txt
+    sha256: 75ef9d79d63892c1a3b4a4a78d7625916bb0fcb6950296954de1a453c2d542e1
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
   - path: input/references/thao-my-body-front-v003-face-v002-review.png
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/tuan-front-casting-20261118-v001.png
+    sha256: e0a4dcb1a60dae3beac52a099153ef46aa7b9eb2ca7e47359b557ecc9ff09227
+  - path: input/references/couple-08-side.jpg
+    sha256: ae9aab5262c82baffdd496c727d0dadbd6bd0b208ef292b80b456443d9deefff
   first_frame: null
   frame_status: missing_local
   takes: []
   flow_image_asset_id: null
 - shot_id: sh020
   approved_for_generation: false
-  dialogue: Mình đi hẹn hò mà anh, cho em gọi bát phở bò tái lăn nhé!
-  image_prompt: null
-  motion_prompt: null
+  dialogue: "Mình đi ăn tối mà anh, cho em gọi một bát phở bò tái lăn nhé!"
+  image_prompt:
+    path: input/prompts/sh020-image.txt
+    sha256: 2e8013c0ecf01ec71da09b3280b979d46a85697420578a49a6ef85fd67fe3a6a
+  motion_prompt:
+    path: input/prompts/sh020-motion.txt
+    sha256: 0ba8e713bc60890f57eab1cde1cfbebea0d168fbaa8655a3d2b6c0c5fe3cf09e
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
   - path: input/references/thao-my-body-front-v003-face-v002-review.png
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/tuan-front-casting-20261118-v001.png
+    sha256: e0a4dcb1a60dae3beac52a099153ef46aa7b9eb2ca7e47359b557ecc9ff09227
+  - path: input/references/couple-08-side.jpg
+    sha256: ae9aab5262c82baffdd496c727d0dadbd6bd0b208ef292b80b456443d9deefff
   first_frame: null
   frame_status: missing_local
   takes: []
   flow_image_asset_id: null
 - shot_id: sh030
   approved_for_generation: false
-  dialogue: Tái lăn nhiều mỡ xấu lắm, ăn xong tối nay em chạy bù một tiếng nhé.
-  image_prompt: null
-  motion_prompt: null
+  dialogue: "Tái lăn nhiều mỡ xấu lắm, ăn xong tối nay em chạy bộ bù hai tiếng nhé."
+  image_prompt:
+    path: input/prompts/sh030-image.txt
+    sha256: b8fffed9ad5eea29d4b974c83d4db3434c309b12db5585673278916d09c29232
+  motion_prompt:
+    path: input/prompts/sh030-motion.txt
+    sha256: 5d799ab33a99a0466143b581ef11ac7b83b56b7a6fa35e320d81dea85223a3df
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
   - path: input/references/thao-my-body-front-v003-face-v002-review.png
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/tuan-front-casting-20261118-v001.png
+    sha256: e0a4dcb1a60dae3beac52a099153ef46aa7b9eb2ca7e47359b557ecc9ff09227
+  - path: input/references/couple-08-side.jpg
+    sha256: ae9aab5262c82baffdd496c727d0dadbd6bd0b208ef292b80b456443d9deefff
   first_frame: null
   frame_status: missing_local
   takes: []
   flow_image_asset_id: null
 - shot_id: sh040
   approved_for_generation: false
-  dialogue: Thôi anh gửi số tài khoản đi, em chuyển tiền buổi PT rồi về ăn phở!
-  image_prompt: null
-  motion_prompt: null
+  dialogue: "Thôi anh gửi số tài khoản đi, em chuyển tiền buổi tập rồi đi ăn phở một mình!"
+  image_prompt:
+    path: input/prompts/sh040-image.txt
+    sha256: 5effbc85e56cc09bdaffb6d47fe2b4a3bf0446d0f2db9bd7e5b65fd7875ae4f7
+  motion_prompt:
+    path: input/prompts/sh040-motion.txt
+    sha256: cef73ce54a5cd24d2652d661f5d2c9fae2f26691eae708616e0ce075d2d12370
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
   - path: input/references/thao-my-body-front-v003-face-v002-review.png
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/tuan-front-casting-20261118-v001.png
+    sha256: e0a4dcb1a60dae3beac52a099153ef46aa7b9eb2ca7e47359b557ecc9ff09227
+  - path: input/references/couple-08-side.jpg
+    sha256: ae9aab5262c82baffdd496c727d0dadbd6bd0b208ef292b80b456443d9deefff
+  first_frame: null
+  frame_status: missing_local
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh050
+  approved_for_generation: false
+  dialogue: "Đi hẹn hò bị cấm ăn món mình thích — bạn chiều theo hay về đi ăn phở?"
+  image_prompt:
+    path: input/prompts/sh050-image.txt
+    sha256: e3e8ab2d16fd3d5637bcab45442a3dcc5c48c972782c12a7e091f471eb34d8d4
+  motion_prompt:
+    path: input/prompts/sh050-motion.txt
+    sha256: 0b6d2e4d7e41641f2dec80813ac041dbde6d4e0a29df8bdd23c332199a54c5df
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/tuan-front-casting-20261118-v001.png
+    sha256: e0a4dcb1a60dae3beac52a099153ef46aa7b9eb2ca7e47359b557ecc9ff09227
+  - path: input/references/couple-08-side.jpg
+    sha256: ae9aab5262c82baffdd496c727d0dadbd6bd0b208ef292b80b456443d9deefff
   first_frame: null
   frame_status: missing_local
   takes: []

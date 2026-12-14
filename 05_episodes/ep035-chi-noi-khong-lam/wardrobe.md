@@ -1,4 +1,4 @@
-# ep025 — Chỉ Nói Không Làm — Wardrobe
+# ep035 — Chỉ Nói Không Làm — Wardrobe
 
 Trạng thái: **CHỐT 2026-12-02** (Richard duyệt kịch bản `r02` và giao chọn trang phục cũ chưa/ít xuất hiện từ các tập trước). Chưa tạo frame cảnh.
 

@@ -1,0 +1,188 @@
+schema_version: 2
+episode_id: ep032
+revision: 5
+title: "Ra Mắt Rửa Bốn Mâm"
+editorial_status: script_approved
+script_revision: r05
+script_note: "14/12/2026 (r05): Theo lệnh Richard, xóa sạch kịch bản cũ và nâng cấp sang cấu trúc 7 shot — Thảo My (váy SANJOLI đen ep031) dẫn chuyện xen 2 phân cảnh nhân vật Khôi (02_characters/) nói trực tiếp rồi cắt về My nhếch mép cười phản đòn. Giữ approved_for_generation=false chờ trình frame xác nhận trước gen (luật 26/11)."
+flow_project: null
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: "9:16"
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 39
+shots:
+  - shot_id: sh010
+    approved_for_generation: false
+    dialogue: "Bốn mâm bát ngày ra mắt, ba bà cô ngồi bấm điện thoại để mình tôi rửa."
+    image_prompt:
+      path: input/prompts/sh010-image.txt
+      sha256: d118734ac7015cb1015c32b2fa2911fa3cfbde52eb94bd28cc93712c8b03ecbd
+    motion_prompt:
+      path: input/prompts/sh010-motion.txt
+      sha256: e9c03b0084abe5f0abb3b81510da6de16b8dffeb91c185e76fcbac118d1b4c89
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
+        sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
+    first_frame:
+      path: input/frames/sh010-frame-v2-reused-from-ep031.png
+      sha256: 8f25cd9473e30f5ea96f7efb3a73c0680ecedd047123f973293841fc9c0d86b7
+    frame_status: pending_review
+    takes: []
+    flow_image_asset_id: null
+  - shot_id: sh020
+    approved_for_generation: false
+    dialogue: "Mẹ anh chỉ thử con dâu tương lai tí thôi, em chịu khó rửa lấy điểm nhé."
+    image_prompt:
+      path: input/prompts/sh020-image.txt
+      sha256: 29d405ba37f9586d0b8eaa1a3da48e0068fe8090afef0c31b75865d832d11157
+    motion_prompt:
+      path: input/prompts/sh020-motion.txt
+      sha256: 13812a124351d7912737699c21abfd289a136ce42bcc3496697d0f23e5e13c3f
+    image_sources:
+      - path: input/references/khoi-front-casting-20261118-v001.png
+        sha256: "621db2721f8cf5f6eb55428661fefc8f053ac6efc92ababb58939eb931111179"
+    first_frame: null
+    frame_status: missing_local
+    takes: []
+    flow_image_asset_id: null
+  - shot_id: sh030
+    approved_for_generation: false
+    dialogue: "Tôi nhếch mép cười vâng ạ, rồi mở điện thoại thuê luôn thợ dọn theo giờ tới rửa."
+    image_prompt:
+      path: input/prompts/sh030-image.txt
+      sha256: a63f1968d144edc053270e8d8c3826df99974defa5b8d07f27362da84373dc2a
+    motion_prompt:
+      path: input/prompts/sh030-motion.txt
+      sha256: f4e384fe55029c472f876bf5632bdecd66859def9ef1fe36fad67219df74e67e
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
+        sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
+    first_frame:
+      path: input/frames/sh010-frame-v2-reused-from-ep031.png
+      sha256: 8f25cd9473e30f5ea96f7efb3a73c0680ecedd047123f973293841fc9c0d86b7
+    frame_status: pending_review
+    takes: []
+    flow_image_asset_id: null
+  - shot_id: sh040
+    approved_for_generation: false
+    dialogue: "Ơ kìa My, sao em gọi người ngoài vào rửa rồi bắt anh trả hai trăm rưỡi?"
+    image_prompt:
+      path: input/prompts/sh040-image.txt
+      sha256: 7735343dae69deaaacbd7028c14f256bd2bfd7313d43c496d53327a19d27522c
+    motion_prompt:
+      path: input/prompts/sh040-motion.txt
+      sha256: 08b0e37d881d898ab28a6349270009603991fb84ff3428a4f67d80230cb97175
+    image_sources:
+      - path: input/references/khoi-front-casting-20261118-v001.png
+        sha256: "621db2721f8cf5f6eb55428661fefc8f053ac6efc92ababb58939eb931111179"
+    first_frame: null
+    frame_status: missing_local
+    takes: []
+    flow_image_asset_id: null
+  - shot_id: sh050
+    approved_for_generation: false
+    dialogue: "Tôi bảo em lấy điểm con dâu biết quản lý, còn anh trả tiền lấy điểm rể hiền."
+    image_prompt:
+      path: input/prompts/sh050-image.txt
+      sha256: 8ce146bde200eb7507ee34981270c3c162b0aee70ced4623bfffc03ccd16de7f
+    motion_prompt:
+      path: input/prompts/sh050-motion.txt
+      sha256: fa74ccf7e3c7d4df83ec4b3fa9030cb95aec80526a8852b831af02ea21300389
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
+        sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
+    first_frame:
+      path: input/frames/sh010-frame-v2-reused-from-ep031.png
+      sha256: 8f25cd9473e30f5ea96f7efb3a73c0680ecedd047123f973293841fc9c0d86b7
+    frame_status: pending_review
+    takes: []
+    flow_image_asset_id: null
+  - shot_id: sh060
+    approved_for_generation: false
+    dialogue: "Tối anh ấy đòi chia tay, sáng ra chị dâu anh ấy lén nhắn xin tên ứng dụng."
+    image_prompt:
+      path: input/prompts/sh060-image.txt
+      sha256: 0131ebe2098042ccbeee2e1c3e95e1dde5c2492a466dc6562a7beb0f6f544559
+    motion_prompt:
+      path: input/prompts/sh060-motion.txt
+      sha256: fa75d529a09aff61142f28695272d6cb3e2ee8a187d63c0395e88317747721c1
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
+        sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
+    first_frame:
+      path: input/frames/sh010-frame-v2-reused-from-ep031.png
+      sha256: 8f25cd9473e30f5ea96f7efb3a73c0680ecedd047123f973293841fc9c0d86b7
+    frame_status: pending_review
+    takes: []
+    flow_image_asset_id: null
+  - shot_id: sh070
+    approved_for_generation: false
+    dialogue: "Ra mắt gặp bốn mâm bát — bạn xắn tay rửa hay thuê thợ như tôi?"
+    image_prompt:
+      path: input/prompts/sh070-image.txt
+      sha256: 780f424678a58aa2dad836be46f67b3c500c7ce2041a8982afeb7f1dae53def0
+    motion_prompt:
+      path: input/prompts/sh070-motion.txt
+      sha256: 4ae44d53899f245721e0ef4bcea10e2998b61a9c247eda7fa8ed56207fff9cc3
+    image_sources:
+      - path: input/references/thao-my-face-front-v002.png
+        sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
+      - path: input/references/thao-my-body-front-v003-face-v002-review.png
+        sha256: "50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684"
+      - path: input/references/living-room-empty-v001.png
+        sha256: "ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2"
+      - path: input/references/ghost-golden-front-v001.webp
+        sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
+      - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
+        sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
+    first_frame:
+      path: input/frames/sh010-frame-v2-reused-from-ep031.png
+      sha256: 8f25cd9473e30f5ea96f7efb3a73c0680ecedd047123f973293841fc9c0d86b7
+    frame_status: pending_review
+    takes: []
+    flow_image_asset_id: null

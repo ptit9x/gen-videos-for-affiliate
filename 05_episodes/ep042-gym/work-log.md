@@ -53,3 +53,7 @@ Xóa ep028-tan-lam (Tan Làm), các tập sau dịch số lên 1. Đổi slot ep
 ## 11/12/2026 — Đổi số ep041-gym → ep042-gym
 
 Đưa `test-bao-cham-diem` vào slot chính thức `ep028-bao-cham-diem`, dịch các tập sau lùi 1 số bằng `git mv`. Cập nhật số tập trong `script.md`, `episode.yaml`, `wardrobe.md`, `production/muse-handoff.md`, `edit/manifest.yaml` (nếu có); giữ nguyên thoại, revision, trạng thái duyệt, `prep/` và log lịch sử.
+
+## 14/12/2026 — R04: mở đầu 2 giây + câu hỏi kết 2 vế + đồng bộ ref/prompt/wardrobe
+
+Lưu bản `r03` vào `prep/before-r04/`. Theo lệnh Richard 14/12: (1) đẩy xung đột thẳng vào 2 giây đầu `sh010` ("Đi hẹn hò anh gọi sẵn ức gà luộc rồi, bụng em ăn phở sao siết được dáng."); (2) đổi "buổi PT" → "buổi tập" ở `sh040` để tránh lỗi phát âm từ viết tắt tiếng Anh; (3) thêm `sh050` câu hỏi kết 2 vế kiểu bài ảnh ("Đi hẹn hò bị cấm ăn món mình thích — bạn chiều theo hay về đi ăn phở?"); (4) copy ref Tuấn và trang phục `couple-08-side.jpg` vào `input/references/`, lập đủ 10 prompt, nâng `episode.yaml` & `edit/manifest.yaml` lên `revision: 4` và sửa tiêu đề `wardrobe.md` sang `ep042`.

@@ -1,16 +1,27 @@
 schema_version: 2
 episode_id: ep042
-revision: 2
+revision: 4
 locked_duration_seconds: null
-planned_source_duration_seconds: null
+planned_source_duration_seconds: 40
 selected_takes: []
 build_commands: []
 audio_plan:
-  mute_veo_native: true
-  engine: VieNeu-TTS
-  voice_preset: null
-  voice_status: pending_user_choice
+  mute_veo_native: false
+  engine: Colab-TTS-clone
+  voice_preset: ThaoMy
+  voice_status: locked_by_user_2026_11_18
+  policy: >-
+    Tuấn (sh010, sh030): giữ tiếng gốc Veo nam miền Bắc.
+    Thảo My (sh020, sh040, sh050): giữ tiếng gốc Veo khi đúng nữ miền Bắc; lệch giọng thì lồng clone ThaoMy.
+  note: >-
+    1080x1920/30fps, crop sạch icon Veo/sao AI, title pill vàng #FFD400 2s đầu + bìa,
+    BasicCaptions boxed + .srt rời, hộp câu hỏi kết ~3s cuối trên frame đóng băng sh050, 1 SFX Freesound tại sh040.
   lip_sync_qc: not_run
+  sfx:
+    file: null
+    source: null
+    license: null
+    placement: at the sh040 punchline
 transition_plan: hard_cuts_only
 qc:
   status: not_run
