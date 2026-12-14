@@ -2,7 +2,7 @@ schema_version: 2
 episode_id: ep030
 revision: 2
 title: "Con Nhà Người Ta"
-editorial_status: master_v2_pending_review
+editorial_status: published
 script_revision: r08
 script_note: "Kịch bản r07 ĐÃ DUYỆT 10/12/2026; r08 (12/12) gộp thoại tối đa 17 từ/shot, giữ nguyên sh050, thêm 2 beat Báo không thoại (ngẩng đầu sh020, gác cằm sh050). Richard 11:16 12/12 chốt trang phục giữ nguyên như tập trước (váy kem ep028/ep029), frame không cần gen — dùng lại frame v4 ep028 đã duyệt, làm video luôn. Caption 1 dòng, nhãn AI gắn lúc đăng, chưa đăng/hẹn."
 flow_project: https://flow.google.com/project/5e51abba-d3ef-4b8a-9bd5-d8d9118049c3
@@ -25,15 +25,31 @@ export:
 target_duration_seconds: 42
 publication:
   caption: "Gửi mẹ 3 triệu, mẹ kể con hàng xóm gửi 10 triệu. 🐶"
-  ai_label: "gắn nhãn AI cả Facebook + TikTok lúc đăng (TikTok bật lúc hẹn; Facebook kiểm/bật sau lên sóng)"
-  music_credit: "Gymnopedie No. 1, Kevin MacLeod (incompetech.com), CC BY — ghi credit o comment khi dang"
-  status: scheduled
-  approved_master: "v2 (Richard duyet, chon sang thu Hai)"
-  scheduled_at: "2026-12-14 08:00 Asia/Ho_Chi_Minh"
-  tiktok: "ma 7718301414639881490, nhan AI bat, bia ep030-cover.png upload duoc (mep tren pill hoi bi crop trong thumbnail danh sach), Public"
-  facebook: "Page Chuyen Nha Thao My qua Business Suite, hen 08:00 14/12/2026, share story ON, Public, khong hien ma hen; bia upload THAT BAI (muc Thumbnail ket placeholder, khong nut upload) nen thumbnail tu dong; nhan AI khong co nut luc hen — kiem/bat sau len song"
-  airing_check: "08:20 14/12/2026"
-  manual_after_airing: "share story TikTok, ghim comment TikTok, gan comment credit nhac Gymnopedie No.1 Kevin MacLeod CC BY ca 2 ben, kiem/bat nhan AI Facebook"
+  scheduled_for: "08:00 14/12/2026 Asia/Ho_Chi_Minh"
+  status: published
+  verified_at: "08:21-08:24 14/12/2026 Asia/Ho_Chi_Minh (cron ep030-airing-check-2026-12-14)"
+  approved_master: "v2 (Richard duyet 12/12, chon sang thu Hai)"
+  music_credit: "Gymnopédie No. 1 — Kevin MacLeod (incompetech.com), CC BY — gan comment ca 2 ben (viec tay Richard, chua gan luc kiem)"
+  manual_after_airing: "share story TikTok, ghim comment TikTok, gan comment credit nhac Gymnopedie No.1 Kevin MacLeod CC BY ca 2 ben"
+  tiktok:
+    post_id: "7718301414639881490"
+    url: https://www.tiktok.com/@chuyennhathaomy/video/7718301414639881490
+    ai_label: true
+    cover: "upload delivery/ep030-cover.png (khung title pill vang Con nha nguoi ta; mep tren pill hoi crop trong o luoi profile, chu van doc duoc)"
+    status: published
+    published_at: "08:00 14/12/2026 (hien '21m ago' luc kiem 08:21)"
+    views_at_check: 3
+    verify_note: "Caption dung nguyen van 1 dong, khong link Shopee; nhan AI hien 'Creator labeled as AI-generated'; bia luoi profile title pill vang; 0 like/comment/favorite/share luc kiem; video 0:37."
+  facebook:
+    post_id: "2597519050724854"
+    url: https://www.facebook.com/reel/2597519050724854
+    status: published
+    published_at: "08:00 14/12/2026 (hien '20m' luc 08:21-08:22, '22m' luc 08:24)"
+    views_at_check: "13 luc 08:21, 17 luc 08:24"
+    story_share: "DA SHARE — story card 2/2 cua Page, Public, 22 phut tuoi luc kiem 08:24, bia title pill vang, chua co nguoi xem"
+    cover: "bia upload that bai luc hen nen thumbnail tu dong — khung mo dau co title pill vang Con nha nguoi ta (o dau luoi Reels + thumbnail duoc chon trong Edit reel), nen bia hien tai dung title"
+    ai_label: "DA BAT san — Edit reel hien switch 'Add AI label' ON (khoa, khong tat duoc), preview co 'AI content', About AI content ghi 'Likely made with AI'; khong can bat them"
+    verify_note: "Caption dung chu + emoji nhung thua 1 dau cach sau chu Gui ('Gui  me...', 2 dau cach) trong text bai + o caption Edit reel; preview hien 1 dau cach. Khong sua caption. Public; 0 comment/share luc kiem, like khong hien so. Khong co ma hen (Business Suite khong hien), ma reel public that 2597519050724854."
 master:
   version: v2
   file: delivery/ep030-master-v2.mp4
