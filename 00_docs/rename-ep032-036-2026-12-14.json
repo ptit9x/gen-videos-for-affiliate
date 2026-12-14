@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-14",
+  "reason": "Đổi tên thư mục khớp kịch bản mới theo yêu cầu Richard trong chat 14/12/2026.",
+  "directories": {
+    "ep032-ai-goi": "ep032-rua-bat-ra-mat",
+    "ep033-choi-tron-tim": "ep033-hop-lop-chia-deu",
+    "ep034-doi-vai": "ep034-doi-qua-chia-tay",
+    "ep036-ngu-khong-ngay": "ep036-thuong-tet-hai-tram"
+  }
+}

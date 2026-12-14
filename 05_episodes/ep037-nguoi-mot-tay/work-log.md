@@ -64,3 +64,7 @@ Xóa ep028-tan-lam (Tan Làm), các tập sau dịch số lên 1. Đổi slot ep
 ## 11/12/2026 — Đổi số ep036-nguoi-mot-tay → ep037-nguoi-mot-tay
 
 Đưa `test-bao-cham-diem` vào slot chính thức `ep028-bao-cham-diem`, dịch các tập sau lùi 1 số bằng `git mv`. Cập nhật số tập trong `script.md`, `episode.yaml`, `wardrobe.md`, `production/muse-handoff.md`, `edit/manifest.yaml` (nếu có); giữ nguyên thoại, revision, trạng thái duyệt, `prep/` và log lịch sử.
+
+## 14/12/2026 — R03: mở đầu 2 giây + câu hỏi kết 2 vế + vá đường dẫn ref Thảo & lập 12 prompt
+
+Lưu bản `r02` vào `prep/before-r03/`. Cập nhật theo lệnh Richard 14/12: (1) gộp mở màn vào thẳng xung đột 2 giây đầu ở `sh010` ("Mới chạm hai giây đã tháo xong vòng cổ, anh tháo cho mấy chục cô rồi hả?"), vừa vào thẳng kịch tính vừa tránh lỗi tay Veo tháo móc nhỏ; (2) đổi `sh050` sang Báo ngồi sẵn cạnh sofa thay vì chạy vào khung 2 người; (3) dành `sh060` cho câu hỏi kết 2 vế kiểu bài ảnh ("Người yêu tháo vòng cổ quá điêu luyện — bạn khen khéo tay hay tra hỏi tới cùng?"); (4) copy `thao-front-temp-v001.jpg` từ `ep018-no-800-trieu` cùng mặt/body My + Báo vào `input/references/`, lập đủ 12 prompt và đồng bộ `episode.yaml` (rev 3), `wardrobe.md` (`ep037`).

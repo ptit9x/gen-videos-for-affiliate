@@ -163,3 +163,20 @@ ep028-tan-lam (Tan Làm) đã xóa toàn bộ thư mục; r01–r03 vẫn tra c�
 | [ep043-cuop-dep-trai](./ep043-cuop-dep-trai/script.md) | Cướp Đẹp Trai | Giữ hồ sơ/frames hiện có | ep042-cuop-dep-trai |
 
 Ánh xạ chi tiết: `../00_docs/renumber-ep028-2026-12-11.json`. Tên project/asset Flow thực tế và log lịch sử giữ nguyên.
+
+## Nâng cấp mở đầu 2 giây, câu hỏi kết 2 vế & thay 4 tập Hybrid dẫn chuyện — 14/12/2026
+
+Theo chốt của Richard ngày 14/12/2026: (1) xóa các bản kịch bản cũ trong `prep/`; (2) thay 4 tập `ep032`, `ep033`, `ep034`, `ep036` bằng 4 kịch bản Hybrid 7 shot — Thảo My (đồng phục váy SANJOLI đen `ep031` v2) dẫn chuyện đan xen 2 phân cảnh nhân vật nam trong `02_characters/` nói trực tiếp rồi cắt về My nhếch mép cười phản đòn; (3) làm lại mở đầu 2 giây đầu + câu hỏi kết cụ thể hai vế kiểu bài ảnh nhiều comment cho toàn bộ dải `ep032`–`ep043`:
+
+| Tập | Chủ đề hiện hành | Format & Nhân vật | Trạng thái | Trước lần đổi tên 14/12 |
+|---|---|---|---|---|
+| [ep032-rua-bat-ra-mat](./ep032-rua-bat-ra-mat/script.md) | Ra Mắt Rửa Bốn Mâm (`r05`) | Hybrid 7 shot: My váy đen `ep031` + 2 cảnh **Khôi** (`02_characters/khoi`) | `ready_for_muse` — đã duyệt 14/12 | `ep032-ai-goi` |
+| [ep033-hop-lop-chia-deu](./ep033-hop-lop-chia-deu/script.md) | Họp Lớp Chia Đều (`r04`) | Hybrid 7 shot: My váy đen `ep031` + 2 cảnh **Hùng** (`02_characters/hung`) | `ready_for_muse` — đã duyệt 14/12 | `ep033-choi-tron-tim` |
+| [ep034-doi-qua-chia-tay](./ep034-doi-qua-chia-tay/script.md) | Chia Tay Đòi Quà Bảng Tính (`r05`) | Hybrid 7 shot: My váy đen `ep031` + 2 cảnh **Bằng** (`02_characters/bang`) | `ready_for_muse` — đã duyệt 14/12 | `ep034-doi-vai` |
+| [ep035-chi-noi-khong-lam](./ep035-chi-noi-khong-lam/script.md) | Chỉ Nói Không Làm (`r03`, `aff-0002`) | Sitcom 6 shot (mở 2s + câu hỏi kết `sh060`) | `script_approved` (chờ dựng frame công viên) | Giữ nguyên |
+| [ep036-thuong-tet-hai-tram](./ep036-thuong-tet-hai-tram/script.md) | Thưởng Tết Hai Trăm Nghìn (`r03`) | Hybrid 7 shot: My váy đen `ep031` + 2 cảnh **Phúc** (`02_characters/phuc`) | `ready_for_muse` — đã duyệt 14/12 | `ep036-ngu-khong-ngay` |
+| [ep037-nguoi-mot-tay](./ep037-nguoi-mot-tay/script.md) | Người Một Tay (`r03`) | Sitcom 6 shot (mở 2s + câu hỏi kết `sh060`) | `draft` (đã đủ 12 prompt + vá ref Thảo) | Giữ nguyên |
+| [ep042-gym](./ep042-gym/script.md) | Gym (`r04`) | Sitcom 5 shot (mở 2s + câu hỏi kết `sh050`) | `draft` (đã đủ 10 prompt + đồng bộ ref) | Giữ nguyên |
+| [ep043-cuop-dep-trai](./ep043-cuop-dep-trai/script.md) | Cướp Đẹp Trai (`r03`, `aff-0003`) | Sitcom 6 shot (mở 2s + hộp câu hỏi kết 3s cuối) | `draft` (đã đủ 12 prompt; 6 frame v1 chờ sửa continuity/duyệt) | Giữ nguyên |
+
+Ánh xạ đổi tên folder ngày 14/12: `../00_docs/rename-ep032-036-2026-12-14.json`.

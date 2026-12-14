@@ -92,3 +92,7 @@ Xóa ep028-tan-lam (Tan Làm), các tập sau dịch số lên 1. Đổi slot ep
 ## 11/12/2026 — Đổi số ep042-cuop-dep-trai → ep043-cuop-dep-trai
 
 Đưa `test-bao-cham-diem` vào slot chính thức `ep028-bao-cham-diem`, dịch các tập sau lùi 1 số bằng `git mv`. Cập nhật số tập trong `script.md`, `episode.yaml`, `wardrobe.md`, `production/muse-handoff.md`, `edit/manifest.yaml` (nếu có); giữ nguyên thoại, revision, trạng thái duyệt, `prep/` và log lịch sử.
+
+## 14/12/2026 — R03: mở đầu 2 giây + hộp câu hỏi kết 2 vế + bổ sung 12 prompt & báo cáo QC 6 frame v1
+
+Lưu bản `r02` vào `prep/before-r03/`. Theo lệnh Richard 14/12: (1) rút mở đầu `sh010` vào thẳng xung đột trong 2 giây đầu ("Khoan giật túi đã anh cướp, cho em hỏi nhanh một câu được không?"); (2) thêm hộp câu hỏi kết 2 vế kiểu bài ảnh trên 3s frame đóng băng cuối `sh060` ("Gặp tên cướp đẹp trai cao mét tám — bạn hô hoán chạy ngay hay đứng lại xin số?") để không lệch hướng nhìn ngước lên tay cướp của `sh060`; (3) giữ nguyên byte 6 file `input/frames/sh010..sh060-frame-v1.jpg`, ghi rõ 3 lỗi continuity (4 kiểu tay áo cướp, túi hồng nhảy kiểu ở `sh050`, biển chữ giả ở `sh040`/`sh060`) và lập sẵn 12 prompt đã khóa continuity trong `input/prompts/`; (4) cập nhật `episode.yaml` (rev 3) và tiêu đề `wardrobe.md` sang `ep043`.

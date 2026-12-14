@@ -55,3 +55,7 @@ Xóa ep028-tan-lam (Tan Làm), các tập sau dịch số lên 1. Đổi slot ep
 ## 11/12/2026 — Đổi số ep034-chi-noi-khong-lam → ep035-chi-noi-khong-lam
 
 Đưa `test-bao-cham-diem` vào slot chính thức `ep028-bao-cham-diem`, dịch các tập sau lùi 1 số bằng `git mv`. Cập nhật số tập trong `script.md`, `episode.yaml`, `wardrobe.md`, `production/muse-handoff.md`, `edit/manifest.yaml` (nếu có); giữ nguyên thoại, revision, trạng thái duyệt, `prep/` và log lịch sử.
+
+## 14/12/2026 — R03: làm lại mở đầu 2 giây + thêm câu hỏi kết 2 vế kiểu bài ảnh
+
+Lưu bản `r02` và bộ 10 prompt cũ vào `prep/before-r03/`. Theo lệnh Richard 14/12 làm lại mở đầu và kết thúc mọi video mới: (1) `sh010` mở thẳng bằng mốc thời gian gây xung đột trong 2 giây đầu ("Hẹn hò buổi thứ năm rồi, cho anh xin phép được nắm tay em nhé?"); (2) gộp `sh050` thành 1 câu trọn ý 16 từ; (3) thêm `sh060` My nhìn thẳng máy đặt câu hỏi chia phe ("Hẹn hò gặp người cái gì cũng xin phép — bạn bật đèn xanh hay cho nghỉ luôn?") + hộp chữ 3s cuối + caption 1 dòng ngắn; (4) làm sạch 12 prompt theo chuẩn 12/12 (bỏ câu cấm chữ dài ở motion prompt), cập nhật SHA-256 trong `episode.yaml` (rev 3) và sửa tiêu đề `wardrobe.md` sang `ep035`.
