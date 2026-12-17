@@ -1,10 +1,10 @@
 schema_version: 2
 episode_id: ep042
-revision: 4
+revision: 5
 title: Gym
 editorial_status: draft
-script_revision: r04
-script_note: "14/12/2026 (r04): Làm lại mở đầu sh010 vào thẳng xung đột hẹn hò gọi sẵn ức gà/chê dáng trong 2s đầu, đổi 'buổi PT' thành 'buổi tập' ở sh040, thêm sh050 câu hỏi kết 2 vế kiểu bài ảnh, đồng bộ trang phục couple-08-side.jpg + mặt Tuấn vào input/references/ và lập đủ 10 prompt."
+script_revision: r05
+script_note: "17/12/2026 (r05): Sửa thoại sh040 cho khớp bối cảnh quán ăn — kịch bản chưa thiết lập 'buổi tập' phải trả tiền, đổi 'gửi số tài khoản chuyển tiền buổi tập' thành 'gọi thêm bát phở rồi tính tiền cả bàn'; cập nhật lại prompt sh040 (image + motion) theo hành động mới. 14/12/2026 (r04): Làm lại mở đầu sh010 vào thẳng xung đột hẹn hò gọi sẵn ức gà/chê dáng trong 2s đầu, đổi 'buổi PT' thành 'buổi tập' ở sh040, thêm sh050 câu hỏi kết 2 vế kiểu bài ảnh, đồng bộ trang phục couple-08-side.jpg + mặt Tuấn vào input/references/ và lập đủ 10 prompt."
 flow_project: null
 generation:
   mode: frames
@@ -92,13 +92,13 @@ shots:
   flow_image_asset_id: null
 - shot_id: sh040
   approved_for_generation: false
-  dialogue: "Thôi anh gửi số tài khoản đi, em chuyển tiền buổi tập rồi đi ăn phở một mình!"
+  dialogue: "Thôi anh ăn ức gà một mình đi, em gọi thêm bát phở rồi tính tiền cả bàn!"
   image_prompt:
     path: input/prompts/sh040-image.txt
-    sha256: 5effbc85e56cc09bdaffb6d47fe2b4a3bf0446d0f2db9bd7e5b65fd7875ae4f7
+    sha256: 2faad47270b241601c10fb9e97d120672bc929e8645086037237f131f1d510f7
   motion_prompt:
     path: input/prompts/sh040-motion.txt
-    sha256: cef73ce54a5cd24d2652d661f5d2c9fae2f26691eae708616e0ce075d2d12370
+    sha256: 3dc7f1dc900554fed7426c1ea2dff01a2791d1d6a38eb24a8080bb70a8f19a07
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4

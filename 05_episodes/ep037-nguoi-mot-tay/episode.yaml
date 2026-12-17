@@ -1,10 +1,10 @@
 schema_version: 2
 episode_id: ep037
-revision: 3
+revision: 5
 title: Người Một Tay
-editorial_status: draft
-script_revision: r03
-script_note: "14/12/2026 (r03): Làm lại mở đầu sh010 vào thẳng câu bắt thóp 'Mới chạm hai giây đã tháo xong vòng cổ...' (bỏ shot nhờ tháo rề rà, giữ tổng 6 shot), thêm sh060 câu hỏi kết 2 vế kiểu bài ảnh, copy đủ 4 ref vào input/references/ (vá đường dẫn ep021 cũ bị gãy) và tạo đủ 12 prompt."
+editorial_status: script_approved
+script_revision: r05
+script_note: "17/12/2026 (r05): Richard chốt hướng content bậy/gây tranh cãi hơn ('có') — sh040 đổi thành đỉnh ghen vô lý 'Thằng nào dám cắn vòng cổ của em? Đưa tên, anh đi gặp phụ huynh nó ngay!' (17 từ, đòi gặp phụ huynh của thằng cắn chó); cập nhật prompt sh040-motion + SHA. 17/12/2026 (r04): Theo số liệu kênh 17/12 (retention là nút thắt) và lệnh Richard 'update kịch bản': rút mục tiêu dựng từ ~34–38s còn ~32–34s, thêm yêu cầu chữ lớn trên màn hình từ frame đầu (title pill 'Tháo vòng cổ trong 2 giây' hiện giây 0 làm payoff teaser), chuyển mồi comment chính sang comment ghim đặt NGAY KHI ĐĂNG + trả lời trong giờ đầu. Thoại và shot giữ nguyên r03. 14/12/2026 (r03): Làm lại mở đầu sh010 vào thẳng câu bắt thóp 'Mới chạm hai giây đã tháo xong vòng cổ...' (bỏ shot nhờ tháo rề rà, giữ tổng 6 shot), thêm sh060 câu hỏi kết 2 vế kiểu bài ảnh, copy đủ 4 ref vào input/references/ (vá đường dẫn ep021 cũ bị gãy) và tạo đủ 12 prompt."
 flow_project: null
 generation:
   mode: frames
@@ -92,13 +92,13 @@ shots:
   flow_image_asset_id: null
 - shot_id: sh040
   approved_for_generation: false
-  dialogue: "Cái gì cơ, thằng nào dám cắn vòng cổ của em?"
+  dialogue: "Thằng nào dám cắn vòng cổ của em? Đưa tên, anh đi gặp phụ huynh nó ngay!"
   image_prompt:
     path: input/prompts/sh040-image.txt
     sha256: 73c255a342475f89dc76a6726d85ed07ed973fb8e0d6316c8dfd852cfa7848ba
   motion_prompt:
     path: input/prompts/sh040-motion.txt
-    sha256: 6083f28a9ec0ba607b0387dadda15685d81649d2c6b9e7121a1fc5738db385a8
+    sha256: 17b8bd12d5004ce51f67d99ba1c2d552444c420ccf4f64aac13e4042c733657f
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4

@@ -1,6 +1,6 @@
 # ep036 — Thưởng Tết Hai Trăm Nghìn
 
-Series: **Thảo My dẫn chuyện + Cắt cảnh nhân vật đối đáp** · r03 · 14/12/2026. **ĐÃ DUYỆT NÂNG CẤP 14/12/2026 (Richard, chat): Thảo My mặc đồng phục váy SANJOLI đen (`ep031` v2) dẫn chuyện, đan xen 2 phân cảnh nhân vật `Phúc` (`02_characters/`) nói trực tiếp rồi cắt về My nhếch mép cười phản đòn.** Các bản kịch bản cũ đã xóa sạch theo lệnh Richard.
+Series: **Thảo My dẫn chuyện + Cắt cảnh nhân vật đối đáp** · r05 · 17/12/2026. **r05 (Richard "có" 17/12 — chốt hướng content bậy/gây tranh cãi hơn): `sh060` đổi thành đòn mỉa xoáy ngược "người một nhà" mạnh hơn — "Người một nhà chúc mừng cái xe hai tỷ của gia đình mình cũng không được ạ?"; các shot khác giữ nguyên.** **r04 (Richard duyệt "update kịch bản" 17/12, theo số liệu kênh 17/12 — retention là nút thắt, xem TB TikTok 1,58–4,54s): rút mục tiêu dựng từ ~37–40s còn ~33–35s, chữ lớn trên màn hình từ frame đầu, câu hỏi chọn phe ghim comment ngay khi đăng.** Nội dung khung giữ nguyên bản **ĐÃ DUYỆT NÂNG CẤP 14/12/2026 (r03): Thảo My mặc đồng phục váy SANJOLI đen (`ep031` v2) dẫn chuyện, đan xen 2 phân cảnh nhân vật `Phúc` (`02_characters/`) nói trực tiếp rồi cắt về My nhếch mép cười phản đòn.** Các bản kịch bản cũ đã xóa sạch theo lệnh Richard.
 
 **Title trên video (pill vàng #FFD400, hiện 2s đầu + bìa):** "Thưởng Tết 200 nghìn"
 **Caption đăng bài (1 dòng ngắn, luật 12/12):** "Tăng ca cả năm thưởng Tết 200 nghìn, chiều vợ sếp khoe xe 2 tỷ. 🐶"
@@ -12,21 +12,21 @@ Nhân vật Phúc mặc vest xanh navy trong 02_characters/phuc hợp vai sếp 
 - **Hook 2 giây đầu (`sh010`):** “Tăng ca cả năm không lương, sáng nay sếp báo công ty lỗ, thưởng Tết hai trăm nghìn.”
 - **Nhân vật cắt cảnh (`sh020, sh050`):** **Phúc** — ông sếp mặc vest giảng đạo lý gia đình (tái dùng nhân vật Phúc đã duyệt, chưa từng lên sóng), nguồn `input/references/phuc-front-casting-20261118-v001.png` (copy nguyên byte từ `02_characters/phuc/approved/phuc-front-casting-20261118-v001.png`).
 - **Câu hỏi kết (`sh070` + hộp chữ 2,5s cuối):** “Sếp cắt thưởng Tết mà khoe xe mới — bạn nhịn cho êm hay vào chúc mừng?”
-- **Gợi ý kích share (ghim comment Page):** “Gửi cho đồng nghiệp đang hóng thưởng Tết cùng công ty.”
+- **Gợi ý kích share (ghim comment Page NGAY KHI ĐĂNG — luật 17/12):** “Sếp thưởng 200 nghìn mà vợ khoe xe 2 tỷ — bạn nhịn cho êm hay vào chúc mừng? Gửi cho đồng nghiệp đang hóng thưởng Tết cùng công ty.” Trả lời mọi comment trong giờ đầu sau đăng (phần lớn người xem không tới cuối video nên mồi comment chính nằm ở comment ghim, không chỉ ở hộp chữ cuối).
 
-Mục tiêu dựng **~37–40 giây** (trim gọn đuôi mỗi clip ~4,5–6s), 7 clip ~8 giây (5 clip My tái dùng bộ frame váy đen `ep031` + 2 clip `Phúc` chung 1 bối cảnh cắt cảnh).
+Mục tiêu dựng **~33–35 giây** (trim gọn đuôi mỗi clip ~4–5,5s — nhóm giữ người xem tốt nhất hiện tại dài 31–38s; video dài 37s+ có completion gần 0), 7 clip ngắn (5 clip My tái dùng bộ frame váy đen `ep031` + 2 clip `Phúc` chung 1 bối cảnh cắt cảnh). **Chữ lớn trên màn hình từ frame đầu:** title pill vàng “Thưởng Tết 200 nghìn” hiện ngay giây 0 (payoff teaser ≤5s đầu theo luật retention 17/12).
 
 ## Storyboard (7 shot)
 
 | Shot | Người nói | Thoại nguyên văn (1 câu ≤18 từ) | Một hành động chính | Nhịp | Ghi chú |
 |---|---|---|---|---|---|
-| sh010 | Thảo My | “Tăng ca cả năm không lương, sáng nay sếp báo công ty lỗ, thưởng Tết hai trăm nghìn.” | My đứng đối diện máy, hạ điện thoại màn hình tối, mím môi ngán ngẩm nhìn thẳng ống kính, Báo nằm im phía sau. | 0–6s | **Hook 2s** (My dẫn chuyện mở màn) |
-| sh020 | Phúc | “Công ty mình là một gia đình, cuối năm các em đừng đặt nặng chuyện tiền bạc.” | Sếp Phúc mặc vest xanh navy ngồi tại bàn họp văn phòng, đan hai tay mỉm cười đạo mạo nói với nhân viên. | 6–11s | **Cắt cảnh 1 — Sếp Phúc giảng đạo lý trực tiếp** |
-| sh030 | Thảo My | “Tôi nhếch mép nghe muốn cảm động, tới chiều thấy vợ sếp đăng ảnh nhận xe hai tỷ.” | My nhếch mép cười khẩy nhìn thẳng ống kính rồi liếc xuống điện thoại màn hình tối trên tay, Báo nằm im. | 11–17s | **Cắt về My nhếch mép cười** + lật mặt xe 2 tỷ |
-| sh040 | Thảo My | “Tôi vào bình luận thẳng: xe đẹp quá chị, có cả thưởng Tết bọn em trong đấy ạ.” | My cầm điện thoại tầm ngực gõ bình luận không lộ chữ rồi ngẩng lên cười lễ phép đầy nguy hiểm, Báo nằm im. | 17–23s | **Đòn phản công gây chia phe 50/50**; overlay bình luận hậu kỳ |
-| sh050 | Phúc | “Bài vợ anh vừa phải xóa rồi đấy, tám giờ sáng mai em lên phòng gặp anh!” | Sếp Phúc tại bàn văn phòng đặt mạnh điện thoại xuống bàn, mặt tối sầm nghiêm giọng nói. | 23–28s | **Cắt cảnh 2 — Sếp Phúc tối sầm mặt triệu tập** |
-| sh060 | Thảo My | “Ơ kìa, người một nhà chúc mừng nhau tí mà sếp căng thế nhỉ.” | My giơ điện thoại màn hình tắt lên đứng hình chớp mắt tỉnh rụi; Báo phía sau ngẩng đầu tai dựng nhìn máy (beat Báo). | 28–33s | **Twist callback 'người một nhà' + SFX** + beat Báo |
-| sh070 | Thảo My | “Sếp cắt thưởng Tết mà khoe xe mới — bạn nhịn cho êm hay vào chúc mừng?” | My khoanh tay, nhìn thẳng máy chờ phản hồi, Báo nằm im phía sau. | 33–39s | Câu hỏi 2 vế kiểu bài ảnh; hộp chữ cuối ~2,5s |
+| sh010 | Thảo My | “Tăng ca cả năm không lương, sáng nay sếp báo công ty lỗ, thưởng Tết hai trăm nghìn.” | My đứng đối diện máy, hạ điện thoại màn hình tối, mím môi ngán ngẩm nhìn thẳng ống kính, Báo nằm im phía sau. | 0–5s | **Hook 2s** (My dẫn chuyện mở màn) |
+| sh020 | Phúc | “Công ty mình là một gia đình, cuối năm các em đừng đặt nặng chuyện tiền bạc.” | Sếp Phúc mặc vest xanh navy ngồi tại bàn họp văn phòng, đan hai tay mỉm cười đạo mạo nói với nhân viên. | 5–9s | **Cắt cảnh 1 — Sếp Phúc giảng đạo lý trực tiếp** |
+| sh030 | Thảo My | “Tôi nhếch mép nghe muốn cảm động, tới chiều thấy vợ sếp đăng ảnh nhận xe hai tỷ.” | My nhếch mép cười khẩy nhìn thẳng ống kính rồi liếc xuống điện thoại màn hình tối trên tay, Báo nằm im. | 9–14s | **Cắt về My nhếch mép cười** + lật mặt xe 2 tỷ |
+| sh040 | Thảo My | “Tôi vào bình luận thẳng: xe đẹp quá chị, có cả thưởng Tết bọn em trong đấy ạ.” | My cầm điện thoại tầm ngực gõ bình luận không lộ chữ rồi ngẩng lên cười lễ phép đầy nguy hiểm, Báo nằm im. | 14–20s | **Đòn phản công gây chia phe 50/50**; overlay bình luận hậu kỳ |
+| sh050 | Phúc | “Bài vợ anh vừa phải xóa rồi đấy, tám giờ sáng mai em lên phòng gặp anh!” | Sếp Phúc tại bàn văn phòng đặt mạnh điện thoại xuống bàn, mặt tối sầm nghiêm giọng nói. | 20–24s | **Cắt cảnh 2 — Sếp Phúc tối sầm mặt triệu tập** |
+| sh060 | Thảo My | “Người một nhà chúc mừng cái xe hai tỷ của gia đình mình cũng không được ạ?” | My giơ điện thoại màn hình tắt, nghiêng đầu cười tươi giả ngơ đầy xavi; Báo phía sau ngẩng đầu tai dựng nhìn máy (beat Báo). | 24–29s | **Twist callback 'người một nhà' xoáy ngược (r05 bậy hơn) + SFX** + beat Báo |
+| sh070 | Thảo My | “Sếp cắt thưởng Tết mà khoe xe mới — bạn nhịn cho êm hay vào chúc mừng?” | My khoanh tay, nhìn thẳng máy chờ phản hồi, Báo nằm im phía sau. | 29–33s (+hộp chữ ~2,5s) | Câu hỏi 2 vế kiểu bài ảnh; hộp chữ cuối ~2,5s |
 
 ## Continuity, giọng, hậu kỳ
 

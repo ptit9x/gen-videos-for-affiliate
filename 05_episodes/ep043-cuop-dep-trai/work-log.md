@@ -96,3 +96,13 @@ Xóa ep028-tan-lam (Tan Làm), các tập sau dịch số lên 1. Đổi slot ep
 ## 14/12/2026 — R03: mở đầu 2 giây + hộp câu hỏi kết 2 vế + bổ sung 12 prompt & báo cáo QC 6 frame v1
 
 Lưu bản `r02` vào `prep/before-r03/`. Theo lệnh Richard 14/12: (1) rút mở đầu `sh010` vào thẳng xung đột trong 2 giây đầu ("Khoan giật túi đã anh cướp, cho em hỏi nhanh một câu được không?"); (2) thêm hộp câu hỏi kết 2 vế kiểu bài ảnh trên 3s frame đóng băng cuối `sh060` ("Gặp tên cướp đẹp trai cao mét tám — bạn hô hoán chạy ngay hay đứng lại xin số?") để không lệch hướng nhìn ngước lên tay cướp của `sh060`; (3) giữ nguyên byte 6 file `input/frames/sh010..sh060-frame-v1.jpg`, ghi rõ 3 lỗi continuity (4 kiểu tay áo cướp, túi hồng nhảy kiểu ở `sh050`, biển chữ giả ở `sh040`/`sh060`) và lập sẵn 12 prompt đã khóa continuity trong `input/prompts/`; (4) cập nhật `episode.yaml` (rev 3) và tiêu đề `wardrobe.md` sang `ep043`.
+
+## 17/12/2026 — R04: chỉnh nhịp theo số liệu kênh 17/12
+
+Phân tích board sức khoẻ kênh 17/12 (`07_analytics/channel-health-board-2026-12-17.json`) cho thấy retention là nút thắt (xem TB TikTok 1,58–4,54s, completion 0–6,3%). Theo lệnh Richard "update kịch bản": (1) rút mục tiêu dựng về ~28–35s (ep036: 37–40s → 33–35s; ep037: 34–38s → 32–34s; ep043: 34–38s → 32–35s), cập nhật nhịp từng shot trong storyboard; (2) thêm yêu cầu chữ lớn trên màn hình từ frame đầu — title pill hiện ngay giây 0 làm payoff teaser ≤5s; (3) chuyển mồi comment chính sang comment ghim đặt NGAY KHI ĐĂNG (câu hỏi chọn phe) + trả lời mọi comment trong giờ đầu, vì đa số người xem không tới hộp chữ cuối. Thoại và shot giữ nguyên bản duyệt r03 14/12; `episode.yaml` + `edit/manifest.yaml` lên rev 4 (r04). Frame chưa gen, chưa duyệt frame mới.
+
+Richard DUYỆT r04 trong chat 17/12/2026 ("duyệt"). Kịch bản chốt, chuyển sang bước dựng/trình frame (luật 26/11: trình frame duyệt trước khi gen clip). ep037 + ep043: editorial_status draft → script_approved trong episode.yaml và production-tracker.csv; ep036 đã là script_approved từ trước.
+
+## 17/12/2026 — R05: nâng độ "bậy" thoại theo lệnh Richard
+
+Richard chốt hướng content bậy/gây tranh cãi hơn ("có" trong chat 17/12, sau khi duyệt r04). Thay đổi: xem script.md revision note của r05 (ep036: sh060 mỉa xoáy ngược 'người một nhà'; ep037: sh040 đỉnh ghen vô lý đòi 'gặp phụ huynh'; ep043: CHỐT twist phũ sh060 đã ghi sẵn từ r03 — 22 từ, ngoại lệ có kiểm; frame sh060 v1 chìa tay trống không còn khớp, buộc dựng lại Nano Banana kèm đợt sửa continuity). episode.yaml + manifest lên rev 5; prompt sh040/sh060-motion tương ứng cập nhật + SHA-256. editorial_status giữ script_approved.
