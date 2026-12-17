@@ -57,3 +57,7 @@ Xóa ep028-tan-lam (Tan Làm), các tập sau dịch số lên 1. Đổi slot ep
 ## 14/12/2026 — R04: mở đầu 2 giây + câu hỏi kết 2 vế + đồng bộ ref/prompt/wardrobe
 
 Lưu bản `r03` vào `prep/before-r04/`. Theo lệnh Richard 14/12: (1) đẩy xung đột thẳng vào 2 giây đầu `sh010` ("Đi hẹn hò anh gọi sẵn ức gà luộc rồi, bụng em ăn phở sao siết được dáng."); (2) đổi "buổi PT" → "buổi tập" ở `sh040` để tránh lỗi phát âm từ viết tắt tiếng Anh; (3) thêm `sh050` câu hỏi kết 2 vế kiểu bài ảnh ("Đi hẹn hò bị cấm ăn món mình thích — bạn chiều theo hay về đi ăn phở?"); (4) copy ref Tuấn và trang phục `couple-08-side.jpg` vào `input/references/`, lập đủ 10 prompt, nâng `episode.yaml` & `edit/manifest.yaml` lên `revision: 4` và sửa tiêu đề `wardrobe.md` sang `ep042`.
+
+## 17/12/2026 — R05: sửa thoại sh040 cho khớp bối cảnh
+
+Review kịch bản 17/12 phát hiện sh040 "chuyển tiền buổi tập" hụt logic (kịch bản chưa thiết lập buổi tập trả tiền). Theo lệnh Richard "sửa thoại cho hợp lý": đổi thoại sh040 thành "Thôi anh ăn ức gà một mình đi, em gọi thêm bát phở rồi tính tiền cả bàn!" (17 từ), hành động đổi thành giơ tay gọi phục vụ; cập nhật `script.md`, `episode.yaml` (revision 5, r05), `edit/manifest.yaml` (revision 5), prompt `sh040-image.txt` + `sh040-motion.txt` và SHA-256 tương ứng. Chưa gen, chưa duyệt frame.

@@ -1,10 +1,10 @@
 schema_version: 2
 episode_id: ep036
-revision: 3
+revision: 5
 title: "Thưởng Tết Hai Trăm Nghìn"
 editorial_status: script_approved
-script_revision: r03
-script_note: "14/12/2026 (r03): Theo lệnh Richard, xóa sạch kịch bản cũ và nâng cấp sang cấu trúc 7 shot — Thảo My (váy SANJOLI đen ep031) dẫn chuyện xen 2 phân cảnh nhân vật Phúc (02_characters/) nói trực tiếp rồi cắt về My nhếch mép cười phản đòn. Giữ approved_for_generation=false chờ trình frame xác nhận trước gen (luật 26/11)."
+script_revision: r05
+script_note: "17/12/2026 (r05): Richard chốt hướng content bậy/gây tranh cãi hơn ('có') — đổi thoại sh060 thành đòn mỉa xoáy ngược 'Người một nhà chúc mừng cái xe hai tỷ của gia đình mình cũng không được ạ?' (17 từ, giữ callback 'người một nhà'), hành động đổi thành nghiêng đầu cười giả ngơ. Các shot khác giữ nguyên r04. 17/12/2026 (r04): Theo số liệu kênh 17/12 (retention là nút thắt — xem TB TikTok 1,58–4,54s, nhóm giữ người tốt nhất dài 31–38s) và lệnh Richard 'update kịch bản': rút mục tiêu dựng từ ~37–40s còn ~33–35s (trim nhịp từng shot trong storyboard), thêm yêu cầu chữ lớn trên màn hình từ frame đầu (title pill 'Thưởng Tết 200 nghìn' hiện ngay giây 0 làm payoff teaser), chuyển mồi comment chính sang comment ghim đặt NGAY KHI ĐĂNG + trả lời trong giờ đầu. Thoại và nội dung shot giữ nguyên bản duyệt r03. 14/12/2026 (r03): Theo lệnh Richard, xóa sạch kịch bản cũ và nâng cấp sang cấu trúc 7 shot — Thảo My (váy SANJOLI đen ep031) dẫn chuyện xen 2 phân cảnh nhân vật Phúc (02_characters/) nói trực tiếp rồi cắt về My nhếch mép cười phản đòn. Giữ approved_for_generation=false chờ trình frame xác nhận trước gen (luật 26/11)."
 flow_project: null
 generation:
   mode: frames
@@ -136,13 +136,13 @@ shots:
     flow_image_asset_id: null
   - shot_id: sh060
     approved_for_generation: false
-    dialogue: "Ơ kìa, người một nhà chúc mừng nhau tí mà sếp căng thế nhỉ."
+    dialogue: "Người một nhà chúc mừng cái xe hai tỷ của gia đình mình cũng không được ạ?"
     image_prompt:
       path: input/prompts/sh060-image.txt
       sha256: 5f660954ea979f1a24d389c44bb9c18c40c621be6bf70d6fe2e8b5f9eb678f84
     motion_prompt:
       path: input/prompts/sh060-motion.txt
-      sha256: fd63ccf2efd74a4c8f4ea29aec98a20e562cbc444ece48d5e85adea20ed87887
+      sha256: d8d37b0cda995fc80464b842fd89ee47cf1176eb1c08c0cca0fe373900e342e6
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"

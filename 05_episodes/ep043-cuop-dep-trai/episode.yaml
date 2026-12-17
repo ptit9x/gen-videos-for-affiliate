@@ -1,10 +1,10 @@
 schema_version: 2
 episode_id: ep043
-revision: 3
+revision: 5
 title: Cướp Đẹp Trai
-editorial_status: draft
-script_revision: r03
-script_note: "14/12/2026 (r03): Sửa sh010 vào thẳng xung đột 'Khoan giật túi đã anh cướp...' trong 2s đầu, thêm hộp câu hỏi kết 2 vế kiểu bài ảnh ở 3s đóng băng cuối sh060, bổ sung đủ 12 prompt khóa đồng bộ tay áo cướp + túi hồng + xóa biển chữ giả. Giữ nguyên 6 file frame v1 (pending_review) chờ Richard quyết sửa Nano Banana hay duyệt."
+editorial_status: script_approved
+script_revision: r05
+script_note: "17/12/2026 (r05): Richard chốt hướng content bậy/gây tranh cãi hơn ('có') — CHỐT twist phũ sh060 dùng phương án ghi sẵn từ r03 'Cao mét tám mà đi giật túi lẻ thảo nào ế, cầm hai chục ăn sáng rồi đi xin việc đi anh!' (22 từ, ngoại lệ có kiểm >15 từ được Richard chọn), bỏ phương án mềm 'Còn em nữa, anh lấy em đi!'; cập nhật prompt sh060-motion + SHA. 17/12/2026 (r04): Theo số liệu kênh 17/12 (retention là nút thắt) và lệnh Richard 'update kịch bản': rút mục tiêu dựng từ ~34–38s còn ~32–35s, thêm yêu cầu chữ lớn trên màn hình từ frame đầu (title pill 'Bị cướp nhưng cướp cao 1m8' hiện giây 0 làm payoff teaser), chuyển mồi comment chính sang comment ghim đặt NGAY KHI ĐĂNG + trả lời trong giờ đầu. Thoại, shot và 6 frame v1 giữ nguyên r03. 14/12/2026 (r03): Sửa sh010 vào thẳng xung đột 'Khoan giật túi đã anh cướp...' trong 2s đầu, thêm hộp câu hỏi kết 2 vế kiểu bài ảnh ở 3s đóng băng cuối sh060, bổ sung đủ 12 prompt khóa đồng bộ tay áo cướp + túi hồng + xóa biển chữ giả. Giữ nguyên 6 file frame v1 (pending_review) chờ Richard quyết sửa Nano Banana hay duyệt."
 flow_project: https://flow.google.com/project/77341ed7-c79a-47de-9d3d-7d29c311c25a
 generation:
   mode: frames
@@ -146,13 +146,13 @@ shots:
   flow_image_asset_id: 9ed9d4de-a798-46c0-8efb-d36840a4aa24
 - shot_id: sh060
   approved_for_generation: false
-  dialogue: "Còn em nữa, anh lấy em đi!"
+  dialogue: "Cao mét tám mà đi giật túi lẻ thảo nào ế, cầm hai chục ăn sáng rồi đi xin việc đi anh!"
   image_prompt:
     path: input/prompts/sh060-image.txt
     sha256: 7fe0b13fa8245cbefe8f33e79dc5c4f2589a90d0ec5cc12354c6c06899e7cc23
   motion_prompt:
     path: input/prompts/sh060-motion.txt
-    sha256: 65cfa52127ec088ce033123d8f0af04f0bb44f3cc2a708fa952e0448228c3cdf
+    sha256: 69bb44efe20478692a5fa53a80f0f7236da39e2aaf73b7f4edadaf60e1f8a426
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
