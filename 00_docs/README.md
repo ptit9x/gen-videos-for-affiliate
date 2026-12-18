@@ -23,6 +23,7 @@ Ba hội thoại trong `research/` là **nghiên cứu**, không phải toàn b�
 - [Sổ đăng và đo lường](../07_analytics/README.md).
 - [Giao việc Schedule review hằng tuần](../07_analytics/weekly-review-instructions.md).
 - [Lộ trình affiliate đề xuất](production-plan.md).
+- [Kho ý tưởng tương lai](ideas/README.md): ý tưởng chưa tới thời điểm sản xuất, gồm ý tưởng dùng sau khi Thảo My lấy chồng.
 - [Tổ chức từng tập](../05_episodes/README.md).
 - [skill thao-my-episode](/Users/richard/.codex/skills/thao-my-episode/SKILL.md): tạo kịch bản và hồ sơ tập, thay thư mục templates.
 
