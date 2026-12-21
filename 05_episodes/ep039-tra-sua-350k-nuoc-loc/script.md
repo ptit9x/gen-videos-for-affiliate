@@ -19,7 +19,7 @@ Bản `r02` ngày 21/12/2026 — **ĐÃ DUYỆT 21/12/2026** (Richard duyệt n�
 
 - **Thảo My (toàn bộ shot):** mặt/tóc chuẩn `thao-my-face-front-v002.png` + body `thao-my-body-front-v003-face-v002-review.png`.
 - **Bối cảnh:** ưu tiên dùng lại frame đã duyệt từ các tập trước (quán cà phê hoặc bàn trà phòng khách buổi tối kiểu "tập tính toán chi tiêu"). Nếu dựng mới tại `03_locations/date-cafe` thì location phải được duyệt trước.
-- **Wardrobe đề xuất (chưa duyệt — xem `wardrobe.md`):** áo thun trắng rộng + quần jean, tóc đuôi cá, son hồng — khác bộ `ep038` (hoodie xám thức khuya); nếu dùng lại frame cũ thì giữ bộ có sẵn trên frame được chọn.
+- **Wardrobe (chốt 21/12 dùng lại của `ep037`):** áo dài Vân Linh xanh nhạt (`aodai-van-linh-xoa-v3.jpg`), tóc dài xõa, son đỏ, nốt ruồi cằm trái.
 - **Đạo cụ:** ly trà sữa lớn, cuốn sổ tay nhỏ đóng lại (không lộ chữ viết), điện thoại (mặt sau quay ra máy) — không chữ thật trong frame, bảng cộng chi tiêu là overlay hậu kỳ.
 
 ## Storyboard (6 shot, mục tiêu dựng ~32–34s)

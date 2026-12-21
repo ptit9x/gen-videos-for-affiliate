@@ -29,7 +29,7 @@ shots:
   dialogue: "Thức ba giờ sáng là chuyện thường, đứa ngủ trước một giờ bị cả phòng chế."
   image_prompt:
     path: input/prompts/sh010-image.txt
-    sha256: 41b4c457a2716c35f2dc5eff857f79a57f5f6ca56ea4fa228d7a07b158220a87
+    sha256: cd611c2ba5a9ab144d92f462d84a7ddbe625cc06fe2a0a88455a965b6a1b269b
   motion_prompt:
     path: input/prompts/sh010-motion.txt
     sha256: 45c36e051f193de7b7c4c668c39fc2383225bc063ae0612b93294c5a877284ae
@@ -38,6 +38,8 @@ shots:
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
   - path: input/references/thao-my-body-front-v003-face-v002-review.png
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
   first_frame: null
   frame_status: missing_local
   takes: []
@@ -56,6 +58,8 @@ shots:
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
   - path: input/references/thao-my-body-front-v003-face-v002-review.png
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
   first_frame: null
   frame_status: missing_local
   takes: []
@@ -74,6 +78,8 @@ shots:
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
   - path: input/references/thao-my-body-front-v003-face-v002-review.png
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
   first_frame: null
   frame_status: missing_local
   takes: []
@@ -92,6 +98,8 @@ shots:
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
   - path: input/references/thao-my-body-front-v003-face-v002-review.png
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
   first_frame: null
   frame_status: missing_local
   takes: []
@@ -110,6 +118,8 @@ shots:
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
   - path: input/references/thao-my-body-front-v003-face-v002-review.png
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
   first_frame: null
   frame_status: missing_local
   takes: []
@@ -128,6 +138,8 @@ shots:
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
   - path: input/references/thao-my-body-front-v003-face-v002-review.png
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
   first_frame: null
   frame_status: missing_local
   takes: []

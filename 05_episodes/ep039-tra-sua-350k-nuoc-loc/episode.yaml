@@ -29,7 +29,7 @@ shots:
   dialogue: "Tuần ba trăm rưỡi tiền trà sữa, chai nước lọc hai nghìn tôi còn chê đắt."
   image_prompt:
     path: input/prompts/sh010-image.txt
-    sha256: 2c9d27fd94f64cb87b6f91f8a0a6aa8e8e307840bfcd21606a1fde72e47046a0
+    sha256: 660de56cad2616963f231f1186a755e53d98cd206b1ab13a44387c4aa56acaa4
   motion_prompt:
     path: input/prompts/sh010-motion.txt
     sha256: ade9e5ba8213cce8f378d7b2137a2f48cda92c33df6a1df952028503ec36e1e0
@@ -38,6 +38,8 @@ shots:
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
   - path: input/references/thao-my-body-front-v003-face-v002-review.png
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
   first_frame: null
   frame_status: missing_local
   takes: []
@@ -47,7 +49,7 @@ shots:
   dialogue: "Cả nhóm kêu đủ topping, ai uống trà sữa không topping là không có bạn."
   image_prompt:
     path: input/prompts/sh020-image.txt
-    sha256: bab929de3d594d441f8b39c5d9ee032a7b049dfecc8fd878b15ccc07deafc63c
+    sha256: c9575ef920da38845d7f8b3f074529dec500fce67af827ac4432cb4d0cecce58
   motion_prompt:
     path: input/prompts/sh020-motion.txt
     sha256: ad22fdfaaa32dc874956aac5e786dd73bf67b546569c2c0b6b41b2e1d210e8af
@@ -56,6 +58,8 @@ shots:
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
   - path: input/references/thao-my-body-front-v003-face-v002-review.png
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
   first_frame: null
   frame_status: missing_local
   takes: []
@@ -65,7 +69,7 @@ shots:
   dialogue: "Cộng sổ ba năm đúng một trăm sáu mươi bốn triệu, đủ gói khám cả công ty."
   image_prompt:
     path: input/prompts/sh030-image.txt
-    sha256: 3026afa9e698a465ca95b15d620ce39b49632c4dbbaa1f8a0d023a02a698cf5b
+    sha256: ee19831986c83ca56fb9c87a1383137f649d32fb7122232bd5379b668c360e18
   motion_prompt:
     path: input/prompts/sh030-motion.txt
     sha256: 57793e38618cd3e296ef10b445f93026667e0c6b684b79adf0d18c4df44bb0e0
@@ -74,6 +78,8 @@ shots:
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
   - path: input/references/thao-my-body-front-v003-face-v002-review.png
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
   first_frame: null
   frame_status: missing_local
   takes: []
@@ -83,7 +89,7 @@ shots:
   dialogue: "Công ty phát gói khám ba năm liền, tờ kết quả vẫn còn nguyên tem chưa mở."
   image_prompt:
     path: input/prompts/sh040-image.txt
-    sha256: 67f232e08c7914186f60beb685a7097ffd92a4ed66a4c71fb3105c62528159ba
+    sha256: fa44089986a508384d57d9f7b741971dd7d222989149c408d3cd4b90d4ab5074
   motion_prompt:
     path: input/prompts/sh040-motion.txt
     sha256: 35facef9e1d7e4fb632eea61c65897aa34643dc2ba8ddcb931dc4ef59e174ed3
@@ -92,6 +98,8 @@ shots:
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
   - path: input/references/thao-my-body-front-v003-face-v002-review.png
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
   first_frame: null
   frame_status: missing_local
   takes: []
@@ -101,7 +109,7 @@ shots:
   dialogue: "Cả nhóm đọc xong im lặng một phút, rồi chốt đơn ba ly lớn cuối tuần."
   image_prompt:
     path: input/prompts/sh050-image.txt
-    sha256: ccf78688e610e7c87fd13d3be935586bc6eaf75299ae9112ebe4d03d0eea5d0a
+    sha256: 38b39a41f4d54d3dba86cff06ae923247044b11263b8b9852116edcd06f199d3
   motion_prompt:
     path: input/prompts/sh050-motion.txt
     sha256: d8b2824b9eff354f6982eea90010e96762ccc60afd5164d84e8773d086b26c0b
@@ -110,6 +118,8 @@ shots:
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
   - path: input/references/thao-my-body-front-v003-face-v002-review.png
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
   first_frame: null
   frame_status: missing_local
   takes: []
@@ -119,7 +129,7 @@ shots:
   dialogue: "Tiền vui miệng và tiền phòng bệnh — bạn tiêu cho cái nào nhiều hơn?"
   image_prompt:
     path: input/prompts/sh060-image.txt
-    sha256: 584443c73410d01e35fcd53d38b752767eb7b6030fe661d2c55ac36bc9bed1e1
+    sha256: 848e152a86bf916aea7baeb6e082d5a38ccb7e33d1e15534a27e9341992a214d
   motion_prompt:
     path: input/prompts/sh060-motion.txt
     sha256: a6ca5940b676b364aa973b6f24f3f709fc365f29af38f770e6df6dca1d685532
@@ -128,6 +138,8 @@ shots:
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
   - path: input/references/thao-my-body-front-v003-face-v002-review.png
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
   first_frame: null
   frame_status: missing_local
   takes: []

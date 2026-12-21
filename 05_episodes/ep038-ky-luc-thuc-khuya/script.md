@@ -20,7 +20,7 @@ Bản `r02` ngày 21/12/2026 — **ĐÃ DUYỆT 21/12/2026** (Richard duyệt n�
 
 - **Thảo My (toàn bộ shot):** mặt/tóc chuẩn `thao-my-face-front-v002.png` + body `thao-my-body-front-v003-face-v002-review.png`.
 - **Bối cảnh:** phòng khách căn hộ buổi tối, đèn vàng ấm — ưu tiên dùng lại frame đã duyệt từ các tập trước (My kiểu "về nhà kể lại", không cần dựng văn phòng).
-- **Wardrobe đề xuất (chưa duyệt — cần lập `wardrobe.md` hoặc chốt theo frame tái sử dụng):** đồ ở nhà hoodie xám rộng + quần jogger đen, tóc buộc lỏng, son cam nhạt — đúng vibe thức khuya.
+- **Wardrobe (chốt 21/12 dùng lại của `ep037`):** áo dài Vân Linh xanh nhạt (`aodai-van-linh-xoa-v3.jpg`), tóc dài xõa, son đỏ, nốt ruồi cằm trái.
 - **Đạo cụ:** laptop mở trên bàn trà, cốc nước/cà phê, điện thoại (màn hình không lộ ra máy) — không chữ thật trong frame.
 
 ## Storyboard (6 shot, mục tiêu dựng ~32–34s)

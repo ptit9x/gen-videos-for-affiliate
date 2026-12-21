@@ -10,3 +10,5 @@
   - Copy `thao-my-face-front-v002.png` và `thao-my-body-front-v003-face-v002-review.png` vào `input/references/`.
   - Viết đủ 12 prompt ảnh/chuyển động (`sh010`–`sh060`), `wardrobe.md`, `episode.yaml`, `edit/manifest.yaml`, cập nhật `00_docs/production-tracker.csv`.
   - **Chờ Muse:** kiểm tra picker "Chọn dự án" trên Flow & `00_docs/flow-frame-locations.csv` để tái sử dụng frame cũ (hoặc dựng Nano Banana 0 credit nếu thiếu), sau đó **trình từng frame cho Richard duyệt trước khi gen video** (luật 26/11).
+
+- **2026-12-21 16:04 — Chốt trang phục dùng lại của `ep037`:** Richard chốt trang phục `ep038` dùng áo dài Vân Linh xanh nhạt (`aodai-van-linh-xoa-v3.jpg`, tóc dài xõa, son đỏ) của `ep037`. Đã copy ref, cập nhật `wardrobe.md`, `script.md`, 6 image prompt và `episode.yaml`.
