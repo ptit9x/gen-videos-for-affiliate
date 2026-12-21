@@ -1,0 +1,15 @@
+1
+00:00:01,110 --> 00:00:04,850
+Mười hai giờ. Tôi hứa chỉ mua một món.
+
+2
+00:00:05,620 --> 00:00:09,150
+Ba mươi phút sau. Giỏ hàng có bảy món.
+
+3
+00:00:10,410 --> 00:00:15,150
+Tôi xóa hết. Rồi thêm lại. Rồi xóa.
+
+4
+00:00:16,100 --> 00:00:20,740
+Tiết kiệm bảy trăm ngàn. Chỉ tốn hai triệu.

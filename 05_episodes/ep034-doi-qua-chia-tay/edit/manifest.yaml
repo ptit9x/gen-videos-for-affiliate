@@ -1,29 +1,88 @@
 schema_version: 2
 episode_id: ep034
 revision: 5
-locked_duration_seconds: null
+locked_duration_seconds: 42.1
 planned_source_duration_seconds: 56
-selected_takes: []
-build_commands: []
+selected_takes:
+- shot: sh010
+  file: generated/sh010-take001.mp4
+  voice: native
+  trim:
+  - 0.25
+  - 6.85
+- shot: sh020
+  file: generated/sh020-take001-dubbed.mp4
+  voice: clone-bang-ref-sh050
+  trim:
+  - 1.45
+  - 5.35
+- shot: sh030
+  file: generated/sh030-take001.mp4
+  voice: native
+  trim:
+  - 0.35
+  - 5.55
+- shot: sh040
+  file: generated/sh040-take001.mp4
+  voice: native
+  trim:
+  - 1.65
+  - 6.65
+- shot: sh050
+  file: generated/sh050-take001.mp4
+  voice: native
+  trim:
+  - 0.35
+  - 5.35
+- shot: sh060
+  file: generated/sh060-take001-dubbed.mp4
+  voice: clone-thaomy
+  trim:
+  - 0.6
+  - 5.85
+- shot: sh065
+  file: generated/sh065-take001-dubbed.mp4
+  voice: clone-bao
+  trim:
+  - 1.9
+  - 5.9
+- shot: sh070
+  file: generated/sh070-take001-dubbed.mp4
+  voice: clone-thaomy
+  trim:
+  - 0.3
+  - 5.45
+build_commands:
+- python3 edit/build_dubbed_v1.py
+- python3 edit/build_dubbed_v2.py
+- python3 edit/build_ep034_master_v2.py
+- python3 edit/build_captions_v2.py
+- 'edit/remotion: remotion render src/index.ts Boxed ../build-v2/chunk-{0..4}.mp4
+  --frames={0-286,287-573,574-860,861-1147,1148-1262} --concurrency=1 --muted --crf=18'
+- python3 edit/build_final_v2.py
 audio_plan:
   mute_veo_native: false
   engine: Colab-TTS-clone
   voice_preset: ThaoMy
   voice_status: locked_by_user_2026_11_18
-  policy: >-
-    Thảo My (sh010, sh030, sh040, sh060, sh070): giữ tiếng gốc Veo khi đúng giọng nữ miền Bắc tự nhiên; lệch giọng thì tắt tiếng gốc và lồng clone ThaoMy.
-    Bằng (sh020, sh050): giữ tiếng gốc Veo giọng nam miền Bắc tự nhiên. Báo không thoại.
-  note: >-
-    1080x1920/30fps, trim gọn mỗi clip ~4,5-6s để tổng master ~37-40s nhịp nhanh; crop sạch dấu sao AI/chữ Veo,
-    title pill vàng #FFD400 "Chia tay đòi 3 triệu 8" 2s đầu + bìa, BasicCaptions boxed chữ thường + số,
-    hộp câu hỏi kết ~2,5s cuối trên frame đóng băng sh070 + xuất .srt rời, 1 SFX Freesound tại sh060.
-  lip_sync_qc: not_run
+  policy: 'Chot thuc te 16/12: sh010/sh030/sh040/sh050 native; sh020 long clone mau
+    giong native sh050, mute han native; sh060/sh070 long clone ThaoMy, mute han native;
+    sh065 Bao long clone mau bao-voice-sh050-netflix.wav (ep019 sh050), mute han native.'
+  note: '1080x1920/30fps, trim gọn mỗi clip ~4,5-6s để tổng master ~37-40s nhịp nhanh;
+    crop sạch dấu sao AI/chữ Veo, title pill vàng #FFD400 "Chia tay đòi 3 triệu 8"
+    2s đầu + bìa, BasicCaptions boxed chữ thường + số, hộp câu hỏi kết ~2,5s cuối
+    trên frame đóng băng sh070 + xuất .srt rời, 1 SFX Freesound tại sh060. Overlay
+    sh060: ghep bang tinh tong 3.800.000d len man hinh dien thoai thay man hinh den,
+    bam chuyen dong/goc nghieng dien thoai, khong che mat My (Richard chot 16/12).'
+  lip_sync_qc: phrase onsets = native mouth windows; sh020 1.80/3.84, sh060 0.96/2.78,
+    sh065 2.20/3.40, sh070 0.60/2.56/3.82
   sfx:
-    file: null
-    source: null
-    license: null
-    placement: at the sh060 twist reaction
+    file: ~/workspace/laugh-sfx/final/laugh-track-1-ccby.mp3
+    source: Freesound LittleRainySeasons Laugh Track 1
+    license: CC BY
+    placement: burst 33.63-34.18s after sh065 Bao line (moved from after sh060, Richard
+      16/12)
 transition_plan: hard_cuts_only
 qc:
-  status: not_run
-  report_file: null
+  status: v2_done
+  report_file: edit/build-v2/build-report-v2.json

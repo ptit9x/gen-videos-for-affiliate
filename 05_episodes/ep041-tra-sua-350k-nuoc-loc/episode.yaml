@@ -1,0 +1,134 @@
+schema_version: 2
+episode_id: ep041
+revision: 2
+title: Trà Sữa 350k, Nước Lọc 2k
+editorial_status: script_approved
+script_revision: r02
+script_note: "21/12/2026 (r02): Richard duyệt nâng cấp và ghi đè từ r01 — sửa sh010 thành 'Tuần ba trăm rưỡi tiền trà sữa...' (16 từ) và bỏ hành động hút ống hút; sửa sh020 ('topping', bỏ chọc ống hút), sh030 (không dí trang chữ vào máy), sh040 (rõ ý gói khám công ty, bỏ 'cười xà lơn'), sh050 (bỏ lặp chữ 'xong'); caption 1 dòng không spoil twist; ưu tiên dùng lại frame cũ từ các tập trước vì My nói chính; trình từng frame cho Richard duyệt trước khi gen video (luật 26/11)."
+flow_project: null
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: '9:16'
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 34
+shots:
+- shot_id: sh010
+  approved_for_generation: false
+  dialogue: "Tuần ba trăm rưỡi tiền trà sữa, chai nước lọc hai nghìn tôi còn chê đắt."
+  image_prompt:
+    path: input/prompts/sh010-image.txt
+    sha256: 2c9d27fd94f64cb87b6f91f8a0a6aa8e8e307840bfcd21606a1fde72e47046a0
+  motion_prompt:
+    path: input/prompts/sh010-motion.txt
+    sha256: ade9e5ba8213cce8f378d7b2137a2f48cda92c33df6a1df952028503ec36e1e0
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  first_frame: null
+  frame_status: missing_local
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh020
+  approved_for_generation: false
+  dialogue: "Cả nhóm kêu đủ topping, ai uống trà sữa không topping là không có bạn."
+  image_prompt:
+    path: input/prompts/sh020-image.txt
+    sha256: bab929de3d594d441f8b39c5d9ee032a7b049dfecc8fd878b15ccc07deafc63c
+  motion_prompt:
+    path: input/prompts/sh020-motion.txt
+    sha256: ad22fdfaaa32dc874956aac5e786dd73bf67b546569c2c0b6b41b2e1d210e8af
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  first_frame: null
+  frame_status: missing_local
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh030
+  approved_for_generation: false
+  dialogue: "Cộng sổ ba năm đúng một trăm sáu mươi bốn triệu, đủ gói khám cả công ty."
+  image_prompt:
+    path: input/prompts/sh030-image.txt
+    sha256: 3026afa9e698a465ca95b15d620ce39b49632c4dbbaa1f8a0d023a02a698cf5b
+  motion_prompt:
+    path: input/prompts/sh030-motion.txt
+    sha256: 57793e38618cd3e296ef10b445f93026667e0c6b684b79adf0d18c4df44bb0e0
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  first_frame: null
+  frame_status: missing_local
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh040
+  approved_for_generation: false
+  dialogue: "Công ty phát gói khám ba năm liền, tờ kết quả vẫn còn nguyên tem chưa mở."
+  image_prompt:
+    path: input/prompts/sh040-image.txt
+    sha256: 67f232e08c7914186f60beb685a7097ffd92a4ed66a4c71fb3105c62528159ba
+  motion_prompt:
+    path: input/prompts/sh040-motion.txt
+    sha256: 35facef9e1d7e4fb632eea61c65897aa34643dc2ba8ddcb931dc4ef59e174ed3
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  first_frame: null
+  frame_status: missing_local
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh050
+  approved_for_generation: false
+  dialogue: "Cả nhóm đọc xong im lặng một phút, rồi chốt đơn ba ly lớn cuối tuần."
+  image_prompt:
+    path: input/prompts/sh050-image.txt
+    sha256: ccf78688e610e7c87fd13d3be935586bc6eaf75299ae9112ebe4d03d0eea5d0a
+  motion_prompt:
+    path: input/prompts/sh050-motion.txt
+    sha256: d8b2824b9eff354f6982eea90010e96762ccc60afd5164d84e8773d086b26c0b
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  first_frame: null
+  frame_status: missing_local
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh060
+  approved_for_generation: false
+  dialogue: "Tiền vui miệng và tiền phòng bệnh — bạn tiêu cho cái nào nhiều hơn?"
+  image_prompt:
+    path: input/prompts/sh060-image.txt
+    sha256: 584443c73410d01e35fcd53d38b752767eb7b6030fe661d2c55ac36bc9bed1e1
+  motion_prompt:
+    path: input/prompts/sh060-motion.txt
+    sha256: a6ca5940b676b364aa973b6f24f3f709fc365f29af38f770e6df6dca1d685532
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  first_frame: null
+  frame_status: missing_local
+  takes: []
+  flow_image_asset_id: null

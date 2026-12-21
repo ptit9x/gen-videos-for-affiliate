@@ -2,10 +2,10 @@ schema_version: 2
 episode_id: ep029
 revision: 3
 title: "Bạn Vay Tiền"
-editorial_status: script_approved
+editorial_status: master_approved
 script_revision: r09
 script_note: "Kịch bản r09 ĐÃ DUYỆT 10/12/2026 (Richard, chat — sửa từ r08: đổi story→đăng bài, chỉnh câu hỏi kết chia phe, sửa đạo cụ sh020, gọn nhịp sh050). Format talking-head 1 góc máy cố định, 6 shot. Trang phục đề xuất váy SANJOLI đen (chờ Richard chốt cùng frame đầu). Frame và gen CHƯA duyệt — Muse trình từng frame trước khi gen (luật 2026-11-26)."
-flow_project: null
+flow_project: https://flow.google.com/project/b393981b-9c5b-429d-8ead-1567fe5f5f73
 generation:
   mode: frames
   agent: false
@@ -23,9 +23,61 @@ export:
   height: 1920
   fps: 30
 target_duration_seconds: 40
+publication:
+  caption: "Lấy được tiền, mất một đứa bạn mười năm. 🐶"
+  scheduled_for: "19:00 13/12/2026 Asia/Ho_Chi_Minh"
+  status: published
+  verified_at: "19:21-19:24 13/12/2026 Asia/Ho_Chi_Minh (cron ep029-verify-1920-1312)"
+  tiktok:
+    post_id: "7718262853563616530"
+    url: https://www.tiktok.com/@chuyennhathaomy/video/7718262853563616530
+    ai_label: true
+    cover: "upload delivery/ep029-cover-v4.png (khung co title pill vang)"
+    status: published
+    scheduled_at: "11:02 12/12/2026"
+    published_at: "19:00 13/12/2026 (hien '21m ago' luc kiem 19:21)"
+    views_at_check: 1
+    verify_note: "Caption dung nguyen van 1 dong, khong link Shopee; nhan AI hien 'Creator labeled as AI-generated'; bia luoi profile title pill vang 'Ban Vay Tien'; 0 like/comment/favorite/share luc kiem; video 0:37."
+  facebook:
+    scheduled_id: "1467044965610302"
+    post_id: "1793872689133529"
+    url: https://www.facebook.com/reel/1793872689133529
+    status: published
+    scheduled_at: "11:02 12/12/2026"
+    published_at: "19:00 13/12/2026 (hien '21m' -> '23 minutes ago' luc kiem)"
+    views_at_check: 7
+    story_share: "DA SHARE — story card 3/3 cua Page, Public, ~23 phut tuoi luc kiem, bia title pill vang, chua co nguoi xem"
+    cover: "upload delivery/ep029-cover-v4.png lam thumbnail — khung mo dau hien title pill vang dung"
+    ai_label: "DA BAT san — Edit reel hien switch 'Add AI label' ON (khoa, khong tat duoc), preview co 'AI content', About AI content ghi 'Likely made with AI'; badge khong render tren mat bai feed/reel viewer luc kiem"
+    verify_note: "Caption dung nguyen van 1 dong, khong link Shopee; Public; 0 share, khong comment luc kiem; video 0:37. Ma hen 1467044965610302 khac ma reel public that 1793872689133529 (nhu cac tap truoc)."
+master:
+  version: v4
+  file: delivery/ep029-master-v4.mp4
+  sha256: c5e9f7044d8d3c0c1499a8c63ef3aefb2c477c346e0189cf7bab5586dd090177
+  cover_file: delivery/ep029-cover-v4.png
+  cover_sha256: f771298f063b44d17cc545d4f75ab8652027b171d2c183ec2bba41a753653714
+  nocap_file: edit/master-v2-nocap.mp4
+  nocap_sha256: e598ec37a0097bdd9db0fc16f87c69d82b5448cf283a215562bd572b2fded01d
+  srt_file: delivery/ep029-master-v4.srt
+  srt_sha256: 05da6bd7f0721fd8b1aad3e3e26b335295887792a1c2d515b48b155bd80212f6
+  duration_seconds: 37.43
+  crop: "crop=598:1064:56:0 ca 6 shot (sparkle loi y~1120 + chu Veo y1255-1262 da do tren disk)"
+  sfx: "Laugh Track 1 (LittleRainySeasons, CC BY, Freesound 395410) slice 0.30-0.85s, stem 28.95s sau twist sh050, ket 29.50s, tat truoc sh060"
+  loudness: "I=-16.01 LUFS, TP=-1.34 dBTP"
+  caption_note: "v2 (Richard 12/12): phu de thoai lui xuong 240px (bottom inset 384->144, caption y1654-1779, duoi cam Bao, mat cho ho hoan toan; day caption cach day khung 141px, gan vung UI nen tang hon v1); cue 6 cau hoi ket da rut khoi burn-in + SRT (con 5 cue), cau hoi chi hien o hop trang nen den cuoi; hop cau hoi giu nguyen vi tri/kieu v1, hien lau hon +1.5s (tong ~3.0s, frames 1033-1122, dong bang frame cuoi vi duoi nguon sh060 6.5-8.0s co ghost dissolve tu ~7.2s)"
+  qc: "ffprobe 1080x1920 30fps 37.433s, A/V lech 0.0003s, audio PCM bit-identical v3; diff frame v4 vs v3 = 0.000 tuyet doi ngoai vung title; do sang 150.4-161.4/giay, khong khung den, duoi sach; caption cue 1-5 du, mat Bao ho; title pill vang 132px y172-375, mat My ho; PostCard sh020 giu nguyen; SRT 5 cue identical v2, khong chua cau hoi"
+  title_note: "Title lay ten tap Ban Vay Tien (cau de xuat dai trong script khong vua 1 dong theo mau test ep028). v3 (Richard 12/12): chu den Noto Sans Black 132px tren pill vang bo tron #FFD400, pill x60-1019 y172-375 (v4 lui them 80px theo lenh Richard 10:50; v3 y92-295; v2 chu trang 92px y9-116 sat mep tren), hien 2s dau, mat My ho hoan toan; Richard duyet treatment 10:51, bia lay khung co title"
+  status: approved
+  built_at: "10:56 12/12/2026"
+  approved_at: "10:58 12/12/2026"
+  schedule_note: "Richard duyet master v4 10:58 12/12, lenh dang toi chu nhat 13/12. Hen 19:00 13/12 ca Facebook + TikTok, bia ep029-cover-v4.png, nhan AI ca 2 ben (TikTok bat luc hen; Facebook kiem/bat sau len song). Caption theo de xuat script r09, khong hashtag (cac tap gan day khong dung hashtag)."
+  previous_version:
+    version: v3
+    file: delivery/ep029-master-v3.mp4
+    sha256: cb5d8f9d54e35a5d19d477232ed529db51fe3596f901376f25a0b81802293b38
 shots:
   - shot_id: sh010
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Đứa bạn mười năm vay tôi năm triệu, hứa tuần sau trả. Hôm qua tròn tám tháng."
     image_prompt:
       path: input/prompts/sh010-image.txt
@@ -44,11 +96,22 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
-    first_frame: null
-    frame_status: pending_review
+    first_frame:
+      path: input/frames/sh010-frame-v4-reused-from-ep028.png
+      sha256: 119b2b4fd536caffb9ab8882f4cde0f4b54028ca5b7cc8fe7ec80834b15975f3
+    frame_status: approved
+    frame_note: "Frame ep028 v4 da duyet 11/12, dung lai cho ca 6 shot theo lenh Richard 19:40 11/12 (khong gen frame moi; vay trong frame la kem, khong phai den SANJOLI)."
     takes:
+      - take_id: take001
+        clip_id: ccfa3ae4-9234-42a6-a085-a512292f0c75
+        status: accepted_editorial
+        voice: native
+        file:
+          path: generated/sh010/sh010-take001.mp4
+          sha256: 8ef0d00ed88c86d8952818fe58452c797442ada9645c0c3df502a5cffff5162e
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, 8.00s, 720x1280, 24fps. Project CNTM EP029 b393981b. Credit 740->730. QC Bee 19:45 11/12: aHash frame dau vs frame v4 5/256 (khop); thoai du 17/17 tu (Whisper 15/17 ro + tam thang co, Whisper nghe nham thanh ong/cam - artifact quen thuoc); thoai 0-6.14s, onset 0.00s; mean -17.3dB. Mat/ao/goc khop frame v4; tay 5 ngon dung; khong chu gia, khong dau AI chay (chi watermark Veo goc duoi phai, crop luc dung master). DEFECT: outro Veo De khong bo lo... + ghost dissolve tu 6.5s - CAT 0-6.3s luc dung master. ACCEPT, dung 0-6.3s.'
   - shot_id: sh020
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Tối qua nó đăng bài khoe iPhone mới, ghi: 'tự thưởng cho bản thân'."
     image_prompt:
       path: input/prompts/sh020-image.txt
@@ -67,12 +130,22 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
-    first_frame: null
-    frame_status: pending_review
+    first_frame:
+      path: input/frames/sh010-frame-v4-reused-from-ep028.png
+      sha256: 119b2b4fd536caffb9ab8882f4cde0f4b54028ca5b7cc8fe7ec80834b15975f3
+    frame_status: approved
     frame_note: "Giữ đúng góc nền của sh010, chỉ đổi tư thế tay cầm điện thoại tầm ngực hướng về phía mình (không quay màn hình ra máy quay, không lộ chữ)."
     takes:
+      - take_id: take001
+        clip_id: dc20445a-dedd-46c6-99b9-59d197adacc1
+        status: accepted_editorial
+        voice: dubbed
+        file:
+          path: generated/sh020/sh020-take001.mp4
+          sha256: 5f896f2548f85133012871ca32cf34bc63ae13dc149fca39cafa2cbe96eb6865
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, 8.00s, 720x1280, 24fps. Lan gen dau bi Flow tu choi "unusual activity", HOAN credit (730 truoc/sau nhu nhau), gen lai giong het thi duoc. QC Bee 19:55 11/12: aHash frame dau vs frame v4 4/256 (khop); thoai du 14/14 tu, 1.82-6.74s; onset 1.82s (hoi cham, cat dau luc dung); mean -18.2dB. Dien thoai Veo tu dua vao tay, man hinh quay ra sau khong chu; mat/ao/goc khop v4; khong chu gia, khong dau AI chay, khong outro (duoi 7-8s im). ACCEPT, dung ~1.7-7.0s. Richard DUYET long 20:31 11/12. Dub 11/12 (VieNeu v3 Turbo, Colab T4, session ep029-dub-sh020, ThaoMyVeo tu ref-clip2.wav): file generated/sh020/sh020-take001-dubbed.mp4 (sha d2cb2295..., 8.00s, 720x1280, mono 48kHz); native tat han (corr dubbed-vs-native L/R 0.0047/0.0034; nang luong ngoai cua so ~0); Whisper du 14/14 tu dung thu tu; corr dubbed-vs-aligned 0.999995; onset long 2.08s (Whisper 1.82s la smear); atempo A 1.10x, B 1.00x, C 1.15x; tran duoi C +0.12s. LUU Y: cum B (ghi:, 0.36s) xac minh gian tiep (Whisper base khong doc duoc audio doc lap 0.36s) - tai Richard quyet dinh cuoi. QC chi tiet edit/dub-qc-ep029-sh020.md. Ban long v1 BI LOAI 21:35 - Richard: tu iPhone noi khong chinh xac (Bee kiem chung: Whisper khong prompt tren ban long v1 nghe "phong", ban goc nghe "ai phun" - dung). Dang long lai v2, TTS viet phien am "ai phôn" cho iPhone, phu de van giu "iPhone". Dub v2 11/12 (chi gen lai cum A voi phien am, cum B/C tai dung file v1; tien le ep014 Pa-ra-sai cho Parasite): file generated/sh020/sh020-take001-dubbed-v2.mp4 (sha be4be256..., 8.00s, 720x1280, mono 48kHz); Whisper khong prompt tren ban v2 nghe dung "ai phôn" o dung vi tri (3.54/3.74s), du 14/14 tu, khong con "phong"; native tat han (corr L/R -0.0016/-0.0004); corr dubbed-vs-aligned 0.999996; tran duoi A +0.08s (v1 +0.01s, do take phien am doc cham hon), B 0.00s, C +0.12s; trim ~1.7-7.0s khong doi. LUU Y: Whisper khong prompt tren tung take A rieng le nghe "ai phùn/phân" (artifact thieu ngu canh cau) - thuoc do chinh la ban long hoan chinh, o do nghe dung. QC chi tiet edit/dub-qc-ep029-sh020-v2.md. Richard DUYET ban v2 22:10 (ok dung master). Trim dung: dau ~1.9s (Richard 22:10 lenh cat them chut dau cho do trong, thay vi 1.7s). Master v1 XONG 22:45 (xem work-log).'
   - shot_id: sh030
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Tôi nhắn hỏi khéo. Nó bảo: 'Dạo này tao kẹt lắm, mày thông cảm.'"
     image_prompt:
       path: input/prompts/sh030-image.txt
@@ -91,11 +164,21 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
-    first_frame: null
-    frame_status: pending_review
+    first_frame:
+      path: input/frames/sh010-frame-v4-reused-from-ep028.png
+      sha256: 119b2b4fd536caffb9ab8882f4cde0f4b54028ca5b7cc8fe7ec80834b15975f3
+    frame_status: approved
     takes:
+      - take_id: take001
+        clip_id: f83558ff-db15-405d-8f3b-d4cab8270bdf
+        status: accepted_editorial
+        voice: native
+        file:
+          path: generated/sh030/sh030-take001.mp4
+          sha256: ad6133a9d8475bff5dc1a407633c7f744f46804f250d0e9cbe31434435e19649
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, 8.00s, 720x1280, 24fps. QC Bee 19:55 11/12: aHash frame dau vs frame v4 5/256 (khop); thoai du 14/14 tu, 0-6.54s; mean -19.7dB. Mat/ao/goc khop v4; khong chu gia, khong dau AI chay, khong outro (duoi 7-8s im). NIT: dien thoai co o 0-3s roi bien mat luc My ngung len (~3-4s, tay phai nhoe chuyen dong), tay ket thuc dat tren cho - xem o master co chap nhan khong. ACCEPT, dung ~0.4-6.9s.'
   - shot_id: sh040
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Tôi vào bình luận thẳng dưới bài: 'Máy đẹp quá. Có phần năm triệu của tao không?'"
     image_prompt:
       path: input/prompts/sh040-image.txt
@@ -114,11 +197,21 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
-    first_frame: null
-    frame_status: pending_review
+    first_frame:
+      path: input/frames/sh010-frame-v4-reused-from-ep028.png
+      sha256: 119b2b4fd536caffb9ab8882f4cde0f4b54028ca5b7cc8fe7ec80834b15975f3
+    frame_status: approved
     takes:
+      - take_id: take001
+        clip_id: 9e714ded-1fcf-4064-a0de-e72dc0619105
+        status: accepted_editorial
+        voice: native
+        file:
+          path: generated/sh040/sh040-take001.mp4
+          sha256: 40be57407f0dcdfdf2280082b7e3000ce2bbd71671fafe288edc84e276db945c
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, 8.00s, 720x1280, 24fps. QC Bee 20:00 11/12: aHash frame dau vs frame v4 5/256 (khop); thoai du 17/17 tu, 0-6.00s; mean -17.2dB. Mat/ao/goc khop v4; dien thoai trong tay luc noi, man hinh khong chu; khong chu gia, khong dau AI chay. DEFECT: outro Veo "Hay subscribe cho kenh Ghien Mi Go..." tu ~6.0s + ghost dissolve 6-8s (frame 7 luc 6s van sach, dien thoai da dat xuong sofa) - CAT 0-6.0s luc dung master. ACCEPT, dung 0-6.0s.'
   - shot_id: sh050
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Sáng nay nó trả đủ, ghi đúng câu: 'Trả cho đứa tính toán', rồi chặn tôi."
     image_prompt:
       path: input/prompts/sh050-image.txt
@@ -137,11 +230,21 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
-    first_frame: null
-    frame_status: pending_review
+    first_frame:
+      path: input/frames/sh010-frame-v4-reused-from-ep028.png
+      sha256: 119b2b4fd536caffb9ab8882f4cde0f4b54028ca5b7cc8fe7ec80834b15975f3
+    frame_status: approved
     takes:
+      - take_id: take001
+        clip_id: c8b78f4e-22dc-4299-8a21-da7663da24d6
+        status: accepted_editorial
+        voice: dubbed
+        file:
+          path: generated/sh050/sh050-take001.mp4
+          sha256: ccbd21757efa5a1885dc6102de865ca28a729625061b5632c21c7cc324aa5a41
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, 8.00s, 720x1280, 24fps. QC Bee 20:00 11/12: aHash frame dau vs frame v4 5/256 (khop); thoai du 16/16 tu, 0-4.72s (Whisper nghe nham thanh dieu "tinh"/"toi" thanh ong - artifact quen thuoc); mean -18.6dB. Mat/ao/goc khop v4; dung hinh sau cau dung nhu prompt (dien thoai ha xuong la dung y); khong chu gia, khong dau AI chay, khong outro (duoi 5-8s khuaych dai 6x khong co tieng noi). ACCEPT, dung 0-5.5s (thoai + giu hinh dung 0.5s; Richard 21:34 lenh cat bot doan cuoi). Richard DUYET long 20:32 11/12. Dub 11/12 (VieNeu v3 Turbo, Colab T4, session ep029-dub-sh050, ThaoMyVeo tu ref-clip2.wav; lan tao session dau bi Allocation refused do session sh020 dang chiem slot, cho ~6 phut slot trong thi tao duoc): file generated/sh050/sh050-take001-dubbed.mp4 (sha 40359d6d..., 8.00s, 720x1280, mono 48kHz); native tat han (corr dubbed-vs-native L/R 0.0086/0.0088; nang luong ngoai cua so bucket max 0.000012); Whisper du 16/16 tu dung thu tu; corr dubbed-vs-aligned 0.999994; onset long 0.10s; 4 cum theo nhip nghi native (A 0.10-1.18, B 1.44-2.18, C 2.54-3.60, D 3.94-4.78); tran duoi A +0.14s, B +0.01s, C +0.42s (cum dai nhat, clone can 1.64s vs native 1.06s), D +0.19s bat dau muon 0.08s do C tran sang; dub ket thuc 4.97s, con 3.03s lang duoi. Tran lon nhat van nho hon ep027 sh060 (+0.52s) da duyet. QC chi tiet edit/dub-qc-ep029-sh050.md. Richard "ok" 21:35 ve ban preview trim 5.5s.'
   - shot_id: sh060
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Bạn thân nợ mà khoe đồ mới — bạn đòi công khai như tôi, hay nhắn riêng cho êm?"
     image_prompt:
       path: input/prompts/sh060-image.txt
@@ -160,6 +263,24 @@ shots:
         sha256: "f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6"
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
-    first_frame: null
-    frame_status: pending_review
+    first_frame:
+      path: input/frames/sh010-frame-v4-reused-from-ep028.png
+      sha256: 119b2b4fd536caffb9ab8882f4cde0f4b54028ca5b7cc8fe7ec80834b15975f3
+    frame_status: approved
     takes:
+    takes:
+      - take_id: take001
+        clip_id: 1b4848cd-50e0-4da9-9d61-5ec803f7b82b
+        status: rejected_editorial
+        file:
+          path: generated/sh060/sh060-take001.mp4
+          sha256: bb69345be7b5f4d48d9f719550637f35b0b4f47ac12673b9f3986acd822fdf16
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, 8.00s, 720x1280, 24fps. QC Bee 20:04 11/12: aHash frame dau vs frame v4 5/256 (khop); mat/ao/goc khop v4; khoanh tay giu den het clip dung prompt; khong chu gia, khong dau AI chay, khong outro (duoi 5.2-8.0s khuaych dai 6x khong co tieng noi). DEFECT: Veo chen 2 am tiet la "phat thay/khay" o 1.58-1.86s trong cho nghi dau gach ngang (Whisper 2 lan deu nghe thay, nang luong muc thoai 0.15) - cau hoi ket bi ngap. REJECT. Gen lai take002 voi 1 thay doi duy nhat: dau "-" trong thoai thanh dau phay, tu nguyen ven.'
+      - take_id: take002
+        clip_id: d6f4ae5e-3b84-49fa-b71a-a1cc9e8a4620
+        status: accepted_editorial
+        voice: native
+        file:
+          path: generated/sh060/sh060-take002.mp4
+          sha256: 38804302e61834148c3d5831f77a670e004e0f47b348febea5611a092189cba9
+        note: 'Frames-direct, Veo 3.1 Lite, 10cr, 8.00s, 720x1280, 24fps. Gen lai tu take001 bi loai, 1 thay doi duy nhat: dau "-" trong thoai thanh dau phay. QC Bee 20:08 11/12: aHash frame dau vs frame v4 5/256 (khop); thoai du 18/18 tu, 0-4.92s, cho nghi sach khong con am tiet la; mean -19.2dB. Mat/ao/goc khop v4; khoanh tay giu den het clip dung prompt; khong chu gia, khong dau AI chay, khong outro (duoi 5.0-8.0s khuaych dai 6x khong co tieng noi). ACCEPT, dung 0-6.5s (thoai + giu hinh cho cau hoi ket).'

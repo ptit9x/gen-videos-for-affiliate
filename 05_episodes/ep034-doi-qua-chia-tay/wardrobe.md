@@ -11,7 +11,7 @@ Trạng thái: **CHỐT VÁY SANJOLI ĐEN CHO MY + CASTING `BẰNG` TỪ `02_cha
 ## 2. Nhân vật cắt cảnh `Bằng` (`sh020, sh050`)
 
 - **Nguồn nhân vật đã duyệt:** `input/references/bang-front-v001.jpg` (copy nguyên byte từ `02_characters/bang/approved/bang-front-v001.jpg`, SHA-256 `4c120352aced23571b8e0d0dbf1fdc83814a8572a4c411256c5c41c858051ae1`).
-- **Trang phục & bối cảnh cắt cảnh:** áo sơ mi xanh nhạt cài kín cổ, đeo kính gọng mảnh chữ nhật như ảnh chuẩn bang-front-v001.jpg; bối cảnh: bàn làm việc trong phòng có chiếc laptop mở sẵn phía trước (quay lưng màn hình laptop, không lộ chữ). Dựng bằng Nano Banana (0 credit) 1 khung gốc dùng chung cho cả `sh020` và `sh050`, trình Richard duyệt trước khi gen video (luật 26/11).
+- **Trang phục & bối cảnh cắt cảnh:** áo sơ mi xanh nhạt như ảnh chuẩn bang-front-v001.jpg (cổ mở), đeo kính gọng mảnh chữ nhật; bối cảnh: bàn làm việc trong phòng có chiếc laptop mở sẵn phía trước (quay lưng màn hình laptop, không lộ chữ). Dựng bằng Nano Banana (0 credit) 1 khung gốc dùng chung cho cả `sh020` và `sh050`, trình Richard duyệt trước khi gen video (luật 26/11).
 
 ## Affiliate
 

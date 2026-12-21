@@ -73,3 +73,34 @@ Richard DUYỆT r04 trong chat 17/12/2026 ("duyệt"). Kịch bản chốt, chuy
 ## 17/12/2026 — R05: nâng độ "bậy" thoại theo lệnh Richard
 
 Richard chốt hướng content bậy/gây tranh cãi hơn ("có" trong chat 17/12, sau khi duyệt r04). Thay đổi: xem script.md revision note của r05 (ep036: sh060 mỉa xoáy ngược 'người một nhà'; ep037: sh040 đỉnh ghen vô lý đòi 'gặp phụ huynh'; ep043: CHỐT twist phũ sh060 đã ghi sẵn từ r03 — 22 từ, ngoại lệ có kiểm; frame sh060 v1 chìa tay trống không còn khớp, buộc dựng lại Nano Banana kèm đợt sửa continuity). episode.yaml + manifest lên rev 5; prompt sh040/sh060-motion tương ứng cập nhật + SHA-256. editorial_status giữ script_approved.
+
+## 18/12/2026 — Dựng master v1 (Richard duyệt 7 clip + giọng lồng sh010/sh030)
+
+- Clip: sh010/sh030 clone ThaoMy (dub), sh020/sh040/sh050/sh060/sh070 native. Onset verify energy 48kHz bucket 0.1s.
+- Trim (in–out, thoại): sh010 0.30–5.95 (0.76–5.42), sh020 0.30–5.65 (0.70–5.20), sh030 0.35–6.55 (0.80–6.10), sh040 1.50–6.95 (gõ điện thoại ~1.1s, thoại 2.60–6.50), sh050 0.30–4.75 (0.70–4.30, cắt outro thì thầm đuôi), sh060 0.30–4.25 (0.70–3.80), sh070 0.15–5.45 (0.60–5.00) + freeze 2.0s. Hard cut, concat filter.
+- Crop 612×1088 x=54 (loại sao AI + chữ Veo góc dưới phải, không vá), scale lanczos 1080×1920/30fps. Master 38.40s, 1152 frame, A/V lệch 0.05s.
+- Title pill vàng #FFD400 "Thưởng Tết / 200 nghìn" 132px 2 dòng (1 dòng bị ép 76px), hiện 2s đầu, không che mặt. Bìa delivery/ep036-cover-v1.png lấy khung t=1.0 có title.
+- Overlay sh040: thẻ bài đăng xe (Remotion CarPostCard, xe sedan đỏ generic không logo + nơ, comment của My bên dưới) frame 525–680, góc phải trên, không che mặt/phụ đề.
+- Phụ đề Boxed Remotion từ thoại script, 105 từ, render 5 chunk ≤231 frame concurrency 1, brightness 98–125 không frame đen. SRT delivery/ep036-master-v1.srt 7 cue khớp script.
+- Hộp câu hỏi: onset frame 945 = 31.50s, đúng onset từ đầu sh070 (31.50s), giữ qua freeze tới hết; grab tại từ đầu/mid/freeze xác nhận.
+- Laugh Track 1 burst 30.68–31.23s ngay sau câu chốt sh060 (thoại dứt 30.60), kết trước thoại sh070 31.50, mix numpy, L/R corr 1.000, không đè thoại.
+- Loudnorm I=-15.50 LUFS TP=-1.12. Master delivery/ep036-master-v1.mp4 sha a389c3aa…, 20.5MB. Chưa hẹn đăng — chờ Richard duyệt master, slot 19:00 19/12, caption chốt: "Tăng ca cả năm thưởng Tết 200 nghìn, chiều vợ sếp khoe xe 2 tỷ. 🐶"
+
+## 19/12/2026 — Master v2: lùi overlay thẻ xe sh040 lên (Richard chê v1 che mặt)
+
+- Richard xem v1: overlay thẻ bài đăng xe che mất mặt My, lệnh lùi lên. Đo mặt sh040 (visual grounding frame nocap t=19.5/21.0): mặt x421–745, y547–983; thẻ v1 x608–1076, y236–~776 đè mắt/má phải.
+- Sửa CarPostCard.tsx: left 608→628, top 236→36, width 424→380, ảnh xe height 252→188, chữ comment 31→28px. Thẻ mới x628–1052, đáy ~514 (gồm bob/rotate) — trên trán mặt ~33px, không chạm mặt, không che phụ đề. Nội dung thẻ + frame hiện/ẩn 525–680 giữ nguyên.
+- Chỉ render lại chunk-2 (frame 462–692, concurrency 1, muted, brightness 104–108 không frame đen); chunk 0/1/3/4 + audio nocap + title overlay dùng lại nguyên byte v1. Build edit/build_final_v2.py.
+- Master v2 delivery/ep036-master-v2.mp4: 38.40s (video 38.40 / audio 38.35, lệch 0.05s như v1), 1080×1920/30fps, loudnorm I=-15.50 LUFS TP=-1.12 y hệt v1, sha 39e6e410…. SRT copy delivery/ep036-master-v2.srt, bìa giữ ep036-cover-v1.png (khung t=1.0 không đổi).
+- QC grab sh040 t=18.0/19.2/21.0/22.3 (edit/qc-v2/): mặt My lộ trọn cả đoạn overlay, chữ comment đọc rõ 3 dòng, phụ đề/hộp câu hỏi (onset 31.50s)/laugh (30.68–31.23s) không đổi. Chưa hẹn đăng — chờ Richard duyệt v2, slot 19:00 19/12.
+
+## 19/12/2026 — Chốt đường hẹn Facebook: Affiliate Partnerships gắn aff-0001
+
+- Richard chốt 11:03: hẹn ep036 qua Affiliate Partnerships gắn váy đen SANJOLI aff-0001 (https://s.shopee.vn/5LDVnTeC4f) để có nhãn Commission eligible + thẻ sản phẩm, chấp nhận không upload cover (bìa frame đầu có mặt My + title pill).
+- Bài hẹn Business Suite cũ (ID 1713299793803184, 19:00 19/12, bìa chưa gắn) chỉ xóa sau khi gắn sản phẩm thành công, tránh 2 bài cùng lên sóng. TikTok giữ nguyên bài hẹn cũ.
+
+## 19/12/2026 — Đã thay hẹn Facebook ep036 qua Affiliate Partnerships
+
+- Gắn sản phẩm aff-0001 thành công ngay lần tạo đầu: preview váy SANJOLI, Shop now, "This product link is eligible for commission", toast xác nhận bài sẽ hiện nhãn commission eligible.
+- Nhãn AI bật trong composer, bìa giữ frame đầu (mặt My + title pill), share story trong composer để Off (kiểm/share lúc lên sóng 19:20).
+- Bài hẹn Business Suite cũ 1713299793803184 đã xóa sau khi gắn sản phẩm xong, xác minh không còn trong Scheduled. Bài mới ID 3176659412666502 hẹn 19:00 19/12, đang Processing lúc kiểm. TikTok giữ nguyên.

@@ -1,0 +1,254 @@
+schema_version: 2
+episode_id: ep037
+revision: 6
+title: Cướp Đẹp Trai
+editorial_status: script_approved
+script_revision: r06
+script_note: "19/12/2026 (r06): Richard chốt gói review sáng 19/12 — dựng lại cả 6 frame cận vừa đùi/hông lên (Nano Banana 0 credit, trình duyệt mặt từng frame rồi mới gen clip), sh060 rút thoại 22→19 từ 'Cao mét tám đi giật túi lẻ thảo nào ế, cầm hai chục ăn sáng rồi đi xin việc!' (tổng 69 từ, target 36s), miễn Báo, ngoại lệ hộp câu hỏi hiện ngay khi dứt câu twist sh060 giữ qua đóng băng ~3s, làm trên acc milo project mới CNTM · EP043 (bỏ project cũ huynhdn), slot 19:00 21/12, aff-0003 gắn comment Facebook ngay sau lên sóng + kiểm chứng, TikTok để sau. Sửa 12 prompt theo review: khóa son đỏ/móng đỏ đậm/nốt ruồi cằm trái/tóc cả 6 image prompt, tay áo khoác đen + túi hồng đeo vai trái đồng nhất, nền phố xóa mờ mạnh không biển chữ, điện thoại Slimcase cầm tay trái sh010–sh040 rồi sh050 chìa ra, tờ hai chục ở image prompt sh060, bàn tay áo khoác đen mép trên khung sh020/sh040, motion prompt nối 1 dòng. Frame v1 không dùng nữa (file giữ nguyên làm lịch sử), first_frame/flow_image_asset_id đặt null chờ frame v2 trên milo. 17/12/2026 (r05): Richard chốt hướng content bậy/gây tranh cãi hơn ('có') — CHỐT twist phũ sh060 dùng phương án ghi sẵn từ r03 'Cao mét tám mà đi giật túi lẻ thảo nào ế, cầm hai chục ăn sáng rồi đi xin việc đi anh!' (22 từ, ngoại lệ có kiểm >15 từ được Richard chọn), bỏ phương án mềm 'Còn em nữa, anh lấy em đi!'; cập nhật prompt sh060-motion + SHA. 17/12/2026 (r04): Theo số liệu kênh 17/12 (retention là nút thắt) và lệnh Richard 'update kịch bản': rút mục tiêu dựng từ ~34–38s còn ~32–35s, thêm yêu cầu chữ lớn trên màn hình từ frame đầu (title pill 'Bị cướp nhưng cướp cao 1m8' hiện giây 0 làm payoff teaser), chuyển mồi comment chính sang comment ghim đặt NGAY KHI ĐĂNG + trả lời trong giờ đầu. Thoại, shot và 6 frame v1 giữ nguyên r03. 14/12/2026 (r03): Sửa sh010 vào thẳng xung đột 'Khoan giật túi đã anh cướp...' trong 2s đầu, thêm hộp câu hỏi kết 2 vế kiểu bài ảnh ở 3s đóng băng cuối sh060, bổ sung đủ 12 prompt khóa đồng bộ tay áo cướp + túi hồng + xóa biển chữ giả. Giữ nguyên 6 file frame v1 (pending_review) chờ Richard quyết sửa Nano Banana hay duyệt."
+flow_project: https://flow.google.com/project/04fe9313-db98-4692-9e3e-ec3199c61897
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: '9:16'
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 36
+shots:
+- shot_id: sh010
+  approved_for_generation: true
+  dialogue: "Khoan giật túi đã anh cướp, cho em hỏi nhanh một câu được không?"
+  image_prompt:
+    path: input/prompts/sh010-image.txt
+    sha256: 223ae50d41718ec007d686f48c9d98271156e5c87f4871139e6f15a7b639fe91
+  motion_prompt:
+    path: input/prompts/sh010-motion.txt
+    sha256: 27dba45730120bcc25cacd42815e21fe58469ecbe8f555bb45fd46e6ffe4bb5d
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  - path: input/references/slimcase-phone-ref.jpg
+    sha256: e492d33a58196ca5811bb23725ddd5c7ced7add63d3b53f9a1e0311c4468fcc9
+  first_frame:
+    path: input/frames/sh010-frame-v3.png
+    sha256: 23a8d98ddbcb5566901394ed366b1892221e001b336684a624b408250a790d58
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: abd73d5d-cb59-4ec8-9b33-1be4704fe3fa
+    status: rejected
+    voice: native
+    file:
+      path: generated/sh010-take001.mp4
+      sha256: 255b6f086750421fe7e7b78bdecd096dd811a39de6c8d8d1c4a546675cc92569
+    note: "Gen 18:00 19/12 theo lenh gen tiep cua Richard, Frames-direct Veo 3.1 Lite 10cr 1 attempt, panel milo 20->10cr, 8.0s 720x1280 24fps ban tai 720p goc khong upscale. QC Bee: aHash frame dau vs frame duyet 2/256; thoai whisper 0-4.0s gan nguyen van (whisper meo dau cau) - cho tai Richard; duoi ~4s cui mat nham mat, cat luc dung master; mep phai cuoi clip lo thoang mot phan mat cuop, trim/crop luc dung; sao AI + chu Veo goc duoi phai crop day; audio nong peak 1.42 chuan hoa luc dung; mat tu kiem nhat quan, cho Richard duyet mat/giong. Richard che mau ao dai khong giong 19/12 (ao tron H189 lech tong sh020 theu bac H205). Take001 bi thay: frame sh010 v3 theu bac (asset 4bca8a6b-4da2-43d2-b03e-71610f867d01, mau do H210 L69 khop sh020) Richard duyet 18:57 19/12 thay frame v2, gen clip lai toi 19/12 sau refresh 19:13. Loi frame v3 chap nhan: dien thoai tay phai/tay gio tay trai, mep phai lo phan mat cuop, sao AI goc duoi phai."
+  - take_id: take002
+    clip_id: 9508fce9-866d-4ecf-b172-d1a72e9ca95f
+    status: approved
+    voice: native
+    file:
+      path: generated/sh010-take002.mp4
+      sha256: 3595b5e55bca8a3587815bbcf1ad74b079f3998ad9edb5bf1c1c50db2a2700d1
+    note: "Gen toi 19/12 sau refresh 19:13 tu frame v3 theu bac asset 4bca8a6b-4da2-43d2-b03e-71610f867d01 Richard duyet 18:57, Frames-direct Veo 3.1 Lite 10cr 1 attempt, panel milo 30->20cr, 8.0s 720x1280 24fps ban tai 720p goc khong upscale. QC Bee: aHash frame dau vs frame v3 duyet 3/256; ao dai H208 L71 khop thang sh020 H208 L67 sh060 H197 L61 cung phuong phap do, het lech tong take001; thoai whisper base 0-4.2s gan nguyen van (whisper meo dau cau) - cho tai Richard phan giong nu mien Bac, khong phai thi long clone; mep phai lo mot phan mat cuop nhu frame v3 da chap nhan; duoi clip My cui nhin xuong cat luc dung master; sao AI + chu Veo goc duoi crop day; audio nong peak 1.34 chuan hoa luc dung; mat tu kiem nhat quan, cho Richard duyet mat/giong. Richard duyet clip + giu giong native 19/12."
+  flow_image_asset_id: 4bca8a6b-4da2-43d2-b03e-71610f867d01
+- shot_id: sh020
+  approved_for_generation: true
+  dialogue: "Anh có người yêu chưa ạ?"
+  image_prompt:
+    path: input/prompts/sh020-image.txt
+    sha256: 0548659259093863c09cfcd64555075e7f36ed4f524d7c860e928b1f17cacf7a
+  motion_prompt:
+    path: input/prompts/sh020-motion.txt
+    sha256: fef274abc0dffa882e180a894861503105f28c764ef36104122f8455ecc1ef3f
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  - path: input/references/slimcase-phone-ref.jpg
+    sha256: e492d33a58196ca5811bb23725ddd5c7ced7add63d3b53f9a1e0311c4468fcc9
+  first_frame:
+    path: input/frames/sh020-frame-v2.png
+    sha256: b8dd352291bf3b3e3c457c5cfaad3df85fb4c0b6ad74e74e3806640c94f75f6a
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 43be79db-6c65-46c2-928a-73f425c74fe4
+    status: approved
+    voice: native
+    file:
+      path: generated/sh020-take001.mp4
+      sha256: 3386ffded2da256eb6c85a33ab75fb5356fce3ed92bcfa6a8b0ddb34be52c3bd
+    note: "Gen 18:00 19/12 theo lenh gen tiep cua Richard, Frames-direct Veo 3.1 Lite 10cr 1 attempt, panel milo 10->0cr, 8.0s 720x1280 24fps ban tai 720p goc khong upscale. QC Bee: aHash frame dau vs frame duyet 5/256; thoai whisper 0-2.0s Anh co nguoi yeu chua (thieu a theo whisper) - cho tai Richard; duoi ~6s dai, cat manh luc dung master; op dien thoai giua clip nga tim; sao AI + chu Veo goc duoi phai crop day; audio nong peak 1.38 chuan hoa luc dung; mat tu kiem nhat quan, cho Richard duyet mat/giong. Richard duyet clip + giu giong native 19/12."
+  flow_image_asset_id: 63a523ca-6347-4c0b-896f-91be9cc9e769
+- shot_id: sh030
+  approved_for_generation: true
+  dialogue: "Chưa."
+  image_prompt:
+    path: input/prompts/sh030-image.txt
+    sha256: e6e2c900fddd4c9230c3fc37f75db6f7d81032b5b1147237f89df893979bb7de
+  motion_prompt:
+    path: input/prompts/sh030-motion.txt
+    sha256: 6835fb81ef875da2b9d40b4e9fb21415b6bbfcde3708115cf6ce4c29ea97a5aa
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  - path: input/references/slimcase-phone-ref.jpg
+    sha256: e492d33a58196ca5811bb23725ddd5c7ced7add63d3b53f9a1e0311c4468fcc9
+  first_frame:
+    path: input/frames/sh030-frame-v2.png
+    sha256: 44e0edcf99106e40259a917406b3bcd5faaa457e6c059a49887c7cff219273af
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: c1d691ff-7579-47eb-b930-e83235c711d6
+    status: approved
+    voice: native
+    file:
+      path: generated/sh030-take001.mp4
+      sha256: e6371a20956fd62cd9e38c0492276adbd8184ff3c270d7fae80423c222a8d4d7
+    note: "Gen toi 19/12 sau refresh 19:13, Frames-direct Veo 3.1 Lite 10cr 1 attempt, panel milo 50->40cr, 8.0s 720x1280 24fps ban tai 720p goc khong upscale. QC Bee: aHash frame dau vs frame duyet 5/256; ao dai H207 L68 khop thang sh020 H208 L67 sh060 H197 L61 cung phuong phap do; thoai whisper base 0-1.0s Chua nguyen van, giong nam ngoai khung cho tai Richard; duoi clip My cuoi nhin camera cat luc dung master; ngon tay cuop mep tren hoi la; sao AI + chu Veo goc duoi phai crop day; audio nong peak 1.40 chuan hoa luc dung; mat tu kiem nhat quan, cho Richard duyet mat/giong. Richard duyet 19/12, cat bot duoi neu trong qua luc dung master."
+  flow_image_asset_id: 1fe240f1-e541-4d32-b59f-639a4935c958
+- shot_id: sh040
+  approved_for_generation: true
+  dialogue: "Anh đẹp trai cao một mét tám thế này mà đi cướp thì phí quá anh ạ."
+  image_prompt:
+    path: input/prompts/sh040-image.txt
+    sha256: df34463738c7e7b0728d86202732db6632526dd311063380c5f20c515f03c194
+  motion_prompt:
+    path: input/prompts/sh040-motion.txt
+    sha256: 6f20b6e93d5d00f27379ac11cf809718efb530741fc55748959c5f16de83809a
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  - path: input/references/slimcase-phone-ref.jpg
+    sha256: e492d33a58196ca5811bb23725ddd5c7ced7add63d3b53f9a1e0311c4468fcc9
+  first_frame:
+    path: input/frames/sh040-frame-v2.png
+    sha256: 77235cf9274b08113a91b6093aaecb21bcbd351fe327fe12059754fa6d8852a5
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 978f2077-9a45-481f-9d66-d93d58b89ea3
+    status: approved
+    voice: native
+    file:
+      path: generated/sh040-take001.mp4
+      sha256: db2f64bd8c6806e2bd87b4a930f8b743e88516cea8d679e95a106b00580b09fb
+    note: "Gen toi 19/12 22:16-22:24 theo lenh Richard doi cach viet thoai trong prompt sau khi cau goc 'Dep trai cao met tam the nay ma di cuop, phi cua gioi anh a!' fail Audio generation failed 7/7; thoai viet lai 'Anh dep trai cao mot met tam the nay ma di cuop thi phi qua anh a.' - phu de dung master theo cau viet lai. Frames-direct Veo 3.1 Lite 10cr 1 attempt, panel milo 10->0cr, 8.0s 720x1280 24fps ban tai 720p goc khong upscale. QC Bee tu soi: aHash frame dau vs frame duyet 5/256; ao dai theu bac H207 khop tong; 1 tui hong duy nhat; thoai whisper 0-5.0s gan nguyen van cau viet lai - cho tai Richard phan giong nu mien Bac, khong phai thi long clone; dien thoai bien mat khoi tay giua clip (frame cam 2 tay, clip tay dan nhau trong) - nit continuity; duoi cuoi nham mat cat luc dung master; sao AI + chu Veo goc duoi phai crop day; audio nong peak 1.31 chuan hoa luc dung; mat tu kiem nhat quan, cho Richard duyet mat/giong. Richard duyet clip + giu giong native 23:01 19/12, chot ep037 len slot 19:00 20/12."
+  flow_image_asset_id: 58ecba5c-1c3e-4432-8a4b-d0aa2206ef35
+- shot_id: sh050
+  approved_for_generation: true
+  dialogue: "Thế anh lấy điện thoại em đi, chìa khóa xe trong túi này luôn."
+  image_prompt:
+    path: input/prompts/sh050-image.txt
+    sha256: 27fe3485a6c87eb318a022832e356eac9dc487560053fbfcc5f0271a9a0d52cf
+  motion_prompt:
+    path: input/prompts/sh050-motion.txt
+    sha256: b9e93eb41c3a3871b41cbe328a7d92bf168550df8e948f6f4240a425086d2f2a
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  - path: input/references/slimcase-phone-ref.jpg
+    sha256: e492d33a58196ca5811bb23725ddd5c7ced7add63d3b53f9a1e0311c4468fcc9
+  first_frame:
+    path: input/frames/sh050-frame-v2.png
+    sha256: e6e9907a7f6fe39d4ee9b57abd36fb242e76737ad797fe8201731a42e09a6703
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 5c7d82da-885b-4189-8242-e1beff29bc0a
+    status: rejected
+    voice: native
+    file:
+      path: generated/sh050-take001.mp4
+      sha256: bae9e0e50339ec355b3b25ee6beab4cfa941bdab1e48fafbb4fd783a5320fe14
+    note: "Gen toi 19/12 sau refresh 19:13, Frames-direct Veo 3.1 Lite 10cr 1 attempt, panel milo 40->30cr, 8.0s 720x1280 24fps ban tai 720p goc khong upscale. QC Bee: aHash frame dau vs frame duyet 1/256; ao dai H202 L69 khop thang sh020/sh060 cung phuong phap do; thoai whisper base 0-4.0s gan nguyen van (whisper meo chìa khóa xe trong túi) - cho tai Richard phan giong nu mien Bac, khong phai thi long clone; giua clip cuop nhan dien thoai + tui hong roi rut khoi khung, duoi ~4s My dung tay khong - cat truoc doan trao xong luc dung master keo pha cau chuyen sh060; sao AI + chu Veo goc duoi phai crop day; audio nong peak 1.20 chuan hoa luc dung; mat tu kiem nhat quan, cho Richard duyet mat/giong. Richard che loi 2 tui hong nhan doi giua clip 19/12, lenh gen lai take002. Da gen lai take002 toi 19/12 (asset e613b74f-8c1f-417d-81d7-e87ecc418705), cho Richard duyet take002."
+  - take_id: take002
+    clip_id: e613b74f-8c1f-417d-81d7-e87ecc418705
+    status: approved
+    voice: native
+    file:
+      path: generated/sh050-take002.mp4
+      sha256: e8babaf9f2c666b6b8bc9b6bd18a218bfa53ba80945a0e615e0b5dbb3a93bdcf
+    note: "Gen lai toi 19/12 theo lenh Richard sau khi take001 loi 2 tui hong nhan doi, motion prompt sua nhan tui hong duy nhat van deo tren vai (thoai nguyen van), Frames-direct Veo 3.1 Lite 10cr 1 attempt, panel milo 20->10cr, 8.0s 720x1280 24fps ban tai 720p goc khong upscale. QC Bee tu soi: aHash frame dau vs frame duyet 2/256; 1 tui hong duy nhat ca clip, cuop chi nhan dien thoai, tui + chia khoa o lai tren vai; ao dai H203 khop thang sh020/sh060 cung phuong phap do; thoai whisper 0-4.0s gan nguyen van - cho tai Richard phan giong nu mien Bac, khong phai thi long clone; duoi clip cui nhin/chi tay cat luc dung master; op dien thoai co chu gia nho tren vong MagSafe; sao AI + chu Veo goc duoi phai crop day; audio nong peak 1.38 chuan hoa luc dung; mat tu kiem nhat quan. Richard duyet clip 22:16 19/12, giu giong native."
+  flow_image_asset_id: 3cff6156-adf7-4f84-9e1e-cb46558f61af
+- shot_id: sh060
+  approved_for_generation: true
+  dialogue: "Cao mét tám đi giật túi lẻ thảo nào ế, cầm hai chục ăn sáng rồi đi xin việc!"
+  image_prompt:
+    path: input/prompts/sh060-image.txt
+    sha256: e702b6d5a8aafbc506bfdf31b1936a9a691d7a5fbb24c96b99bb3a3b407f8327
+  motion_prompt:
+    path: input/prompts/sh060-motion.txt
+    sha256: 0aabebef57d41fe3b394c1f0f9ef46c0e2bd08cd8798f36981a528fb30877526
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  - path: input/references/slimcase-phone-ref.jpg
+    sha256: e492d33a58196ca5811bb23725ddd5c7ced7add63d3b53f9a1e0311c4468fcc9
+  first_frame:
+    path: input/frames/sh060-frame-v2.png
+    sha256: c9428da156fe633fba1768b6f8cacbf0662aad2934cef2997cd5aada78c2668f
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 883b748f-47dc-49c2-a91b-5cc3b9968d53
+    status: approved
+    voice: clone
+    file:
+      path: generated/sh060-take001.mp4
+      sha256: 98c332891bbe0837d061f8da797cd0ccb64903217768343badf01f866cf591eb
+    note: "Gen som 17:29 19/12 theo lenh Richard, Frames-direct Veo 3.1 Lite 10cr 1 attempt, panel milo 30->20cr, 8.0s 720x1280 24fps ban tai 720p goc khong upscale. QC Bee: aHash frame dau vs frame duyet 2/256; thoai whisper base 0-5.12s, nua sau khop cam hai chuc an sang roi di xin viec, nua dau whisper nghe meo - cho tai Richard; duoi ~2.9s cuoi vay tay cat luc dung master; sao AI + chu Veo goc duoi phai crop day luc dung; audio nong peak 1.30 chuan hoa luc dung; mat tu kiem nhat quan ca clip. Richard duyet clip 18:00 19/12, chot long giong clone ThaoMy (khong giu native), long luc dung master."
+  flow_image_asset_id: a25c72da-ee57-45be-bf36-591059d39b83
+- shot_id: sh065
+  approved_for_generation: false
+  dialogue: "Đi cướp mà bị nạn nhân cho tiền ăn sáng. Nhục."
+  image_prompt: null
+  motion_prompt: null
+  image_sources: []
+  first_frame:
+    path: input/frames/sh065-frame-v1.png
+    sha256: f48f427891cfc66a475cb8bd2ecaedb5b446936762064db1b65847981120d1e1
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 274111ad-7575-40a2-a861-02ff8a25e7cd
+    status: approved
+    voice: clone
+    file:
+      path: generated/sh065-take001.mp4
+      sha256: 5f00c8c2ddfd8554319c0e536f2ce20cc9526d445b0ce27dfdf503332ea47917
+    note: "Shot Bao phan xet chen sau twist sh060 theo lenh Richard 00:17 20/12 vi master v1 hoi nhat; Richard chon ung vien B ep020 sh020 luc 00:42 20/12 (tong ban ngay khop canh), clip goc ep020-em-co-ten-roi/generated/sh020-take001.mp4 copy vao generated/sh065-take001.mp4, frame B copy vao input/frames/sh065-frame-v1.png. Dung trim 1.20-4.90s, tat han tieng goc, long clone Bao whole-a 3.36s (sha256 8492a53e2ae3fdf7b34eea6b35f5185a715edca4daab5160663818eff3df3a11) dat +0.15s trong segment, speech 0.08-2.12 va Nhuc 2.78-2.98 trong wav; corr L/R 1.000, corr vs tieng goc da mute -0.0027/-0.0011. Crop 612x1088 x54 bo sao AI/chu Veo, phu de Boxed khong che mat Bao."
+  flow_image_asset_id: null

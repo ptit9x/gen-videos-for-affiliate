@@ -1,29 +1,80 @@
 schema_version: 2
 episode_id: ep033
 revision: 4
-locked_duration_seconds: null
+locked_duration_seconds: 38.3
 planned_source_duration_seconds: 56
-selected_takes: []
-build_commands: []
+selected_takes:
+- shot: sh010
+  file: generated/sh010-take002.mp4
+  voice: native
+  trim:
+  - 0.3
+  - 5.0
+- shot: sh020
+  file: generated/sh020-take001-dubbed-v2.mp4
+  voice: clone-hung
+  trim:
+  - 0.0
+  - 4.6
+- shot: sh030
+  file: generated/sh030-take001-dubbed-v2.mp4
+  voice: clone-thaomy
+  trim:
+  - 0.1
+  - 5.65
+- shot: sh040
+  file: generated/sh040-take001-dubbed-v2.mp4
+  voice: clone-hung
+  trim:
+  - 0.3
+  - 4.85
+- shot: sh050
+  file: generated/sh050-take002-dubbed.mp4
+  voice: clone-thaomy
+  trim:
+  - 0.4
+  - 6.1
+- shot: sh060
+  file: generated/sh060-take002-dubbed.mp4
+  voice: clone-thaomy
+  trim:
+  - 0.0
+  - 5.65
+- shot: sh070
+  file: generated/sh070-take001.mp4
+  voice: native
+  trim:
+  - 0.3
+  - 5.85
+build_commands:
+- python3 -u edit/build_ep033_master_v1.py
+- python3 edit/build_captions_v1.py && python3 edit/make_title.py
+- remotion render Boxed 5 chunk <=287 frames concurrency 1 muted crf18
+- python3 -u edit/build_final_v1.py
+- remotion render Boxed tail frames 1030-1148 concurrency 1 muted crf18 (v2 question box earlier)
+- python3 -u edit/build_final_v2.py
 audio_plan:
   mute_veo_native: false
   engine: Colab-TTS-clone
   voice_preset: ThaoMy
   voice_status: locked_by_user_2026_11_18
-  policy: >-
-    Thảo My (sh010, sh030, sh050, sh060, sh070): giữ tiếng gốc Veo khi đúng giọng nữ miền Bắc tự nhiên; lệch giọng thì tắt tiếng gốc và lồng clone ThaoMy.
-    Hùng (sh020, sh040): giữ tiếng gốc Veo giọng nam miền Bắc tự nhiên. Báo không thoại.
-  note: >-
-    1080x1920/30fps, trim gọn mỗi clip ~4,5-6s để tổng master ~37-40s nhịp nhanh; crop sạch dấu sao AI/chữ Veo,
-    title pill vàng #FFD400 "Họp lớp chia đều" 2s đầu + bìa, BasicCaptions boxed chữ thường + số,
-    hộp câu hỏi kết ~2,5s cuối trên frame đóng băng sh070 + xuất .srt rời, 1 SFX Freesound tại sh060.
+  policy: 'Thảo My (sh010, sh030, sh050, sh060, sh070): giữ tiếng gốc Veo khi đúng
+    giọng nữ miền Bắc tự nhiên; lệch giọng thì tắt tiếng gốc và lồng clone ThaoMy.
+    Hùng (sh020, sh040): giữ tiếng gốc Veo giọng nam miền Bắc tự nhiên. Báo không
+    thoại.'
+  note: 'Master v1 39.30s 1080x1920/30fps crop 696x1237@12,0 sach watermark Veo, title
+    pill vang #FFD400 2s dau + bia, Boxed captions chu thuong + so sh010-sh060, the
+    chuyen khoan Remotion 1.200.000d o sh050, hop cau hoi freeze 3s cuoi, SRT 7 cue,
+    loudnorm -15.51 LUFS TP -1.01. v2 15/12: Richard che hop cau hoi hien muon ->
+    hop hien tu master 34.67s giua cau hoi, freeze rut 2.0s, master 38.30s,
+    loudnorm -15.49 LUFS TP -1.01, con lai giu nguyen v1. Cho Richard duyet v2.'
   lip_sync_qc: not_run
   sfx:
-    file: null
-    source: null
-    license: null
-    placement: at the sh060 twist reaction
+    file: ~/workspace/laugh-sfx/final/laugh-track-1-ccby.mp3
+    source: Freesound LittleRainySeasons
+    license: CC BY
+    placement: burst slice 0.30-0.85s at master 30.09-30.64s, after sh060 twist line
 transition_plan: hard_cuts_only
 qc:
-  status: not_run
-  report_file: null
+  status: passed_v2_pending_richard
+  report_file: edit/build-v1/build-report-v1.json

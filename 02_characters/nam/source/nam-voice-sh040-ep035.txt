@@ -1,0 +1,2 @@
+Ơ kìa, sao anh hỏi nãy giờ mà em cứ im thin thít?
+Mẫu cắt từ ep035 sh040 take002, đoạn 0.4-3.6s, giọng native Nam Veo, dùng clone VieNeu zero-shot lồng Nam ep035.

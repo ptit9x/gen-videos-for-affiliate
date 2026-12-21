@@ -1,28 +1,112 @@
 schema_version: 2
 episode_id: ep035
-revision: 3
-locked_duration_seconds: null
+revision: 5
+locked_duration_seconds: 23.93
 planned_source_duration_seconds: 48
-selected_takes: []
-build_commands: []
+selected_takes:
+- shot: sh010
+  file: generated/sh010-take003-dubbed.mp4
+  voice: clone-nam-ref-sh040
+  trim:
+  - 0.45
+  - 4.45
+  note: end 4.45 before Nam reaches/holds My hand ~6-7s (Richard 17/12, logic)
+- shot: sh020
+  file: generated/sh020-take003-dubbed.mp4
+  voice: clone-nam-ref-sh040
+  trim:
+  - 0.9
+  - 4.35
+  note: no hug in tail, dead tail cut
+- shot: sh030
+  file: generated/sh030-take003-dubbed.mp4
+  voice: clone-nam-ref-sh040
+  trim:
+  - 0.1
+  - 3.5
+  note: end 3.50 before open laugh (Richard locked)
+- shot: sh040
+  file: generated/sh040-take002-dubbed.mp4
+  voice: clone-nam-ref-sh040
+  trim:
+  - 0.3
+  - 3.85
+  note: end before My turns to camera + pearl necklace appears ~5.5s
+- shot: sh050
+  file: generated/sh050-take003.mp4
+  voice: native
+  trim:
+  - 0.4
+  - 4.85
+  note: twist line, laugh burst right after; outro whisper tail cut
+- shot: sh060
+  file: generated/sh060-take001-dubbed.mp4
+  voice: clone-thaomy
+  trim:
+  - 0.25
+  - 4.85
+  note: end 4.85 before eyes close; +2.0s freeze, question box from line start; clone
+    speech 0.65-4.59
+build_commands:
+- python3 edit/build_ep035_master_v2.py
+- python3 edit/build_captions_v2.py
+- 'edit/remotion: remotion render src/index.ts Boxed ../build-v2/chunk-{0..2}.mp4
+  --frames={0-286,287-573,574-717} --concurrency=1 --muted --crf=18'
+- python3 edit/build_final_v2.py
 audio_plan:
   mute_veo_native: false
   engine: Colab-TTS-clone
-  voice_preset: ThaoMy
+  voice_preset: Nam clone ref sh040 native; ThaoMy clone sh060, native sh050
   voice_status: locked_by_user_2026_11_18
-  policy: >-
-    Nam (sh010–sh040): giữ tiếng gốc Veo nếu đúng giọng nam miền Bắc tự nhiên.
-    Thảo My (sh050–sh060): giữ tiếng gốc Veo chỉ khi đúng giọng nữ miền Bắc; nếu lệch giọng thì tắt tiếng gốc và lồng clone ThaoMy.
-  note: >-
-    1080x1920/30fps, crop sạch icon Veo/sao AI trước lớp chữ, title pill vàng #FFD400 2s đầu + bìa,
-    BasicCaptions boxed + .srt riêng, hộp câu hỏi kết ~3s cuối trên frame đóng băng sh060, 1 SFX Freesound tại sh050.
-  lip_sync_qc: not_run
+  policy: 'Chot 17/12 Nam sh010-sh040 long clone, ThaoMy sh050 giu native; 18/12 Richard:
+    sh060 cung long clone ThaoMy, tat han native.'
+  note: 'v2: crossfade 0.30s x5 giua cac shot (Richard 18/12 chuyen canh giat), tong
+    23.93s, offsets sh010 0 / sh020 3.70 / sh030 6.85 / sh040 9.95 / sh050 13.20 /
+    sh060 17.35 / freeze 21.95, hop cau hoi tu 17.75s (frame 532) qua freeze, laugh
+    burst 16.78-17.33 sau cau chot sh050. Title/nhip giu nguyen v1.'
+  lip_sync_qc: clone spans = mouth windows sh010 0.90-3.84, sh020 1.38-3.68, sh030
+    0.45-2.81, sh040 0.70-3.20, sh060 0.65-4.59
   sfx:
-    file: null
-    source: null
-    license: null
-    placement: at the final twist (sh050 punchline)
-transition_plan: hard_cuts_only
+    file: ~/workspace/laugh-sfx/final/laugh-track-1-ccby.mp3
+    source: Freesound LittleRainySeasons Laugh Track 1
+    license: CC BY
+    placement: burst 16.78-17.33s right after sh050 twist line
+transition_plan: crossfade 0.30s between shots (Richard 18/12), audio crossfaded same
+  windows, speech clear of fade zones
 qc:
-  status: not_run
-  report_file: null
+  status: v2_done
+  report_file: edit/build-v2/build-report-v2.json
+transitions:
+- join: sh010->sh020
+  type: crossfade
+  duration_s: 0.3
+  window_s:
+  - 3.7
+  - 4.0
+- join: sh020->sh030
+  type: crossfade
+  duration_s: 0.3
+  window_s:
+  - 6.85
+  - 7.15
+- join: sh030->sh040
+  type: crossfade
+  duration_s: 0.3
+  window_s:
+  - 9.95
+  - 10.25
+- join: sh040->sh050
+  type: crossfade
+  duration_s: 0.3
+  window_s:
+  - 13.2
+  - 13.5
+- join: sh050->sh060
+  type: crossfade
+  duration_s: 0.3
+  window_s:
+  - 17.35
+  - 17.65
+- join: sh060->freeze
+  type: hard cut (identical frame)
+  duration_s: 0.0

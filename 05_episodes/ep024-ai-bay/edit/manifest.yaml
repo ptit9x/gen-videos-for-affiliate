@@ -1,0 +1,52 @@
+schema_version: 2
+episode_id: ep024
+revision: 1
+locked_duration_seconds: null
+planned_source_duration_seconds: 35
+selected_takes: []
+build_commands: []
+audio_plan:
+  mute_veo_native: true
+  engine: Colab-TTS-clone
+  voice_preset: ThaoMy + BaoClone
+  voice_status: locked_2026_12_06
+  lip_sync_qc: not_run
+  policy: >-
+    CHỐT 06/12 (Richard duyệt review r01, 17:57): lồng clone, tắt hẳn tiếng
+    Veo gốc ở mọi clip Báo (preset BaoClone, mẫu
+    02_characters/ghost/source/bao-voice-sh050-netflix.wav, sha256
+    5bc6df8d4dfc94d345bd93ab1217f1bf225f82de46eedda4cc2db352eddfe7a9, như
+    ep020 v5, ep021, ep022, ep023) — KHÔNG dùng native cho Báo theo quyết định
+    02/12 (luật đó đã bị thay bằng lồng clone từ 04/12). My giữ tiếng gốc
+    nếu nữ miền Bắc, còn lại lồng clone ThaoMy. Motion prompt Báo vẫn giữ câu
+    thoại để khẩu hình Veo khớp khi lồng (theo mẫu ep021/ep022/ep023). CẤM
+    atempo > 1.15x khi lồng (bài học ep020 v3/v4); ghi WAV float32 đúng header
+    tag 3 (IEEE float).
+  note: >-
+    Hồ sơ tiền sản xuất 06/12: script r02 — 6 câu gộp thành 1 câu/shot
+    (sh010/sh030/sh040/sh060/sh070/sh080, Richard duyệt 17:57 06/12);
+    wardrobe CHỐT váy len đỏ đô + cardigan aff-0009 (bộ ep021); phòng khách
+    ban ngày, bố cục dùng lại ep022–023; không gắn affiliate vào tập này.
+    SFX ở cú chốt sh080 CHỐT 07/12 (master v1): sad trombone edit/sfx/sad-trombone-benboncan-73581.mp3 — Freesound 73581 'Sad Trombone.wav' by Benboncan, CC BY 4.0, https://freesound.org/people/Benboncan/sounds/73581/ (preview HQ mp3, 3.86s, 44.1kHz stereo, mono-ized, gain 0.60), nghe 28.12-31.87s ngay sau câu chốt sh080, trên nhịp sh090. Laugh Track 1 laugh-track-1-ccby.mp3 (LittleRainySeasons, CC BY, Freesound 395410, https://freesound.org/s/395410/), nghe 30.55-32.65s trên nhịp sh100 + đuôi đen. Không nhạc nền, không SFX khác. Không nhạc nền. Master CẮT SÁT theo luật 05/12.
+    Crop watermark Veo trước lớp phụ đề nếu có. Chưa có project Flow, frame,
+    take. Master v1.1 (07/12): phụ đề burn-in Remotion BasicCaptions (Boxed,
+    Inter 900 uppercase, accent #D4AF37) từ v1 — composition edit/remotion/
+    (Remotion 4.0.543, Chrome headless shell 131, render muted crf 18,
+    concurrency 2), mux lại audio v1 bằng ffmpeg -c:a copy (MD5 audio trùng
+    v1); captions.json 74 từ + SRT riêng edit/ep024-master-v1.1.srt (13 cue). Câu ngắn: r02 không còn câu ≤3 từ (ngắn nhất sh030 5 từ) nên
+    không còn rủi ro fail audio dạng 'Lau quanh' (ep022 sh020); nếu Veo fail
+    audio ở câu nào thì gen không tiếng + lồng clone (fallback đã chứng minh
+    ở ep022 sh020, ep023 sh020). sh010 13 từ (~5,2s ở 2,5 từ/giây) nhỉnh hơn
+    mốc dựng 5s một chút — mốc là ước tính, không ép tốc độ.
+reaction_beats:
+  - shot_id: sh090
+    source: đuôi take sh070 (My dừng tay, nhìn Báo ngoài hình, 32–33s)
+    generated: false
+    note: Nhịp dựng không thoại, KHÔNG gen clip riêng, không có prompt. Lấy phần giữ biểu cảm cuối take sh070 nếu phù hợp; nếu đuôi take không dùng được thì cắt bỏ nhịp này ở edit, không gen thêm.
+  - shot_id: sh100
+    source: đuôi take sh080 (Báo nhắm mắt ngủ, 33–35s)
+    generated: false
+    note: Nhịp dựng không thoại, KHÔNG gen clip riêng, không có prompt. Lấy phần đuôi take sh080 nếu phù hợp; nếu đuôi take không dùng được thì cắt bỏ nhịp này ở edit, không gen thêm.
+transition_plan: hard_cuts_only
+qc:
+  status: not_run

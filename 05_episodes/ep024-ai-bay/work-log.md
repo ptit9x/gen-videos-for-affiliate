@@ -196,3 +196,10 @@
 - TikTok ĐÃ HẸN: post 7716487484854570258 (https://www.tiktok.com/@chuyennhathaomy/video/7716487484854570258), 19:00 9/12 (GMT+7), caption đúng, nhãn AI BẬT (video page hiện 'Creator labeled as AI-generated'), bìa mặt My váy đỏ, video 00:32, check nhạc 'No issues found'. Richard tự take over đăng nhập xong (xác minh email), sau đó Studio vào bình thường — lỗi 403 chỉ xảy ra khi chưa đăng nhập. Lúc submit TikTok hỏi 'Continue to post?' vì check nội dung chưa xong — đã xác nhận, lịch lưu thật (Posts list 32 bài, bài này lên đầu).
 - Facebook ĐÃ HẸN (từ trước): post 2411302389609366, 19:00 9/12, caption đúng, bìa mặt My, story ON; composer không có nút nhãn AI (kiểm sau lên sóng).
 - Kiểm chứng lên sóng đã đặt 19:20 9/12 (cron ep024-verify-1920-0912). Sau lên sóng: Richard tự ghim TikTok + share story TikTok tay (theo luật).
+
+## 09/12/2026 (19:20–19:25) — KIỂM CHỨNG LÊN SÓNG: CẢ 2 BÊN LIVE
+
+- Facebook: live 19:01, caption đúng, bìa mặt My váy đỏ, story đã share, 7 views/0 tương tác lúc 19:21. KHÔNG có nhãn AI do Facebook tự gắn (composer Business Suite vốn không có nút bật).
+- TikTok: live đúng 19:00, nhãn 'Creator labeled as AI-generated' CÓ, 0 like/comment/view lúc 19:24.
+- LỆCH ID: post ID hẹn Facebook 2411302389609366 không resolve ra bài public (content_id thật 1254814530211370, reel ID 1498005665861871) — ID hẹn là ID nội bộ, không phải ID public. Bài học: lần sau đối chiếu bằng content_id/reel ID thật, đừng chỉ tin ID hẹn.
+- Log đầy đủ: ~/workspace/goals/chuy-n-nh-vy-ai-series/hidden_files/verify-ep024-2026-12-09.md

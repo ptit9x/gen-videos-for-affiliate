@@ -1,0 +1,426 @@
+schema_version: 2
+episode_id: ep025
+revision: 1
+title: Hàng Mới
+editorial_status: script_approved
+flow_project: https://flow.google.com/project/f484edb6-77e7-4881-ae26-1a7414f76651
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: '9:16'
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 45
+shots:
+- shot_id: sh010
+  approved_for_generation: true
+  dialogue: Đệm mới của em đấy, êm hơn cả giường chị. [My — giữ tiếng gốc nếu nữ miền
+    Bắc, còn lại lồng clone ThaoMy]
+  image_prompt:
+    path: input/prompts/sh010-image.txt
+    sha256: a2c68b5c1f68b05eca80591ba82e27532203fb369dc9adbbc7d15ff3309b76b7
+  motion_prompt:
+    path: input/prompts/sh010-motion-v2.txt
+    sha256: 83ca7e13049867dc613906c04a0c6d8e2b5f00ac7d67b1389de8e9fb95119f49
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/wardrobe-pink-gingham-pajama-ref.jpg
+    sha256: 828425419c605808afb714fec93fe5e370d6eaad4dc5e4067757708145ec2ab7
+  - path: input/references/wardrobe-pink-gingham-pajama-worn-ref.jpg
+    sha256: 899a3ee64c0066a394487d5d474e4e73110dad52c442b5d7df9f354bbf7268c4
+  - path: input/references/hipetstore-bed-brown-corgi.jpg
+    sha256: af170a6a96478af80f87e4da4e7440687f5ae7bf8090771a6096f3d72cbbbc80
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh010-frame-v1.png
+    sha256: 6462a1da5c04ec7b9ba197b215ff1d27ecac43996e6864d7af7ff7f30e7ca693
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 40464ef1-14c1-4120-b327-716e9138ed55
+    status: rejected_editorial
+    file:
+      path: generated/sh010-take001.mp4
+      sha256: 460757cbad16a808753be42579485ca12db44c836838ed74244c92a30176e050
+    note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. AAC mean -18.7 dB,
+      max -0.0 dB. Whisper base: 10/10 words exact, single utterance 3.80-6.22s. GATES
+      FAIL: speech onset 3.80s (>1.6s gate); first frame aHash 34/256 vs approved
+      frame (accepted range 1-7 o ep024) — clip mo dau My cui gap xuong nhin dem 3s
+      dau roi moi dung thang noi, khong giu tu the frame duyet. REJECT ky thuat truoc
+      khi trinh Richard; take002 doi motion prompt (khoa dung thang + noi ngay). Credit
+      1050 -> 1040.'
+  - take_id: take002
+    clip_id: 14d6545f-d4e2-429d-ac52-8e0cd032934d
+    status: accepted_editorial
+    file:
+      path: generated/sh010-take002.mp4
+      sha256: ff67a709989641479b46164c83750ce7b52024ee641eba60efc88d4ac6759e3e
+    note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. AAC mean -20.9 dB,
+      max -0.0 dB. Whisper base: 10/10 words exact, single utterance 2.50-5.26s. First
+      frame aHash 7/256 vs approved frame (pass). Onset 2.50s — muon hon moc 1.6s
+      nhung visual 2.5s dau van song; cat sat dau cam luc dung master. Richard DUYET
+      19:28 + CHOT GIU GIONG NATIVE cho sh010 (khong long clone). Credit 1040 -> 1030.'
+  flow_image_asset_id: null
+- shot_id: sh020
+  approved_for_generation: true
+  dialogue: Chị nằm đi, êm lắm. [Báo — native tắt hẳn, lồng clone BaoClone ở hậu kỳ]
+  image_prompt:
+    path: input/prompts/sh020-image.txt
+    sha256: b86f5d7e8b936f88161f955b700ce9f3beb2ee3acf48cddd7731f449fcc5c57f
+  motion_prompt:
+    path: input/prompts/sh020-motion.txt
+    sha256: f04885c8531be4af8787f0ef02e67e15c75f739f04d3c13d9af079719fe5cd1f
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/hipetstore-bed-brown-corgi.jpg
+    sha256: af170a6a96478af80f87e4da4e7440687f5ae7bf8090771a6096f3d72cbbbc80
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh020-frame-v2.png
+    sha256: a5831e07978d78c801b90d525ba8188b2323dd0615038364b835457d7d69757c
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 65ad83be-571c-4645-b67e-01aa450b8279
+    status: accepted_editorial
+    file:
+      path: generated/sh020-take001.mp4
+      sha256: 34ac3589eabb930f7b3f84d028bf4f203f2355928e3cd0145d0a8fd60719cc49
+    note: 'Frames-direct Veo 3.1 Lite 10cr, 7.93s, AAC mean -19.7dB. Whisper: Veo
+      LAP THAT "em lam" 2 lan (1.56-1.72s). aHash 3. Richard DUYET 20:26 + long giong
+      (BaoClone).'
+  flow_image_asset_id: null
+- shot_id: sh030
+  approved_for_generation: true
+  dialogue: Chị mua cho em cơ mà. [My — giữ tiếng gốc nếu nữ miền Bắc, còn lại lồng
+    clone ThaoMy]
+  image_prompt:
+    path: input/prompts/sh030-image.txt
+    sha256: 6c48c8179935e2915a1a998de7eb0cc59c13fc0172754810cf8f2fdceca38e9a
+  motion_prompt:
+    path: input/prompts/sh030-motion.txt
+    sha256: 604faeb801f06207cc1aaff80048a1897530382d43783d1d51b48dc111fd9d6d
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/wardrobe-pink-gingham-pajama-ref.jpg
+    sha256: 828425419c605808afb714fec93fe5e370d6eaad4dc5e4067757708145ec2ab7
+  - path: input/references/wardrobe-pink-gingham-pajama-worn-ref.jpg
+    sha256: 899a3ee64c0066a394487d5d474e4e73110dad52c442b5d7df9f354bbf7268c4
+  - path: input/references/hipetstore-bed-brown-corgi.jpg
+    sha256: af170a6a96478af80f87e4da4e7440687f5ae7bf8090771a6096f3d72cbbbc80
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh030-frame-v1.png
+    sha256: 5d8ffaef6ad701eb49f1065a13bb75b5e97925e6ef51811652dc8123bd7ac407
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 43e38cb5-810e-42b9-bb24-b2c920168063
+    status: rejected_editorial
+    file:
+      path: generated/sh030-take001.mp4
+      sha256: f9ab99fb75e89c36383dcba55e037c5d694434257b03ee810a772e92d65b690b
+    note: 'Frames-direct Veo 3.1 Lite 10cr, 7.93s, AAC mean -19.7dB. Whisper: Veo
+      LAP THAT "mua cho em" 2 lan (2.12-2.70s). aHash 11. Richard REJECT 20:26: mat
+      khong giong ThaoMy, gen lai.'
+  - take_id: take002
+    clip_id: db551780-e088-4dfc-9d72-17f05049ae22
+    status: accepted_editorial
+    file:
+      path: generated/sh030-take002.mp4
+      sha256: 2467ec0e5cb5579ee9a30075914d32a7cd1d1773a145bebc0077f3a21fadf507
+    note: Frames-direct Veo 3.1 Lite 10cr, 7.93s, AAC mean -19.8dB. Whisper dung 6/6,
+      onset 0.64, 1 lan duy nhat. aHash 16 (reframe nhe, dang nhin xuong khop frame).
+      Khong chu gia. Richard DUYET 21:03 (mat chap nhan).
+  flow_image_asset_id: null
+- shot_id: sh040
+  approved_for_generation: true
+  dialogue: Em lấy cái hộp. [Báo — native tắt hẳn, lồng clone BaoClone ở hậu kỳ]
+  image_prompt:
+    path: input/prompts/sh040-image.txt
+    sha256: 46d85a11a28e83b5b6ccce31708ac8b6541b2b50f7bf978e01fc526bdf734651
+  motion_prompt:
+    path: input/prompts/sh040-motion.txt
+    sha256: eb67cb17798c63e6305ea1e7f5354b42eb13098d8470fe3cb8e6ca3d12402b2f
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/hipetstore-bed-brown-corgi.jpg
+    sha256: af170a6a96478af80f87e4da4e7440687f5ae7bf8090771a6096f3d72cbbbc80
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh040-frame-v1.png
+    sha256: 2b062cd264edaec8df04af2acc5049d1f36c9041fae0b24183774b6a1d940628
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: d278f800-1050-452f-bee9-77898a7b838b
+    status: accepted_editorial
+    file:
+      path: generated/sh040-take001.mp4
+      sha256: 627952b7e62ce0a9136e85105dda2c95e0d905801688241e0bb0965925019529
+    note: Frames-direct Veo 3.1 Lite 10cr, 7.93s, AAC mean -27.2dB. Whisper dung 4/4,
+      onset 0.00. aHash 16 (bo cuc khop frame). Richard DUYET 20:27. Nhan thung =
+      noi dung frame da duyet.
+  flow_image_asset_id: null
+- shot_id: sh050
+  approved_for_generation: true
+  dialogue: Cái hộp thì miễn phí, cái đệm trăm nghìn đấy! [My — giữ tiếng gốc nếu
+    nữ miền Bắc, còn lại lồng clone ThaoMy]
+  image_prompt:
+    path: input/prompts/sh050-image.txt
+    sha256: 923d5dce94b33fae1a1651e9a6dc19a5641b115086925b3920519ef4757fcd33
+  motion_prompt:
+    path: input/prompts/sh050-motion.txt
+    sha256: 3399de6f49ccb5dcbb525c776d4203fb8fd78723c4da41c8511e5187b9efb247
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/wardrobe-pink-gingham-pajama-ref.jpg
+    sha256: 828425419c605808afb714fec93fe5e370d6eaad4dc5e4067757708145ec2ab7
+  - path: input/references/wardrobe-pink-gingham-pajama-worn-ref.jpg
+    sha256: 899a3ee64c0066a394487d5d474e4e73110dad52c442b5d7df9f354bbf7268c4
+  - path: input/references/hipetstore-bed-brown-corgi.jpg
+    sha256: af170a6a96478af80f87e4da4e7440687f5ae7bf8090771a6096f3d72cbbbc80
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh050-frame-v1.png
+    sha256: f2a933d67267344c338c9329618fc8c4a8ad39904788c99b2238a6359140c884
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 41b8d1a0-7e22-44d6-b767-3a323445b06c
+    status: accepted_editorial
+    file:
+      path: generated/sh050-take001.mp4
+      sha256: 1d193e588b85bda5edb8f0b9c5b37008509e187a7e1160710c138c26aa4f19f8
+    note: Frames-direct Veo 3.1 Lite 10cr, 7.93s, AAC mean -21.3dB. Whisper dung 10/10,
+      onset 0.00. aHash 7. Richard DUYET + long tieng 20:27 (long clone ThaoMy, khong
+      giu native).
+  flow_image_asset_id: null
+- shot_id: sh060
+  approved_for_generation: true
+  dialogue: Chị bị lừa rồi, cái ngon nhất lại miễn phí. [Báo — native tắt hẳn, lồng
+    clone BaoClone ở hậu kỳ]
+  image_prompt:
+    path: input/prompts/sh060-image.txt
+    sha256: 6df508f453b0e46c781ba90690d284e42171b82cccadefc10b15993d628ad833
+  motion_prompt:
+    path: input/prompts/sh060-motion-v2.txt
+    sha256: 8e1fdb321f9e3d872309265b4df032d0791f08adf54fa0bf8730ecfb3ae2f1a2
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/hipetstore-bed-brown-corgi.jpg
+    sha256: af170a6a96478af80f87e4da4e7440687f5ae7bf8090771a6096f3d72cbbbc80
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh060-frame-v1.png
+    sha256: f80a33476605f869d2405bac3070622eccfa4d65b8ea67c89cc157e85293bb8c
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 6853a768-9bf2-41a5-8949-cc8c0c99c094
+    status: rejected_editorial
+    file:
+      path: generated/sh060-take001.mp4
+      sha256: a4b7eae9dcede0eb1111ec284ad814d855296ffc26658ca4fcafa2913088544d
+    note: 'Frames-direct Veo 3.1 Lite 10cr, 7.93s, AAC mean -25.5dB. Whisper dung,
+      onset 0.60. aHash 5. Richard DUYET + long tieng 20:27 NHUNG sau do chi ro 20:34:
+      shot thu 5 — duoi cho vay vo ly. REJECT, gen lai take002 voi motion prompt v2
+      khoa duoi dung yen, khong vay.'
+  - take_id: take002
+    clip_id: 0e37c0f8-2aca-42bd-824b-4955ce777f55
+    status: accepted_editorial
+    file:
+      path: generated/sh060-take002.mp4
+      sha256: a0c5362c5532cb5a63313f6c2e9c4ddda341534f5dd742a6cca014e0d5847004
+    note: Frames-direct Veo 3.1 Lite 10cr, 7.93s, AAC mean -22.6dB. Whisper dung 10/10,
+      onset 0.60, 1 lan duy nhat. aHash 4. Duoi van lo ra khoi thung ben trai nhung
+      nam yen (crop 2fps 16 frame cung 1 vi tri; motion vung duoi 0.67 vs take001
+      1.48). Khong chu gia. Richard DUYET 21:03.
+  flow_image_asset_id: null
+- shot_id: sh070
+  approved_for_generation: true
+  dialogue: Rồi, chị trả đệm lấy lại tiền. [My — giữ tiếng gốc nếu nữ miền Bắc, còn
+    lại lồng clone ThaoMy]
+  image_prompt:
+    path: input/prompts/sh070-image.txt
+    sha256: 5cfec41a29bbc102a6dd1dc4833634861ec630612d5e67b069db39d27e52e39d
+  motion_prompt:
+    path: input/prompts/sh070-motion-v2.txt
+    sha256: b5ced14753b4783927e88b5164fdb8356eff8f9654646ebc4fbcefe6b197d7ce
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/wardrobe-pink-gingham-pajama-ref.jpg
+    sha256: 828425419c605808afb714fec93fe5e370d6eaad4dc5e4067757708145ec2ab7
+  - path: input/references/wardrobe-pink-gingham-pajama-worn-ref.jpg
+    sha256: 899a3ee64c0066a394487d5d474e4e73110dad52c442b5d7df9f354bbf7268c4
+  - path: input/references/hipetstore-bed-brown-corgi.jpg
+    sha256: af170a6a96478af80f87e4da4e7440687f5ae7bf8090771a6096f3d72cbbbc80
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh070-frame-v1.png
+    sha256: 91871687654e9a6f167cb7ebc16d64b66a3218cf3755ed4cb7c315f44be8b8ca
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 6c4563f7-8111-431f-84fb-1c01f3f49ace
+    status: rejected_editorial
+    file:
+      path: generated/sh070-take001.mp4
+      sha256: 4e4b7dfc28a819fb9161c5e1f0658dd6002d7b015429d5662cc41f228e6c2243
+    note: 'Frames-direct Veo 3.1 Lite 10cr, 7.93s, AAC mean -18.9dB. Whisper dung,
+      onset 0.00. aHash 5. Richard REJECT 20:28: My cam 2 dien thoai (1 ap tai + 1
+      tay trai cam them) — da xac minh bang crop frame t=2s. Gen lai take002 voi motion
+      prompt v2 khoa CHI 1 dien thoai, tay kia trong.'
+  - take_id: take002
+    clip_id: 73a6464b-9b48-4902-8a7f-6a5042f4fc5d
+    status: accepted_editorial
+    file:
+      path: generated/sh070-take002.mp4
+      sha256: e20adc4e09c606e3dbbd1bb98955b3384bd4447e1499250f7a8a825cbdb5a215
+    note: Frames-direct Veo 3.1 Lite 10cr, 7.93s, AAC mean -18.3dB. Whisper dung 7/7,
+      onset 1.44, 1 lan duy nhat. aHash 7. Chi 1 dien thoai tay phai de xuong, tay
+      trai trong — khop dung frame duyet. Khong chu gia. Richard DUYET 21:03.
+  flow_image_asset_id: null
+- shot_id: sh080
+  approved_for_generation: true
+  dialogue: Thế chị trả kiểu gì? [Báo — native tắt hẳn, lồng clone BaoClone ở hậu
+    kỳ]
+  image_prompt:
+    path: input/prompts/sh080-image.txt
+    sha256: 5368fde3c18f2b352f22d70bff7cbf9eef53f50e3c36c4aed49dcdb638ad2285
+  motion_prompt:
+    path: input/prompts/sh080-motion.txt
+    sha256: 8e87c853dc11b5b16b80282dbdc134087aac385f443cae102ffe7d6d30dbdeae
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/hipetstore-bed-brown-corgi.jpg
+    sha256: af170a6a96478af80f87e4da4e7440687f5ae7bf8090771a6096f3d72cbbbc80
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh080-frame-v1.png
+    sha256: 407afb8ffbf98f3d6ff6e32acac0fb35b0c1615b7a48897356d207abcaedd34a
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 824cc0a0-0b1b-45f3-8942-2607c49cc18e
+    status: accepted_editorial
+    file:
+      path: generated/sh080-take001.mp4
+      sha256: 08c68d59c27a1b8f80a072ffc70e229af056fbb8a173eedd0c3aeebdd3af3619
+    note: Frames-direct Veo 3.1 Lite 10cr, 7.93s, AAC mean -27.0dB. Whisper dung,
+      onset MUON 4.18s. aHash 2. Richard DUYET + long tieng 20:28 (BaoClone dat som
+      luc dung).
+  flow_image_asset_id: null
+- shot_id: sh090
+  approved_for_generation: true
+  dialogue: Đóng vào cái hộp em đang nằm. [My — giữ tiếng gốc nếu nữ miền Bắc, còn
+    lại lồng clone ThaoMy]
+  image_prompt:
+    path: input/prompts/sh090-image.txt
+    sha256: 195e7a2432661766508c8be56d228dc51efd0ecafb231893c84cf08a913682d5
+  motion_prompt:
+    path: input/prompts/sh090-motion-v2.txt
+    sha256: 696f9bcc8ef6b052ee272bc4ba63f9eb5e9134e76183bf1983a3cb869bba985a
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/wardrobe-pink-gingham-pajama-ref.jpg
+    sha256: 828425419c605808afb714fec93fe5e370d6eaad4dc5e4067757708145ec2ab7
+  - path: input/references/wardrobe-pink-gingham-pajama-worn-ref.jpg
+    sha256: 899a3ee64c0066a394487d5d474e4e73110dad52c442b5d7df9f354bbf7268c4
+  - path: input/references/hipetstore-bed-brown-corgi.jpg
+    sha256: af170a6a96478af80f87e4da4e7440687f5ae7bf8090771a6096f3d72cbbbc80
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh090-frame-v1.png
+    sha256: 6590a1ba3bf666bd7820ce1006093935f8466e6cb89e32de7368f6f182dd6403
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 5d2f0347-285c-40b2-a454-c93545381491
+    status: rejected_editorial
+    file:
+      path: generated/sh090-take001.mp4
+      sha256: 8afc73be55a0b95465d87e29aa6ff9e2811039dd6b30485394c229ab4e28cb22
+    note: Frames-direct Veo 3.1 Lite 10cr, 7.93s, AAC mean -24.3dB. Whisper dung,
+      onset 1.72s. aHash 27 FAIL — frame dau tay My con xuoi, chua chi san nhu frame
+      duyet. REJECT ky thuat, dang gen take002 (motion prompt v2).
+  - take_id: take002
+    clip_id: e1888f14-0447-4596-842c-c8a2aa86e2f0
+    status: accepted_editorial
+    file:
+      path: generated/sh090-take002.mp4
+      sha256: bfa751127d1cde1f70c16bfd477eae3cec43668721d5073819cf14bb86eea156
+    note: Frames-direct Veo 3.1 Lite 10cr, 7.93s, AAC mean -21.7dB. Whisper dung 7/7,
+      onset 0.00, 1 lan duy nhat. aHash 18 (reframe nhe, bo cuc khop frame). Tay trai
+      chi san tu frame 1, giu suot clip. Khong chu gia. Richard DUYET 21:03.
+  flow_image_asset_id: null
+- shot_id: sh100
+  approved_for_generation: true
+  dialogue: Chị mua cái khác đi, đừng động vào nhà em. [Báo — native tắt hẳn, lồng
+    clone BaoClone ở hậu kỳ]
+  image_prompt:
+    path: input/prompts/sh100-image.txt
+    sha256: b93a84973d726420130be49b50a03332deae56ec4b6d6c606588f5e759a23f10
+  motion_prompt:
+    path: input/prompts/sh100-motion.txt
+    sha256: a75afa380e66559c52ea09dca2b128a4e0fa2a678eccf4f35baafd4755618a38
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/hipetstore-bed-brown-corgi.jpg
+    sha256: af170a6a96478af80f87e4da4e7440687f5ae7bf8090771a6096f3d72cbbbc80
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh100-frame-v2.png
+    sha256: 229385aa17f0ccb6e3f22554522b07f823d44fd8c30d010d67dfcb5ffaf0f6ba
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 6147b24a-43f7-4b70-9960-bf20739632ef
+    status: accepted_editorial
+    file:
+      path: generated/sh100-take001.mp4
+      sha256: 98d6ccfd6f2910c7f9a08750af65c80e8e1a3af8cbc1d44719b5e0ff18669615
+    note: Frames-direct Veo 3.1 Lite 10cr, 7.93s, AAC mean -20.3dB. Whisper dung,
+      onset MUON 3.02s. aHash 7. Richard DUYET + long tieng 20:28 (BaoClone dat som
+      luc dung).
+  flow_image_asset_id: null

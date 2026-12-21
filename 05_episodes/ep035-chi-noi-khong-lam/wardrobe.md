@@ -1,13 +1,12 @@
 # ep035 — Chỉ Nói Không Làm — Wardrobe
 
-Trạng thái: **CHỐT 2026-12-02** (Richard duyệt kịch bản `r02` và giao chọn trang phục cũ chưa/ít xuất hiện từ các tập trước). Chưa tạo frame cảnh.
+Trạng thái: **CHỐT LẠI 2026-12-16 (tối)** — Richard bỏ sơ mi linen tím LAHSTORE (`aff-0002`, "mẫu này phế lắm"), chốt **áo dài mẹ và bé màu kem** (`aff-0018`). Chưa tạo frame cảnh.
 
-## Thảo My — CHỐT: Áo sơ mi linen tím nhạt pastel LAHSTORE (`aff-0002`, từ `ep010`)
+## Thảo My — CHỐT: Áo dài mẹ và bé màu kem (`aff-0018`)
 
-- **Lý do chọn:** Mới xuất hiện đúng **1 lần** trên kênh ở `ep010-love-bombing` (đăng 25/11, chỉ hiện ở `sh020` quán café ban ngày), chưa lặp lại ở các tập `ep011`–`ep033`, tông tím pastel sáng nhẹ và thanh lịch — hợp bối cảnh hẹn hò công viên chạng vạng bên Nam.
-- **Bộ đồ:** Áo sơ mi linen dài tay form rộng màu **tím nhạt pastel** (LAHSTORE, `prd-0002` / `aff-0002`, `https://s.shopee.vn/70LoresCVa`) phối **quần short trắng** (như ảnh mẫu shop) và **sandal trắng**.
-- **Ảnh tham chiếu trang phục (local):** `input/references/lahstore-linen-shirt-2026-11-19.jpg` (copy từ `04_products/prd-0002/lahstore-linen-shirt-2026-11-19.jpg`, sha256 `c5b3cb9af2daa86bf651416053faa664a928cc9f5e65e56c7736feb228e4e6ac`). Trên Flow đã có sẵn từ project `ep010` (`https://flow.google.com/project/7162f595-d11b-49d7-aab5-47eae89dc6c9`), ưu tiên dùng lại qua picker nếu cùng tài khoản Flow. Chỉ tham chiếu áo sơ mi tím + quần short trắng, không lấy mặt/tóc/phụ kiện người mẫu.
-- **Nhận diện & QC bắt buộc:** Mặt/tóc `thao-my-face-front-v002.png`, body `thao-my-body-front-v003-face-v002-review.png`; **son đỏ**, **móng tự nhiên**, giữ **nốt ruồi cằm trái**, tóc nâu tối dài xõa, mái thưa.
+- **Bộ đồ:** Áo dài gấm hoa văn chìm màu **kem** (đổi từ đỏ 17/12, đỏ không hợp cảnh tối), cổ tròn viền ngọc trai, tay loe rộng 3/4, dáng suông dài, quần cùng màu kem (set mẹ và bé, My mặc bản người mẹ). Sản phẩm có 4 màu: đỏ / hồng phấn / kem / xanh bạc — chốt đỏ 16/12, đổi **kem** 17/12 sau khi xem frame đỏ trong cảnh tối.
+- **Ảnh tham chiếu trang phục (local):** `input/references/aodai-me-be-kem.jpg` (ref chính trong `episode.yaml` + image prompt). Ảnh mẫu 4 màu ở `04_products/prd-0018/`. Chưa có trong Flow — upload file local khi làm frame. **Chỉ tham chiếu trang phục người mẹ, không lấy mặt/tóc người mẫu, KHÔNG đưa trẻ em vào frame.**
+- **Nhận diện & QC bắt buộc:** Mặt/tóc `thao-my-face-front-v002.png`, body `thao-my-body-front-v003-face-v002-review.png`; **son đỏ**, **móng tự nhiên**, giữ **nốt ruồi cằm trái**, tóc nâu tối dài xõa, mái thưa. Áo kem dưới đèn vàng dễ ngả vàng đậm/gần tông áo be của Nam — QC frame đo màu áo so với ảnh mẫu, đừng tin mắt.
 
 ## Chàng trai — CHỐT: Nam ep008 (22/11/2026)
 
@@ -21,5 +20,5 @@ Trạng thái: **CHỐT 2026-12-02** (Richard duyệt kịch bản `r02` và gia
 
 ## Affiliate
 
-- Áo sơ mi linen LAHSTORE có sẵn link `aff-0002` (`https://s.shopee.vn/70LoresCVa`, trạng thái `active`, đích sản phẩm đã xác minh 19/11).
-- Chưa gắn link, chưa đăng. Việc gắn link ở comment sau khi đăng do Richard chốt khi lên lịch xuất bản.
+- Áo dài mẹ và bé link `aff-0018` (`https://s.shopee.vn/3qPUblnjW7`, đích chưa xác minh — Shopee chặn login wall, Richard gửi ảnh mẫu 16/12).
+- Theo luật 15/12: đợi Page đủ 1k follow mới gắn affiliate, Facebook trước TikTok, link chỉ ở comment. Lúc hẹn đăng kiểm số follow trước.

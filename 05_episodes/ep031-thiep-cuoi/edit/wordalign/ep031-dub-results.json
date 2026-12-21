@@ -1,0 +1,147 @@
+{
+  "sh030": {
+    "report": [
+      "A Toi khong di,: native 0.04-1.68 (1.64s) <- thaomy-ep031-sh030-a2.wav span 0.06-0.92 (0.86s) atempo 1.00, placed 0.04-0.95, spill 0.00s",
+      "B chuyen khoan nam tram ghi:: native 2.22-3.88 (1.66s) <- thaomy-ep031-sh030-b.wav span 0.06-1.56 (1.50s) atempo 1.00, placed 2.22-3.77, spill 0.00s",
+      "C Chuc hai ban tram nam hanh phuc.: native 4.55-6.34 (1.79s) <- thaomy-ep031-sh030-c2.wav span 0.06-2.36 (2.30s) atempo 1.15, placed 4.55-6.60, spill 0.26s"
+    ],
+    "sha": "1bafda1c5cb01a009163d01d2393aed3468869f519a35148391f51715edff126",
+    "corr": [
+      0.03004096704550037,
+      0.028123320312020292
+    ],
+    "peak": 0.559478759765625,
+    "mean_db": -24.80754675343146,
+    "peak_db": -8.06507721700687,
+    "whisper": "Tôi không đi, chuyển khoảng 500 ghi, chúc 2 bạn 100 năm hạnh phúc.",
+    "wspan": "0.00-6.56",
+    "outside": 0.0,
+    "streams": [
+      [
+        "video",
+        "h264",
+        720,
+        1280,
+        null,
+        null
+      ],
+      [
+        "audio",
+        "aac",
+        null,
+        null,
+        1,
+        "48000"
+      ]
+    ],
+    "dur": 8.0
+  },
+  "sh040": {
+    "report": [
+      "A No xem roi im luon,: native 0.90-2.40 (1.50s) <- thaomy-ep031-sh040-a.wav span 0.06-1.54 (1.48s) atempo 1.00, placed 0.90-2.43, spill 0.03s",
+      "B hom sau toi bi xoa khoi danh sach ban be.: native 3.24-5.64 (2.40s) <- thaomy-ep031-sh040-b.wav span 0.10-3.30 (3.20s) atempo 1.15, placed 3.24-6.08, spill 0.44s"
+    ],
+    "sha": "70ddf7bde9855feb0629ce4a9d0288c3aaf2d81df512eb8a8ff5fabcf8d2aea1",
+    "corr": [
+      -0.012466506222097272,
+      -0.01293749425935854
+    ],
+    "peak": 0.463836669921875,
+    "mean_db": -24.14691767900934,
+    "peak_db": -9.690006206110253,
+    "whisper": "Nó xem giổi ím luôn, không sao tôi bị soá hỏi răng sách đạng đề.",
+    "wspan": "0.00-5.96",
+    "outside": 0.0,
+    "streams": [
+      [
+        "video",
+        "h264",
+        720,
+        1280,
+        null,
+        null
+      ],
+      [
+        "audio",
+        "aac",
+        null,
+        null,
+        1,
+        "48000"
+      ]
+    ],
+    "dur": 8.0
+  },
+  "sh050": {
+    "report": [
+      "A Hom nay no ket ban lai,: native 0.04-2.42 (2.38s) <- thaomy-ep031-sh050-a.wav span 0.10-2.00 (1.90s) atempo 1.00, placed 0.04-1.98, spill 0.00s",
+      "B tin dau tien la thiep day thang con.: native 2.56-5.02 (2.46s) <- thaomy-ep031-sh050-b.wav span 0.10-2.78 (2.68s) atempo 1.09, placed 2.56-5.07, spill 0.05s"
+    ],
+    "sha": "fc7925e20cab6d0e812062d7215083df21b048c9443240cca5a23ad0bc9ac356",
+    "corr": [
+      -0.023499360079761007,
+      -0.02370362887538986
+    ],
+    "peak": 0.758514404296875,
+    "mean_db": -24.820169890481004,
+    "peak_db": -5.412543913439471,
+    "whisper": "Hôm nay nó kết bạn lại tin đầu tiên là thiệp đầy tháng con",
+    "wspan": "0.00-4.84",
+    "outside": 0.088950514793396,
+    "streams": [
+      [
+        "video",
+        "h264",
+        720,
+        1280,
+        null,
+        null
+      ],
+      [
+        "audio",
+        "aac",
+        null,
+        null,
+        1,
+        "48000"
+      ]
+    ],
+    "dur": 8.0
+  },
+  "sh060": {
+    "report": [
+      "A Ban cu chi nhan khi co thiep -: native 0.10-2.34 (2.24s) <- thaomy-ep031-sh060-a2.wav span 0.06-2.72 (2.66s) atempo 1.15, placed 0.10-2.47, spill 0.13s",
+      "B mung hay seen roi de do?: native 2.95-4.56 (1.61s) <- thaomy-ep031-sh060-b3.wav span 0.04-1.88 (1.84s) atempo 1.15, placed 2.95-4.61, spill 0.05s"
+    ],
+    "sha": "c5670d4e15717ba52f3f9e69e5ee631e630b192136a408d681a0930b4abd23b0",
+    "corr": [
+      0.04952460798523784,
+      0.04964139454990221
+    ],
+    "peak": 0.580963134765625,
+    "mean_db": -26.366049101992285,
+    "peak_db": -7.7257995142272575,
+    "whisper": "Bạn cú chỉ nhắn khi có thiệp mừng hay sinh rồi để đó.",
+    "wspan": "0.00-4.48",
+    "outside": 0.08623353391885757,
+    "streams": [
+      [
+        "video",
+        "h264",
+        720,
+        1280,
+        null,
+        null
+      ],
+      [
+        "audio",
+        "aac",
+        null,
+        null,
+        1,
+        "48000"
+      ]
+    ],
+    "dur": 8.0
+  }
+}

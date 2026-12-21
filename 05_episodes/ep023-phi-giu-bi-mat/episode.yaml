@@ -1,0 +1,185 @@
+schema_version: 2
+episode_id: ep023
+revision: 1
+title: Phí Giữ Bí Mật
+editorial_status: script_approved
+flow_project: https://flow.google.com/project/9c38411c-5aff-4bf2-a241-ab7a25abdd3f
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: '9:16'
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 22
+shots:
+- shot_id: sh010
+  approved_for_generation: true
+  dialogue: 'Mẹ chị sắp sang, cấm mách chị ngủ đến trưa đấy. [My — giữ tiếng gốc nếu nữ miền Bắc, còn lại lồng clone ThaoMy]'
+  image_prompt:
+    path: input/prompts/sh010-image.txt
+    sha256: 326fbf030af0a79b24c063d34b35513260e11c21fa9ab9bc19b6f70ad268fcb3
+  motion_prompt:
+    path: input/prompts/sh010-motion.txt
+    sha256: 82ac2365fe49adcfccf4986f5d7fe84d9568389458c890f4d21ad12679a218ce
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/wardrobe-cherry-white-pajama-ref.jpg
+    sha256: 392461507671d5b4f03be0baae874965191558395ca8b12c57c68c9cb0bf2b03
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh010-frame-v1.png
+    sha256: 97c49de786519ae2bb02e3642856ffc1c9aaacba02025a80bf027360bced2092
+  frame_status: approved
+  flow_image_asset_id: 702a8841-3bdc-4463-8446-7c7ba613500f
+  takes:
+    - take_id: take001
+      clip_id: c956b0e6-0893-4996-a2b4-775c186b0969
+      status: accepted_editorial
+      file:
+        path: generated/sh010-take001.mp4
+        sha256: 8de24cca7a32d0d70b2ccff246d71f99c49670bc0e087670a89f5f863c0673ac
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps, credit 220 -> 210. First frame aHash 5/256 vs approved frame. Whisper base: 11/11 words present (4 ASR tone/initial confusions: chi->chi, sang->sang, mach->mat, trua->chua). Speech 1.36-4.32s, onset ~1.4s, no repeat. Female voice F0 258-286Hz. Mean -19.6 dB, max 0.0 dB. ISSUE: a dog head (tan/white, pointed ears, not a Golden) enters bottom-right t~2-5s sniffing the phone; Veo watermark bottom-right (crop at assembly). VOICE CHOT 06/12 13:42 (Richard): GIU TIENG GOC — nu mien Bac, dung luat AGENTS.md (Veo ra nu mien Bac thi giu goc). KEEP 06/12 14:23 (Richard): GIU clip, ''luc crop la het thoi''. KIEM CHUNG 14:23 (Bee, frame t=3s): crop watermark chuan ep021 crop=608:1080:40:0 (x 40..648) KHONG het cho — mom cho (mui cham dien thoai, x~560/720) van lo o goc phai duoi. Crop rong crop=540:960:20:160 (x 20..560, y 160..1120) thi HET cho + het watermark/sparkle, nhung shot chat hon (zoom hon cac shot khac). CHO Richard chot cach crop (rong / chap nhan cho / gen lai). CHOT 14:32 (Richard): ''on, de vay ok'' — de nguyen crop chuan ep021, chap nhan mom cho o goc phai duoi, khong gen lai, khong crop rong.'
+- shot_id: sh020
+  approved_for_generation: true
+  dialogue: 'Giữ bí mật có bánh không? [Báo — native tắt hẳn, lồng clone BaoClone ở hậu kỳ]'
+  image_prompt:
+    path: input/prompts/sh020-image.txt
+    sha256: abe4dc8d3bafe2dc0dfb3f7c2587b493e0a8b1da0b9d4f379e7276d6d3625834
+  motion_prompt:
+    path: input/prompts/sh020-motion.txt
+    sha256: ca62d3e38a1d0b01a475d35b5555101cf39838e29c8fe1dc86ef433e6d906ab5
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh020-frame-v1.png
+    sha256: fa3d2f42810d6cad9d85e0138cdc9d6a9008245a6263ba503d3053bc83ccd467
+  frame_status: approved
+  flow_image_asset_id: a2156f9e-3897-47a8-a3dc-f72a3e2ee44a
+  takes:
+    - take_id: take002
+      clip_id: cb5d386b-253f-4e6f-985e-1dece5e4c188
+      status: accepted_editorial
+      file:
+        path: generated/sh020-take002.mp4
+        sha256: 9384c9bba1be2c6a33f45f1595f1595be9c5c6939c02af36ca0b8f0e6b70c337
+      note: 'Silent-gen attempt (audio OFF, setting confirmed ON) — file NOT actually silent: AAC track present, mean -22.0 dB, max 0.0 dB. Whisper base hears Veo repeat the first 3 words "Giữ bí mật." 1.78-2.38s, then the full line "Giữ bí mật có bánh không?" 3.92-4.98s. First frame aHash 1/256 vs approved frame. Contact sheet 1fps: Golden lying, mouth opens wide t~4-5s. Native WILL be muted + clone BaoClone dub in post — dub clone to the 3.92-5.20s window (full-line mouth movement). take001 (clip 33bcfefc) also had audio despite the setting, not downloaded, superseded — cost an extra 10cr. DUB 06/12 15:36 (Colab ep023-dub, VieNeu v3 Turbo, BaoClone): take bao-sh020-t0.6.wav (speech 1.29s, F0 198Hz), onset 3.92s, placed 3.91-5.24s, 0 atempo, native muted entirely. File generated/sh020-take002-dubbed.mp4 (sha aa3014fd...). QC: corr(final,mix)=1.0000, per-channel L/R 1.0, silence 0.0, Whisper base 6/6 words exact, single utterance (native repeat gone).'
+    - take_id: take004
+      clip_id: 973ffa72-47f2-4863-b8e7-55c3ab765137
+      status: accepted_editorial
+      file:
+        path: generated/sh020-take004.mp4
+        sha256: 4a29d00f6b14a502adf7af0cfb75b3108116668280e4d72cdf0b250489e27e5f
+      note: 'Re-gen 07/12 07:20 (10cr, panel 120cr) sau khi Richard chê chữ giả ở take002. QC: aHash 1/256 vs frame duyệt; contact sheet 1fps SẠCH chữ giả; miệng há t~2-6s; native đủ 6/6 từ 2.96-4.26s (Whisper), energy onset 3.13s, cửa miệng 3.13-4.33s. Nửa mặt My lọt góc phải trên (t~1-6s) nhưng crop chuẩn 608:1080:40:0 cắt hết (đã kiểm t=4s + t=5s). Richard 09:05 DUYỆT để lồng thử. DUB 07/12 (take bao-sh020-t0.6, 3 đoạn ghép, KHÔNG atempo): A Giu bi mat onset 3.13, B co banh onset 3.55, C khong? onset 3.84; speech 3.13-4.02s (dứt sớm 0.32s so với miệng — loose, chấp nhận theo luật). File generated/sh020-take004-dubbed.mp4 (sha c4bdc230...). QC: corr(final,mix)=1.0000, per-channel L/R 1.0, silence 0.0, Whisper base 6/6, F0 median 203 Hz, lệch onset từng từ (energy) tối đa 0.07s. CHƯA đổi selected_takes (vẫn take002) — chờ Richard duyệt bản lồng take004. Richard 09:10 DUYỆT bản lồng ("ổn") — selected_takes đổi sang take004, dựng master v3.'
+- shot_id: sh030
+  approved_for_generation: true
+  dialogue: 'Không, chị có làm gì sai đâu mà phải giấu. [My — giữ tiếng gốc nếu nữ miền Bắc, còn lại lồng clone ThaoMy]'
+  image_prompt:
+    path: input/prompts/sh030-image.txt
+    sha256: 7924e0905a01f5a836950620d0541fe97f8117fa92333962bc59f34704adacc9
+  motion_prompt:
+    path: input/prompts/sh030-motion.txt
+    sha256: bddba84b4a42f4edaf293095be4d92fce1061ef6a676c6100f123e7ef957a90e
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/wardrobe-cherry-white-pajama-ref.jpg
+    sha256: 392461507671d5b4f03be0baae874965191558395ca8b12c57c68c9cb0bf2b03
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh030-frame-v3.png
+    sha256: bbe4669f59ffb66821b9561da8807e8e9a7c5f0434b1b994b15dfd2c0e61a4ff
+  frame_status: approved
+  flow_image_asset_id: f7437bf3-8b28-499e-bb69-d70aa0092515
+  takes:
+    - take_id: take001
+      clip_id: 0501a626-4d56-4139-932b-b384654af696
+      status: accepted_editorial
+      file:
+        path: generated/sh030-take001.mp4
+        sha256: e32b1c88f6923c2b528fdb598460138d70819c91e5ff8e891aa3eb3c46cfc3f3
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. First frame aHash 3/256 vs approved v3 frame. Whisper base: 10/10 words exact, speech 1.42-4.80s, onset 1.42s. Female voice median F0 267Hz. Mean -18.3 dB, max 0.0 dB. Contact sheet 1fps: arms crossed, mouth moves with line, same pajama/room. DUB 06/12 15:36 (Colab ep023-dub, VieNeu v3 Turbo, ThaoMyVeo): take thaomy-sh030-t1.0.wav (speech 3.37s, F0 240Hz), onset 1.50s, placed 1.49-4.90s, 0 atempo, native muted entirely. File generated/sh030-take001-dubbed.mp4 (sha dd54bbca...). QC: corr(final,mix)=1.0000, per-channel L/R 1.0, silence 0.0, Whisper base 10/10 words exact. RE-DUB v2 06/12 22:18 (lip-sync word-by-word, Richard 22:11: clone v1 nhanh hon mieng 0.3-0.5s giua cau; khong take don nao khop — max rel err t0.6 0.78s, t0.8 0.56s, t1.0 0.52s): 3 doan — A t1.0 Khong, dat 1.48-2.19s; B t1.0 chi..dau atempo 0.8696 (x1.15, cap) dat 2.56-4.09s; C t0.6 ma..giau. dat 3.94-4.97s. Cuts tai energy minima (cut1 0.81s silence, cut2 2.14s env 0.064, cut3 1.82s env 0.072). File dubbed moi sha 8207a0ac... (v1 backup: edit/dub-qc-ep023/sh030-dubbed-v1-backup.mp4, sha dd54bbca...). QC v2: corr(final,mix)=1.0000, per-channel L/R 1.0, silence 0.0, ch_diff 0.000445; Whisper base 10/10, per-word err vs native max 0.12s (Khong, -0.16 la smear artifact, onset that 1.50s); F0 median 235Hz. RE-DUB v3 06/12 22:35 (Richard 22:23: v2 van chua khop, lech o GIUA CAU; chan doan: doan giua v2 bi keo cham atempo 1.15x lam am tiet dai hon mieng 15%): KHONG dung atempo — ghep 4 doan toc do tu nhien tu take cu: A t1.0 Khong, dat 1.48-2.19s; B1 t1.0 chi co lam dat 2.63-3.29s; B2 t1.0 gi sai dau dat 3.37-4.04s (cut_mid 1.47s env 0.0685, dau cat ngan 0.20s); C t0.6 ma..giau. dat 3.94-4.97s. Cuts tai energy minima (cut1 0.81s silence, cut_mid 1.47s env 0.0685, cut2 2.14s env 0.0637, cut3 1.82s env 0.0716). File dubbed moi sha 38cad13d... (v2 backup: edit/dub-qc-ep023/sh030-dubbed-v2-backup.mp4, sha 8207a0ac...). QC v3: corr(final,mix)=1.0000, per-channel L/R 1.0, silence 0.0, ch_diff 0.000137; Whisper base 10/10, per-word err vs native max 0.08s (Khong, -0.18 do la smear artifact, onset that 1.50s); F0 median 229Hz. KHONG gen take clone moi tren Colab cho v3 (chi dung take cu, cat/sap xep, khong stretch).'
+- shot_id: sh040
+  approved_for_generation: true
+  dialogue: 'Bà ơi! [Báo — native tắt hẳn, lồng clone BaoClone ở hậu kỳ]'
+  image_prompt:
+    path: input/prompts/sh040-image.txt
+    sha256: 0225381931f2f4c64c45d0beea8063d3193727f40b68a38d9a939bd828d0dfd7
+  motion_prompt:
+    path: input/prompts/sh040-motion.txt
+    sha256: 9a82eec1667c52311f7c0d1c94f0881cd91f5ff76b25af07e0d70ceb9be12479
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh040-frame-v1.png
+    sha256: f586a0d320040ff3acc0170cd3e53e9f9676b696bf1d2c68082e98822063d878
+  frame_status: approved
+  flow_image_asset_id: 16a1f734-066b-49b4-b010-d2a022adc9b6
+  takes:
+    - take_id: take001
+      clip_id: 7f638346-c7d2-48c3-ac5a-383db2ea70dd
+      status: accepted_editorial
+      file:
+        path: generated/sh040-take001.mp4
+        sha256: bb85bfaba8967bd8e560a93c82dae43d6f762c6cd32b5b5a23e0a5f35e67e920
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. First frame aHash 2/256 vs approved frame. Whisper base: 2/2 words "Bà ơi!", speech 3.56-5.36s (onset 3.56s — late, head-turn first; master cut ~3.4-5.7s). Mean -19.8 dB, max 0.0 dB. Contact sheet 1fps: Golden turns head to door, mouth opens wide t~5-6s. Native will be muted + clone BaoClone dub in post. DUB 06/12 15:36 (Colab ep023-dub, VieNeu v3 Turbo, BaoClone): take bao-sh040-t0.6.wav (speech 0.41s, F0 186Hz), onset 4.55s, placed 4.54-4.99s, 0 atempo, native muted entirely. File generated/sh040-take001-dubbed.mp4 (sha a862d548...). QC: corr(final,mix)=1.0000, per-channel L/R 1.0, silence 0.0, Whisper base 2/2 words exact.'
+- shot_id: sh050
+  approved_for_generation: true
+  dialogue: 'Đây, bánh đây! [My — giữ tiếng gốc nếu nữ miền Bắc, còn lại lồng clone ThaoMy]'
+  image_prompt:
+    path: input/prompts/sh050-image.txt
+    sha256: 1e635100c23c3a04f8df5c8f0f03cdb431478a0d973dde22b4f12397d8d11664
+  motion_prompt:
+    path: input/prompts/sh050-motion.txt
+    sha256: 4c5ad873634bf08b8d0e803bafc3276d128d43dc1f20fb61190792dc69798b86
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/wardrobe-cherry-white-pajama-ref.jpg
+    sha256: 392461507671d5b4f03be0baae874965191558395ca8b12c57c68c9cb0bf2b03
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh050-frame-v3.png
+    sha256: fd98f9afce48d779ebc622e700feb01b42f4ee3d34cc9c466a0450ac140db3bd
+  frame_status: approved
+  flow_image_asset_id: 7b76d7ae-3d83-4b24-ab56-d835dfca7d10
+  takes:
+    - take_id: take001
+      clip_id: ec9e93b3-cccb-41d6-9c62-4814d1350d1a
+      status: rejected_editorial
+      file:
+        path: generated/sh050-take001.mp4
+        sha256: 3cef46d1c6ae409628931c556cd86899d6077cbeca7cd05ce05f7036fcc0b06b
+      note: 'REJECTED — wrong frame: aHash first-frame 129/256 vs approved v3; clip generated from REJECTED v2 frame (treat pinched between fingers, sitting on sofa arm) instead of v3 (treat in open palm). Face is the rejected v2 face. File kept on disk for reference; re-gen as take002 from correct v3 asset 7b76d7ae (task e3541f18, running).'
+    - take_id: take002
+      clip_id: 6823b08f-2c01-4ddf-9412-f02470de8cbd
+      status: accepted_editorial
+      file:
+        path: generated/sh050-take002.mp4
+        sha256: 61368a011964e0e3dbc39f56538d7d014e079734d71dc18a6da57d9621ca50cb
+      note: 'Re-gen from correct v3 frame (asset 7b76d7ae verified in edit-page URL). Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280, 24fps. First frame aHash 3/256 vs approved v3 frame. Whisper base: 3/3 words "Đây, bánh đây!", speech 0.00-2.20s, onset ~0.9s. Female voice median F0 258Hz. Mean -24.0 dB, max -3.7 dB. Contact sheet 1fps: treat in open palm throughout, mouth moves t~1-2s, smiling. DUB 06/12 15:36 (Colab ep023-dub, VieNeu v3 Turbo, ThaoMyVeo): take thaomy-sh050-t0.6.wav (speech 1.32s, F0 251Hz), onset 0.90s, placed 0.89-2.25s, 0 atempo, native muted entirely. File generated/sh050-take002-dubbed.mp4 (sha 88b5f2e0...). QC: corr(final,mix)=1.0000, per-channel L/R 1.0, silence 0.0, Whisper base 3/3 words exact.'

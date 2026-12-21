@@ -17,3 +17,20 @@ runs/*/
 05_episodes/**/input/references/source-reel-*.mp4
 05_episodes/**/delivery/*.mp4
 05_episodes/**/generated/**/*.mp4
+
+# Trung gian hậu kỳ không backup trong git (bổ sung 21/12/2026 khi đánh số lại + push):
+05_episodes/**/edit/**/*.mp4
+05_episodes/**/edit/**/*.wav
+05_episodes/**/edit/build*/
+05_episodes/**/edit/qc*/
+05_episodes/**/edit/remotion/
+05_episodes/**/edit/dub-qc*/
+05_episodes/**/generated/**/*.wav
+*.log
+
+# Dọn mạnh tay repo 2026-12-21: bỏ media nặng trong 05_episodes/ khỏi Git (vẫn giữ local trên máy).
+# Master nhân vật/bối cảnh/brand/sản phẩm vẫn track ở 01_brand, 02_characters, 03_locations, 04_products.
+05_episodes/**/*.mp4
+05_episodes/**/*.png
+05_episodes/**/*.mp3
+05_episodes/**/*.wav

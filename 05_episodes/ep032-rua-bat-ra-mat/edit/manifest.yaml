@@ -1,10 +1,49 @@
 schema_version: 2
 episode_id: ep032
 revision: 5
-locked_duration_seconds: null
+locked_duration_seconds: 39.7
 planned_source_duration_seconds: 56
-selected_takes: []
-build_commands: []
+selected_takes:
+  - shot_id: sh010
+    take_id: take001
+    file: generated/sh010/sh010-take001-dubbed.mp4
+    voice: clone
+    trim: [0.00, 5.40]
+  - shot_id: sh020
+    take_id: take001
+    file: generated/sh020/sh020-take001.mp4
+    voice: native
+    trim: [0.45, 4.75]
+  - shot_id: sh030
+    take_id: take001
+    file: generated/sh030/sh030-take001.mp4
+    voice: native
+    trim: [0.10, 5.00]
+  - shot_id: sh040
+    take_id: take001
+    file: generated/sh040/sh040-take001.mp4
+    voice: native
+    trim: [0.00, 5.30]
+  - shot_id: sh050
+    take_id: take002
+    file: generated/sh050/sh050-take002.mp4
+    voice: native
+    trim: [0.25, 6.45]
+  - shot_id: sh060
+    take_id: take001
+    file: generated/sh060/sh060-take001.mp4
+    voice: native
+    trim: [0.40, 6.30]
+  - shot_id: sh070
+    take_id: take001
+    file: generated/sh070/sh070-take001.mp4
+    voice: native
+    trim: [0.00, 5.00]
+build_commands:
+  - "python3 -u edit/build_ep032_master_v1.py"
+  - "python3 edit/build_captions_v1.py && python3 edit/make_title.py"
+  - "remotion render Boxed 5 chunk <=287 frames concurrency 1 muted crf18"
+  - "python3 -u edit/build_final_v1.py"
 audio_plan:
   mute_veo_native: false
   engine: Colab-TTS-clone
@@ -14,16 +53,26 @@ audio_plan:
     Thảo My (sh010, sh030, sh050, sh060, sh070): giữ tiếng gốc Veo khi đúng giọng nữ miền Bắc tự nhiên; lệch giọng thì tắt tiếng gốc và lồng clone ThaoMy.
     Khôi (sh020, sh040): giữ tiếng gốc Veo giọng nam miền Bắc tự nhiên. Báo không thoại.
   note: >-
-    1080x1920/30fps, trim gọn mỗi clip ~4,5-6s để tổng master ~37-40s nhịp nhanh; crop sạch dấu sao AI/chữ Veo,
-    title pill vàng #FFD400 "Ra mắt rửa 4 mâm" 2s đầu + bìa, BasicCaptions boxed chữ thường + số,
-    hộp câu hỏi kết ~2,5s cuối trên frame đóng băng sh070 + xuất .srt rời, 1 SFX Freesound tại sh060.
+    Master v1 39.70s 1080x1920/30fps. Crop đều 582x1036@x69 từ 720p
+    (đáy 1036 trên sparkle sh060 y1112 + watermark Veo), lanczos upscale,
+    concat FILTER, không vá patch. Title pill vàng #FFD400 "Ra mắt rửa 4 mâm"
+    font 92px (132px tràn khung) pill y172-315 hiện 2s đầu + bìa t=1.0.
+    Boxed 3 từ/trang chữ thường + số sh010-sh060, sh070 chỉ hộp câu hỏi
+    freeze 2.7s cuối. Thẻ hóa đơn 250.000đ sh030 từ clip 2.6s + sh040
+    từ +0.3s. Laugh Track 1 burst 31.39-31.94s sau twist sh060.
+    Loudnorm -15.51 LUFS TP -2.50. SRT delivery/ep032-master-v1.srt.
   lip_sync_qc: not_run
   sfx:
-    file: null
-    source: null
-    license: null
-    placement: at the sh060 twist reaction
+    file: "~/workspace/laugh-sfx/final/laugh-track-1-ccby.mp3"
+    source: "Freesound 395410 LittleRainySeasons"
+    license: "CC BY"
+    placement: "burst slice 0.30-0.85s at master 31.39-31.94s, after sh060 twist line"
 transition_plan: hard_cuts_only
 qc:
-  status: not_run
-  report_file: null
+  status: passed_v1
+  report_file: edit/qc-v1/
+master:
+  file: delivery/ep032-master-v1.mp4
+  sha256: 453cddc61d4294c5e66a83226820c188a182ca54d2473e70b62ae49d3e1ee0e4
+  cover: delivery/ep032-cover-v1.png
+  srt: delivery/ep032-master-v1.srt
