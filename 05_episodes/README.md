@@ -56,7 +56,7 @@ ep001 rev3 dùng mặt mới/body v003, chưa gen frame/clip mới; ID take rev2
 | ep013-chi-biet-de-thuong | Anh Nam | "Ồ... thì... phối kiểu... dễ thương." | Chỉ biết khen "dễ thương" |
 | ep014-day-doi | Anh "Dạy Đời" | "Em không cần thầy giáo" | Mansplaining |
 | ep015-lo-het | Anh "Lo Hết" — **ĐÃ BỎ 07/12/2026** | Giữ hồ sơ lịch sử, không sản xuất | Richard chốt trong chat |
-| ep042-gym | Anh Gym | "Em là người yêu hay là client?" | Gym bro date |
+| ep039-gym | Anh Gym | "Em là người yêu hay là client?" | Gym bro date |
 
 ## Cập nhật số tập 05/12/2026
 
@@ -180,3 +180,18 @@ Theo chốt của Richard ngày 14/12/2026: (1) xóa các bản kịch bản cũ
 | [ep043-cuop-dep-trai](./ep043-cuop-dep-trai/script.md) | Cướp Đẹp Trai (`r03`, `aff-0003`) | Sitcom 6 shot (mở 2s + hộp câu hỏi kết 3s cuối) | `draft` (đã đủ 12 prompt; 6 frame v1 chờ sửa continuity/duyệt) | Giữ nguyên |
 
 Ánh xạ đổi tên folder ngày 14/12: `../00_docs/rename-ep032-036-2026-12-14.json`.
+
+## Cập nhật số tập 21/12/2026
+
+Theo lệnh Richard, đánh số lại theo thứ tự lên sóng (ep043 lên 20/12 trước ep037 slot 22/12):
+
+| Cũ | Mới | Ghi chú |
+| --- | --- | --- |
+| ep043-cuop-dep-trai | ep037-cuop-dep-trai | Đã lên sóng 19:00 20/12/2026 |
+| ep037-nguoi-mot-tay | ep038-nguoi-mot-tay | Đang sản xuất, slot 19:00 22/12/2026 |
+| ep042-gym | ep039-gym | on_hold |
+| ep029-chon-tinh-yeu | archive-ep029-chon-tinh-yeu | Trùng số cũ, lưu trữ |
+| ep030-di-dao | archive-ep030-di-dao | Trùng số cũ, lưu trữ |
+| ep031-cuop-dep-trai | archive-ep031-cuop-dep-trai | Bản cũ của Cướp Đẹp Trai, lưu trữ |
+
+Các mục cập nhật số tập phía trên là lịch sử, giữ nguyên.
