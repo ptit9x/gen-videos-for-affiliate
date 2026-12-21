@@ -1,4 +1,4 @@
-# Work log — ep043-cuop-dep-trai
+# Work log — ep041-cuop-dep-trai
 
 ## 2026-11-25 20:27 — Richard gửi link Facebook, "update kịch bản ... thêm kịch bản này"
 
@@ -106,3 +106,13 @@ Richard DUYỆT r04 trong chat 17/12/2026 ("duyệt"). Kịch bản chốt, chuy
 ## 17/12/2026 — R05: nâng độ "bậy" thoại theo lệnh Richard
 
 Richard chốt hướng content bậy/gây tranh cãi hơn ("có" trong chat 17/12, sau khi duyệt r04). Thay đổi: xem script.md revision note của r05 (ep036: sh060 mỉa xoáy ngược 'người một nhà'; ep037: sh040 đỉnh ghen vô lý đòi 'gặp phụ huynh'; ep043: CHỐT twist phũ sh060 đã ghi sẵn từ r03 — 22 từ, ngoại lệ có kiểm; frame sh060 v1 chìa tay trống không còn khớp, buộc dựng lại Nano Banana kèm đợt sửa continuity). episode.yaml + manifest lên rev 5; prompt sh040/sh060-motion tương ứng cập nhật + SHA-256. editorial_status giữ script_approved.
+
+## 2026-12-21 — Đổi số ep043 → ep039 (đánh số lại toàn dãy)
+
+- Pull origin/main (ac06dd5) đã cập nhật; dồn dãy liền số: ep042→ep038, ep043→ep039, ep044→ep040 … ep049→ep045. Mapping: `00_docs/renumber-ep044-2026-12-21.json`.
+- Kịch bản r05 đã duyệt 17/12 giữ nguyên nội dung, chỉ cập nhật tham chiếu số tập; frame, prompt, log lịch sử giữ nguyên số cũ.
+
+## 2026-12-21 — Đổi số ep039 → ep041 (dịch +2 nhường slot cho 2 kịch bản mới)
+
+- Richard yêu cầu 2 kịch bản mới (Thức Khuya, Trà Sữa) nhận ep038/ep039, các tập sau lùi lại: ep038→ep040, ep039→ep041 … ep045→ep047. Mapping: `00_docs/renumber-ep038-2026-12-21.json`.
+- Kịch bản r05 đã duyệt 17/12 giữ nguyên nội dung, chỉ cập nhật tham chiếu số tập; frame, prompt, log lịch sử giữ nguyên số cũ. Lỗi continuity frame v1 + frame sh060 phải dựng lại vẫn chờ Richard quyết như cũ.

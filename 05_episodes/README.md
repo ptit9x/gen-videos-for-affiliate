@@ -56,7 +56,7 @@ ep001 rev3 dùng mặt mới/body v003, chưa gen frame/clip mới; ID take rev2
 | ep013-chi-biet-de-thuong | Anh Nam | "Ồ... thì... phối kiểu... dễ thương." | Chỉ biết khen "dễ thương" |
 | ep014-day-doi | Anh "Dạy Đời" | "Em không cần thầy giáo" | Mansplaining |
 | ep015-lo-het | Anh "Lo Hết" — **ĐÃ BỎ 07/12/2026** | Giữ hồ sơ lịch sử, không sản xuất | Richard chốt trong chat |
-| ep042-gym | Anh Gym | "Em là người yêu hay là client?" | Gym bro date |
+| ep040-gym | Anh Gym | "Em là người yêu hay là client?" | Gym bro date |
 
 ## Cập nhật số tập 05/12/2026
 
@@ -107,9 +107,9 @@ Richard yêu cầu gán số cho loạt Báo và lùi các tập với các anh 
 | [ep034-doi-vai](./ep034-doi-vai/script.md) | Đổi Vai | Nháp chờ duyệt |
 | [ep035-chi-noi-khong-lam](./ep035-chi-noi-khong-lam/script.md) | Trước là ep025-chi-noi-khong-lam | Giữ trạng thái duyệt hiện có |
 | [ep037-nguoi-mot-tay](./ep037-nguoi-mot-tay/script.md) | Trước là ep027-nguoi-mot-tay | Giữ trạng thái duyệt hiện có |
-| [ep043-cuop-dep-trai](./ep043-cuop-dep-trai/script.md) | Trước là ep033-cuop-dep-trai | Giữ trạng thái duyệt hiện có |
+| [ep041-cuop-dep-trai](./ep041-cuop-dep-trai/script.md) | Trước là ep033-cuop-dep-trai | Giữ trạng thái duyệt hiện có |
 | [ep036-ngu-khong-ngay](./ep036-ngu-khong-ngay/script.md) | Trước là ep026-ngu-khong-ngay | Giữ trạng thái duyệt hiện có |
-| [ep042-gym](./ep042-gym/script.md) | Trước là ep032-gym | Giữ trạng thái duyệt hiện có |
+| [ep040-gym](./ep040-gym/script.md) | Trước là ep032-gym | Giữ trạng thái duyệt hiện có |
 
 Giữ khoảng trống số cũ giữa các tập lùi; không khôi phục tập đã xóa. Ánh xạ và hash trước đổi số: `00_docs/renumber-bao-2026-12-05.json`. Tên project/asset Flow thực tế giữ nguyên.
 
@@ -136,8 +136,8 @@ Richard xóa ep028-tan-lam (Tan Làm, r03 cùng ngày chưa duyệt) sau đó c�
 | [ep034-chi-noi-khong-lam](./ep034-chi-noi-khong-lam/script.md) | Chỉ Nói Không Làm | Giữ trạng thái script_approved | ep035 |
 | [ep035-ngu-khong-ngay](./ep035-ngu-khong-ngay/script.md) | Ngủ Không Ngáy | Giữ trạng thái duyệt hiện có | ep036 |
 | [ep036-nguoi-mot-tay](./ep036-nguoi-mot-tay/script.md) | Người Một Tay | Giữ trạng thái duyệt hiện có | ep037 |
-| [ep041-gym](./ep041-gym/script.md) | Gym | Giữ hồ sơ hiện có | ep042 |
-| [ep042-cuop-dep-trai](./ep042-cuop-dep-trai/script.md) | Cướp Đẹp Trai | Giữ hồ sơ/frames hiện có | ep043 |
+| [ep043-gym](./ep043-gym/script.md) | Gym | Giữ hồ sơ hiện có | ep040 |
+| [ep040-cuop-dep-trai](./ep040-cuop-dep-trai/script.md) | Cướp Đẹp Trai | Giữ hồ sơ/frames hiện có | ep041 |
 
 ep028-tan-lam (Tan Làm) đã xóa toàn bộ thư mục; r01–r03 vẫn tra cứu được trong git lịch sử. Log lịch sử các mục đổi số cũ giữ nguyên. Ánh xạ chi tiết: `../00_docs/renumber-ep028-2026-12-09.json`. Tên project/asset Flow thực tế giữ nguyên.
 
@@ -159,14 +159,14 @@ ep028-tan-lam (Tan Làm) đã xóa toàn bộ thư mục; r01–r03 vẫn tra c�
 | [ep035-chi-noi-khong-lam](./ep035-chi-noi-khong-lam/script.md) | Chỉ Nói Không Làm | Giữ trạng thái script_approved | ep034-chi-noi-khong-lam |
 | [ep036-ngu-khong-ngay](./ep036-ngu-khong-ngay/script.md) | Ngủ Không Ngáy | Giữ trạng thái duyệt hiện có | ep035-ngu-khong-ngay |
 | [ep037-nguoi-mot-tay](./ep037-nguoi-mot-tay/script.md) | Người Một Tay | Giữ trạng thái duyệt hiện có | ep036-nguoi-mot-tay |
-| [ep042-gym](./ep042-gym/script.md) | Gym | Giữ hồ sơ hiện có | ep041-gym |
-| [ep043-cuop-dep-trai](./ep043-cuop-dep-trai/script.md) | Cướp Đẹp Trai | Giữ hồ sơ/frames hiện có | ep042-cuop-dep-trai |
+| [ep040-gym](./ep040-gym/script.md) | Gym | Giữ hồ sơ hiện có | ep043-gym |
+| [ep041-cuop-dep-trai](./ep041-cuop-dep-trai/script.md) | Cướp Đẹp Trai | Giữ hồ sơ/frames hiện có | ep040-cuop-dep-trai |
 
 Ánh xạ chi tiết: `../00_docs/renumber-ep028-2026-12-11.json`. Tên project/asset Flow thực tế và log lịch sử giữ nguyên.
 
 ## Nâng cấp mở đầu 2 giây, câu hỏi kết 2 vế & thay 4 tập Hybrid dẫn chuyện — 14/12/2026
 
-Theo chốt của Richard ngày 14/12/2026: (1) xóa các bản kịch bản cũ trong `prep/`; (2) thay 4 tập `ep032`, `ep033`, `ep034`, `ep036` bằng 4 kịch bản Hybrid 7 shot — Thảo My (đồng phục váy SANJOLI đen `ep031` v2) dẫn chuyện đan xen 2 phân cảnh nhân vật nam trong `02_characters/` nói trực tiếp rồi cắt về My nhếch mép cười phản đòn; (3) làm lại mở đầu 2 giây đầu + câu hỏi kết cụ thể hai vế kiểu bài ảnh nhiều comment cho toàn bộ dải `ep032`–`ep043`:
+Theo chốt của Richard ngày 14/12/2026: (1) xóa các bản kịch bản cũ trong `prep/`; (2) thay 4 tập `ep032`, `ep033`, `ep034`, `ep036` bằng 4 kịch bản Hybrid 7 shot — Thảo My (đồng phục váy SANJOLI đen `ep031` v2) dẫn chuyện đan xen 2 phân cảnh nhân vật nam trong `02_characters/` nói trực tiếp rồi cắt về My nhếch mép cười phản đòn; (3) làm lại mở đầu 2 giây đầu + câu hỏi kết cụ thể hai vế kiểu bài ảnh nhiều comment cho toàn bộ dải `ep032`–`ep041`:
 
 | Tập | Chủ đề hiện hành | Format & Nhân vật | Trạng thái | Trước lần đổi tên 14/12 |
 |---|---|---|---|---|
@@ -176,7 +176,26 @@ Theo chốt của Richard ngày 14/12/2026: (1) xóa các bản kịch bản cũ
 | [ep035-chi-noi-khong-lam](./ep035-chi-noi-khong-lam/script.md) | Chỉ Nói Không Làm (`r03`, `aff-0002`) | Sitcom 6 shot (mở 2s + câu hỏi kết `sh060`) | `script_approved` (chờ dựng frame công viên) | Giữ nguyên |
 | [ep036-thuong-tet-hai-tram](./ep036-thuong-tet-hai-tram/script.md) | Thưởng Tết Hai Trăm Nghìn (`r03`) | Hybrid 7 shot: My váy đen `ep031` + 2 cảnh **Phúc** (`02_characters/phuc`) | `ready_for_muse` — đã duyệt 14/12 | `ep036-ngu-khong-ngay` |
 | [ep037-nguoi-mot-tay](./ep037-nguoi-mot-tay/script.md) | Người Một Tay (`r03`) | Sitcom 6 shot (mở 2s + câu hỏi kết `sh060`) | `draft` (đã đủ 12 prompt + vá ref Thảo) | Giữ nguyên |
-| [ep042-gym](./ep042-gym/script.md) | Gym (`r04`) | Sitcom 5 shot (mở 2s + câu hỏi kết `sh050`) | `draft` (đã đủ 10 prompt + đồng bộ ref) | Giữ nguyên |
-| [ep043-cuop-dep-trai](./ep043-cuop-dep-trai/script.md) | Cướp Đẹp Trai (`r03`, `aff-0003`) | Sitcom 6 shot (mở 2s + hộp câu hỏi kết 3s cuối) | `draft` (đã đủ 12 prompt; 6 frame v1 chờ sửa continuity/duyệt) | Giữ nguyên |
+| [ep040-gym](./ep040-gym/script.md) | Gym (`r04`) | Sitcom 5 shot (mở 2s + câu hỏi kết `sh050`) | `draft` (đã đủ 10 prompt + đồng bộ ref) | Giữ nguyên |
+| [ep041-cuop-dep-trai](./ep041-cuop-dep-trai/script.md) | Cướp Đẹp Trai (`r03`, `aff-0003`) | Sitcom 6 shot (mở 2s + hộp câu hỏi kết 3s cuối) | `draft` (đã đủ 12 prompt; 6 frame v1 chờ sửa continuity/duyệt) | Giữ nguyên |
 
 Ánh xạ đổi tên folder ngày 14/12: `../00_docs/rename-ep032-036-2026-12-14.json`.
+
+## Cập nhật số tập 21/12/2026
+
+Richard yêu cầu 2 kịch bản mới (sóng chủ đề sức khỏe/lối sống người trẻ) nhận **ep038, ep039** ưu tiên sản xuất; toàn bộ dãy ep038–ep045 cũ dịch +2. Các mục lịch sử ghi số cũ giữ nguyên; số vận hành hiện tại:
+
+| Tập | Tên | Trạng thái tại lần cập nhật | Trước lần đổi 21/12 |
+|---|---|---|---|
+| [ep038-ky-luc-thuc-khuya](./ep038-ky-luc-thuc-khuya/script.md) | Kỷ Lục Thức Khuya | `r01` ĐÃ DUYỆT 21/12; dùng lại frame cũ (My nói chính) | Mới tạo |
+| [ep039-tra-sua-350k-nuoc-loc](./ep039-tra-sua-350k-nuoc-loc/script.md) | Trà Sữa 350k, Nước Lọc 2k | `r01` ĐÃ DUYỆT 21/12; dùng lại frame cũ (My nói chính) | Mới tạo |
+| [ep040-gym](./ep040-gym/script.md) | Gym | Giữ trạng thái duyệt hiện có | ep038-gym |
+| [ep041-cuop-dep-trai](./ep041-cuop-dep-trai/script.md) | Cướp Đẹp Trai | Giữ trạng thái duyệt hiện có | ep039-cuop-dep-trai |
+| [ep042-bao-cham-nguoi-yeu-cu](./ep042-bao-cham-nguoi-yeu-cu/script.md) | Báo Chấm Người Yêu Cũ (`r02`) | Nháp đẩy twist gây tranh cãi 21/12 | ep040-bao-cham-nguoi-yeu-cu |
+| [ep043-giay-vay-cong-chung](./ep043-giay-vay-cong-chung/script.md) | Giấy Vay Công Chứng (`r02`) | Nháp đẩy twist gây tranh cãi 21/12 | ep041-giay-vay-cong-chung |
+| [ep044-vay-500k-dam-cuoi-ex](./ep044-vay-500k-dam-cuoi-ex/script.md) | Váy 500k Đi Đám Cưới Ex (`r02`) | Nháp đẩy twist gây tranh cãi 21/12 | ep042-vay-500k-dam-cuoi-ex |
+| [ep045-ban-than-khi-chong](./ep045-ban-than-khi-chong/script.md) | Bạn Thân Kể Xấu Chồng Sắp Cưới (`r02`) | Nháp đẩy twist gây tranh cãi 21/12 | ep043-ban-than-khi-chong |
+| [ep046-no-may-giat-89k](./ep046-no-may-giat-89k/script.md) | Mượn Máy Giặt Đòi 89 Nghìn (`r02`) | Nháp đẩy twist gây tranh cãi 21/12 | ep044-no-may-giat-89k |
+| [ep047-tang-lai-thuong-200k](./ep047-tang-lai-thuong-200k/script.md) | Tặng Lại Thưởng Tết 200 Nghìn (`r02`) | Nháp đẩy twist gây tranh cãi 21/12; phụ thuộc ep036 lên sóng trước | ep045-tang-lai-thuong-200k |
+
+Chi tiết: [bảng đổi số](../00_docs/renumber-ep038-2026-12-21.json) và [bảng đổi số đợt 1 cùng ngày](../00_docs/renumber-ep044-2026-12-21.json) (đợt đó dồn ep042–ep049 xuống ep038–ep045 trước khi dịch +2).

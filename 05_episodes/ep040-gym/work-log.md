@@ -1,4 +1,4 @@
-# Work log — ep042-gym
+# Work log — ep040-gym
 
 ## 2026-11-18 — Draft Gym r02, chưa duyệt
 
@@ -61,3 +61,13 @@ Lưu bản `r03` vào `prep/before-r04/`. Theo lệnh Richard 14/12: (1) đẩy 
 ## 17/12/2026 — R05: sửa thoại sh040 cho khớp bối cảnh
 
 Review kịch bản 17/12 phát hiện sh040 "chuyển tiền buổi tập" hụt logic (kịch bản chưa thiết lập buổi tập trả tiền). Theo lệnh Richard "sửa thoại cho hợp lý": đổi thoại sh040 thành "Thôi anh ăn ức gà một mình đi, em gọi thêm bát phở rồi tính tiền cả bàn!" (17 từ), hành động đổi thành giơ tay gọi phục vụ; cập nhật `script.md`, `episode.yaml` (revision 5, r05), `edit/manifest.yaml` (revision 5), prompt `sh040-image.txt` + `sh040-motion.txt` và SHA-256 tương ứng. Chưa gen, chưa duyệt frame.
+
+## 2026-12-21 — Đổi số ep042 → ep038 (đánh số lại toàn dãy)
+
+- Pull origin/main (ac06dd5) đã cập nhật; dồn dãy liền số: ep042→ep038, ep043→ep039, ep044→ep040 … ep049→ep045. Mapping: `00_docs/renumber-ep044-2026-12-21.json`.
+- Chỉ đổi tên thư mục + tham chiếu hồ sơ (script, episode.yaml, wardrobe, manifest); frame, prompt, log lịch sử giữ nguyên số cũ.
+
+## 2026-12-21 — Đổi số ep038 → ep040 (dịch +2 nhường slot cho 2 kịch bản mới)
+
+- Richard yêu cầu 2 kịch bản mới (Thức Khuya, Trà Sữa) nhận ep038/ep039, các tập sau lùi lại: ep038→ep040, ep039→ep041 … ep045→ep047. Mapping: `00_docs/renumber-ep038-2026-12-21.json`.
+- Kịch bản r05 đã duyệt giữ nguyên nội dung, chỉ cập nhật tham chiếu số tập; frame, prompt, log lịch sử giữ nguyên số cũ.

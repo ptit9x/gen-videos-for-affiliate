@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-21",
+  "reason": "Đánh số lại toàn dãy sau pull origin/main (ac06dd5): dồn liền số, lấp khoảng trống ep038–ep041, ep042–ep049 dịch xuống 4 số",
+  "mapping": {
+    "ep042-gym": "ep038-gym",
+    "ep043-cuop-dep-trai": "ep039-cuop-dep-trai",
+    "ep044-bao-cham-nguoi-yeu-cu": "ep040-bao-cham-nguoi-yeu-cu",
+    "ep045-giay-vay-cong-chung": "ep041-giay-vay-cong-chung",
+    "ep046-vay-500k-dam-cuoi-ex": "ep042-vay-500k-dam-cuoi-ex",
+    "ep047-ban-than-khi-chong": "ep043-ban-than-khi-chong",
+    "ep048-no-may-giat-89k": "ep044-no-may-giat-89k",
+    "ep049-tang-lai-thuong-200k": "ep045-tang-lai-thuong-200k"
+  },
+  "in_folder_updates": "script.md, episode.yaml, wardrobe.md, edit/manifest.yaml; work-log.md chỉ header + log mới; frame, prompt, log lịch sử giữ nguyên",
+  "external_updates": "05_episodes/README.md, 00_docs/production-tracker.csv, 00_docs/flow-frame-locations.csv, 02_characters/tuan/README.md, 03_locations/README.md, 03_locations/wedding-hall/README.md, 03_locations/wedding-hall/muse-handoff.md",
+  "unaffected": "publications.csv, ep000–ep037, file renumber-*.json cũ, tên project/asset Flow thực tế"
+}

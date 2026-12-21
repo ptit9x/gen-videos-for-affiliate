@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-21",
+  "reason": "Richard yêu cầu 2 kịch bản mới (Kỷ Lục Thức Khuya, Trà Sữa 350k) nhận ep038/ep039 ưu tiên sản xuất, toàn bộ dãy ep038–ep045 cũ dịch +2",
+  "mapping": {
+    "ep038-gym": "ep040-gym",
+    "ep039-cuop-dep-trai": "ep041-cuop-dep-trai",
+    "ep040-bao-cham-nguoi-yeu-cu": "ep042-bao-cham-nguoi-yeu-cu",
+    "ep041-giay-vay-cong-chung": "ep043-giay-vay-cong-chung",
+    "ep042-vay-500k-dam-cuoi-ex": "ep044-vay-500k-dam-cuoi-ex",
+    "ep043-ban-than-khi-chong": "ep045-ban-than-khi-chong",
+    "ep044-no-may-giat-89k": "ep046-no-may-giat-89k",
+    "ep045-tang-lai-thuong-200k": "ep047-tang-lai-thuong-200k",
+    "ep046-ky-luc-thuc-khuya (mới, hôm trước)": "ep038-ky-luc-thuc-khuya",
+    "(kịch bản mới Trà Sữa)": "ep039-tra-sua-350k-nuoc-loc"
+  },
+  "in_folder_updates": "script.md, episode.yaml, wardrobe.md, edit/manifest.yaml; work-log.md chỉ header + log mới; frame, prompt, log lịch sử giữ nguyên",
+  "external_updates": "05_episodes/README.md, 00_docs/production-tracker.csv, 00_docs/flow-frame-locations.csv, 02_characters/tuan/README.md, 03_locations/README.md, 03_locations/wedding-hall/README.md, 03_locations/wedding-hall/muse-handoff.md",
+  "unaffected": "publications.csv, ep000–ep037, file renumber-*.json cũ (bản ghi lịch sử), tên project/asset Flow thực tế"
+}

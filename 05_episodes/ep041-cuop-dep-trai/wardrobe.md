@@ -1,4 +1,4 @@
-# ep043 — Cướp Đẹp Trai — Wardrobe
+# ep041 — Cướp Đẹp Trai — Wardrobe
 
 Trạng thái: kịch bản ĐÃ DUYỆT 25/11, cướp CHỐT POV không mặt. Trang phục My + đạo cụ lấy theo đề xuất trong draft đã duyệt — đổi được trước khi làm frame nếu Richard nói.
 

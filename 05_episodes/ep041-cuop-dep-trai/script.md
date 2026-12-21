@@ -1,4 +1,4 @@
-# ep043 — Cướp Đẹp Trai
+# ep041 — Cướp Đẹp Trai
 
 Bản sửa `r05` ngày 17/12/2026 (**Richard "có" 17/12 — chốt hướng content bậy/gây tranh cãi hơn: CHỐT twist phũ cho `sh060`**, dùng phương án đã ghi sẵn từ r03): *"Cao mét tám mà đi giật túi lẻ thảo nào ế, cầm hai chục ăn sáng rồi đi xin việc đi anh!"* (22 từ, 2 mệnh đề — ngoại lệ có kiểm so với mốc ≤15 từ của tập, Richard chọn khi nâng r05; nếu muốn gọn có thể cắt đuôi "đi anh"). Các bản trước: `r04` 17/12 (theo số liệu kênh — retention là nút thắt: rút mục tiêu dựng còn ~32–35s, chữ lớn trên màn hình từ frame đầu — title pill "Bị cướp nhưng cướp cao 1m8" hiện ngay giây 0 làm payoff teaser ≤5s, câu hỏi chọn phe ghim comment ngay khi đăng + trả lời trong giờ đầu); `r03` 14/12 (mở đầu `sh010` vào thẳng xung đột *"Khoan giật túi đã anh cướp..."* + hộp câu hỏi kết 2 vế ở 3 giây đóng băng cuối `sh060` + 12 prompt + checklist lỗi continuity frame `v1`). Giữ nguyên toàn bộ 6 file ảnh `input/frames/sh010..sh060-frame-v1.jpg` không ghi đè.
 
