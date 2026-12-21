@@ -64,4 +64,4 @@ Review kịch bản 17/12 phát hiện sh040 "chuyển tiền buổi tập" hụ
 
 ## 21/12/2026 — Đánh số lại tập theo thứ tự lên sóng
 
-Theo lệnh Richard 11:04 21/12, đánh số lại: ep043-cuop-dep-trai → ep037-cuop-dep-trai (lên sóng 20/12), ep037-nguoi-mot-tay → ep038-nguoi-mot-tay (slot 22/12), ep042-gym → ep039-gym (on_hold); thư mục trùng số cũ ep029-chon-tinh-yeu, ep030-di-dao, ep031-cuop-dep-trai đổi tiền tố archive-. Lịch sử phía trên giữ nguyên số cũ tại thời điểm ghi.
+Theo lệnh Richard 11:04 21/12, đánh số lại: ep043-cuop-dep-trai → ep037-cuop-dep-trai (lên sóng 20/12), ep037-nguoi-mot-tay → ep038-nguoi-mot-tay (slot 22/12), ep042-gym → ep041-gym (on_hold); thư mục trùng số cũ ep029-chon-tinh-yeu, ep030-di-dao, ep031-cuop-dep-trai đổi tiền tố archive-. Lịch sử phía trên giữ nguyên số cũ tại thời điểm ghi.

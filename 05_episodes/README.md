@@ -56,7 +56,7 @@ ep001 rev3 dùng mặt mới/body v003, chưa gen frame/clip mới; ID take rev2
 | ep013-chi-biet-de-thuong | Anh Nam | "Ồ... thì... phối kiểu... dễ thương." | Chỉ biết khen "dễ thương" |
 | ep014-day-doi | Anh "Dạy Đời" | "Em không cần thầy giáo" | Mansplaining |
 | ep015-lo-het | Anh "Lo Hết" — **ĐÃ BỎ 07/12/2026** | Giữ hồ sơ lịch sử, không sản xuất | Richard chốt trong chat |
-| ep039-gym | Anh Gym | "Em là người yêu hay là client?" | Gym bro date |
+| ep041-gym | Anh Gym | "Em là người yêu hay là client?" | Gym bro date |
 
 ## Cập nhật số tập 05/12/2026
 
@@ -189,7 +189,7 @@ Theo lệnh Richard, đánh số lại theo thứ tự lên sóng (ep043 lên 20
 | --- | --- | --- |
 | ep043-cuop-dep-trai | ep037-cuop-dep-trai | Đã lên sóng 19:00 20/12/2026 |
 | ep037-nguoi-mot-tay | ep038-nguoi-mot-tay | Đang sản xuất, slot 19:00 22/12/2026 |
-| ep042-gym | ep039-gym | on_hold |
+| ep042-gym | ep041-gym | on_hold |
 | ep029-chon-tinh-yeu | archive-ep029-chon-tinh-yeu | Trùng số cũ, lưu trữ |
 | ep030-di-dao | archive-ep030-di-dao | Trùng số cũ, lưu trữ |
 | ep031-cuop-dep-trai | archive-ep031-cuop-dep-trai | Bản cũ của Cướp Đẹp Trai, lưu trữ |
@@ -198,12 +198,12 @@ Các mục cập nhật số tập phía trên là lịch sử, giữ nguyên.
 
 ## Kịch bản mới & nháp gộp từ local (21/12/2026)
 
-Khi gộp nhánh local với `origin/main` (`3249390`), giữ nguyên số tập sản xuất/lên sóng trên remote (`ep037-cuop-dep-trai`, `ep038-nguoi-mot-tay`, `ep039-gym`); 2 tập mới từ local chuyển sang `ep040`–`ep041`, giữ nguyên `ep042`–`ep047`:
+Cập nhật thứ tự 21/12/2026: đẩy Kỷ Lục Thức Khuya (`ep039`) và Trà Sữa 350k (`ep040`) lên trước Gym (`ep041`), giữ nguyên `ep042`–`ep047`:
 
 | Tập | Tên | Trạng thái | Ghi chú |
 |---|---|---|---|
-| [ep040-ky-luc-thuc-khuya](./ep040-ky-luc-thuc-khuya/script.md) | Kỷ Lục Thức Khuya (`r02`) | `script_approved` — đủ hồ sơ/prompt/manifest | Chuyển từ `ep038-ky-luc-thuc-khuya` local |
-| [ep041-tra-sua-350k-nuoc-loc](./ep041-tra-sua-350k-nuoc-loc/script.md) | Trà Sữa 350k, Nước Lọc 2k (`r01`) | `script_approved` | Chuyển từ `ep039-tra-sua-350k-nuoc-loc` local |
+| [ep039-ky-luc-thuc-khuya](./ep039-ky-luc-thuc-khuya/script.md) | Kỷ Lục Thức Khuya (`r02`) | `script_approved` — đủ hồ sơ/prompt/manifest | Đẩy lên `ep039` (trước `ep041-gym`) |
+| [ep040-tra-sua-350k-nuoc-loc](./ep040-tra-sua-350k-nuoc-loc/script.md) | Trà Sữa 350k, Nước Lọc 2k (`r02`) | `script_approved` | Đẩy lên `ep040` (trước `ep041-gym`) |
 | [ep042-bao-cham-nguoi-yeu-cu](./ep042-bao-cham-nguoi-yeu-cu/script.md) | Báo Chấm Người Yêu Cũ (`r02`) | Nháp | Giữ nguyên |
 | [ep043-giay-vay-cong-chung](./ep043-giay-vay-cong-chung/script.md) | Giấy Vay Công Chứng (`r02`) | Nháp | Giữ nguyên |
 | [ep044-vay-500k-dam-cuoi-ex](./ep044-vay-500k-dam-cuoi-ex/script.md) | Váy 500k Đi Đám Cưới Ex (`r02`) | Nháp | Giữ nguyên |

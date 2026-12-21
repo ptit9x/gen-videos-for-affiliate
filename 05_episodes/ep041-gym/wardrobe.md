@@ -1,4 +1,4 @@
-# ep039 — Gym — Wardrobe
+# ep041 — Gym — Wardrobe
 
 Trạng thái: **CHỐT 2026-12-02** (Richard giao Bee chọn trang phục phù hợp từ
 series ảnh trên). Chưa tạo frame cảnh.

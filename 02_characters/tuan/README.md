@@ -1,6 +1,6 @@
 # Tuấn — Gym
 
-Tập: ep039-gym (đánh số lại 21/12/2026 theo thứ tự lên sóng; trước đó ep042-gym). (Lúc duyệt ảnh 18/11 là ep013; đổi số 25/11 thành ep030/ep032; đổi số 09/12 thành ep041; đổi số 11/12 thành ep042.) Người dùng duyệt ảnh ngày 2026-11-18 trong chat (“ok ổn”).
+Tập: ep041-gym (đánh số lại 21/12/2026; trước đó ep039-gym / ep042-gym). (Lúc duyệt ảnh 18/11 là ep013; đổi số 25/11 thành ep030/ep032; đổi số 09/12 thành ep041; đổi số 11/12 thành ep042.) Người dùng duyệt ảnh ngày 2026-11-18 trong chat (“ok ổn”).
 
 Ảnh chuẩn: [ảnh đã duyệt](approved/tuan-front-casting-20261118-v001.png)
 

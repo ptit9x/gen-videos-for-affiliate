@@ -1,4 +1,4 @@
-# ep039 — Gym
+# ep041 — Gym
 
 Bản sửa `r05` ngày 17/12/2026 (sửa thoại `sh040` cho khớp bối cảnh quán ăn: kịch bản chưa hề thiết lập "buổi tập" phải trả tiền nên câu "chuyển tiền buổi tập" bị hụt logic — đổi thành đòi gọi thêm bát phở và tính tiền cả bàn rồi bỏ đi, vẫn giữ beat twist tỉnh bơ + SFX). Bản trước: `r04` 14/12/2026 (làm lại mở đầu 2 giây đẩy thẳng xung đột hẹn hò bắt ăn ức gà/chê dáng + thêm `sh050` câu hỏi kết 2 vế kiểu bài ảnh + đồng bộ trang phục đã chốt ở `wardrobe.md` và bỏ từ viết tắt tiếng Anh "PT"). Trạng thái: `draft` (đã đủ `episode.yaml` rev 5 + 4 ref local + 10 prompt; chờ Richard duyệt `r05` và frame trước khi gen).
 

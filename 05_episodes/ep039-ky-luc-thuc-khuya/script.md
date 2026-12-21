@@ -1,4 +1,4 @@
-# ep040 — Kỷ Lục Thức Khuya
+# ep039 — Kỷ Lục Thức Khuya
 
 Bản `r02` ngày 21/12/2026 — **ĐÃ DUYỆT 21/12/2026** (Richard duyệt nâng cấp và ghi đè từ `r01`; kèm lệnh dùng lại frame cũ vì tập My nói chính). Chưa có hồ sơ sản xuất, chưa dựng/chọn frame — dùng lại frame đã duyệt từ các tập trước (hoặc ghép bổ sung), trình lại Richard trước khi gen video (luật 26/11). Ý tưởng được Richard chốt (ý A) trong chat 21/12/2026 theo sóng chủ đề sức khỏe người trẻ. **Bắt sóng chủ đề, không nhắc sự kiện/tin tức cụ thể nào (chốt 21/12).** Không tuyên bố y khoa — twist nằm ở văn hóa thức khuya của dân văn phòng, bệnh chỉ qua lời kể gián tiếp ("đi chữa bệnh"). My solo dẫn chuyện ở nhà buổi tối; anh leader chỉ có qua lời kể — không cần nhân vật mới.
 
