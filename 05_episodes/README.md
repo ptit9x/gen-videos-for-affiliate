@@ -188,7 +188,7 @@ Theo lệnh Richard, đánh số lại theo thứ tự lên sóng (ep043 lên 20
 | Cũ | Mới | Ghi chú |
 | --- | --- | --- |
 | ep043-cuop-dep-trai | ep037-cuop-dep-trai | Đã lên sóng 19:00 20/12/2026 |
-| ep037-nguoi-mot-tay | ep038-nguoi-mot-tay | Đang sản xuất, slot 19:00 22/12/2026 |
+| ep037-nguoi-mot-tay | ep040-nguoi-mot-tay | Đẩy xuống sau ep038–ep039 (21/12/2026) |
 | ep042-gym | ep041-gym | on_hold |
 | ep029-chon-tinh-yeu | archive-ep029-chon-tinh-yeu | Trùng số cũ, lưu trữ |
 | ep030-di-dao | archive-ep030-di-dao | Trùng số cũ, lưu trữ |
@@ -198,12 +198,12 @@ Các mục cập nhật số tập phía trên là lịch sử, giữ nguyên.
 
 ## Kịch bản mới & nháp gộp từ local (21/12/2026)
 
-Cập nhật thứ tự 21/12/2026: đẩy Kỷ Lục Thức Khuya (`ep039`) và Trà Sữa 350k (`ep040`) lên trước Gym (`ep041`), giữ nguyên `ep042`–`ep047`:
+Cập nhật thứ tự 21/12/2026: đẩy Kỷ Lục Thức Khuya (`ep038`) và Trà Sữa 350k (`ep039`) lên trước Người Một Tay (`ep040`) và Gym (`ep041`), giữ nguyên `ep042`–`ep047`:
 
 | Tập | Tên | Trạng thái | Ghi chú |
 |---|---|---|---|
-| [ep039-ky-luc-thuc-khuya](./ep039-ky-luc-thuc-khuya/script.md) | Kỷ Lục Thức Khuya (`r02`) | `script_approved` — đủ hồ sơ/prompt/manifest | Đẩy lên `ep039` (trước `ep041-gym`) |
-| [ep040-tra-sua-350k-nuoc-loc](./ep040-tra-sua-350k-nuoc-loc/script.md) | Trà Sữa 350k, Nước Lọc 2k (`r02`) | `script_approved` | Đẩy lên `ep040` (trước `ep041-gym`) |
+| [ep038-ky-luc-thuc-khuya](./ep038-ky-luc-thuc-khuya/script.md) | Kỷ Lục Thức Khuya (`r02`) | `script_approved` — đủ hồ sơ/prompt/manifest | Đẩy lên `ep038` (trước `ep040-nguoi-mot-tay`) |
+| [ep039-tra-sua-350k-nuoc-loc](./ep039-tra-sua-350k-nuoc-loc/script.md) | Trà Sữa 350k, Nước Lọc 2k (`r02`) | `script_approved` | Đẩy lên `ep039` (trước `ep040-nguoi-mot-tay`) |
 | [ep042-bao-cham-nguoi-yeu-cu](./ep042-bao-cham-nguoi-yeu-cu/script.md) | Báo Chấm Người Yêu Cũ (`r02`) | Nháp | Giữ nguyên |
 | [ep043-giay-vay-cong-chung](./ep043-giay-vay-cong-chung/script.md) | Giấy Vay Công Chứng (`r02`) | Nháp | Giữ nguyên |
 | [ep044-vay-500k-dam-cuoi-ex](./ep044-vay-500k-dam-cuoi-ex/script.md) | Váy 500k Đi Đám Cưới Ex (`r02`) | Nháp | Giữ nguyên |

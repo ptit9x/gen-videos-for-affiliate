@@ -1,4 +1,4 @@
-# ep040 — Trà Sữa 350k, Nước Lọc 2k
+# ep039 — Trà Sữa 350k, Nước Lọc 2k
 
 Bản `r02` ngày 21/12/2026 — **ĐÃ DUYỆT 21/12/2026** (Richard duyệt nâng cấp và ghi đè từ `r01`; kèm lệnh dùng lại frame cũ vì tập My nói chính). Chưa có hồ sơ sản xuất hoàn chỉnh trước đó, chưa chọn/dựng frame — ưu tiên dùng lại frame đã duyệt từ các tập trước (hoặc ghép bổ sung), trình lại Richard trước khi gen video (luật 26/11). Ý tưởng được Richard chốt (ý B) trong chat 21/12/2026 theo sóng chủ đề sức khỏe người trẻ. **Bắt sóng chủ đề, không nhắc sự kiện/tin tức cụ thể nào (chốt 21/12).** Không tuyên bố y khoa: toàn bộ con số chỉ là **phép cộng chi tiêu trà sữa** (350k/tuần × 156 tuần ≈ 164 triệu; tương đương ~3 ly/tuần) — video không nói trà sữa gây bệnh; twist phũ nằm ở "biết số rồi vẫn không mở kết quả khám". My solo; cả nhóm chỉ có qua lời kể — không cần nhân vật mới.
 

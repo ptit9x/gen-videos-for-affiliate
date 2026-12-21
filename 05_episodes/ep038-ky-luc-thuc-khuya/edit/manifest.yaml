@@ -1,5 +1,5 @@
 schema_version: 2
-episode_id: ep040
+episode_id: ep038
 revision: 2
 locked_duration_seconds: null
 planned_source_duration_seconds: 48
@@ -16,13 +16,13 @@ audio_plan:
   note: >-
     1080x1920/30fps, crop sạch icon Veo/sao AI trước lớp chữ, title pill vàng #FFD400 2s đầu + bìa,
     BasicCaptions boxed + .srt rời, hộp câu hỏi ~2,5s cuối trên frame đóng băng sh060,
-    overlay bảng cộng chi tiêu sh030 bằng Remotion, 1 SFX Freesound tại sh050.
+    overlay tin nhắn nhóm Zalo ở sh040–sh050 bằng Remotion, 1 SFX Freesound tại sh050.
   lip_sync_qc: not_run
   sfx:
     file: null
     source: null
     license: null
-    placement: at sh050 (tiếng bấm đặt hàng / thông báo chốt đơn)
+    placement: at sh050 (tiếng thông báo tin nhắn nhóm)
 transition_plan: hard_cuts_only
 qc:
   status: not_run

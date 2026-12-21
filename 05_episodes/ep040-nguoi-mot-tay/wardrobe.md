@@ -1,4 +1,4 @@
-# ep038 — Người Một Tay — Wardrobe
+# ep040 — Người Một Tay — Wardrobe
 
 Trạng thái: bản `r03` cập nhật 14/12/2026 (sửa tiêu đề `ep027` cũ → `ep038` và vá đường dẫn ảnh Thảo đã copy vào `input/references/`). Chưa làm frame cảnh.
 
