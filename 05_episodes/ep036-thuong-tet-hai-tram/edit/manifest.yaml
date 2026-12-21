@@ -12,11 +12,12 @@ audio_plan:
   voice_status: locked_by_user_2026_11_18
   policy: >-
     Thảo My (sh010, sh030, sh040, sh060, sh070): giữ tiếng gốc Veo khi đúng giọng nữ miền Bắc tự nhiên; lệch giọng thì tắt tiếng gốc và lồng clone ThaoMy.
-    Phúc (sh020, sh050): giữ tiếng gốc Veo giọng nam miền Bắc tự nhiên. Báo không thoại.
+    Phúc (sh020, sh050): giữ tiếng gốc Veo giọng nam miền Bắc tự nhiên; 2 shot lệch giọng nhau thì lấy mẫu native shot đạt clone lồng shot còn lại, tắt hẳn native shot lồng. Báo không thoại (miễn gatekeeper tập công sở, chốt 18/12).
   note: >-
-    1080x1920/30fps, trim gọn mỗi clip ~4,5-6s để tổng master ~37-40s nhịp nhanh; crop sạch dấu sao AI/chữ Veo,
-    title pill vàng #FFD400 "Thưởng Tết 200 nghìn" 2s đầu + bìa, BasicCaptions boxed chữ thường + số,
-    hộp câu hỏi kết ~2,5s cuối trên frame đóng băng sh070 + xuất .srt rời, 1 SFX Freesound tại sh060.
+    1080x1920/30fps, giữ nguyên thoại r05 (121 từ) master ~44-48s, trim đuôi chết mỗi clip; crop sạch dấu sao AI/chữ Veo,
+    title pill vàng #FFD400 "Thưởng Tết 200 nghìn" 2s đầu + bìa, overlay thẻ bài đăng xe 2 tỷ ở sh040,
+    BasicCaptions boxed chữ thường + số, hộp câu hỏi hiện từ đầu câu cuối sh070 giữ qua freeze + xuất .srt rời,
+    1 SFX Freesound tại sh060. Gói sản xuất chốt 18/12, slot 19:00 19/12.
   lip_sync_qc: not_run
   sfx:
     file: null

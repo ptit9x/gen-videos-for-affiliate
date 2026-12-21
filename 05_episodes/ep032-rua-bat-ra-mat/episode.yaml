@@ -5,7 +5,7 @@ title: "Ra Mắt Rửa Bốn Mâm"
 editorial_status: script_approved
 script_revision: r05
 script_note: "14/12/2026 (r05): Theo lệnh Richard, xóa sạch kịch bản cũ và nâng cấp sang cấu trúc 7 shot — Thảo My (váy SANJOLI đen ep031) dẫn chuyện xen 2 phân cảnh nhân vật Khôi (02_characters/) nói trực tiếp rồi cắt về My nhếch mép cười phản đòn. Giữ approved_for_generation=false chờ trình frame xác nhận trước gen (luật 26/11)."
-flow_project: null
+flow_project: https://flow.google.com/project/f5925088-d221-4289-943e-ac6fa57027f3
 generation:
   mode: frames
   agent: false
@@ -25,7 +25,7 @@ export:
 target_duration_seconds: 39
 shots:
   - shot_id: sh010
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Bốn mâm bát ngày ra mắt, ba bà cô ngồi bấm điện thoại để mình tôi rửa."
     image_prompt:
       path: input/prompts/sh010-image.txt
@@ -45,13 +45,25 @@ shots:
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
     first_frame:
-      path: input/frames/sh010-frame-v2-reused-from-ep031.png
-      sha256: 8f25cd9473e30f5ea96f7efb3a73c0680ecedd047123f973293841fc9c0d86b7
-    frame_status: pending_review
-    takes: []
+      path: input/frames/sh010-frame-v1.png
+      sha256: 7653cbbffa8bc83b0e8295f0535a7919e4bc4cbe5fed2d6c5250c68d290fe7b9
+    frame_status: approved
+    takes:
+      - take_id: take001
+        clip_id: null
+        status: approved
+        voice: clone
+        file:
+          path: generated/sh010/sh010-take001.mp4
+          sha256: da555e67387b4e2f9f547fd63e79f3774dd8173413a163cac30214716f9687cd
+        dubbed_file:
+          path: generated/sh010/sh010-take001-dubbed.mp4
+          sha256: a715d57b6abe0db2be883222aef1ca82c487f924f56cdfb6e635b6f5a92ee424
+        dub_note: "Richard lenh long sh010 14/12 20:02, giong native bi loai. Clone ThaoMyVeo VieNeu v3 Turbo Colab T4, take full2 nguyen cau, atempo 1.09, onset dat 0.15s khop energy onset native, thoai clone 0.15-5.10s vs cua so native 0.15-5.05s, tieng goc tat han (corr tung kenh vs native -0.002). Cho Richard nghe duyet."
+        note: "Frames-direct Veo 3.1 Lite 10cr, 8.00s 720x1280 24fps, audio AAC. QC Bee 14/12: aHash frame dau vs frame duyet 3/256; thoai du 17/17 tu 0-5.12s (Whisper base nghe nham mam/bam/toi - artifact ASR); mean -16.7dB; duoi sau 5.5s RMS ~0.006 gan nhu im, khuech dai 4x Whisper ra cau cam on - nghi artifact, cat duoi khi dung; giơ 4 ngon, dien thoai toi, Bao nam tham phai dung; watermark Veo goc duoi phai crop khi dung; F0 trung vi 235Hz. Cho Richard duyet mat + giong."
     flow_image_asset_id: null
   - shot_id: sh020
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Mẹ anh chỉ thử con dâu tương lai tí thôi, em chịu khó rửa lấy điểm nhé."
     image_prompt:
       path: input/prompts/sh020-image.txt
@@ -62,12 +74,22 @@ shots:
     image_sources:
       - path: input/references/khoi-front-casting-20261118-v001.png
         sha256: "621db2721f8cf5f6eb55428661fefc8f053ac6efc92ababb58939eb931111179"
-    first_frame: null
-    frame_status: missing_local
-    takes: []
+    first_frame:
+      path: input/frames/sh020-frame-v1.png
+      sha256: 64efe52b43c3093d6dbb2f45d8d2f0e09ca0a9af96ab3c5464ffb0d8540f8092
+    frame_status: approved
+    takes:
+      - take_id: take001
+        clip_id: null
+        status: approved
+        voice: native
+        file:
+          path: generated/sh020/sh020-take001.mp4
+          sha256: ada39f494dfe9311e146153fa436e8d2abdbcab1a55ea23b883e69ad751ab0bc
+        note: "Frames-direct Veo 3.1 Lite 10cr, 8.00s 720x1280 24fps, audio AAC. QC Bee 14/12: aHash 1/256; thoai du 17/17 tu 0.84-4.40s (Whisper nham dau); mean -19.9dB; duoi im RMS 0.009, khuech dai 4x Whisper ra cau lap - artifact ASR; Khoi cam tao an cuoi clip, ghe go dia tao dung boi canh; watermark Veo goc duoi phai crop khi dung; F0 150Hz. Cho Richard duyet mat + giong Khoi."
     flow_image_asset_id: null
   - shot_id: sh030
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Tôi nhếch mép cười vâng ạ, rồi mở điện thoại thuê luôn thợ dọn theo giờ tới rửa."
     image_prompt:
       path: input/prompts/sh030-image.txt
@@ -87,13 +109,21 @@ shots:
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
     first_frame:
-      path: input/frames/sh010-frame-v2-reused-from-ep031.png
-      sha256: 8f25cd9473e30f5ea96f7efb3a73c0680ecedd047123f973293841fc9c0d86b7
-    frame_status: pending_review
-    takes: []
+      path: input/frames/sh030-frame-v1.png
+      sha256: d47e2d131d1354ddf3980a9a76a9d7330ea938c82a3d1132a5f68ca49495b2cd
+    frame_status: approved
+    takes:
+      - take_id: take001
+        clip_id: null
+        status: approved
+        voice: native
+        file:
+          path: generated/sh030/sh030-take001.mp4
+          sha256: d0700e224db4c69e60a2722cd6e9c2bab9bf9c2354877a732401ad9585759695
+        note: "Frames-direct Veo 3.1 Lite 10cr, 8.00s 720x1280 24fps, audio AAC. QC Bee 14/12: aHash 0/256; thoai du 18/18 tu ~0.5-4.66s (Whisper nham nhech mep/vang/rua - artifact); mean -17.3dB; duoi sach khong outro; man hinh dien thoai SANG len giao dien app tu ~4s trai spec man hinh toi, khong doc duoc chu - cho Richard quyet giu hay che bang the hoa don Remotion; watermark Veo goc duoi phai; F0 254Hz."
     flow_image_asset_id: null
   - shot_id: sh040
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Ơ kìa My, sao em gọi người ngoài vào rửa rồi bắt anh trả hai trăm rưỡi?"
     image_prompt:
       path: input/prompts/sh040-image.txt
@@ -104,12 +134,22 @@ shots:
     image_sources:
       - path: input/references/khoi-front-casting-20261118-v001.png
         sha256: "621db2721f8cf5f6eb55428661fefc8f053ac6efc92ababb58939eb931111179"
-    first_frame: null
-    frame_status: missing_local
-    takes: []
+    first_frame:
+      path: input/frames/sh040-frame-v1.png
+      sha256: 6019bac51a1862c2fa4e370d466d87f907af788884c5adb5ee67d2fb5653cac7
+    frame_status: approved
+    takes:
+      - take_id: take001
+        clip_id: null
+        status: approved
+        voice: native
+        file:
+          path: generated/sh040/sh040-take001.mp4
+          sha256: 826d00aa136c66367f814b6ff102fbe7c7ac3ae26afdd5a186545945115c8e1d
+        note: "Frames-direct Veo 3.1 Lite 10cr, 8.00s 720x1280 24fps, audio AAC. QC Bee 14/12: aHash 0/256; thoai du y 17 tu 0-5.02s (Whisper nham O kia My/rua/anh/ruoi - artifact); mean -19.7dB; CO DO: outro thi tham THAT tu ~5.5s, khuech dai 4x nghe ro cau subscribe kenh - bat buoc cat truoc 5.5s khi dung master; F0 250Hz lech han sh020 150Hz, giong Khoi 2 clip khac nhau ro - Richard nghe quyet giu/lồng/gen lai; watermark Veo goc duoi phai."
     flow_image_asset_id: null
   - shot_id: sh050
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Tôi bảo em lấy điểm con dâu biết quản lý, còn anh trả tiền lấy điểm rể hiền."
     image_prompt:
       path: input/prompts/sh050-image.txt
@@ -129,13 +169,29 @@ shots:
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
     first_frame:
-      path: input/frames/sh010-frame-v2-reused-from-ep031.png
-      sha256: 8f25cd9473e30f5ea96f7efb3a73c0680ecedd047123f973293841fc9c0d86b7
-    frame_status: pending_review
-    takes: []
+      path: input/frames/sh050-frame-v1.png
+      sha256: 939a59e4255541058f96c80a1d9b3d8c12c1876e7f8760472f38d98dcc3e8293
+    frame_status: approved
+    takes:
+      - take_id: take001
+        clip_id: null
+        status: rejected
+        voice: native
+        file:
+          path: generated/sh050/sh050-take001.mp4
+          sha256: 251007ce78b12f09a397f9af2d5ff9e22e41fd56c26175c25366ba362cce92f7
+        note: "REJECTED 14/12: Richard bat loi cam 2 dien thoai giua clip, lenh gen lai take002."
+      - take_id: take002
+        clip_id: null
+        status: approved
+        voice: native
+        file:
+          path: generated/sh050/sh050-take002.mp4
+          sha256: 63813d7890309481fd25dd0b54608267b5a8152da6743bfe7274951cb829e912
+        note: "Gen lai 14/12 10cr (450-440). QC Bee: frame 0.5/2/3.5/5/6.5s khong con 2 dien thoai; thoai 0.58-6.10s du 18/18 tu (Whisper base); Richard duyet 20:38, dung trong master v1."
     flow_image_asset_id: null
   - shot_id: sh060
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Tối anh ấy đòi chia tay, sáng ra chị dâu anh ấy lén nhắn xin tên ứng dụng."
     image_prompt:
       path: input/prompts/sh060-image.txt
@@ -157,11 +213,19 @@ shots:
     first_frame:
       path: input/frames/sh010-frame-v2-reused-from-ep031.png
       sha256: 8f25cd9473e30f5ea96f7efb3a73c0680ecedd047123f973293841fc9c0d86b7
-    frame_status: pending_review
-    takes: []
+    frame_status: approved
+    takes:
+      - take_id: take001
+        clip_id: null
+        status: approved
+        voice: native
+        file:
+          path: generated/sh060/sh060-take001.mp4
+          sha256: 1101b6f9c7bd2173439dcf5ffb8a74b7ad10cd1f4ec2a7318d4edc61bc2133b2
+        note: "Frames-direct Veo 3.1 Lite 10cr, 8.00s 720x1280 24fps, audio AAC. QC Bee 14/12: aHash 2/256 vs frame goc ep031; thoai du 18/18 tu 0.72-5.64s (Whisper nham doi/len/xin - artifact); mean -18.0dB; duoi sach khong outro; Bao ngẩng dau ngoi day tu ~3s dung beat; dau sparkle AI goc duoi phai + watermark Veo, crop khi dung; F0 267Hz cao nhat trong 5 clip My. Cho Richard duyet mat + giong."
     flow_image_asset_id: null
   - shot_id: sh070
-    approved_for_generation: false
+    approved_for_generation: true
     dialogue: "Ra mắt gặp bốn mâm bát — bạn xắn tay rửa hay thuê thợ như tôi?"
     image_prompt:
       path: input/prompts/sh070-image.txt
@@ -181,8 +245,16 @@ shots:
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
     first_frame:
-      path: input/frames/sh010-frame-v2-reused-from-ep031.png
-      sha256: 8f25cd9473e30f5ea96f7efb3a73c0680ecedd047123f973293841fc9c0d86b7
-    frame_status: pending_review
-    takes: []
+      path: input/frames/sh070-frame-v1.png
+      sha256: ac5457f20f01c5a9db133f47dd3d107b1be1b41a29de484d1e4f29edf0d07131
+    frame_status: approved
+    takes:
+      - take_id: take001
+        clip_id: null
+        status: approved
+        voice: native
+        file:
+          path: generated/sh070/sh070-take001.mp4
+          sha256: e4dcd90a75bb4fe20884e0e0f81389448059f33b572874e2ede22a73a0b85085
+        note: "Frames-direct Veo 3.1 Lite 10cr, 8.00s 720x1280 24fps, audio AAC. QC Bee 14/12: aHash 5/256; thoai du 15/15 tu 0-4.66s (Whisper nham Ra/xan/rua - artifact); mean -18.8dB; duoi 5.5-6.5s co tieng dong nhe RMS 0.05 khong thanh loi, khuech dai 4x khong ra outro; khoanh tay dung, Bao nam phai; watermark Veo goc duoi phai crop khi dung; F0 262Hz. Cho Richard duyet mat + giong."
     flow_image_asset_id: null

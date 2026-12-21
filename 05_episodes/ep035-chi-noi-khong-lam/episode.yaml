@@ -4,8 +4,9 @@ revision: 3
 title: Chỉ Nói Không Làm
 editorial_status: script_approved
 script_revision: r03
-script_note: "14/12/2026 (r03): Làm lại mở đầu sh010 vào thẳng xung đột 'Hẹn hò buổi thứ năm rồi...' trong 2 giây đầu, gộp sh050 1 câu 16 từ và thêm sh060 câu hỏi kết 2 vế kiểu bài ảnh; rút gọn motion prompt theo chuẩn 12/12. Giữ nguyên Nam ep008 + sơ mi tím aff-0002 đã chốt."
-flow_project: null
+script_note: "14/12/2026 (r03): Làm lại mở đầu sh010 vào thẳng xung đột 'Hẹn hò buổi thứ năm rồi...' trong 2 giây đầu, gộp sh050 1 câu 16 từ và thêm sh060 câu hỏi kết 2 vế kiểu bài ảnh; rút gọn motion prompt theo chuẩn 12/12. Giữ nguyên Nam ep008. Trang phục My đổi 16/12: bỏ sơ mi tím aff-0002, chốt áo dài mẹ và bé aff-0018, màu đỏ 16/12 rồi đổi KEM 17/12 (đỏ không hợp cảnh tối)."
+flow_project: https://flow.google.com/project/992f8cf6-c559-4140-9c6a-631ece8935c6
+flow_project_tinphim: https://flow.google.com/u/1/project/7c638848-24ef-428f-9beb-82cbb2f78abc
 generation:
   mode: frames
   agent: false
@@ -25,14 +26,14 @@ export:
 target_duration_seconds: 38
 shots:
 - shot_id: sh010
-  approved_for_generation: false
+  approved_for_generation: true
   dialogue: "Hẹn hò buổi thứ năm rồi, cho anh xin phép được nắm tay em nhé?"
   image_prompt:
     path: input/prompts/sh010-image.txt
-    sha256: 2690913cd80821a96b4f0a173bc2fe01908aa8226a19cf07322b1f8cfdf640aa
+    sha256: 58cb2a5700ce9ddecc2c9f81f85d924f9b28fc655cc330eee4c49d54431a0a37
   motion_prompt:
     path: input/prompts/sh010-motion.txt
-    sha256: 75e51e5c1f15103fbc52c28dafbbb62a79b2959a0b3f501b9ceae64e5cdcdbb5
+    sha256: 917c6ae8689b829d5e01dbe78a7e47bc4a2a144f614ef812e0d0f636e6f7d20a
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
@@ -40,21 +41,55 @@ shots:
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
   - path: input/references/nam-front-v002.jpg
     sha256: 340a246d8119201bc28bd18721fede3cb2a14a44fac1e003efae2ca3b92a0d1f
-  - path: input/references/lahstore-linen-shirt-2026-11-19.jpg
-    sha256: c5b3cb9af2daa86bf651416053faa664a928cc9f5e65e56c7736feb228e4e6ac
-  first_frame: null
-  frame_status: missing_local
-  takes: []
-  flow_image_asset_id: null
+  - path: input/references/aodai-me-be-kem.jpg
+    sha256: 72caf8dcad44af5c608b9b7731adca123199af4eb3c234815bd8e1a3cdaa670d
+  first_frame:
+    path: input/frames/sh010-frame-v3.png
+    sha256: f3b028c675448524c96d4d7257097e5b4818be1a82beeb50158df95c84893e9b
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 33317861-cd18-42fa-9341-e1181bab392b
+    status: pending_review
+    voice: native
+    file:
+      path: generated/sh010-take001.mp4
+      sha256: 74b9669e32aded5363749de0886c5d206304beaa437f61b14c43159a337515c8
+    note: "Frames-direct Veo 3.1 Lite 10cr, 8.00s 720x1280, co audio. Lan 1 fail unusual activity duoc hoan credit, lan 2 thanh cong. QC Bee: aHash frame dau vs frame duyet 1/256; thoai du cau (Whisper base nham boi/buoi, sinh/xin - artifact ASR); duoi clip sach outro. Cho Richard duyet mat + giong Nam."
+  - take_id: take002
+    clip_id: 374b9f20-eb51-4761-b4f0-f930b1d20b6a
+    status: rejected_face
+    voice: native
+    file:
+      path: generated/sh010-take002.mp4
+      sha256: 0c32b0b598a3b1043c00d5de4e3e0dc7967ce2788ccfc0dbf6f4a6446db19c39
+    note: "Gen lai tren tinphim2016 (Richard che mat ban milo). Frames-direct Veo 3.1 Lite 10cr, 8.00s 720x1280. QC Bee: aHash 1/256, thoai du cau, duoi sach outro. Mat My on dinh ca clip theo contact sheet. Cho Richard duyet mat + giong Nam."
+  - take_id: take003
+    clip_id: a51b2620-aadf-4974-8bfb-6f1cd1c4bda6
+    status: approved
+    voice: clone-dubbed
+    file:
+      path: generated/sh010-take003.mp4
+      sha256: 0b8a6c121f6b45cf47c523833cba78c9e506fcb569f169e601befe03fccb4354
+    note: "Gen tu frame v3 mat chuan tren tinphim, 10cr. QC Bee: aHash 0/256, thoai du cau, mat My giu nguyen ca clip, cuoi clip quay sang Nam mim cuoi. Duoi co outro mo - tat native khi long nen khong anh huong. Cho Richard duyet."
+  - take_id: take003-dubbed
+    clip_id: null
+    status: pending_review
+    voice: clone-dubbed
+    file:
+      path: generated/sh010-take003-dubbed.mp4
+      sha256: 8f833cf6437fe660961fc0400ced6341a6a29cf4996b9f946588bba8d051ce03
+    note: "Long clone Nam (mau native sh040 take002 0.4-3.6s, VieNeu Colab), tat han native. Clone whole take g dat 0.90-3.84s khop cua so mieng 0.80-3.84, khong atempo. Corr vs native 0.006/0.006, duoi im lang tuyet doi. Cho Richard nghe duyet."
+  flow_image_asset_id: 8ec21832-1a66-4db5-8a75-98ba3767ef32
 - shot_id: sh020
-  approved_for_generation: false
+  approved_for_generation: true
   dialogue: "Thế em có thể cấp phép cho anh ôm một cái không?"
   image_prompt:
     path: input/prompts/sh020-image.txt
-    sha256: 431b1f7860c7620f8544402977bd9f6011dea076ade11e8f346355912d5532bc
+    sha256: 1148e8ce53ad1b05f860e1f7763bc3591e28f47cb8c984a9fdbd88674d623880
   motion_prompt:
     path: input/prompts/sh020-motion.txt
-    sha256: 805521be80f97df1f73c3b60619d7ad62160d23f49485237a18d779a02fda92a
+    sha256: e2bc38a34f1490b88f9ae29b450e543bfc16234680d4a376acc97b6f7e395d2c
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
@@ -62,21 +97,55 @@ shots:
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
   - path: input/references/nam-front-v002.jpg
     sha256: 340a246d8119201bc28bd18721fede3cb2a14a44fac1e003efae2ca3b92a0d1f
-  - path: input/references/lahstore-linen-shirt-2026-11-19.jpg
-    sha256: c5b3cb9af2daa86bf651416053faa664a928cc9f5e65e56c7736feb228e4e6ac
-  first_frame: null
-  frame_status: missing_local
-  takes: []
-  flow_image_asset_id: null
+  - path: input/references/aodai-me-be-kem.jpg
+    sha256: 72caf8dcad44af5c608b9b7731adca123199af4eb3c234815bd8e1a3cdaa670d
+  first_frame:
+    path: input/frames/sh020-frame-v3.png
+    sha256: c0990a4c216d4746f20ff911d04a7996419a46647741c6cfd14d3bc779c3d971
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: bd131586-ef4e-478a-9b39-277153a5d333
+    status: pending_review
+    voice: native
+    file:
+      path: generated/sh020-take001.mp4
+      sha256: bf7158fa3bed728304128d36089326f1965e7ee68eeb270bc98e9368ebf31a29
+    note: "Frames-direct Veo 3.1 Lite 10cr, 8.00s 720x1280, co audio. QC Bee: aHash 0/256; thoai du cau (ASR nham o/om); DUOI CLIP co outro thi tham subscribe kenh Ghien Mi Go - cat khi dung master. Cho Richard duyet mat + giong Nam."
+  - take_id: take002
+    clip_id: 6d474cd5-6d4e-4226-9949-16e34f105419
+    status: rejected_face
+    voice: native
+    file:
+      path: generated/sh020-take002.mp4
+      sha256: 69c01d05c372c365431bc37fa4d0e1442afda0bd9e226babe352fde940510997
+    note: "Gen lai tren tinphim2016. Frames-direct Veo 3.1 Lite 10cr, 8.00s 720x1280. QC Bee: aHash 0/256, thoai du cau, duoi sach outro (ban milo co outro). Cho Richard duyet mat + giong Nam."
+  - take_id: take003
+    clip_id: 4a39221f-8518-42a6-a7ce-6930dfbbf0ae
+    status: approved
+    voice: clone-dubbed
+    file:
+      path: generated/sh020-take003.mp4
+      sha256: 0f2b78827d311b099686c1c16c9153338ae61b72a087991d55ccf1a5a7f47d0e
+    note: "Gen tu frame v3 mat chuan tren tinphim, 10cr. QC Bee: aHash 0/256, thoai du cau, duoi sach, mat My giu nguyen, cuoi clip hai nguoi mim cuoi nhin nhau. Cho Richard duyet."
+  - take_id: take003-dubbed
+    clip_id: null
+    status: pending_review
+    voice: clone-dubbed
+    file:
+      path: generated/sh020-take003-dubbed.mp4
+      sha256: 5ed4bb9c4a9b57b0879bc2799a7f04fba3f0ffdb67d38343e5d6fe7e56991d51
+    note: "Long clone Nam, tat han native. Clone whole take e dat 1.38-3.68s khop cua so mieng 1.38-3.68, khong atempo. Corr vs native -0.011/-0.011, duoi im lang. Cho Richard nghe duyet."
+  flow_image_asset_id: f5146805-e408-41d0-835e-f703a6454aa9
 - shot_id: sh030
-  approved_for_generation: false
+  approved_for_generation: true
   dialogue: "Vậy cho anh xin duyệt nốt bước hôn má một cái được không?"
   image_prompt:
     path: input/prompts/sh030-image.txt
-    sha256: 202b84d8134da830dfc04aaed4b552191836a5f011332bf5c295ad64f6bbc2e2
+    sha256: d4c3e8e914f7db59897447a952f8d35eec9e813fe2e8763b26ffd2cef0241ae1
   motion_prompt:
     path: input/prompts/sh030-motion.txt
-    sha256: 2be8d168e5eaf84b64e4e5f64a5aa97858b003f8df88ba3c46292572822bdba7
+    sha256: e1bf4b0901a3d656a9b19b3ddcc7f7ead16782ede81cb4afca28e7a557b8bf78
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
@@ -84,21 +153,55 @@ shots:
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
   - path: input/references/nam-front-v002.jpg
     sha256: 340a246d8119201bc28bd18721fede3cb2a14a44fac1e003efae2ca3b92a0d1f
-  - path: input/references/lahstore-linen-shirt-2026-11-19.jpg
-    sha256: c5b3cb9af2daa86bf651416053faa664a928cc9f5e65e56c7736feb228e4e6ac
-  first_frame: null
-  frame_status: missing_local
-  takes: []
-  flow_image_asset_id: null
+  - path: input/references/aodai-me-be-kem.jpg
+    sha256: 72caf8dcad44af5c608b9b7731adca123199af4eb3c234815bd8e1a3cdaa670d
+  first_frame:
+    path: input/frames/sh030-frame-v4.png
+    sha256: 7df1ad5dba6eeab61528a61e306a09c73c2018435e9d60dea8a4dbb50690c424
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: fbc91288-9bc3-4629-aad1-de2dc84b8a02
+    status: pending_review
+    voice: native
+    file:
+      path: generated/sh030-take001.mp4
+      sha256: 78285c271e77dee444385f439ee86538fd87ded261e67a1fcf18c029f4f80d1d
+    note: "Frames-direct Veo 3.1 Lite 10cr, 8.00s 720x1280, co audio. QC Bee: aHash 1/256; thoai du cau (ASR nham duyet/hom ma); DUOI CLIP co outro thi tham subscribe kenh Ghien Mi Go - cat khi dung master. Cho Richard duyet mat + giong Nam."
+  - take_id: take002
+    clip_id: 1d138a67-ec47-4046-a1e6-aa5793e11320
+    status: rejected_face
+    voice: native
+    file:
+      path: generated/sh030-take002.mp4
+      sha256: a2677fde0c69094a057d5d9dc1960046fad7db636730ac206352ba1c3374b66a
+    note: "Gen lai tren tinphim2016. Frames-direct Veo 3.1 Lite 10cr, 8.00s 720x1280. QC Bee: aHash 0/256, thoai du cau, duoi sach outro. My cuoi nhin. Cho Richard duyet mat + giong Nam."
+  - take_id: take003
+    clip_id: 54141524-91fe-4878-a455-5a3102cc502e
+    status: approved
+    voice: clone-dubbed
+    file:
+      path: generated/sh030-take003.mp4
+      sha256: 900281a7ed2281cc4ba032afe51e0b82d6def14e49a99554d133860bbb6186e2
+    note: "Clip test tu frame v4 tren tinphim, 10cr (40 con 30). Mat My GIU duoc khi quay ra camera, khong troi mat; nhung tu giay 4 My ngua dau cuoi pha len, Nam cuoi theo, sai beat im lang. Thoai Nam xong 2.98s, tieng cuoi bat dau ~5.5s, cat clip o ~3.5s la sach. Cho Richard chot lay cat ngan hay gen lai."
+  - take_id: take003-dubbed
+    clip_id: null
+    status: pending_review
+    voice: clone-dubbed
+    file:
+      path: generated/sh030-take003-dubbed.mp4
+      sha256: 63a252089ef107c0c55f31cfce6c85335aad000630a741b458baacebc611a3fb
+    note: "Long clone Nam, tat han native. Clone whole take g dat 0.45-2.81s trong cua so mieng 0-2.98, cat clip 3.5s khi dung. Corr vs native 0.009/0.008, duoi im lang. Cho Richard nghe duyet."
+  flow_image_asset_id: adfc701e-b9a8-4089-b21b-9adf98e4d1a4
 - shot_id: sh040
-  approved_for_generation: false
+  approved_for_generation: true
   dialogue: "Ơ kìa, sao anh hỏi nãy giờ mà em cứ im thin thít?"
   image_prompt:
     path: input/prompts/sh040-image.txt
-    sha256: ab3815598ebda7560e88913024678a51562b84579828a29f4f2f5b95751c1f98
+    sha256: 7e367c7a7718cdf4e21078b820d73739514edb7d19c81b89f5228a7cc77570fa
   motion_prompt:
     path: input/prompts/sh040-motion.txt
-    sha256: f31439842a20207da1f3cd5b1a79db2ec508ce6ab0408862db68b228f52e966c
+    sha256: a2ef580c356da423a84046847c2a687acf9b1e7086110aab90d4f691cb449335
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
@@ -106,21 +209,47 @@ shots:
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
   - path: input/references/nam-front-v002.jpg
     sha256: 340a246d8119201bc28bd18721fede3cb2a14a44fac1e003efae2ca3b92a0d1f
-  - path: input/references/lahstore-linen-shirt-2026-11-19.jpg
-    sha256: c5b3cb9af2daa86bf651416053faa664a928cc9f5e65e56c7736feb228e4e6ac
-  first_frame: null
-  frame_status: missing_local
-  takes: []
-  flow_image_asset_id: null
+  - path: input/references/aodai-me-be-kem.jpg
+    sha256: 72caf8dcad44af5c608b9b7731adca123199af4eb3c234815bd8e1a3cdaa670d
+  first_frame:
+    path: input/frames/sh040-frame-v2.png
+    sha256: 9b98ae223d4df417d75669acacc4956d6ce485187c78df3f96ec8951137ca061
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 5ec83993-0ac7-44c9-89b5-5c942d1c2163
+    status: pending_review
+    voice: native
+    file:
+      path: generated/sh040-take001.mp4
+      sha256: 9ad96a3d2840c5fcc1f982ddd46962be0a6f946ab51446fa71f7d4d0b6deb3c2
+    note: "Frames-direct Veo 3.1 Lite 10cr, 8.00s 720x1280, co audio. QC Bee: aHash 0/256; thoai du cau (ASR nham O kia/im thin thit); duoi clip sach outro. Cho Richard duyet mat + giong Nam."
+  - take_id: take002
+    clip_id: d7942637-7e2a-4350-8406-b8921f65dc6f
+    status: approved
+    voice: clone-dubbed
+    file:
+      path: generated/sh040-take002.mp4
+      sha256: 7e1d6293423dc279b47631dda8f8abd605287fbe87a4764ac43f50e96c8d71dd
+    note: "Gen lai tren tinphim2016. Frames-direct Veo 3.1 Lite 10cr, 8.00s 720x1280. QC Bee: aHash 0/256, thoai du cau, duoi sach. NIT: vong co ngoc trai xuat hien giua clip (frame goc khong co). Cho Richard duyet mat + giong Nam."
+  - take_id: take002-dubbed
+    clip_id: null
+    status: pending_review
+    voice: clone-dubbed
+    file:
+      path: generated/sh040-take002-dubbed.mp4
+      sha256: cb7b001a0a32fe4709077126d9a7f531461907a0a7cd049a822b73336da9bcc1
+    note: "Long clone Nam, tat han native. Clone whole take d dat 0.70-3.20s trong cua so mieng 0.62-3.42, khong atempo. Corr vs native -0.027/-0.027, duoi im lang. Cho Richard nghe duyet."
+  flow_image_asset_id: b4e4e8f1-6eaf-4e14-bc00-d5317d051006
 - shot_id: sh050
-  approved_for_generation: false
+  approved_for_generation: true
   dialogue: "Em im là để anh làm đấy, ai bảo anh đọc hết quy trình hành chính?"
   image_prompt:
     path: input/prompts/sh050-image.txt
-    sha256: bf05101f0f45bc1e900eac58c4f8f50f7aab2601fb89380bca87db93dcaafe03
+    sha256: 6dbe50cc7e049e0c4fe7a0deab94c90ab9a0ee2389dae9aec03491f66f07e80b
   motion_prompt:
     path: input/prompts/sh050-motion.txt
-    sha256: 54a03bb3a7c66ea754fba93ba3207884d7ee04d8d8e1dad65702c2e72417d897
+    sha256: a5695836086543997d6d45ebb011937138b22d455e35105c756e508e28cb632c
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
@@ -128,21 +257,49 @@ shots:
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
   - path: input/references/nam-front-v002.jpg
     sha256: 340a246d8119201bc28bd18721fede3cb2a14a44fac1e003efae2ca3b92a0d1f
-  - path: input/references/lahstore-linen-shirt-2026-11-19.jpg
-    sha256: c5b3cb9af2daa86bf651416053faa664a928cc9f5e65e56c7736feb228e4e6ac
-  first_frame: null
-  frame_status: missing_local
-  takes: []
-  flow_image_asset_id: null
+  - path: input/references/aodai-me-be-kem.jpg
+    sha256: 72caf8dcad44af5c608b9b7731adca123199af4eb3c234815bd8e1a3cdaa670d
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  first_frame:
+    path: input/frames/sh050-frame-v3.png
+    sha256: 7911ac2bdd9bf3793f20fc539d31e23f7d303b312207bfb846d3bc7ec67b044b
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: bd98aaf4-6660-4020-a0c8-acf72f8fecb9
+    status: pending_review
+    voice: native
+    file:
+      path: generated/sh050-take001.mp4
+      sha256: 6fb48c1a5ca0a7c931db520647657f53876503a97a89c0018f8f9760237ca736
+    note: "Frames-direct Veo 3.1 Lite 10cr, 8.00s 720x1280, co audio. QC Bee: aHash 1/256; thoai du cau (ASR nham em im/quy trinh hanh chinh); Bao ro duoi ghe; duoi clip co tieng outro mo - cat khi dung master. Cho Richard duyet mat + giong My (native nu mien Bac thi giu, khong thi long clone ThaoMy)."
+  - take_id: take002
+    clip_id: fded97da-545a-408f-8c8f-4770079da56e
+    status: rejected_face
+    voice: native
+    file:
+      path: generated/sh050-take002.mp4
+      sha256: 7c2c335259f142c769c57cb5c835b61067cedbc84d0abb78d0140c87b224e3fe
+    note: "Gen lai tren tinphim2016. Frames-direct Veo 3.1 Lite 10cr, 8.00s 720x1280. QC Bee: aHash 3/256, thoai du cau, duoi sach, Bao ro duoi ghe. Cho Richard duyet mat + giong My."
+  - take_id: take003
+    clip_id: 60ef9583-ce98-470a-b9be-0c44828439ae
+    status: approved
+    voice: native
+    file:
+      path: generated/sh050-take003.mp4
+      sha256: 50c1d9b8b110d8bdc18e9dc1a9ab5df4932afe909ae24dd2c9c2758bf50edded
+    note: "Gen tu frame v3 mat Nam chuan tren tinphim, 10cr. QC Bee: aHash 0/256, thoai du cau, Nam giu goc nghieng khong quay ra, Bao duoi ghe ro. Duoi co outro thi tham - tat native khi long. Cho Richard duyet."
+  flow_image_asset_id: fa186bd3-ee57-4156-822c-cdbd7b58da66
 - shot_id: sh060
-  approved_for_generation: false
-  dialogue: "Hẹn hò gặp người cái gì cũng xin phép — bạn bật đèn xanh hay cho nghỉ luôn?"
+  approved_for_generation: true
+  dialogue: "Gặp người cái gì cũng xin phép — bật đèn xanh hay cho nghỉ luôn?"
   image_prompt:
     path: input/prompts/sh060-image.txt
-    sha256: 9d3d7b5fa1821d9d1596ef4021332859b95080d01a02bdb640ec6d382934bcea
+    sha256: c25042a2043c3304987c65bd0cc0a5561786cc7718149a09c529e94be580c2f1
   motion_prompt:
     path: input/prompts/sh060-motion.txt
-    sha256: 0b745c2f92734a12aa62d8e0b72fac284d2ca872d65bdfc41a4b3aecb64bd8ce
+    sha256: f6930f4435e6493c3de1082bf80efc317652a00d07f2f879992c8de7fc655efb
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
@@ -150,9 +307,27 @@ shots:
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
   - path: input/references/nam-front-v002.jpg
     sha256: 340a246d8119201bc28bd18721fede3cb2a14a44fac1e003efae2ca3b92a0d1f
-  - path: input/references/lahstore-linen-shirt-2026-11-19.jpg
-    sha256: c5b3cb9af2daa86bf651416053faa664a928cc9f5e65e56c7736feb228e4e6ac
-  first_frame: null
-  frame_status: missing_local
-  takes: []
-  flow_image_asset_id: null
+  - path: input/references/aodai-me-be-kem.jpg
+    sha256: 72caf8dcad44af5c608b9b7731adca123199af4eb3c234815bd8e1a3cdaa670d
+  first_frame:
+    path: input/frames/sh060-frame-v2.png
+    sha256: 4038d4faa04b07f5f21c32a985535d5017e72247eb090654a3f144b30750bdec
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: d5c2aed0-ae6f-46a8-949b-da24612e37c8
+    status: approved
+    voice: native
+    file:
+      path: generated/sh060-take001.mp4
+      sha256: ea03bc84354ca27ee7fcf408de343f4981039c5b3f4f3b50c6ed674bdb18e947
+    note: "Gen tren tinphim2016 (shot chua gen ben milo). Frames-direct Veo 3.1 Lite 10cr, 8.00s 720x1280. QC Bee: aHash 1/256, thoai du cau, duoi sach. My nhin thang camera khoanh tay. Cho Richard duyet mat + giong My."
+  - take_id: take001-dubbed
+    clip_id: d5c2aed0-ae6f-46a8-949b-da24612e37c8
+    status: pending_review
+    voice: clone-dubbed
+    file:
+      path: generated/sh060-take001-dubbed.mp4
+      sha256: 89a6dec5da7bb45b342379e1610bb7079e59c6a89e097aa19bd5b5de79db301e
+    note: "Richard 18/12: shot cuoi cung long giong. Clone ThaoMy VieNeu Colab, mau thaomy_voice.wav (8s dau), take whole-c 4.32s dat 0.59, thoai 0.65-4.59 khop cua so mieng 0.65-4.55, khong atempo, tat han native, corr native -0.009 ca 2 kenh. Dung trong master v2."
+  flow_image_asset_id: 73efe55d-94bf-4a27-934b-1361c474b2c2

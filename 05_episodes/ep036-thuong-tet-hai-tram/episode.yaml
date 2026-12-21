@@ -5,7 +5,7 @@ title: "Thưởng Tết Hai Trăm Nghìn"
 editorial_status: script_approved
 script_revision: r05
 script_note: "17/12/2026 (r05): Richard chốt hướng content bậy/gây tranh cãi hơn ('có') — đổi thoại sh060 thành đòn mỉa xoáy ngược 'Người một nhà chúc mừng cái xe hai tỷ của gia đình mình cũng không được ạ?' (17 từ, giữ callback 'người một nhà'), hành động đổi thành nghiêng đầu cười giả ngơ. Các shot khác giữ nguyên r04. 17/12/2026 (r04): Theo số liệu kênh 17/12 (retention là nút thắt — xem TB TikTok 1,58–4,54s, nhóm giữ người tốt nhất dài 31–38s) và lệnh Richard 'update kịch bản': rút mục tiêu dựng từ ~37–40s còn ~33–35s (trim nhịp từng shot trong storyboard), thêm yêu cầu chữ lớn trên màn hình từ frame đầu (title pill 'Thưởng Tết 200 nghìn' hiện ngay giây 0 làm payoff teaser), chuyển mồi comment chính sang comment ghim đặt NGAY KHI ĐĂNG + trả lời trong giờ đầu. Thoại và nội dung shot giữ nguyên bản duyệt r03. 14/12/2026 (r03): Theo lệnh Richard, xóa sạch kịch bản cũ và nâng cấp sang cấu trúc 7 shot — Thảo My (váy SANJOLI đen ep031) dẫn chuyện xen 2 phân cảnh nhân vật Phúc (02_characters/) nói trực tiếp rồi cắt về My nhếch mép cười phản đòn. Giữ approved_for_generation=false chờ trình frame xác nhận trước gen (luật 26/11)."
-flow_project: null
+flow_project: https://flow.google.com/project/8291429d-b17c-4da2-972c-e175d8ea0673
 generation:
   mode: frames
   agent: false
@@ -22,7 +22,7 @@ export:
   width: 1080
   height: 1920
   fps: 30
-target_duration_seconds: 39
+target_duration_seconds: 46
 shots:
   - shot_id: sh010
     approved_for_generation: false
@@ -32,7 +32,7 @@ shots:
       sha256: 77f318bdb5e29dfe38bb50bc76d4a2a39f663704175f24ce28735f2006fd6945
     motion_prompt:
       path: input/prompts/sh010-motion.txt
-      sha256: d3a0388f428b087a34e6318fd8c4712b873d3b39337e2f4aa9659eda7d91c8cb
+      sha256: 47860ef0165918096196b924fe92c41df9d4cb06aa9a530b53a2b338fdd2b333
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
@@ -45,8 +45,8 @@ shots:
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
     first_frame:
-      path: input/frames/sh010-frame-v2-reused-from-ep031.png
-      sha256: 8f25cd9473e30f5ea96f7efb3a73c0680ecedd047123f973293841fc9c0d86b7
+      path: input/frames/sh010-frame-v1.png
+      sha256: cc0e6482c9ce07776e6485f917ff2bea55e467cd2e0d5028ecabe63c17cf0c98
     frame_status: pending_review
     takes: []
     flow_image_asset_id: null
@@ -55,15 +55,17 @@ shots:
     dialogue: "Công ty mình là một gia đình, cuối năm các em đừng đặt nặng chuyện tiền bạc."
     image_prompt:
       path: input/prompts/sh020-image.txt
-      sha256: 6e1b79476acb7d4350bd400db4ee741f1f9051a031dca491d3def77b554a3579
+      sha256: 43f4ed5faf38ae12bda69d51a2ea3a6e0998c72d5233b6580a8f68f6cc4575b0
     motion_prompt:
       path: input/prompts/sh020-motion.txt
-      sha256: dc708d406e190a1148f57d851ee39971a197b3578bea79f8f53309e617afd16a
+      sha256: cae1bb65ede9b8ab21a2853d71473426cd9f6431d344686c6f250c580ec6fe9b
     image_sources:
       - path: input/references/phuc-front-casting-20261118-v001.png
         sha256: "e983f28a0162bf5975bda4d13f41abbd9c76dd36fe5303d4115ef9f896b9f23b"
-    first_frame: null
-    frame_status: missing_local
+    first_frame: 
+      path: input/frames/sh020-frame-v1.png
+      sha256: 14f4545bcb0a6a5519f71c64757a0027b63b035d70a1220509385d2bffee8a18
+    frame_status: pending_review
     takes: []
     flow_image_asset_id: null
   - shot_id: sh030
@@ -74,7 +76,7 @@ shots:
       sha256: 6b6f60103b3ddfcb22228809340da2f32533718f40ea99dc36666f3cec242fc7
     motion_prompt:
       path: input/prompts/sh030-motion.txt
-      sha256: dacca824d10edf6facfc92004d38eca551f8afe3dc46d5ec87ea19960daf01fa
+      sha256: ed4ed321667954878439de93ae3b13d42fb7d7f34e193f47b78848380a7a5c99
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
@@ -87,8 +89,8 @@ shots:
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
     first_frame:
-      path: input/frames/sh010-frame-v2-reused-from-ep031.png
-      sha256: 8f25cd9473e30f5ea96f7efb3a73c0680ecedd047123f973293841fc9c0d86b7
+      path: input/frames/sh030-frame-v1.png
+      sha256: 9483c488586b06b244108ede5df8b16247c6f97ec98e6bda97b6828c218ed56c
     frame_status: pending_review
     takes: []
     flow_image_asset_id: null
@@ -97,10 +99,10 @@ shots:
     dialogue: "Tôi vào bình luận thẳng: xe đẹp quá chị, có cả thưởng Tết bọn em trong đấy ạ."
     image_prompt:
       path: input/prompts/sh040-image.txt
-      sha256: 9f7a94cec991665b99abc8a80c00314e87df7de4f615da12bc732870ae472b7f
+      sha256: 00eb3ec05fcc70baef8fe47ad7f46ce9bd69d27446375ad3b5c4f5369e1aca18
     motion_prompt:
       path: input/prompts/sh040-motion.txt
-      sha256: 072c05460bfbb5fa17308f06a6e58f2badc5df047dc224abe6b8bfdca2ee15da
+      sha256: f7deaeed7914bacca0b6e1fefda075f13a5cbdb6748123e303c3254587915358
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
@@ -113,8 +115,8 @@ shots:
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
     first_frame:
-      path: input/frames/sh010-frame-v2-reused-from-ep031.png
-      sha256: 8f25cd9473e30f5ea96f7efb3a73c0680ecedd047123f973293841fc9c0d86b7
+      path: input/frames/sh040-frame-v1.png
+      sha256: 2e9e4f68170b94943674467833ca4296c5847e6e12dc4a48de2f8f889806d117
     frame_status: pending_review
     takes: []
     flow_image_asset_id: null
@@ -126,12 +128,14 @@ shots:
       sha256: 422c41e46199a696eabda3954c85bc11fde76c1a9a65674a311b8adf85885aab
     motion_prompt:
       path: input/prompts/sh050-motion.txt
-      sha256: 8faa97f3d4cd737f2f165a8ee99a2558fa3bdf66e4602c4d2095920308c9eaf9
+      sha256: a18bb453a384eb9d5a4bd9166191233bd33bdca1c1b5880cb941b551b9d8837b
     image_sources:
       - path: input/references/phuc-front-casting-20261118-v001.png
         sha256: "e983f28a0162bf5975bda4d13f41abbd9c76dd36fe5303d4115ef9f896b9f23b"
-    first_frame: null
-    frame_status: missing_local
+    first_frame: 
+      path: input/frames/sh050-frame-v1.png
+      sha256: 2d0ea6f0338be503dac88af7264517fa89d7c81167643f4e28fc6a8e665b1d16
+    frame_status: pending_review
     takes: []
     flow_image_asset_id: null
   - shot_id: sh060
@@ -139,10 +143,10 @@ shots:
     dialogue: "Người một nhà chúc mừng cái xe hai tỷ của gia đình mình cũng không được ạ?"
     image_prompt:
       path: input/prompts/sh060-image.txt
-      sha256: 5f660954ea979f1a24d389c44bb9c18c40c621be6bf70d6fe2e8b5f9eb678f84
+      sha256: babbfe1df93af9fcf77e046061426c59e4fe26fb15d19ac5977bbd6d5c68c4f1
     motion_prompt:
       path: input/prompts/sh060-motion.txt
-      sha256: d8d37b0cda995fc80464b842fd89ee47cf1176eb1c08c0cca0fe373900e342e6
+      sha256: 19b8bea85aadbb2075ff35e87a390d105febb9fb3d87dfd84b9a2a62ccb59cc8
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
@@ -155,8 +159,8 @@ shots:
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
     first_frame:
-      path: input/frames/sh010-frame-v2-reused-from-ep031.png
-      sha256: 8f25cd9473e30f5ea96f7efb3a73c0680ecedd047123f973293841fc9c0d86b7
+      path: input/frames/sh060-frame-v1.png
+      sha256: 81148aa40adff3aa67d0a90bb5cb4eaa37d743e4c779eee29dc680b0e0fda78f
     frame_status: pending_review
     takes: []
     flow_image_asset_id: null
@@ -168,7 +172,7 @@ shots:
       sha256: 780f424678a58aa2dad836be46f67b3c500c7ce2041a8982afeb7f1dae53def0
     motion_prompt:
       path: input/prompts/sh070-motion.txt
-      sha256: 4d82ea18333a4db2a5c5a8ae0fde56815d53e49e3efc60f18bbc7ab33700a862
+      sha256: f125ae175ff98c7e74397c05a1f9f0065512b36a44f929592a6b1edf57581b34
     image_sources:
       - path: input/references/thao-my-face-front-v002.png
         sha256: "8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4"
@@ -181,8 +185,8 @@ shots:
       - path: input/references/wardrobe-sanjoli-black-maxi-ref.png
         sha256: "c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0"
     first_frame:
-      path: input/frames/sh010-frame-v2-reused-from-ep031.png
-      sha256: 8f25cd9473e30f5ea96f7efb3a73c0680ecedd047123f973293841fc9c0d86b7
+      path: input/frames/sh070-frame-v1.png
+      sha256: 37a1c5b8a660b259856bb6b48952de76d575d630a4fdb458cfbd86f6518f009b
     frame_status: pending_review
     takes: []
     flow_image_asset_id: null
