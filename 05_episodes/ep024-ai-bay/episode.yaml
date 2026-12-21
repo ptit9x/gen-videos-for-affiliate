@@ -1,0 +1,292 @@
+schema_version: 2
+episode_id: ep024
+revision: 1
+title: Ai Bày?
+editorial_status: script_approved
+flow_project: https://flow.google.com/project/78d11379-edda-42ea-8135-8df064d941ea
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: '9:16'
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 35
+shots:
+- shot_id: sh010
+  approved_for_generation: true
+  dialogue: 'Báo, chị mới ra ngoài có năm phút mà ai bày ra đây? [My — giữ tiếng gốc nếu nữ miền Bắc, còn lại lồng clone ThaoMy]'
+  image_prompt:
+    path: input/prompts/sh010-image-v3.txt
+    sha256: 41a9d53101f07589f7c1512f8d0facb7fde9f10fd6b1e33cad50c7b312ad5a38
+  motion_prompt:
+    path: input/prompts/sh010-motion.txt
+    sha256: f68d8b519537c5384454f941ba6469c02ca6cbe4fdfcb1990ce63172a8082b95
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/ep016-v002-copy5-mirror.png
+    sha256: fe2521266259876c65111304c7157ae2a7cfa2d0213a8bca7739b7d5408bee66
+  - path: input/references/aff0009-01-post.jpg
+    sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh010-frame-v3.png
+    sha256: cee55a383753366886a9128fbfa1fa59b5b71a971dc66a8e882e020b6baaa8e2
+  frame_status: approved
+  flow_image_asset_id: 138e2372-c20e-4ccc-9d29-11eccb5ccecc
+  takes:
+    - take_id: take001
+      clip_id: de934d85-d773-4997-8aaa-0760bd5e327e
+      status: rejected_editorial
+      file:
+        path: generated/sh010-take001.mp4
+        sha256: 8a00993cc0c85dfdcdbc07b986ed78264cc5781c91db5459edc8ea07a84c845f
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. AAC mean -18.3 dB, max -0.2 dB. First frame aHash 2/256 vs approved frame (t=4s: 12/256). REJECT 09:12 7/12 (Richard, xem clip): mat khong giong ThaoMy. Frame v1 (asset f373f549-f2fe-40d3-b4ec-2ef7765292fe, sha 7c90af69...) superseded by v2 frame (asset 4e37f8b9-6889-43ce-b5b9-48cce32ff09d, prompt input/prompts/sh010-image-v2.txt) — doi mat theo mat chuan sh050.'
+    - take_id: take002
+      clip_id: 41c3dff5-7b6f-40f6-97db-1f8d62a245f3
+      status: rejected_editorial
+      file:
+        path: generated/sh010-take002.mp4
+        sha256: de528e8930168aa755b4c582c927b1cc2446d7fbdbc9fd805680965e58b7b15b
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. AAC. First frame aHash 3/256 vs v3 frame (asset 138e2372...). Whisper base: 13/13 words exact, single utterance 0.00-4.42s (words to 4.14s); energy: speech 1.0-4.5s, quiet after 5.0s — NO repeat (browser transcript claim of repeat was wrong). Credit 100 -> 90.'
+    - take_id: take003
+      clip_id: 940ccac7-0e77-4ed6-9738-e260e40e5ebc
+      status: accepted_editorial
+      file:
+        path: generated/sh010-take003.mp4
+        sha256: 6cc282ef9d93ed06693f9bf37fcc7576cfc6c8639671faf4d74115c9272eecbd
+      note: 'Frames-direct + character ThaoMy002 (fa848d9d...) lam ref mat, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. AAC. First frame aHash 3/256 vs v3 frame. Whisper base: 13/13 words exact, single utterance 0.68-4.46s (words to 4.16s); energy: speech 0.5-4.5s, quiet after 5.0s — NO repeat. Credit 80 -> 70. Luu y: setting Return video without audio cua acc dang ON luc bat dau, browser tat OFF truoc khi gen (clip co tieng). DUYET 13:02 7/12 (Richard): do hon — mat nhan vat ThaoMy002 chap nhan duoc. CAT 2s CUOI trong master. DUB 07/12 (Colab ep024-dub2, VieNeu v3 Turbo, ThaoMyVeo): take thaomy-sh010-t0.8.wav (F0 234Hz), speech 0.81-4.53s; atempo 1.15 doan B+C (toc do tu nhien lech duoi +0.42s, vuot muc chap nhan 0.30s — dung dung tran 1.15, doan A tu nhien). File generated/sh010-take003-dubbed.mp4. QC: corr(final,mix)=1.0000, per-channel L/R 1.0, silence 0.0, Whisper base 13/13 tu, 1 lan noi. Max lech tu ~0.12s. DUYET long 13:54 7/12 (Richard): duyet, long giong cho khop.'
+- shot_id: sh020
+  approved_for_generation: true
+  dialogue: 'Chị muốn nghe tên hay nghe lý do? [Báo — native tắt hẳn, lồng clone BaoClone ở hậu kỳ]'
+  image_prompt:
+    path: input/prompts/sh020-image.txt
+    sha256: a327d662c23df2bfbe5a43fcc0fcb9256f3dc3016a048ce1042abcd49dce17ce
+  motion_prompt:
+    path: input/prompts/sh020-motion.txt
+    sha256: fc2c85b18f95197e29ea59b8d649e8ce01843705be42b87141773f89e7d95d11
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh020-frame-v1.png
+    sha256: 5e515ebc25a1336717643c30e4f002dcaab3a3940e58dd2eedc9a6cb0fcce637
+  frame_status: approved
+  flow_image_asset_id: 83eac762-0931-48e2-a2f2-81406fa6077e
+  takes:
+    - take_id: take001
+      clip_id: f3022de6-d839-4504-a733-6d0c85becb88
+      status: accepted_editorial
+      file:
+        path: generated/sh020-take001.mp4
+        sha256: 77642cc69dc75108d7ec7edbc3576a2816ba44afca088631f13b75893d2c1dd2
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. AAC mean -24.1 dB, max -3.0 dB. First frame aHash 3/256 vs approved frame (t=4s: 11/256). DUYET 09:13 7/12 (Richard): con lai duyet duoc, long tieng. DUB 07/12 (Colab ep024-dub, VieNeu v3 Turbo, BaoClone): take bao-sh020-t1.0.wav (speech 1.55s, F0 188Hz), 2 doan: A Chi muon nghe ten onset 0.30, B hay nghe ly do onset 0.92; 0 atempo, native tat han. File generated/sh020-take001-dubbed.mp4. QC: corr(final,mix)=1.0000, per-channel L/R 1.0, silence 0.0, Whisper base 8/8 tu, 1 lan noi.'
+- shot_id: sh030
+  approved_for_generation: true
+  dialogue: 'Rồi, lý do là gì? [My — giữ tiếng gốc nếu nữ miền Bắc, còn lại lồng clone ThaoMy]'
+  image_prompt:
+    path: input/prompts/sh030-image-v3.txt
+    sha256: 3229e19a7b45ed593790145b2616d549821854928d564e093f643c34f82c85b3
+  motion_prompt:
+    path: input/prompts/sh030-motion.txt
+    sha256: dffefd51fec80a3ba3575edbc8e546f833fac61b0fe59bdf6d2b6ffd1d6aea29
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/ep016-v002-copy5-mirror.png
+    sha256: fe2521266259876c65111304c7157ae2a7cfa2d0213a8bca7739b7d5408bee66
+  - path: input/references/aff0009-01-post.jpg
+    sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh030-frame-v3.png
+    sha256: b7e824d99c060076244265a2049eac718e2478205c2ba50d5946be31823ca163
+  frame_status: approved
+  flow_image_asset_id: f0dde78b-11cc-476a-85bf-9e2bdb646053
+  takes:
+    - take_id: take001
+      clip_id: 9090f624-3912-414d-bfc3-395334f19612
+      status: rejected_editorial
+      file:
+        path: generated/sh030-take001.mp4
+        sha256: 00d4427097576ec25198f34ecc93ad9968ade1385639f63240adb2e9f3fce321
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. AAC mean -19.9 dB, max -0.0 dB. FRAME MISMATCH: first frame aHash 72/256 vs approved frame, 75-77/256 ca clip — camera o phia doi dien phong so voi frame duyet (frame duyet: cua truot trai + cua go phai; clip: sofa+rem trai, cua truot phai), cung dang tay khoanh + vay do + thung rac. CHO Richard quyet: chap nhan hay gen lai. REJECT 09:13 7/12 (Richard, xem clip): mat khong giong ThaoMy (them lech goc + lap cau da ghi). Frame v1 (asset 4f3f4be8-e5f9-49f5-aa50-c1dbdd62c5e4, sha e8318dde...) superseded by v2 frame (asset 169b81ff-5d72-4559-a247-847e56164c0c, prompt input/prompts/sh030-image-v2.txt) — doi mat theo mat chuan sh050.'
+    - take_id: take002
+      clip_id: d28f6046-0c4b-4a08-8041-ef8699c0de63
+      status: rejected_editorial
+      file:
+        path: generated/sh030-take002.mp4
+        sha256: cdb2464ac3e87a8c3982faf17e0f53b96013027382bdb6b6c2aadc8b160e2c3e
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. AAC. First frame aHash 1/256 vs v3 frame (asset f0dde78b...). Angle PASS: sliding door LEFT, wooden door RIGHT, matches v3 frame (take001 was mirrored). Whisper base: 5/5 words Roi, ly do la gi? single utterance 0.74-2.00s; energy: speech 1.0-2.0s, silent after 2.5s — NO repeat, NO extra Roi (browser transcript Roi, lia la gi? Roi. was a mis-hear). Credit 90 -> 80.'
+    - take_id: take003
+      clip_id: 1b583f87-9f7b-4250-bd4e-c1acbbaa735a
+      status: accepted_editorial
+      file:
+        path: generated/sh030-take003.mp4
+        sha256: f747f4ab21b46e6c93238c0658518245defae52c893707c7da646671c6453487
+      note: 'Frames-direct + character ThaoMy002 (fa848d9d...) lam ref mat, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. AAC. First frame aHash 1/256 vs v3 frame. Angle PASS: sliding door LEFT, wooden door RIGHT, matches v3 (take001 was mirrored). Whisper base: 5/5 words Roi, ly do la gi? single utterance 1.12-2.72s; energy: speech 1.0-3.0s, silent after 3.0s — NO repeat. Credit 70 -> 60. DUB 07/12 (Colab ep024-dub2, VieNeu v3 Turbo, ThaoMyVeo): take thaomy-sh030-t0.8.wav (F0 224Hz), speech 1.08-3.00s; 0 atempo, native tat han. File generated/sh030-take003-dubbed.mp4. QC: corr(final,mix)=1.0000, per-channel L/R 1.0, silence 0.0, Whisper base 5/5 tu, 1 lan noi. Max lech tu ~0.08s. DUYET long 13:54 7/12 (Richard): duyet, long giong cho khop.'
+- shot_id: sh040
+  approved_for_generation: true
+  dialogue: 'Chị vứt hộp gà không kiểm tra nên em sợ còn sót. [Báo — native tắt hẳn, lồng clone BaoClone ở hậu kỳ]'
+  image_prompt:
+    path: input/prompts/sh040-image.txt
+    sha256: 8e65c15a652cf5908b0036e2c6ea36531ac7dc66993dec115632721032f13b5e
+  motion_prompt:
+    path: input/prompts/sh040-motion.txt
+    sha256: 8fd7c8489ab8872ce46d969eeef361a0ca4843d7dbaa81463af76a281ba4f4b2
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh040-frame-v1.png
+    sha256: 6752293d1252de6fb37ac077d6a98c6311dbc09945a2163deefbf29b2cebcd1c
+  frame_status: approved
+  flow_image_asset_id: d59c0b82-0be8-4c2a-8e9a-04ecfe9e6061
+  takes:
+    - take_id: take001
+      clip_id: 3260e56f-e6a1-4b3e-b4cd-b0a80bc9246a
+      status: accepted_editorial
+      file:
+        path: generated/sh040-take001.mp4
+        sha256: 70b0cc9a8fe734c3283bce404fc96129eee896d4eb2cd2f75285a6ca1ac7bde4
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. AAC mean -23.0 dB, max -3.3 dB. First frame aHash 7/256 vs approved frame (t=4s: 16/256). DUYET 09:13 7/12 (Richard): con lai duyet duoc, long tieng. DUB 07/12 (Colab ep024-dub, VieNeu v3 Turbo, BaoClone): take bao-sh040-t0.8.wav (speech 3.31s, F0 200Hz), 3 doan: A Chi vut hop ga onset 1.30, B1 khong kiem tra nen onset 2.30, B2 em so con sot. onset 3.80; 0 atempo, native tat han. File generated/sh040-take001-dubbed.mp4. QC: corr(final,mix)=0.9999, per-channel L/R 1.0, silence 0.0, Whisper base 12/12 tu, 1 lan noi. Max lech tu ~0.28s (duoi cau clone doc nhanh hon mieng).'
+- shot_id: sh050
+  approved_for_generation: true
+  dialogue: 'Thế kiểm tra xong sao không dọn? [My — giữ tiếng gốc nếu nữ miền Bắc, còn lại lồng clone ThaoMy]'
+  image_prompt:
+    path: input/prompts/sh050-image.txt
+    sha256: 9654347c96e3e1f2288ee15d9e2fa8e832b22ca2bf866e5bf8235a920d9a05e9
+  motion_prompt:
+    path: input/prompts/sh050-motion.txt
+    sha256: b4802d5410353186ec7a7f67122bd63c89a3af51c00def20314ff57b314275c7
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/ep016-v002-copy5-mirror.png
+    sha256: fe2521266259876c65111304c7157ae2a7cfa2d0213a8bca7739b7d5408bee66
+  - path: input/references/aff0009-01-post.jpg
+    sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh050-frame-v1.png
+    sha256: ac5f84f022d91d736774af7addfb58199183c98915968c2a4a5d54086d7e612b
+  frame_status: approved
+  flow_image_asset_id: 1b3cf7c2-40e6-43f9-9366-b477bbaace32
+  takes:
+    - take_id: take001
+      clip_id: a52a6556-8ac4-463d-afc7-cb5b49bb9570
+      status: accepted_editorial
+      file:
+        path: generated/sh050-take001.mp4
+        sha256: ba4684cb05992d61a66c55d8c0da23da84e1a3972b542ebac7f5e96864cfac9e
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 8.00s, 720x1280. KHONG CO AUDIO TRACK (ffprobe: chi co video; Flow nhan Chua tao am thanh nao). First frame aHash 1/256 vs approved frame (t=4s: 3/256). Mieng VAN MO: t=3s moi mim, t=5s mieng mo + tay chi xuong giay — dung duoc de long clone ThaoMy (khong co native de giu). CHO Richard quyet: long thang clip cam hay gen lai co tieng. DUYET 09:13 7/12 (Richard): con lai duyet duoc, long tieng. DUB 07/12 (Colab ep024-dub, VieNeu v3 Turbo, ThaoMyVeo): take thaomy-sh050-t0.8.wav (speech 2.65s, F0 253Hz), 2 doan theo cua mieng (clip cam): A The kiem tra xong onset 2.00, B sao khong don? onset 4.80; 0 atempo (khong co native). File generated/sh050-take001-dubbed.mp4. QC: corr(final,mix)=1.0000, per-channel L/R 1.0, silence 0.0, Whisper base 7/7 tu, 1 lan noi.'
+- shot_id: sh060
+  approved_for_generation: true
+  dialogue: 'Em tìm thấy chổi rồi nên đợi chị về thôi. [Báo — native tắt hẳn, lồng clone BaoClone ở hậu kỳ]'
+  image_prompt:
+    path: input/prompts/sh060-image.txt
+    sha256: 23f9ff9c091af53b49056d96e6314becd347452e1916934d976ce171889ac698
+  motion_prompt:
+    path: input/prompts/sh060-motion.txt
+    sha256: 3c4d9a5833181ac6393f3fc5637126f209bc0331c153c2cb02e34b92f0839c8e
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh060-frame-v1.png
+    sha256: 9e25f818d6993556aaba5be6bdc674de696da2e591a1f7432e4483f60ed87935
+  frame_status: approved
+  flow_image_asset_id: 0790d21e-582d-40ef-ac79-bf304d4f89d3
+  takes:
+    - take_id: take001
+      clip_id: 091848d0-f866-48be-8f40-a961c24f2fff
+      status: accepted_editorial
+      file:
+        path: generated/sh060-take001.mp4
+        sha256: 25c08924c28e3ae15b77683a3ad445f209a9324f7e2c5698d140c2112a62f8c0
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. AAC mean -20.0 dB, max -0.3 dB. First frame aHash 4/256 vs approved frame (t=4s: 4/256). DUYET 09:13 7/12 (Richard): con lai duyet duoc, long tieng. DUB 07/12 (Colab ep024-dub, VieNeu v3 Turbo, BaoClone): take bao-sh060-t0.6.wav (speech 2.60s, F0 187Hz), 2 doan: A Em tim thay choi roi nen onset 1.30, B doi chi ve thoi. onset 3.00; 0 atempo, native tat han. File generated/sh060-take001-dubbed.mp4. QC: corr(final,mix)=1.0000, per-channel L/R 1.0, silence 0.0, Whisper base 10/10 tu, 1 lan noi. Max lech tu ~0.30s (nen som 0.3s so voi mieng).'
+- shot_id: sh070
+  approved_for_generation: true
+  dialogue: 'Khoan, em bày mà chị dọn thì em làm gì? [My — giữ tiếng gốc nếu nữ miền Bắc, còn lại lồng clone ThaoMy]'
+  image_prompt:
+    path: input/prompts/sh070-image.txt
+    sha256: 5875ec6164650e2a220d678d69622868b16e1db23f45ad123d89986fc3a8ae76
+  motion_prompt:
+    path: input/prompts/sh070-motion.txt
+    sha256: 5fd4bb9e67750a5f67c799eda4b70132302df4f20b4a807d495698614f3a8182
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/ep016-v002-copy5-mirror.png
+    sha256: fe2521266259876c65111304c7157ae2a7cfa2d0213a8bca7739b7d5408bee66
+  - path: input/references/aff0009-01-post.jpg
+    sha256: edf26b201c75876ee4e0c937322801563723697b9b72089239d16acfd45d56a7
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh070-frame-v1.png
+    sha256: 71a3d7faa52ec03b2e7be0af527cd78aeb8071d1faa82f516c7725ca89990849
+  frame_status: approved
+  flow_image_asset_id: 5159b6c7-797a-46dd-a126-92fedaa4e5de
+  takes:
+    - take_id: take001
+      clip_id: 74e5dfbb-31cd-4ed4-9ed8-5f840d60c4fa
+      status: accepted_editorial
+      file:
+        path: generated/sh070-take001.mp4
+        sha256: 8658916bcc40ae5ab8669e2bee2081052b610ab87ed0e4f038b1ff3bdd908422
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. AAC mean -18.6 dB, max -0.0 dB. First frame aHash 4/256 vs approved frame (t=4s: 11/256). DUYET 09:13 7/12 (Richard): con lai duyet duoc, long tieng. DUB 07/12 (Colab ep024-dub, VieNeu v3 Turbo, ThaoMyVeo): take thaomy-sh070-t0.6.wav (speech 3.46s, F0 227Hz), 3 doan: A Khoan, onset 1.40, B em bay ma chi don onset 2.36, C thi em lam gi? onset 3.70; 0 atempo, native tat han. File generated/sh070-take001-dubbed.mp4. QC: corr(final,mix)=1.0000, per-channel L/R 1.0, silence 0.0, Whisper base 10/10 tu, 1 lan noi. Max lech tu ~0.18s.'
+- shot_id: sh080
+  approved_for_generation: true
+  dialogue: 'Em trông chị vì sợ chị lại vứt phí. [Báo — native tắt hẳn, lồng clone BaoClone ở hậu kỳ]'
+  image_prompt:
+    path: input/prompts/sh080-image.txt
+    sha256: 23734d437e08e0434b3c8104ac5167dfa30110429b7388d9bbb783074cdce2aa
+  motion_prompt:
+    path: input/prompts/sh080-motion.txt
+    sha256: 22cafefeed918aad32ed16555a697b390390a722804338f614967a8c12bdaaf4
+  image_sources:
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  - path: input/references/living-room-empty-v001.png
+    sha256: ae3b5a34ce82c758a9270ec436bfc2b1c33ccdd00cd0adad577f2ec5f0fb04f2
+  first_frame:
+    path: input/frames/sh080-frame-v1.png
+    sha256: ad898c2f179a19b6775b3906f6a7757d9f122b003cb814500c344a254805fb9f
+  frame_status: approved
+  flow_image_asset_id: 9bd08f02-a541-43e9-b95a-1cd44416d278
+  takes:
+    - take_id: take001
+      clip_id: ab646cee-adde-4471-aeb9-0ebd41064e66
+      status: accepted_editorial
+      file:
+        path: generated/sh080-take001.mp4
+        sha256: 3e4f8fa16f7e53aa44a589765ad8676605fd92ec15e1ffa1ad8469a5115622f3
+      note: 'Frames-direct, Veo 3.1 Lite, 10cr, 7.93s, 720x1280. AAC mean -20.9 dB, max -2.3 dB. First frame aHash 1/256 vs approved frame (t=4s: 13/256). DUYET 09:13 7/12 (Richard): con lai duyet duoc, long tieng. DUB 07/12 (Colab ep024-dub, VieNeu v3 Turbo, BaoClone): take bao-sh080-t1.0.wav (speech 2.33s, F0 202Hz), 3 doan: A Em trong chi onset 1.70, B vi onset 2.34, C so chi lai vut phi. onset 3.30; 0 atempo, native tat han. File generated/sh080-take001-dubbed.mp4. QC: corr(final,mix)=1.0000, per-channel L/R 1.0, silence 0.0, Whisper base 9/9 tu, 1 lan noi. Max lech tu ~0.10s.'

@@ -75,3 +75,9 @@ BLOCKED: Remotion render (stills preview + render full) 21:47 bi treo approval, 
 - TikTok @chuyennhathaomy: post 7716874823351274770 (https://www.tiktok.com/@chuyennhathaomy/video/7716874823351274770), hẹn 19:00 10/12 GMT+7, bìa frame 00:02 mặt My cười chỉ đệm, NHÃN AI BẬT. Lưu ý: lúc submit TikTok hỏi 'Continue to post?' vì check nội dung chưa xong — đã xác nhận, lịch lưu thật (Posts list). Đăng nhập: mã email 425063 Richard gửi, nhập ăn ngay. Story: Studio KHÔNG có nút share story — Richard share tay sau lên sóng + tự ghim.
 - Facebook Page Chuyện Nhà Thảo My: post 4830267127219329, hẹn 19:00 10/12, bìa frame 00:02 mặt My, story sharing ON ('Share this story', Public). NHÃN AI: composer Business Suite KHÔNG có nút bật (như ep024) — kiểm chứng sau lên sóng.
 - CHỜ kiểm chứng 19:20 10/12 cả 2 bên + gắn comment affiliate sau lên sóng (aff-0016 đệm https://s.shopee.vn/60TkXc3k56, aff-0017 pijama https://s.shopee.vn/AKcjmFSxmh).
+
+19:20 10/12 KIỂM CHỨNG LÊN SÓNG XONG:
+- TikTok LIVE: post 7716874823351274770, caption đúng, không link Shopee, NHÃN AI CÓ, bìa mặt My 00:02 đúng, video 0:29 khớp master v1, sub Boxed + highlight vàng đúng.
+- Facebook LIVE: scheduled ID 4830267127219329 không resolve (như mọi lần) — reel thật ID 1910949796935537 (https://www.facebook.com/reel/1910949796935537), đăng ~19:01, Public, caption đúng, không link Shopee, bìa đúng, 7 view lúc kiểm tra. NHÃN AI: KHÔNG có — Facebook không tự gắn. STORY: CÓ, live ~19:01 cùng video.
+- Tiếng cười: chưa xác minh độc lập trên bản đăng (transcript chỉ lời thoại) nhưng video đăng khớp master v1 đã verify có laugh track.
+- CÒN TAY (Richard): share story TikTok + ghim TikTok; gắn comment affiliate cả 2 bên (aff-0016 đệm https://s.shopee.vn/60TkXc3k56, aff-0017 pijama https://s.shopee.vn/AKcjmFSxmh).

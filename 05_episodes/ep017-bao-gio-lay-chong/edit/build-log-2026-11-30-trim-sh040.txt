@@ -1,0 +1,294 @@
+bounds: {'sh010': (0.0, 6.43), 'sh020': (6.43, 12.73), 'sh030': (12.73, 19.380000000000003), 'sh040': (19.380000000000003, 24.980000000000004)} total=24.98s
+== stage 1: segments (1080x1920 30fps) ==
+  sh010 src sha c95176a5... crop=crop=594:1056:63:0
+  sh010: fmt=6.43s v=1080x1920 30/1 a=aac 48000Hz 2ch
+  sh010: cropped corner saved -> /home/hatch/workspace/gen-videos-for-affiliate-git/05_episodes/ep017-bao-gio-lay-chong/edit/build1080p/corner-sh010.png (check: no 'Veo' text / AI pill / star)
+  sh020 src sha 1fe159fc... crop=crop=594:1056:63:0
+  sh020: fmt=6.30s v=1080x1920 30/1 a=aac 48000Hz 2ch
+  sh020: cropped corner saved -> /home/hatch/workspace/gen-videos-for-affiliate-git/05_episodes/ep017-bao-gio-lay-chong/edit/build1080p/corner-sh020.png (check: no 'Veo' text / AI pill / star)
+  sh030 src sha a1e9e0f7... crop=crop=594:1056:63:0
+  sh030: fmt=6.67s v=1080x1920 30/1 a=aac 48000Hz 2ch
+  sh030: cropped corner saved -> /home/hatch/workspace/gen-videos-for-affiliate-git/05_episodes/ep017-bao-gio-lay-chong/edit/build1080p/corner-sh030.png (check: no 'Veo' text / AI pill / star)
+  sh040 src sha 6099ac5f... crop=crop=594:1056:63:0
+  sh040: fmt=5.60s v=1080x1920 30/1 a=aac 48000Hz 2ch
+  sh040: cropped corner saved -> /home/hatch/workspace/gen-videos-for-affiliate-git/05_episodes/ep017-bao-gio-lay-chong/edit/build1080p/corner-sh040.png (check: no 'Veo' text / AI pill / star)
+concat raw: fmt=25.03s
+assembly-norm: fmt=25.10s (expect 24.98s)
+loudnorm measure: {
+	"input_i" : "-15.34",
+	"input_tp" : "-0.99",
+	"input_lra" : "7.80",
+	"input_thresh" : "-25.89",
+	"output_i" : "-24.05",
+	"output_tp" : "-8.42",
+	"output_lra" : "5.30",
+	"output_thresh" : "-34.54",
+	"normalization_type" : "dynamic",
+	"target_offset" : "0.05"
+}
+== stage 2: captions (Whisper base on assembly audio) ==
+audio: 25.05s @ 16000Hz
+Could not load preprocessor config: Expecting value: line 1 column 1 (char 0)
+whisper words: 47
+  1.26-1.78 'Tết' p=0.51
+  1.78-1.94 'ngày' p=0.65
+  1.94-2.26 'về,' p=0.98
+  3.36-3.62 'cô' p=0.83
+  3.62-3.96 '2' p=0.36
+  3.96-4.28 'chắc' p=0.77
+  4.28-4.48 'chắn' p=0.95
+  4.48-4.82 'hỏi,' p=0.78
+  5.62-5.80 'bao' p=0.70
+  5.80-5.94 'giờ' p=1.00
+  5.94-6.12 'lấy' p=0.97
+  6.12-6.38 'trùng.' p=0.48
+  7.44-7.94 'Rạch' p=0.52
+  7.94-8.14 'chứ' p=0.35
+  8.14-8.46 'cô,' p=0.99
+  8.92-9.02 'con' p=0.80
+  9.02-9.20 'đang' p=0.83
+  9.20-9.56 'ế,' p=0.71
+  10.02-10.34 'nhưng' p=0.95
+  10.34-10.76 'ế' p=0.95
+  10.76-11.02 'có' p=0.86
+  11.02-11.28 'chọn' p=0.85
+  11.28-11.52 'lọc' p=0.74
+  11.52-11.80 'bạng.' p=0.40
+  13.28-13.68 'Rạc' p=0.82
+  13.68-13.78 'con' p=0.85
+  13.78-14.06 'không' p=0.99
+  14.06-14.28 'kế,' p=0.53
+  14.52-15.12 'con' p=0.81
+  15.12-15.38 'chỉ' p=1.00
+  15.38-15.54 'cần' p=0.98
+  15.54-15.78 'anh' p=0.94
+  15.78-15.98 'tấy' p=0.27
+  15.98-16.30 'sầu,' p=0.72
+  16.74-17.00 'đẹp,' p=0.89
+  17.56-17.74 'ngoan' p=0.59
+  17.74-18.24 'thuêa.' p=0.45
+  19.64-20.04 'Thôi,' p=0.88
+  20.58-20.68 'năm' p=0.81
+  20.68-20.92 'nay,' p=1.00
+  21.16-21.34 'con' p=0.93
+  21.34-21.54 'về' p=0.76
+  21.54-21.72 'quý' p=0.47
+  21.72-21.88 'ăn' p=0.68
+  21.88-22.10 'tết' p=0.74
+  22.10-22.28 'với' p=0.95
+  22.28-22.54 'mẹ.' p=0.96
+split: sh030 ('thuêa',) -> ('thôi', 'ạ') 17.74-17.99 / 17.99-18.24
+sh010: whisper=12 script=12
+sh020: whisper=12 script=12
+sh030: whisper=14 script=14
+sh040: whisper=10 script=10
+caps: 48 (expect 48)
+  sh010 1.64-1.78 'Tết' (heard 'Tết')
+  sh010 1.78-1.94 'này' (heard 'ngày')
+  sh010 1.94-2.26 'về,' (heard 'về,')
+  sh010 3.50-3.62 'cô' (heard 'cô')
+  sh010 3.62-3.96 'Hai' (heard '2')
+  sh010 3.96-4.28 'chắc' (heard 'chắc')
+  sh010 4.28-4.48 'chắn' (heard 'chắn')
+  sh010 4.48-4.83 'hỏi:' (heard 'hỏi,')
+  sh010 5.70-5.80 'Bao' (heard 'bao')
+  sh010 5.80-5.94 'giờ' (heard 'giờ')
+  sh010 5.94-6.12 'lấy' (heard 'lấy')
+  sh010 6.12-6.39 'chồng?' (heard 'trùng.')
+  sh020 7.59-7.94 'Dạ' (heard 'Rạch')
+  sh020 7.94-8.14 'chưa' (heard 'chứ')
+  sh020 8.14-8.47 'cô,' (heard 'cô,')
+  sh020 8.92-9.02 'con' (heard 'con')
+  sh020 9.02-9.19 'đang' (heard 'đang')
+  sh020 9.19-9.57 'ế' (heard 'ế,')
+  sh020 10.21-10.34 'nhưng' (heard 'nhưng')
+  sh020 10.34-10.76 'ế' (heard 'ế')
+  sh020 10.76-11.02 'có' (heard 'có')
+  sh020 11.02-11.28 'chọn' (heard 'chọn')
+  sh020 11.28-11.52 'lọc' (heard 'lọc')
+  sh020 11.52-11.65 'ạ.' (heard 'bạng.')
+  sh030 13.40-13.68 'Dạ' (heard 'Rạc')
+  sh030 13.68-13.78 'con' (heard 'con')
+  sh030 13.78-14.06 'không' (heard 'không')
+  sh030 14.06-14.29 'kén,' (heard 'kế,')
+  sh030 14.99-15.12 'con' (heard 'con')
+  sh030 15.12-15.38 'chỉ' (heard 'chỉ')
+  sh030 15.38-15.54 'cần' (heard 'cần')
+  sh030 15.54-15.78 'anh' (heard 'anh')
+  sh030 15.78-15.98 'ấy' (heard 'tấy')
+  sh030 15.98-16.31 'giàu,' (heard 'sầu,')
+  sh030 16.73-16.95 'đẹp,' (heard 'đẹp,')
+  sh030 17.55-17.73 'ngoan' (heard 'ngoan')
+  sh030 17.73-17.98 'thôi' (heard 'thuêa.')
+  sh030 17.98-18.24 'ạ.' (heard 'thuêa.')
+  sh040 19.77-20.05 'Thôi,' (heard 'Thôi,')
+  sh040 20.58-20.68 'năm' (heard 'năm')
+  sh040 20.68-20.93 'nay' (heard 'nay,')
+  sh040 21.26-21.34 'con' (heard 'con')
+  sh040 21.34-21.54 'về' (heard 'về')
+  sh040 21.54-21.72 'quê' (heard 'quý')
+  sh040 21.72-21.88 'ăn' (heard 'ăn')
+  sh040 21.88-22.10 'Tết' (heard 'tết')
+  sh040 22.10-22.28 'với' (heard 'với')
+  sh040 22.28-22.55 'mẹ.' (heard 'mẹ.')
+PROBLEMS:
+  - clamped overlap: Tết end -> 1780
+  - clamped overlap: này end -> 1940
+  - clamped overlap: cô end -> 3620
+  - clamped overlap: Hai end -> 3960
+  - clamped overlap: chắc end -> 4280
+  - clamped overlap: chắn end -> 4480
+  - clamped overlap: Bao end -> 5800
+  - clamped overlap: giờ end -> 5940
+  - clamped overlap: lấy end -> 6120
+  - clamped overlap: Dạ end -> 7940
+  - clamped overlap: chưa end -> 8140
+  - clamped overlap: con end -> 9020
+  - clamped overlap: đang end -> 9190
+  - clamped overlap: nhưng end -> 10340
+  - clamped overlap: ế end -> 10760
+  - clamped overlap: có end -> 11020
+  - clamped overlap: chọn end -> 11280
+  - clamped overlap: lọc end -> 11520
+  - clamped overlap: Dạ end -> 13680
+  - clamped overlap: con end -> 13780
+  - clamped overlap: không end -> 14060
+  - clamped overlap: con end -> 15120
+  - clamped overlap: chỉ end -> 15380
+  - clamped overlap: cần end -> 15540
+  - clamped overlap: anh end -> 15780
+  - clamped overlap: ấy end -> 15980
+  - clamped overlap: ngoan end -> 17730
+  - clamped overlap: thôi end -> 17980
+  - clamped overlap: năm end -> 20680
+  - clamped overlap: con end -> 21340
+  - clamped overlap: về end -> 21540
+  - clamped overlap: quê end -> 21720
+  - clamped overlap: ăn end -> 21880
+  - clamped overlap: Tết end -> 22100
+  - clamped overlap: với end -> 22280
+SRT: 4 cues -> /home/hatch/workspace/gen-videos-for-affiliate-git/05_episodes/ep017-bao-gio-lay-chong/delivery/ep017-subtitles.srt
+backed up previous remotion inputs to /home/hatch/workspace/remotion-captions-test/public-ep016-1080p-backup-2
+meta: {'width': 1080, 'height': 1920, 'fps': 30, 'duration': 25.1, 'src': 'cut.mp4'}
+CAPTIONS DONE
+== remotion boxed render (chunked, concurrency=1, muted) ==
+total frames: 753 (dur 25.10s @ 30fps)
+chunks: [(0, 286), (287, 573), (574, 752)]
+chunk 0 frames 0-286: exit=0 wall=121s
+  chunk 0: size=7019122 dur=9.57s (expect 9.57s)
+  chunk 0 mean frame @ 4.77s: 138.1
+chunk 1 frames 287-573: exit=0 wall=116s
+  chunk 1: size=7844312 dur=9.57s (expect 9.57s)
+  chunk 1 mean frame @ 4.77s: 104.4
+chunk 2 frames 574-752: exit=0 wall=74s
+  chunk 2: size=4058072 dur=5.97s (expect 5.97s)
+  chunk 2 mean frame @ 2.97s: 108.4
+boxed video-only: fmt=25.10s
+boxed tmp: /home/hatch/workspace/remotion-captions-test/out/ep017-boxed-1080p-tmp.mp4 size=16342148 vdur=25.10s (expect 25.10s)
+== stage 3: laugh track 1 after sh040 punchline ==
+last word 'mẹ.' ends 22.55s
+dialogue 25.045s peak 0.892; laugh 2.10s peak 0.611
+laugh onset in file: 0.26s
+stem_start=22.44s (audible ~22.70s), laugh ends ~24.54s, video=25.10s
+mixed peak: 0.892
+FINAL: /home/hatch/workspace/gen-videos-for-affiliate-git/05_episodes/ep017-bao-gio-lay-chong/delivery/ep017-master-1080p.mp4 fmt=25.10s
+  video: h264 dur=25.10 1080x1920 fps=30/1
+  audio: aac dur=25.10 ch=2 sr=48000
+final loudnorm measure: {
+	"input_i" : "-15.40",
+	"input_tp" : "-0.99",
+	"input_lra" : "4.90",
+	"input_thresh" : "-25.98",
+	"output_i" : "-23.76",
+	"output_tp" : "-8.45",
+	"output_lra" : "4.40",
+	"output_thresh" : "-34.25",
+	"normalization_type" : "dynamic",
+	"target_offset" : "-0.24"
+}
+== QC: energy per shot (final) ==
+  sh010 0.0-6.4s peak=0.891 mean=0.0456 buckets0.1s: 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.89 0.79 0.63 0.70 0.65 0.62 0.45 0.40 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.49 0.46 0.21 0.22 0.30 0.26 0.26 0.13 0.30 0.25 0.25 0.33 0.40 0.07 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.43 0.51 0.54 0.40 0.19 0.47 0.19
+  sh020 6.4-12.7s peak=0.638 mean=0.0350 buckets0.1s: 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.06 0.13 0.41 0.37 0.07 0.32 0.31 0.55 0.64 0.62 0.13 0.00 0.00 0.00 0.39 0.37 0.34 0.20 0.19 0.24 0.20 0.29 0.12 0.00 0.00 0.00 0.00 0.33 0.37 0.20 0.22 0.21 0.26 0.09 0.20 0.17 0.13 0.26 0.24 0.18 0.37 0.24 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+  sh030 12.7-19.4s peak=0.779 mean=0.0525 buckets0.1s: 0.00 0.00 0.00 0.00 0.00 0.00 0.01 0.13 0.53 0.53 0.70 0.45 0.56 0.40 0.59 0.48 0.37 0.11 0.00 0.00 0.00 0.00 0.12 0.56 0.42 0.18 0.25 0.61 0.63 0.30 0.45 0.26 0.37 0.16 0.60 0.51 0.13 0.02 0.01 0.78 0.72 0.68 0.06 0.00 0.00 0.00 0.00 0.00 0.25 0.55 0.66 0.36 0.57 0.52 0.50 0.14 0.02 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+  sh040 19.4-25.0s peak=0.738 mean=0.0740 buckets0.1s: 0.00 0.00 0.00 0.00 0.06 0.35 0.38 0.35 0.00 0.00 0.00 0.00 0.27 0.42 0.52 0.53 0.32 0.11 0.02 0.48 0.58 0.73 0.74 0.40 0.45 0.45 0.32 0.42 0.09 0.47 0.38 0.35 0.15 0.04 0.29 0.39 0.59 0.59 0.59 0.59 0.59 0.56 0.59 0.59 0.25 0.29 0.31 0.27 0.25 0.19 0.06 0.07 0.03 0.00 0.00 0.00
+  laugh zone (last-word-end to laugh end):
+    22.7:0.291 22.8:0.390 22.9:0.587 23.0:0.589 23.1:0.587 23.2:0.591 23.3:0.587 23.4:0.561 23.5:0.588 23.6:0.586 23.7:0.252 23.8:0.291 23.9:0.308 24.0:0.271 24.1:0.252 24.2:0.189 24.3:0.063 24.4:0.074
+== QC: laugh per channel ==
+  laugh zone 22.70-24.54s: RMS L=0.1361 R=0.1361 ratio=1.00
+  pre-laugh 1s (21.55-22.55s): RMS L=0.1361 R=0.1361
+  laugh zone L-R RMS / L+R RMS = 0.000 (small = both channels carry the laugh)
+  laugh-zone L/R envelope correlation = 1.000 (near 1 = same laugh both channels)
+== QC: frame means ==
+  t=0.5s mean=139.2
+  t=1.0s mean=138.0
+  t=3.0s mean=136.0
+  t=5.0s mean=136.6
+  t=5.6s mean=137.4
+  t=6.4s mean=129.6
+  t=8.0s mean=131.6
+  t=10.0s mean=128.3
+  t=11.0s mean=128.1
+  t=12.7s mean=123.1
+  t=14.0s mean=106.2
+  t=16.0s mean=106.4
+  t=18.0s mean=103.6
+  t=19.4s mean=102.4
+  t=21.0s mean=108.3
+  t=23.0s mean=106.7
+  t=25.0s mean=108.7
+== QC: contact sheet ==
+contact sheet: /home/hatch/workspace/gen-videos-for-affiliate-git/05_episodes/ep017-bao-gio-lay-chong/edit/build1080p/qc-contact.png (row1 mids sh010-sh040, row2/3 cut frames)
+== QC: whisper transcript (final) ==
+  1.20-1.78 'Tết' p=0.47
+  1.78-1.94 'ngày' p=0.68
+  1.94-2.26 'về,' p=0.98
+  3.36-3.62 'cô' p=0.86
+  3.62-3.96 'hai' p=0.51
+  3.96-4.26 'chắc' p=0.83
+  4.26-4.48 'chắn' p=0.95
+  4.48-4.82 'hỏi,' p=0.78
+  5.46-5.80 'bao' p=0.76
+  5.80-5.94 'giờ' p=1.00
+  5.94-6.12 'lấy' p=0.97
+  6.12-6.38 'trùng,' p=0.53
+  7.42-7.94 'rạch' p=0.51
+  7.94-8.14 'chứ' p=0.38
+  8.14-8.46 'cô,' p=1.00
+  8.92-9.02 'con' p=0.86
+  9.02-9.20 'đang' p=0.75
+  9.20-9.56 'ế,' p=0.72
+  10.02-10.34 'nhưng' p=0.93
+  10.34-10.76 'ế' p=0.96
+  10.76-11.00 'có' p=0.87
+  11.00-11.28 'chọn' p=0.85
+  11.28-11.54 'lọc' p=0.74
+  11.54-11.86 'bạng.' p=0.37
+  13.26-13.68 'Rạc' p=0.82
+  13.68-13.78 'con' p=0.87
+  13.78-14.06 'không' p=0.99
+  14.06-14.34 'kến,' p=0.54
+  14.90-15.12 'con' p=0.81
+  15.12-15.38 'chỉ' p=1.00
+  15.38-15.54 'cần' p=0.98
+  15.54-15.78 'anh' p=0.95
+  15.78-15.98 'tấy' p=0.27
+  15.98-16.30 'sầu,' p=0.71
+  16.70-17.00 'đẹp,' p=0.90
+  17.56-17.76 'hoàn' p=0.59
+  17.76-18.26 'thuêa.' p=0.52
+  19.62-20.02 'Thôi,' p=0.89
+  20.58-20.68 'năm' p=0.79
+  20.68-20.92 'nay,' p=1.00
+  21.16-21.34 'con' p=0.92
+  21.34-21.54 'về' p=0.69
+  21.54-21.72 'quý' p=0.46
+  21.72-21.88 'ăn' p=0.60
+  21.88-22.18 'tếp' p=0.63
+  22.18-22.28 'với' p=0.97
+  22.28-22.52 'mẹ.' p=0.94
+whisper final words: 47 (script: 48)
+== QC: SRT vs script ==
+  SRT cue lines: ['Tết này về, cô Hai chắc chắn hỏi: Bao giờ lấy chồng?', 'Dạ chưa cô, con đang ế nhưng ế có chọn lọc ạ.', 'Dạ con không kén, con chỉ cần anh ấy giàu, đẹp, ngoan thôi ạ.', 'Thôi, năm nay con về quê ăn Tết với mẹ.']
+  SRT matches script exactly
+report: /home/hatch/workspace/gen-videos-for-affiliate-git/05_episodes/ep017-bao-gio-lay-chong/edit/build-report-ep017.md
+BUILD DONE

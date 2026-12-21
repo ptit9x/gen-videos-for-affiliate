@@ -1,0 +1,83 @@
+schema_version: 2
+episode_id: ep025
+revision: 1
+locked_duration_seconds: null
+planned_source_duration_seconds: 45
+selected_takes:
+- shot_id: sh010
+  take_id: take002
+- shot_id: sh020
+  take_id: take001
+- shot_id: sh030
+  take_id: take002
+- shot_id: sh040
+  take_id: take001
+- shot_id: sh050
+  take_id: take001
+- shot_id: sh060
+  take_id: take002
+- shot_id: sh070
+  take_id: take002
+- shot_id: sh080
+  take_id: take001
+- shot_id: sh090
+  take_id: take002
+- shot_id: sh100
+  take_id: take001
+build_commands: []
+audio_plan:
+  mute_veo_native: true
+  engine: Colab-TTS-clone
+  voice_preset: ThaoMy + BaoClone
+  voice_status: locked_2026_12_07
+  lip_sync_qc: not_run
+  policy: 'Giong CHOT 20:28 07/12 (Richard): sh010 GIU NATIVE (khong long). Tat ca
+    cac cau My con lai LONG CLONE ThaoMy (sh030/sh050/sh070/sh090) — Richard chon
+    "long giong" khi duyet clip, khong giu native. Tat ca cau Bao LONG CLONE BaoClone
+    (preset BaoClone, mau 02_characters/ghost/source/bao-voice-sh050-netflix.wav,
+    sha256 5bc6df8d4dfc94d345bd93ab1217f1bf225f82de46eedda4cc2db352eddfe7a9, nhu ep020
+    v5, ep021, ep022, ep023, ep024). Tat han tieng Veo goc o moi clip long. Motion
+    prompt Bao van giu cau thoai de khau hinh Veo khop khi long. CAM atempo > 1.15x
+    khi long (bai hoc ep020 v3/v4); ghi WAV float32 dung header tag 3 (IEEE float).
+    Dub dat som cho sh080 (onset native 4.18s) va sh100 (onset 3.02s) — dat cau clone
+    tu ~1.0s thay vi cho khau hinh Veo.'
+  note: 'Master v1 (07/12, 21:47): build edit/build_ep025_master_v1.py (template ep024
+    v1). 10 take da chon, cat sat: sh010 2.00-5.60 (native), sh020 0.00-1.40 (BAT
+    BUOC out <=1.40, Veo lap "em lam" lan 2 cam), sh030 0.20-2.85, sh040 0.85-2.40,
+    sh050 0.15-3.70, sh060 0.50-3.90, sh070 1.10-4.40, sh080 0.50-2.60, sh090 0.00-2.30,
+    sh100 0.50-3.50. Video 27.00s, hard cut, crop watermark Veo chuan crop=608:1080:40:0,
+    scale 720x1280, fps 30. TIENG CUOI (luat moi 21:26, thay luat cu chi cuoi o cuoi):
+    Laugh Track 1 (LittleRainySeasons, CC BY, Freesound 395410, https://freesound.org/s/395410/)
+    sau MOI cau Bao: L1 5.02, L2 8.96, L3 15.94, L4 21.02 — burst 0.70s (track 0.20-0.90s,
+    fade-in 20ms, fade-out 0.15s) vi khoang giua cac cau chi 0.78-0.87s, khong vua
+    full 2.1s; L5 full 2.1s tu 27.30 chay den cuoi. SFX cu chot sh100 CHOT: cartoon
+    boing, Freesound 731262 "cartoon-sound-single-boing" by sdroliasnick, CC0, https://freesound.org/people/sdroliasnick/sounds/731262/
+    (preview HQ mp3 2.095s, 22.05kHz), file edit/sfx/boing-sdroliasnick-731262.mp3,
+    mono-ize gain 0.45, dat 26.96 ngay sau cau chot, truoc tieng cuoi cuoi. Khong
+    nhac nen. Master khong phu de edit/build-v1/master-v1-nocap.mp4 (sha 0192b832,
+    29.40s, loudness I=-15.16/TP=-1.03, QC PASS). Phu de Remotion Boxed + SRT rieng
+    edit/build-v1/master-v1.srt (15 cue, 74 tu) — caption timing tu Whisper tren master
+    + neo onset nang luong (sua 10 cho smear tu dau + 8 tu Whisper nghe sai). Remotion
+    render (stills + full) CHUA CHAY: lenh npx remotion still 21:47 bi treo approval,
+    timeout — CHO DUYET LAI de render roi mux audio goc (-c:a copy) thanh edit/master-v1.mp4.'
+reaction_beats: []
+transition_plan: hard_cuts_only
+qc:
+  status: passed
+  master:
+    file: edit/master-v1.mp4
+    sha256: e94ce4c73a3c2fd0e511f58113ed3d07f7b35c68b81ccdd4ac03c9baa4461f98
+    duration_seconds: 29.4
+    resolution: 720x1280
+    fps: 30
+  srt: edit/build-v1/master-v1.srt
+  captions: 'Boxed (Remotion), render 4 chunk <=221 frame, 1 worker, muted, crf 18;
+    chunk 0+1 crash Node lan dau, render lai duoc; chunk 3 mau den o 5s la duoi den
+    co y (video 27.00s + duoi den 2.40s, tieng cuoi cuoi chay tren nen den). Contact
+    sheet 1fps: phu de hien du 10 cau, khong che mat/mieng. Whisper tren ban nocap
+    du 74/74 tu; audio master copy bit-identical tu nocap.'
+  laughs: 'Laugh Track 1 (Freesound 395410, LittleRainySeasons, CC BY): burst 0.70s
+    sau sh020 (5.02), sh040 (8.96), sh060 (15.94), sh080 (21.02); full 2.1s cuoi tu
+    27.30. SFX cu chot: cartoon boing Freesound 731262 (sdroliasnick, CC0) tai 26.96.'
+  note: Master v1 cho Richard duyet 08/12. TP -1.03 (muc tieu <=-1.0, lech 0.03, khong
+    dang ke).

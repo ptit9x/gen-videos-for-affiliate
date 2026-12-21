@@ -1,0 +1,113 @@
+# ep029 "Bạn Vay Tiền" — manifest v1 (master v1)
+
+Kịch bản r09 (Richard duyệt 10/12/2026). Talking-head 1 góc cố định, My solo.
+Master v1 dựng 11/12/2026, chờ Richard duyệt.
+
+## Nguồn (đã verify SHA-256, 8 ký tự đầu)
+
+| Shot | File | SHA | Giọng |
+|---|---|---|---|
+| sh010 | generated/sh010/sh010-take001.mp4 | 8ef0d00e… | native Veo |
+| sh020 | generated/sh020/sh020-take001-dubbed-v2.mp4 | be4be256… | clone ThaoMy (dub v2, "ai phôn") |
+| sh030 | generated/sh030/sh030-take001.mp4 | ad6133a9… | native Veo |
+| sh040 | generated/sh040/sh040-take001.mp4 | 40be5740… | native Veo |
+| sh050 | generated/sh050/sh050-take001-dubbed.mp4 | 40359d6d… | clone ThaoMy |
+| sh060 | generated/sh060/sh060-take002.mp4 | 38804302… | native Veo (take002, dấu phẩy) |
+
+Tất cả 720×1280, 24fps, 8.00s. Frame nền dùng lại frame v4 ep028
+(asset 6a103505-6e06-451b-b7bb-e6e0322e71be), theo lệnh Richard 19:40 11/12.
+
+## Trim dựng (clip-local, giây) + offset master
+
+| Shot | Trim | Dài | Offset | Thoại (clip-local) |
+|---|---|---|---|---|
+| sh010 | 0.00–6.30 | 6.30 | 0.00 | 0.03–6.14 |
+| sh020 | 1.90–7.00 | 5.10 | 6.33 | 2.08–6.89 (dub) |
+| sh030 | 0.40–6.90 | 6.50 | 11.43 | 0.70–6.70 |
+| sh040 | 0.00–6.00 | 6.00 | 17.93 | 0.45–6.00 |
+| sh050 | 0.00–5.50 | 5.50 | 23.93 | 0.10–4.97 (dub) |
+| sh060 | 0.00–6.50 | 6.50 | 29.43 | 0.29–4.92 |
+
+Tổng 35.93s. Segment sh010 đo thực 6.3333s (190 frames @30fps) nên các
+offset sau sh010 lệch +0.03s so với trim danh nghĩa — đã tính đúng trong
+captions.json/SRT (đọc từ build-report-v1.json).
+- sh020 trim-in 1.90 (không phải 1.70): Richard 22:10 lệnh cắt thêm chút
+  đầu cho đỡ trống. Dub onset 2.08s, miệng mở 2.50s — không cắt quá 1.90.
+- sh030 trim-in 0.40 an toàn: onset "Tôi" đo bằng năng lượng ~0.70s
+  (Whisper ghi 0.00 là smear).
+- sh040 cắt đúng 6.00: outro "subscribe Ghiền Mì Gõ" từ ~6.0s.
+- sh010 cắt 6.30: outro "Để không bỏ lỡ…" từ ~6.5s.
+
+## Crop watermark (trước lớp chữ)
+
+- crop=598:1064:56:0 trên cả 6 shot, rồi scale 1080:1920 lanczos.
+- Đo trên disk (t=0.5–6.0, cả 6 shot): sparkle trắng lõi sáng y~1120,
+  đỉnh sao ~1110; chữ "Veo" y 1255–1262. Crop đáy 1064 chừa ~46px
+  biên trên sparkle, xóa hết sparkle + chữ Veo. Cùng crop ep027 v2.
+- Kiểm tra still sau crop: mặt cân giữa, cả 2 khuỷu tay trong khung
+  (sh060 khoanh tay nhìn đủ), đầu Báo đủ, không sparkle, không chữ Veo.
+
+## Âm thanh
+
+- Mix numpy từ AAC nguồn (dub mono upmix stereo), đặt theo mẫu.
+- Laugh Track 1 duy nhất: slice 0.30–0.85s (0.55s), stem = cuối câu
+  sh050 + 0.05s = 28.95s, kết 29.50s, fade-out 0.15s. Khoảng lặng sau
+  burst (29.50–29.72s) giống hệt bản không laugh (max 0.0747 cả 2 —
+  đó là tiếng môi của sh060, không phải laugh lọt). Laugh tắt hẳn
+  trước câu sh060 (bắt đầu 29.72s, biên 0.22s). Không nhạc nền.
+- Loudnorm I=-15.5:TP=-1.0:LRA=11 → đo lại I=-16.01 LUFS, TP=-1.34 dBTP,
+  LRA=6.70. Max sample per-channel 0.856, không clip.
+- License (CHỈ ghi nội bộ, KHÔNG đốt vào video/caption): Laugh Track 1,
+  Freesound 395410, LittleRainySeasons, CC BY — Richard 11/12 lệnh bỏ
+  ghi nguồn công khai (ghi nguồn khi đăng là nghĩa vụ giấy phép; đã báo
+  1 lần, cậu ấy vẫn quyết bỏ — không nhắc lại).
+
+## Phụ đề + đồ họa (Remotion, project edit/remotion/)
+
+- Boxed 3 từ/trang, highlight vàng #FFD400, textTransform 'none'.
+- Chữ thường + số (quy tắc 10/12): "10 năm", "5 triệu", "8 tháng".
+  "iPhone" giữ nguyên chính tả thương hiệu; phụ đề KHÔNG dùng phiên âm
+  TTS "ai phôn" (chỉ dùng trong file lồng). 96 từ, timing từ Whisper +
+  onset năng lượng + alignment lồng (cụm C sh020 dịch +0.35s vì Whisper
+  có prompt nghe sớm — xem build_captions_v1.py).
+- SRT riêng delivery/ep029-master-v1.srt, 6 cue, khớp câu trên màn hình.
+- Title: ffmpeg drawtext (mẫu test ep028 v7), DejaVu Sans Bold 92px,
+  trắng, viền đen 3px + bóng đen, y=12, enable lt(t,2) — hiện đúng 2s.
+  Chữ: "Bạn Vay Tiền" (tiêu đề tập trong script.md; câu đề xuất dài
+  không vừa 1 dòng 92px).
+- Graphic bài đăng iPhone nổi (component PostCard.tsx, Remotion):
+  thẻ trắng bo tròn, avatar + vạch xám + ảnh điện thoại trên nền
+  gradient ấm + hàng nút tròn — KHÔNG có chữ đọc được. Hiện suốt sh020
+  (frames 190–342), góc phải trên, bob nhẹ, fade in/out.
+- Câu hỏi kết giữ 1.5s cuối (component QuestionHold.tsx): toàn bộ câu
+  hỏi trong hộp đen bo tròn, chữ thường, frames 1033–1077.
+
+## Render
+
+- Nocap: edit/build_ep029_master_v1.py → edit/master-v1-nocap.mp4
+  (sha 3280eae582079658491bafde86ecbac1f29f298f0f3d56501c2ab0d570765021,
+  35.933333s, 20.4 MB).
+- Captions: edit/build_captions_v1.py → edit/build-v1/captions.json
+  (96 từ) + delivery/ep029-master-v1.srt.
+- Remotion (Boxed, 1 worker, muted, CRF 18), 4 chunk ≤287 frames:
+  c0 0–286, c1 287–573, c2 574–860, c3 861–1077 → edit/build-v1/chunk-*.mp4.
+- Ghép chunk (concat filter) + title drawtext cùng pass → mux audio
+  từ nocap (copy, bit-identical, PCM sha 8496faa7…) →
+  delivery/ep029-master-v1.mp4
+  (sha 1cfb7bdfa783fbf2fe27468d48359fb360adf442cd4b81f8ff8dc9036bbc8208,
+  35.933333s, 1080×1920, 30fps, H.264 yuv420p, AAC 192k 48kHz stereo,
+  20.5 MB).
+- Build report JSON: edit/build-v1/build-report-v1.json.
+  Contact sheet: edit/build-v1/sheet-v1.png (1fps, 36 khung).
+
+## QC v1 — xem edit/build-v1/build-report-v1.md
+
+## NIT đã biết (không dựng lại, Richard quyết ở master)
+
+- sh030: điện thoại biến mất ~3–4s clip-local (master ~14.7–15.7s).
+- sh040: outro đã cắt ở 6.00s; sh010 outro đã cắt ở 6.30s.
+- sh060 take002: câu kết đọc với dấu phẩy thay gạch ngang (đã duyệt).
+
+## Không làm
+
+- Không schedule, không publish. Không sửa episode.yaml / work-log.md.
