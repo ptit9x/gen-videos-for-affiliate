@@ -1,0 +1,74 @@
+schema_version: 2
+episode_id: ep037
+revision: 6
+locked_duration_seconds: 31.67
+planned_source_duration_seconds: 55.93
+selected_takes:
+- shot_id: sh010
+  take_id: take002
+  file: generated/sh010-take002.mp4
+  voice: native
+  trim: [0.30, 5.00]
+- shot_id: sh020
+  take_id: take001
+  file: generated/sh020-take001.mp4
+  voice: native
+  trim: [0.20, 2.80]
+- shot_id: sh030
+  take_id: take001
+  file: generated/sh030-take001.mp4
+  voice: native
+  trim: [0.00, 2.60]
+- shot_id: sh040
+  take_id: take001
+  file: generated/sh040-take001.mp4
+  voice: native
+  trim: [0.60, 5.60]
+  note: thoai viet lai, phu de theo cau viet lai
+- shot_id: sh050
+  take_id: take002
+  file: generated/sh050-take002.mp4
+  voice: native
+  trim: [0.10, 4.80]
+- shot_id: sh060
+  take_id: take001
+  file: generated/sh060-take001-dub.mp4
+  voice: clone-thaomy
+  trim: [0.10, 5.45]
+  note: clone whole-b onset 0.42 atempo 1.10, mute native
+- shot_id: sh065
+  take_id: take001
+  file: generated/sh065-take001.mp4
+  voice: clone-bao
+  trim: [1.20, 4.90]
+  note: nguon ep020 sh020 ung vien B Richard chon 00:42 20/12, tat han tieng goc, clone Bao whole-a dat +0.15s trong segment, freeze My 3.0s sau laugh
+build_commands: [edit/build_dubbed.py, edit/build_master_v2.py, edit/build_captions_v2.py, edit/make_title.py, edit/build_final_v2.py]
+audio_plan:
+  mute_veo_native: false
+  engine: Colab-TTS-clone
+  voice_preset: ThaoMy
+  voice_status: locked_by_user_2026_11_18
+  policy: >-
+    Thảo My (sh010, sh020, sh040, sh050, sh060): giữ tiếng gốc Veo khi đúng nữ miền Bắc; lệch giọng thì lồng clone ThaoMy.
+    Anh cướp (sh030): giữ tiếng gốc Veo nam miền Bắc ("Chưa.").
+  note: >-
+    1080x1920/30fps, crop sạch sao AI/icon Veo, title pill vàng #FFD400 "Bị cướp nhưng cướp cao 1m8" 2s đầu + bìa,
+    BasicCaptions boxed + .srt rời, 1 SFX Freesound tại sh060.
+    Master v2 theo lệnh Richard 20/12: chèn sh065 Báo phán xét sau twist sh060 (ứng viên B ep020 sh020,
+    Richard chọn 00:42), thứ tự twist -> Báo -> laugh Track 1 -> freeze My + hộp câu hỏi kết 2 vế
+    "Gặp tên cướp đẹp trai cao mét tám — bạn hô hoán chạy ngay hay đứng lại xin số?" giữ qua đóng băng 3s.
+    Sửa nit v1 phụ đề "việc!" ló dưới hộp câu hỏi bằng cách dời hộp sang freeze sau Báo.
+    Slot chốt 19:00 20/12 cả Facebook + TikTok; aff-0003 gắn comment Facebook ngay sau lên sóng + kiểm chứng, TikTok để sau.
+  lip_sync_qc: sh060 clone whole-b onset 0.42 atempo 1.10 speech_end 4.96, corr vs native 0.0014/0.0012 (mute); sh065 clone Bao whole-a dat 25.10s, speech 25.18-27.22 + Nhuc 27.88-28.08, corr L/R 1.000, corr vs tieng goc da mute -0.0027/-0.0011
+  sfx:
+    file: laugh-track-1-ccby.mp3 (burst 0.30-0.85s, master 28.20-28.75s)
+    source: https://freesound.org/ LittleRainySeasons Laugh Track 1
+    license: CC BY (ghi nguồn trong mô tả khi đăng)
+    placement: after Bao sh065 punchline, over Bao stare into My freeze/question card
+transition_plan: hard_cuts_only
+qc:
+  status: master_v2_done_20_12_cho_richard_duyet
+  report_file: edit/build-v2/build-report-v2.json
+  master: delivery/ep037-master-v2.mp4 (31.67s, 1080x1920 30fps, -15.5 LUFS TP -1.16, sha256 8dcc17dae1b3dc0eda0e8fff67d855d79f3c443a87b81bbf21e4cf5c2c354cdb)
+  cover: delivery/ep037-cover-v2.png (byte-identical v1)
+  srt: delivery/ep037-master-v2.srt
