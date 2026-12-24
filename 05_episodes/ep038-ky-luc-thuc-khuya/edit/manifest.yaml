@@ -1,29 +1,47 @@
 schema_version: 2
 episode_id: ep038
 revision: 2
-locked_duration_seconds: null
-planned_source_duration_seconds: 48
-selected_takes: []
-build_commands: []
+locked_duration_seconds: 42.3
+planned_source_duration_seconds: 56
+selected_takes:
+- sh010 take001 native
+- sh020 take002 dubbed clone ThaoMy
+- sh030 take001 dubbed
+- sh040 take001 dubbed
+- sh050 take002 native
+- sh055 take001 dubbed clone Bao
+- sh060 take001 native
+build_commands:
+- python3 edit/build_master_v2.py
+- python3 edit/build_captions_v3.py
+- python3 edit/mix_music_v3.py
+- remotion render Boxed chunks <=287 frames concurrency=1 muted (v3 re-render all 5 chunks, sub gio dang so)
+- python3 edit/build_final_v3.py
+subtitle_rule: 'Gio trong sub viet dang so thay vi chu (vd 12h, 5h) - Richard 22/12/2026; thoai doc giu nguyen van chu.'
 audio_plan:
   mute_veo_native: false
   engine: Colab-TTS-clone
   voice_preset: ThaoMy
   voice_status: locked_by_user_2026_11_18
-  policy: >-
-    Thảo My (sh010–sh060): giữ tiếng gốc Veo khi đúng giọng nữ miền Bắc;
-    lệch giọng thì tắt tiếng gốc và lồng clone ThaoMy.
-  note: >-
-    1080x1920/30fps, crop sạch icon Veo/sao AI trước lớp chữ, title pill vàng #FFD400 2s đầu + bìa,
-    BasicCaptions boxed + .srt rời, hộp câu hỏi ~2,5s cuối trên frame đóng băng sh060,
-    overlay tin nhắn nhóm Zalo ở sh040–sh050 bằng Remotion, 1 SFX Freesound tại sh050.
-  lip_sync_qc: not_run
+  policy: 'Thảo My (sh010–sh060): giữ tiếng gốc Veo khi đúng giọng nữ miền Bắc; lệch giọng thì tắt tiếng gốc và lồng clone ThaoMy. Báo (sh055): tắt hẳn tiếng gốc, lồng clone Báo.'
+  note: '1080x1920/30fps, crop sạch icon Veo/sao AI trước lớp chữ, title pill vàng #FFD400 2s đầu + bìa, BasicCaptions boxed + .srt rời, hộp câu hỏi hiện từ đầu câu cuối sh060, giữ qua freeze, overlay tin nhắn nhóm Zalo ở sh040–sh050 bằng Remotion, 1 SFX Freesound tại sh050.'
+  lip_sync_qc: 'done: clone spans recorded work-log 21/12'
   sfx:
-    file: null
-    source: null
-    license: null
-    placement: at sh050 (tiếng thông báo tin nhắn nhóm)
+    file: synthesized two-tone ding (numpy)
+    source: synthesized in build_master_v2.py
+    license: own synthesis, no external file
+    placement: sh050 start 21.95s master timeline
+  laugh_track:
+    file: ~/workspace/laugh-sfx/final/laugh-track-1-ccby.mp3
+    source: LittleRainySeasons (Freesound)
+    license: CC BY
+    placement: 32.60-34.70s master timeline, right after Bao line sh055 'Lo nang.', numpy stem both channels gain 0.55, sh055 tail extended to 6.80s so laugh ends before sh060 question speech 35.15s
+  sad_music:
+    file: 05_episodes/ep030-con-nha-nguoi-ta/edit/music/gymnopedie-no1-kevin-macleod.mp3
+    track: Gymnopedie No. 1 (Erik Satie), piano by Kevin MacLeod
+    license: CC BY - credit in pinned comment when posting
+    placement: 'sh040 master 15.6-21.9s, numpy stem both channels, fade in 15.6-16.6 gain 0.55 under dialogue, swell gain 1.0 after line ends 20.15s while drinking, fade out 21.1-21.85 before sh050 SFX 21.95s'
 transition_plan: hard_cuts_only
 qc:
-  status: not_run
-  report_file: null
+  status: master_v3_approved_scheduled_2026-12-22_1900
+  report_file: edit/build-v3/build-report-v3.json

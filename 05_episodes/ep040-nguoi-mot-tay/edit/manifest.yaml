@@ -3,26 +3,43 @@ episode_id: ep040
 revision: 5
 locked_duration_seconds: null
 planned_source_duration_seconds: 48
-selected_takes: []
-build_commands: []
+selected_takes:
+  - {shot: sh005, take: take002, voice: native}
+  - {shot: sh010, take: take003, voice: native}
+  - {shot: sh020, take: take001-dubbed, voice: clone-Thao-sample-sh040}
+  - {shot: sh030, take: take002, voice: native}
+  - {shot: sh040, take: take001, voice: native}
+  - {shot: sh050, take: take002-dubbed, voice: clone-ThaoMy}
+  - {shot: sh060, take: take001, voice: native}
+build_commands:
+  - edit/build_dub_sh050.py
+  - edit/build_master_v1.py
+  - edit/build_captions_v1.py
+  - remotion render Boxed chunks <=287 frames concurrency 1 muted
+  - edit/build_final_v1.py
+  - edit/build_dub_sh020.py
+  - edit/build_master_v2.py
+  - edit/build_captions_v2.py
+  - edit/build_final_v2.py (caption chunks reused from v1, picture/timing unchanged)
 audio_plan:
   mute_veo_native: false
   engine: Colab-TTS-clone
   voice_preset: ThaoMy
   voice_status: locked_by_user_2026_11_18
   policy: >-
-    Thảo (sh020, sh040): giữ tiếng gốc Veo nếu đúng giọng nam miền Bắc.
-    Thảo My (sh010, sh030, sh050, sh060): giữ tiếng gốc Veo khi đúng nữ miền Bắc; lệch giọng thì lồng clone ThaoMy.
+    Thảo sh040: giữ tiếng gốc Veo. sh020: Richard lệnh lồng clone 23/12 23:38, sample giọng native sh040 take001, tắt hẳn tiếng gốc (mute, không ducking).
+    Thảo My (sh005, sh010, sh030, sh060): giữ tiếng gốc Veo khi đúng nữ miền Bắc; lệch giọng thì lồng clone ThaoMy.
+    sh050: Richard lệnh lồng clone ThaoMy 23/12, tắt hẳn tiếng gốc (mute, không ducking).
   note: >-
     1080x1920/30fps, crop sạch icon Veo/sao AI, title pill vàng #FFD400 2s đầu + bìa,
     BasicCaptions boxed + .srt rời, hộp câu hỏi hiện từ đầu câu cuối sh060, giữ qua freeze, 1 SFX Freesound tại sh050.
-  lip_sync_qc: not_run
+  lip_sync_qc: sh050 clone onset 0.70s span 2.37s whole-b corr -0.0073; sh020 clone Thao onset 0.50s span 3.60s whole-b corr -0.0045/-0.0043, F0 median 187Hz, whisper doc dung cau
   sfx:
-    file: null
-    source: null
-    license: null
-    placement: at the sh050 reveal of Báo
+    file: laugh-track-1-ccby.mp3
+    source: LittleRainySeasons Freesound
+    license: CC BY
+    placement: after sh050 punch 23.55-25.65s in master v2 thu (rms 0.100 vs silence 0.016); no separate reveal SFX (no suitable file on disk)
 transition_plan: hard_cuts_only
 qc:
-  status: not_run
-  report_file: null
+  status: master_v2_thu_32.40s_awaiting_richard
+  report_file: edit/build-v2/build-report-v2.json

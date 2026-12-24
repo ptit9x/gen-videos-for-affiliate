@@ -149,19 +149,27 @@ shots:
   - path: input/references/thao-my-body-front-v003-face-v002-review.png
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
   first_frame:
-    path: input/frames/sh030-frame-v2.png
-    sha256: 90a76b1d44ad657e72de3affe233bc3ddb13a7ed9eb994e729dad02e89ffb800
+    path: input/frames/sh030-frame-v4.png
+    sha256: 53da3decef46eb032541b137b46a6c25070dc29e81432d51cecb4038294ac6d5
   frame_status: approved
   takes:
   - take_id: take001
     clip_id: 323c1573-2055-4ce2-b80f-702033c0f4ea
-    status: pending_review
+    status: rejected
     voice: native
     file:
       path: generated/sh030-take001.mp4
       sha256: 3a1399b1adb8654b729e1401fbd909ea75c762ce54a4cb806ad0b972403376f9
     note: "Gen trua 20/12 tren tinphim2016 (milo het credit, panel 0cr refresh 19:13), project tinphim 8ee1302b-9ac6-46f1-8597-4d13737925ce upload frame duyet lam frame dau, Frames-direct Veo 3.1 Lite 10cr 1 attempt, panel tinphim 50cr tong 5 clip ve 0cr reset 09:32 3/1, 8.0s 1080x1920 ban tai 1080p. QC Bee: aHash frame dau vs frame duyet 1/256; thoai whisper khop kich ban cho tai Richard; vong tren dui ro, mat tu kiem nhat quan, cho Richard duyet mat/giong. Sao AI + chu Veo goc duoi phai crop day luc dung."
-  flow_image_asset_id: 19a00ad3-37fb-497a-9aab-16a7b3a147ac
+  - take_id: take002
+    clip_id: 5fe29e42-1be8-4660-84a5-4a6148b423af
+    status: approved
+    voice: native
+    file:
+      path: generated/sh030-take002.mp4
+      sha256: 2df598fcbc23d1fbf4533137e55f5644f36f323cdf103b35197e5ec37f53fc40
+    note: "Gen toi 23/12 tren milo tu frame v4 Richard duyet 22:38 23/12 (asset 9a36f20c), Frames-direct Veo 3.1 Lite 10cr 1 attempt, panel milo 40->30cr, 8.0s 720x1280 ban tai 720p (1080p khoa Upgrade). QC: aHash frame dau vs frame v4 6/256; thoai dung cau; mat giua clip nhat quan not ruoi cam trai thay duoc, chan vay dai qua goi, vong tren dui theo worker; khong can gen lai. Richard duyet mat 23/12 23:01, ghep thu master native truoc, long giong sau. Take001 rejected vi Richard phan lech mat 21/12."
+  flow_image_asset_id: 9a36f20c-7892-419f-acc8-049b44cf6f75
 - shot_id: sh040
   approved_for_generation: true
   dialogue: "Thằng nào dám cắn vòng cổ của em? Đưa tên, anh đi gặp phụ huynh nó ngay!"
@@ -205,19 +213,27 @@ shots:
   - path: input/references/ghost-golden-front-v001.webp
     sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
   first_frame:
-    path: input/frames/sh050-frame-v2.png
-    sha256: 4138519ae4aec7918623f47f74c8f7a725f05352f9d8998753fdb45631b5d0b9
+    path: input/frames/sh050-frame-v4.png
+    sha256: edaccf6cd48e6456cd26f7857c44f9980f7e37e241599906b0904d5db0960e6d
   frame_status: approved
   takes:
   - take_id: take001
     clip_id: 897103a4-fc4a-41b9-883b-eaf465ddff68
-    status: pending_review
+    status: rejected
     voice: native
     file:
       path: generated/sh050-take001.mp4
       sha256: 4a838104b3b2babf7ae7fb6de663edc8e1b9b32ca2b187f1ffdfdcf382b0e8f7
     note: "Gen toi 20/12 tren milo.lemur sau refresh 19:13, frame duyet asset bac29de9-8cc9-45f8-8ebd-f05fbc00570f, Frames-direct Veo 3.1 Lite 10cr 1 attempt, 8.0s 720x1280 ban tai 720p (1080p khoa Upgrade tren milo). QC Bee: aHash frame dau vs frame duyet 2/256; Bao dung Golden ngoi canh sofa, vong tren dui continuity, khong prop nhan doi, khong chu gia chay; thoai whisper khop kich ban cho tai Richard; mat tu kiem nhat quan, cho Richard duyet mat/giong. Sao AI + chu Veo goc duoi phai crop day luc dung."
-  flow_image_asset_id: bac29de9-8cc9-45f8-8ebd-f05fbc00570f
+  - take_id: take002
+    clip_id: aa6e27a5-362f-494c-a886-a16c2b816359
+    status: approved
+    voice: native
+    file:
+      path: generated/sh050-take002.mp4
+      sha256: 01a7ffc69a76d077ef84bc5192747155ff46c0b76df557b0d05e0517bf10a8e9
+    note: "Gen toi 23/12 tren milo tu frame v4 Richard duyet 22:38 23/12 (asset b63d3a60), Frames-direct Veo 3.1 Lite 10cr 1 attempt, panel milo 30->20cr, 8.0s 720x1280 ban tai 720p. QC: aHash frame dau vs frame v4 7/256; thoai dung cau; mat giua clip nhat quan, chan vay dai qua goi, vong tren dui, Bao Golden canh sofa theo worker; khong can gen lai, dem 20cr con nguyen. Richard duyet mat 23/12 23:01, ghep thu master native truoc, long giong sau. Take001 rejected vi Richard phan lech mat 21/12."
+  flow_image_asset_id: b63d3a60-363e-4422-a134-6cab874b7c8f
 - shot_id: sh060
   approved_for_generation: true
   dialogue: "Người yêu tháo vòng cổ quá điêu luyện — bạn khen khéo tay hay tra hỏi tới cùng?"

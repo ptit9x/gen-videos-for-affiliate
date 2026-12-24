@@ -150,3 +150,27 @@ Sáng 21/12 trên milo: clip sh005 take002 từ frame v2 (10cr, panel 20→10) v
 ## 21/12/2026 — Đánh số lại tập theo thứ tự lên sóng
 
 Theo lệnh Richard 11:04 21/12, đánh số lại: ep043-cuop-dep-trai → ep037-cuop-dep-trai (lên sóng 20/12), ep037-nguoi-mot-tay → ep040-nguoi-mot-tay (slot 22/12), ep042-gym → ep039-gym (on_hold); thư mục trùng số cũ ep029-chon-tinh-yeu, ep030-di-dao, ep031-cuop-dep-trai đổi tiền tố archive-. Lịch sử phía trên giữ nguyên số cũ tại thời điểm ghi.
+
+## 23/12/2026 — Richard duyệt frame sh030 v4 + sh050 v4, gen clip tối nay
+
+Richard duyệt frame sh030 v4 + sh050 v4 (váy đen dài qua gối) trong chat chính 22:38 23/12, chốt gen lại 2 clip tối nay trên milo 20cr (panel 40cr, còn 20cr đệm regen lệch mặt), slot giữ 19:00 24/12. episode.yaml sửa trỏ first_frame sh030/sh050 từ v2 (bản lệch mặt 21/12) sang v4 + asset Flow 9a36f20c/b63d3a60, sha đối chiếu runsheet tối 23/12. Đang gen 2 clip, tự kiểm mặt theo luật 17/12 mở rộng 20/12.
+
+## 23/12/2026 — Clip sh030 take002 + sh050 take002 xong, chờ Richard duyệt
+
+Gen tối 23/12 trên milo từ frame v4 Richard duyệt: sh030 take002 (asset clip 5fe29e42, panel 40→30cr) + sh050 take002 (asset clip aa6e27a5, panel 30→20cr), mỗi clip 1 attempt 720×1280 8,0s, aHash frame đầu vs frame v4 6/256 và 7/256, thoại đúng câu, mặt tự kiểm nhất quán không cần gen lại, đệm 20cr còn nguyên. Take001 hai shot chuyển rejected (lệch mặt 21/12). Trình Richard phán mặt/giọng cùng các phán treo sh005 take002, sh010 take003, giọng Thảo sh020/sh040; đủ phán sáng 24/12 dựng master slot 19:00 24/12. Chưa commit/push.
+
+## 23/12/2026 — Richard duyệt clip sh030/sh050 take002, ghép thử master
+
+Richard duyệt mặt clip sh030 take002 + sh050 take002 23:01 23/12, lệnh ghép thử master với giọng native hiện tại, lồng giọng shot nào tính sau. Take chọn ghép thử: sh005 take002, sh010 take003, sh020/sh040 take001, sh030/sh050 take002, sh060 take001 (duyệt từ 21/12). Phán mặt sh005/sh010 và giọng Thảo sh020/sh040 vẫn treo, xem trên bản ghép thử. Slot 19:00 24/12.
+
+## 23/12/2026 — Master thử v1 xong, chờ Richard duyệt (slot 19:00 24/12)
+
+Richard duyệt mặt clip sh030/sh050 take002 23:01, lệnh ghép thử + lồng clone ThaoMy sh050. Lồng: VieNeu v3 Turbo Colab T4 session ep040-dub (đã stop), 8 take whole chọn whole-b span 2,37s onset 0,70s khớp cửa sổ miệng gốc 0,70–2,90s, tắt hẳn tiếng gốc, corr từng kênh vs gốc -0,0073, file generated/sh050-take002-dubbed.mp4. Whisper base nghe clone thành outro rác nhưng cũng nghe rác take ep043 Richard đã duyệt giọng — không kết luận sai chữ, tai Richard phán. Các shot còn lại native (phán mặt sh005/sh010 + giọng Thảo sh020/sh040 xem trên bản thử).
+
+Master thử delivery/ep040-master-v1-thu.mp4 32,40s 1080×1920/30fps H.264 yuv420p AAC 48kHz, LUFS -13,56 TP -0,99, sha d2718af4…; bìa delivery/ep040-cover-v1-thu.png; phụ đề delivery/ep040-master-v1-thu.srt. Cắt: sh005 0,40–2,60 / sh010 0,30–5,00 / sh020 0,30–4,80 / sh030 0,00–4,10 / sh040 0,20–5,20 / sh050 0,40–5,60 / sh060 0,10–6,00 + freeze 0,8s. Crop cân giữa loại sao AI/chữ Veo, tâm mặt đo grab master: sh005 56% / sh010 43% / sh020 43% / sh030 56% / sh040 49% / sh050 42% / sh060 52%. Title pill vàng "Tháo vòng cổ trong 2 giây" 2s đầu không che mặt. Phụ đề Boxed mọi shot thoại, số viết dạng số. Laugh Track 1 LittleRainySeasons CC BY 23,55–25,65s sau punch sh050 (RMS cửa sổ 0,142 vs khoảng lặng sau 0,020), không SFX reveal riêng vì không có file phù hợp sẵn. Hộp câu hỏi từ frame 780 (26,00s, đúng đầu câu cuối sh060) giữ qua freeze. Remotion chunk ≤287 frame concurrency 1, brightness QC pass cả 4 chunk. Script edit/build_dub_sh050.py, build_master_v1.py, build_captions_v1.py, build_final_v1.py. Chưa commit/push, chưa hẹn đăng.
+
+## 23/12/2026 — Lồng giọng sh020, master thử v2 chờ Richard duyệt (slot 19:00 24/12)
+
+Richard phán 23:38 23/12 "sh020 cũng cần lồng giọng". Thảo chưa có mẫu clone riêng nên lấy giọng native sh040 take001 làm sample: cắt đoạn thoại sạch 0,30–5,00s (whisper xác nhận đúng 1 câu nam, không nhạc/giọng lạ), enroll VieNeu v3 Turbo Colab T4 session ep040-dub-sh020 (đã stop, không còn session treo), gen 8 take whole + 6+6 take cụm. Chọn whole-b span 3,60s, onset 0,50s khớp cửa sổ miệng gốc 0,50–4,30s, không atempo, tắt hẳn tiếng gốc sh020, corr từng kênh clone vs gốc -0,0045/-0,0043, WAV float32 tag 3 readback diff 0, file generated/sh020-take001-dubbed.mp4. Whisper base nghe clone đúng nguyên văn câu (lệch chữ nhỏ kiểu ASR), F0 trung vị 187Hz giọng nam; tai Richard phán trên bản thử.
+
+Master thử v2 delivery/ep040-master-v2-thu.mp4 32,40s 1080×1920/30fps H.264 yuv420p AAC 48kHz, LUFS -13,56 TP -0,97, sha 6e293adf…; phụ đề delivery/ep040-master-v2-thu.srt; bìa giữ nguyên ep040-cover-v1-thu.png vì khung hình không đổi. Giữ nguyên v1: điểm cắt, crop cân giữa, title pill 2s đầu, phụ đề Boxed từ script (chunk Remotion v1 dùng lại vì hình/timing không đổi, brightness QC pass cả 4), hộp câu hỏi frame 780 (26,00s, đúng đầu câu cuối) giữ qua freeze, laugh Track 1 23,55–25,65s sau punch sh050 (RMS cửa sổ 0,100 vs khoảng lặng sau 0,016 trong master cuối). Kiểm master cuối: cửa sổ sh020 corr 0,997 với clone stem, -0,004 với tiếng gốc — clone có mặt, gốc không lọt; lệch audio/video dưới 0,1s. Script edit/build_dub_sh020.py, build_master_v2.py, build_captions_v2.py, build_final_v2.py. Phán treo: mặt sh005 take002/sh010 take003, giọng Thảo sh040 native, giọng clone sh050 + sh020. Chưa commit/push, chưa hẹn đăng.

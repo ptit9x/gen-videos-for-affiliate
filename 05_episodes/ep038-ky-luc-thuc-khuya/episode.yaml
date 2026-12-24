@@ -4,8 +4,8 @@ revision: 2
 title: Kỷ Lục Thức Khuya
 editorial_status: script_approved
 script_revision: r02
-script_note: "21/12/2026 (r02): Richard duyệt nâng cấp và ghi đè từ r01 — sửa sh040 bỏ chữ 'ung thư' thành 'đi chữa bệnh' đúng rule an toàn nền tảng; đồng bộ câu hỏi kết sh060 + comment ghim theo văn hóa thức khuya công sở; rút sh050 còn 14 từ chừa nhịp SFX; mỗi shot 1 hành động chính an toàn cho Veo 3.1 Lite; caption 1 dòng không spoil twist. Kèm lệnh dùng lại frame cũ từ các tập trước vì My nói chính; trình từng frame cho Richard duyệt trước khi gen video (luật 26/11)."
-flow_project: null
+script_note: '21/12/2026 (r02): Richard duyệt nâng cấp và ghi đè từ r01 — sửa sh040 bỏ chữ ''ung thư'' thành ''đi chữa bệnh'' đúng rule an toàn nền tảng; đồng bộ câu hỏi kết sh060 + comment ghim theo văn hóa thức khuya công sở; rút sh050 còn 14 từ chừa nhịp SFX; mỗi shot 1 hành động chính an toàn cho Veo 3.1 Lite; caption 1 dòng không spoil twist. Kèm lệnh dùng lại frame cũ từ các tập trước vì My nói chính; trình từng frame cho Richard duyệt trước khi gen video (luật 26/11).'
+flow_project: https://flow.google.com/project/52d6e659-c770-4bd2-b497-b98151ef29ac
 generation:
   mode: frames
   agent: false
@@ -22,17 +22,17 @@ export:
   width: 1080
   height: 1920
   fps: 30
-target_duration_seconds: 34
+target_duration_seconds: 40
 shots:
 - shot_id: sh010
-  approved_for_generation: false
-  dialogue: "Thức ba giờ sáng là chuyện thường, đứa ngủ trước một giờ bị cả phòng chế."
+  approved_for_generation: true
+  dialogue: Thức ba giờ sáng là chuyện thường, đứa ngủ trước một giờ bị cả phòng chế.
   image_prompt:
     path: input/prompts/sh010-image.txt
     sha256: cd611c2ba5a9ab144d92f462d84a7ddbe625cc06fe2a0a88455a965b6a1b269b
   motion_prompt:
     path: input/prompts/sh010-motion.txt
-    sha256: 45c36e051f193de7b7c4c668c39fc2383225bc063ae0612b93294c5a877284ae
+    sha256: 31bc67f7a31fc91b77f2ad579b46fc7ee794d94c71de9c9acece22d4812f98ec
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
@@ -40,19 +40,29 @@ shots:
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
   - path: input/references/aodai-van-linh-xoa-v3.jpg
     sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
-  first_frame: null
-  frame_status: missing_local
-  takes: []
-  flow_image_asset_id: null
+  first_frame:
+    path: input/frames/sh010-frame-v1.png
+    sha256: 59c41b2ea62772c5271dd2f0b3047bd9e8220fd3ae344c2277c3991ce597bb63
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 241b6a8d-51dd-4606-90c0-494aa79dd883
+    status: approved
+    voice: native
+    file:
+      path: generated/sh010-take001.mp4
+      sha256: 9ea90d9fb67a74a426650e715039478fadf3aec5e96ac1b6161e4ad1d600f3fd
+    note: 'Gen 21/12 tren tinphim2016 theo lenh Richard, project tinphim https://flow.google.com/project/01ca507e-8d7b-454e-bc97-b4f59fec0bcc upload frame duyet lam frame dau, Frames-direct Veo 3.1 Lite 10cr 1 attempt, panel tinphim 50cr tong 5 clip ve 0cr reset 09:32 3/1, 8.0s 1080x1920 ban tai 1080p. QC Bee tren file that: aHash frame dau vs frame duyet 2/256; thoai whisper khop kich ban 0-5,04s, cho tai Richard phan giong; mat tu kiem nhat quan ao dai xanh nhat, khong chu gia/prop nhan doi. Sao AI + chu Veo goc duoi phai crop day luc dung.'
+  flow_image_asset_id: fc8be880-c2c1-42f8-9028-bb37701eccad
 - shot_id: sh020
-  approved_for_generation: false
-  dialogue: "Ai tắt máy trước mười hai giờ đều bị hỏi: hôm nay làm ăn gì vậy."
+  approved_for_generation: true
+  dialogue: 'Ai tắt máy trước mười hai giờ đều bị hỏi: hôm nay làm ăn gì vậy.'
   image_prompt:
     path: input/prompts/sh020-image.txt
-    sha256: 78286de50a6edc0bb2c97e6c3d2856b22c2e48ae04e82c7a14d8beaf9c3c7841
+    sha256: 2fd1e7b02df66f9d97f832fd01718a200c2503151464432003791243a3d019ca
   motion_prompt:
     path: input/prompts/sh020-motion.txt
-    sha256: 6d71b291c77647c056e7c4ca4bda17cea0e6ad6d45614a7aad3c8964d8fd09ca
+    sha256: 9ec4e4e52e0d1d1747aefaef1b7557d3c235bb1be7657790cefc150e1d32d977
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
@@ -60,19 +70,37 @@ shots:
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
   - path: input/references/aodai-van-linh-xoa-v3.jpg
     sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
-  first_frame: null
-  frame_status: missing_local
-  takes: []
-  flow_image_asset_id: null
+  first_frame:
+    path: input/frames/sh020-frame-v2.png
+    sha256: 299b603e4a1110ddc146e418751735ce874763cf518b176cd82ee4def17b4f3c
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: e4524df3-5bf5-44f7-8ad0-6e1aea5d7db7
+    status: rejected
+    voice: clone_dub
+    file:
+      path: generated/sh020-take001.mp4
+      sha256: dbe8e411edf4eda2dfb61f0745a6f39f275158643b79866249de915de8d38fa2
+    note: 'Gen 21/12 tren tinphim2016 theo lenh Richard, project tinphim https://flow.google.com/project/01ca507e-8d7b-454e-bc97-b4f59fec0bcc upload frame duyet lam frame dau, Frames-direct Veo 3.1 Lite 10cr 1 attempt, panel tinphim 50cr tong 5 clip ve 0cr reset 09:32 3/1, 8.0s 1080x1920 ban tai 1080p. QC Bee tren file that: aHash frame dau vs frame duyet 3/256; thoai whisper khop kich ban 0-4,40s, cho tai Richard phan giong; mat tu kiem nhat quan ao dai xanh nhat, khong chu gia/prop nhan doi. Nit: den day trang tri xuat hien o nen tu giua clip. Sao AI + chu Veo goc duoi phai crop day luc dung. Lồng clone ThaoMy 21/12: generated/sh020-take001-dubbed.mp4 sha256 2d7df6d92a0833684eb1205d02a6219d10129ede8ef89c87f218255524184c70, VieNeu v3 Turbo Colab take sh020-whole-c, onset năng lượng 0,5s, thoại clone 0,5-4,66s (miệng gốc tới ~4,5s), mute hẳn tiếng gốc, leak corr L/R -0,019/-0,020, LUFS -13,81, whisper khớp nguyên văn. Chờ tai Richard phán giọng. Richard phan 21/12 18:18: mat hoi lac, dung lai frame sh030 gen lai; ban long clone take001 bo theo.'
+  - take_id: take002
+    clip_id: 426c7e73-2001-4be1-aad4-d8e8ea9c74ed
+    status: approved
+    voice: clone_dub
+    file:
+      path: generated/sh020-take002.mp4
+      sha256: 8a8577dab2ea767ac1c544e1e9a8c62685749b5c4503376326e6cbde8c9f34e6
+    note: 'Gen 21/12 toi tren milo.lemur@gmail.com sau refresh 19:13, project https://flow.google.com/project/52d6e659-c770-4bd2-b497-b98151ef29ac, Frames-direct tu frame duyet (verify asset ID trong URL), Agent OFF Veo 3.1 Lite 9:16 8s 1 output 10cr 1 attempt, panel milo 50cr truoc dot, tai 720p 720x1280/24fps/8,0s (1080p khoa Upgrade). Frame dau asset 2bf162e4 (frame sh030 dung lai). QC Bee tren file that: aHash frame dau vs frame duyet 3/256; thoai native whisper khop kich ban onset nang luong 0,3s het ~4,3s; mat tu kiem nhat quan ao dai xanh nhat, mat thang khong lac nhu take001, khong chu gia/prop nhan doi; duoi khuếch dai x6 khong outro la. Long clone ThaoMy 21/12: generated/sh020-take002-dubbed.mp4 sha256 f6c90528b55569e2cf8c6f426d3e0b2647789b13186d00264c874fbff0414f04, VieNeu v3 Turbo take sh020-whole-f (synth dot 18:xx cung ngay), onset 0,3s thoai clone 0,3-4,3s khop cua mieng, mute han tieng goc, leak corr L/R -0,004/-0,004, LUFS -13,8 khop sh010 native -13,38, whisper khop noi dung (tat may nghe nhoe la artifact ASR). Cho Richard duyet mat/giong. Richard duyet 21/12 21:27.'
+  flow_image_asset_id: 2bf162e4-a22a-42ba-8d51-f1e6dc3c2b33
 - shot_id: sh030
-  approved_for_generation: false
-  dialogue: "Anh leader giữ kỷ lục thức tới năm giờ, tám giờ sáng vẫn họp bình thường."
+  approved_for_generation: true
+  dialogue: Anh leader giữ kỷ lục thức tới năm giờ, tám giờ sáng vẫn họp bình thường.
   image_prompt:
     path: input/prompts/sh030-image.txt
-    sha256: 4ebc993fd1de09b54cea422dd92c850980702b8d13f4fdae9381f9ceda36e1bc
+    sha256: db6a66d3930a9f0f96db69ad14e7eca091c227ab396a5aa660aba44b533f960e
   motion_prompt:
     path: input/prompts/sh030-motion.txt
-    sha256: ac809f7f789a0a7e58e31fead8c0d8e46368044d879000bb263920d179e16e8b
+    sha256: 243b6ae261fbea21b081ee7251e7b1f40f0c618aa9e921816b2ad3279bd0264a
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
@@ -80,19 +108,29 @@ shots:
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
   - path: input/references/aodai-van-linh-xoa-v3.jpg
     sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
-  first_frame: null
-  frame_status: missing_local
-  takes: []
-  flow_image_asset_id: null
+  first_frame:
+    path: input/frames/sh030-frame-v1.png
+    sha256: 299b603e4a1110ddc146e418751735ce874763cf518b176cd82ee4def17b4f3c
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 827c333f-5e4c-4c44-94d7-f662640baacb
+    status: approved
+    voice: clone_dub
+    file:
+      path: generated/sh030-take001.mp4
+      sha256: 775ea36b706eba6eecb5302581ce94f776a84945a583783c0bf5a98bb1b55785
+    note: 'Gen 21/12 tren tinphim2016 theo lenh Richard, project tinphim https://flow.google.com/project/01ca507e-8d7b-454e-bc97-b4f59fec0bcc upload frame duyet lam frame dau, Frames-direct Veo 3.1 Lite 10cr 1 attempt, panel tinphim 50cr tong 5 clip ve 0cr reset 09:32 3/1, 8.0s 1080x1920 ban tai 1080p. QC Bee tren file that: aHash frame dau vs frame duyet 5/256; thoai whisper khop kich ban 0-5,52s, cho tai Richard phan giong; mat tu kiem nhat quan ao dai xanh nhat, khong chu gia/prop nhan doi. Nit: ngon tay dem hoi la quanh giay 4. Sao AI + chu Veo goc duoi phai crop day luc dung. Lồng clone ThaoMy 21/12: generated/sh030-take001-dubbed.mp4 sha256 fae53d16303a804da28d86da6643cf6a647c185f081473b304111b955b100264, VieNeu v3 Turbo Colab take sh030-whole-d, onset năng lượng 0,5s, thoại clone 0,5-5,21s (miệng gốc tới ~5,7s, clone hết sớm ~0,5s), mute hẳn tiếng gốc, leak corr L/R 0,008/0,008, LUFS -13,80, whisper khớp (kỷ lục nghe thành kỳ lột là artifact ASR). Chờ tai Richard phán giọng. Richard duyet ban long clone 21/12 18:19.'
+  flow_image_asset_id: 2bf162e4-a22a-42ba-8d51-f1e6dc3c2b33
 - shot_id: sh040
-  approved_for_generation: false
-  dialogue: "Thứ Hai anh nộp đơn nghỉ đi chữa bệnh, cả buổi trưa không ai dám thở."
+  approved_for_generation: true
+  dialogue: Thứ Hai anh nộp đơn nghỉ đi chữa bệnh, cả buổi trưa không ai dám thở.
   image_prompt:
     path: input/prompts/sh040-image.txt
-    sha256: 299e5cf9314db2e5c1491ff43fa9520db1922eb7c83cbd969987b4b8694d9199
+    sha256: 37f949c2888111fba1ccd64edbeb19d0fb66193e14231fb86f24cd941391edce
   motion_prompt:
     path: input/prompts/sh040-motion.txt
-    sha256: 1eab574f17a5af58df0d2b067d36598c8fca47c6837001cf6f78c86d52492d01
+    sha256: 3b89bf6e560afae0a735745cf66c43bd706b07a919080d88ccadd4b8137241bc
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
@@ -100,19 +138,29 @@ shots:
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
   - path: input/references/aodai-van-linh-xoa-v3.jpg
     sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
-  first_frame: null
-  frame_status: missing_local
-  takes: []
-  flow_image_asset_id: null
+  first_frame:
+    path: input/frames/sh040-frame-v1.png
+    sha256: f00a268010bf648b16de3591e6954c19d175e4b9af64680fa211825384b54361
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 4e50113f-ffc7-436f-97b6-a85a8267b531
+    status: approved
+    voice: clone_dub
+    file:
+      path: generated/sh040-take001.mp4
+      sha256: 4b18b882275199cf398c04b0b24b880330af3af95c0149883f3da8d1427a51ff
+    note: 'Gen 21/12 tren tinphim2016 theo lenh Richard, project tinphim https://flow.google.com/project/01ca507e-8d7b-454e-bc97-b4f59fec0bcc upload frame duyet lam frame dau, Frames-direct Veo 3.1 Lite 10cr 1 attempt, panel tinphim 50cr tong 5 clip ve 0cr reset 09:32 3/1, 8.0s 1080x1920 ban tai 1080p. QC Bee tren file that: aHash frame dau vs frame duyet 2/256; thoai whisper khop kich ban 0-4,14s, cho tai Richard phan giong; mat tu kiem nhat quan ao dai xanh nhat, khong chu gia/prop nhan doi. Uong nuoc o 6-7,6s sau thoai, giu toi ~6,5s luc dung. Sao AI + chu Veo goc duoi phai crop day luc dung. Lồng clone ThaoMy 21/12: generated/sh040-take001-dubbed.mp4 sha256 02e27d828755ea239ff4c2365c79c4d2520fd8477cfcbea9f39f9dc761d5439d, VieNeu v3 Turbo Colab take sh040-whole-b, onset năng lượng 0,5s, thoại clone 0,5-4,66s (miệng gốc tới ~4,3s, clone dài hơn ~0,36s trước đoạn uống nước), mute hẳn tiếng gốc, leak corr L/R -0,025/-0,025, LUFS -13,80, whisper khớp nội dung (cả buổi trưa nghe nhòe artifact ASR). Chờ tai Richard phán giọng. Richard duyet ban long clone 21/12 18:19.'
+  flow_image_asset_id: f880f2bb-8820-4253-8e0e-9cdeb8ae8868
 - shot_id: sh050
-  approved_for_generation: false
-  dialogue: "Đêm đầu không có anh, mười một giờ cả nhóm tắt máy đồng loạt."
+  approved_for_generation: true
+  dialogue: Đêm đầu không có anh, mười một giờ cả nhóm tắt máy đồng loạt.
   image_prompt:
     path: input/prompts/sh050-image.txt
-    sha256: 5b4f53c562bc92f172dfbb0439cc5750b300e80b92a96723ddc50b1fb8eea1d2
+    sha256: 0e50ea6effee0a345bcec1767ea5a4bfb9f316127bab08652367157b90dcbf5a
   motion_prompt:
     path: input/prompts/sh050-motion.txt
-    sha256: 33b9ba29cf1938762cb71b66e7394d02ea69c10cb784b54ac266bd4f41e96428
+    sha256: 1a63f5e417573549189290bac290bc4237b96e913852fefcfdcdac64440232e2
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
@@ -120,19 +168,67 @@ shots:
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
   - path: input/references/aodai-van-linh-xoa-v3.jpg
     sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
-  first_frame: null
-  frame_status: missing_local
-  takes: []
-  flow_image_asset_id: null
+  first_frame:
+    path: input/frames/sh050-frame-v4.png
+    sha256: 299b603e4a1110ddc146e418751735ce874763cf518b176cd82ee4def17b4f3c
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: fa8e83e6-de22-4603-a901-7328cc5f208a
+    status: rejected
+    voice: native
+    file:
+      path: generated/sh050-take001.mp4
+      sha256: 6df473ae645abd9ba57edaad1e283d3306e85d3bc8ac584403ac556347b36b06
+    note: 'Gen 21/12 tren tinphim2016 theo lenh Richard, project tinphim https://flow.google.com/project/01ca507e-8d7b-454e-bc97-b4f59fec0bcc upload frame duyet lam frame dau, Frames-direct Veo 3.1 Lite 10cr 1 attempt, panel tinphim 50cr tong 5 clip ve 0cr reset 09:32 3/1, 8.0s 1080x1920 ban tai 1080p. QC Bee tren file that: aHash frame dau vs frame duyet 1/256; thoai whisper khop kich ban 0,70-5,12s, cho tai Richard phan giong; mat tu kiem nhat quan ao dai xanh nhat, khong chu gia/prop nhan doi. LOI DUOI: outro la rat nho subscribe kenh Ghien Mi Go sau ~5,3s (whisper khuếch dai x4 moi nghe), BAT BUOC cat clip truoc 5,3s luc dung. Sao AI + chu Veo goc duoi phai crop day luc dung. Richard phan 21/12 18:06: mat khong giong, gen lai.'
+  - take_id: take002
+    clip_id: b8adf7dc-1873-4084-9ec3-d2499a25867c
+    status: approved
+    voice: native
+    file:
+      path: generated/sh050-take002.mp4
+      sha256: c5908c20c97593b215d59baef229736365d04145d9af675f23421e12d97dd78b
+    note: 'Gen 21/12 toi tren milo.lemur@gmail.com sau refresh 19:13, project https://flow.google.com/project/52d6e659-c770-4bd2-b497-b98151ef29ac, Frames-direct tu frame duyet (verify asset ID trong URL), Agent OFF Veo 3.1 Lite 9:16 8s 1 output 10cr 1 attempt, panel milo 50cr truoc dot, tai 720p 720x1280/24fps/8,0s (1080p khoa Upgrade). Frame dau asset 2bf162e4 (frame sh030 dung lai, bo frame v3). QC Bee: aHash 2/256; thoai whisper khop kich ban 0-6,0s (hai cum cach nhau), cho tai Richard phan giong native; mat tu kiem nhat quan ao dai xanh nhat, mat thang, khong chu gia/prop nhan doi; duoi khuếch dai x6 chi con cum thoai cuoi, KHONG outro subscribe nhu take001. Cat duoi chet sau ~6,0s luc dung. Richard duyet 21/12 21:27.'
+  flow_image_asset_id: 2bf162e4-a22a-42ba-8d51-f1e6dc3c2b33
+- shot_id: sh055
+  approved_for_generation: true
+  dialogue: Thức tới ba giờ lấy kỷ lục, rồi nghỉ việc đi chữa bệnh. Lỗ nặng.
+  image_prompt:
+    path: input/prompts/sh055-image.txt
+    sha256: 8d2abcc64aca6af63de4eae2925f891154938d807526be2b6d4c39cb95353d29
+  motion_prompt:
+    path: input/prompts/sh055-motion.txt
+    sha256: fd72ce8056e6c2d6793c187e4a1875a179e811a8fdecff0303a21f91e643d5b0
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  - path: input/references/ghost-golden-front-v001.webp
+    sha256: f416ad786e81f54d813ef4294b2684f98cc1af8f299693270f5d4f1226a1e7d6
+  first_frame:
+    path: input/frames/sh055-frame-v1.png
+    sha256: dc853eb2bc04761a778e5d989fa845c01c4ce153b92da1303f94427d3613fb93
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 32ec2a51-3451-414a-b858-a3759b363596
+    status: approved
+    voice: clone_dub
+    file:
+      path: generated/sh055-take001.mp4
+      sha256: 4a6785f35ab17bdb7d66902e3e44a8d05dedade60892c1a89c4330f7a071dbd5
+    note: 'Gen 21/12 toi tren milo.lemur@gmail.com sau refresh 19:13, project https://flow.google.com/project/52d6e659-c770-4bd2-b497-b98151ef29ac, Frames-direct tu frame duyet (verify asset ID trong URL), Agent OFF Veo 3.1 Lite 9:16 8s 1 output 10cr 1 attempt, panel milo 50cr truoc dot, tai 720p 720x1280/24fps/8,0s (1080p khoa Upgrade). Frame dau asset cb11d3f2. QC Bee: aHash 3/256; thoai whisper khop kich ban 0-5,06s; Bao ra cho Golden ro tien canh nghieng dau phan xet, My ao dai xanh nhat phia sau nhat quan, khong chu gia/prop nhan doi; duoi khuếch dai x6 khong outro la. Giong Bao long clone luc dung master, ban native nay cho Richard duyet mat. Richard duyet mat 21/12 21:27, lenh long clone Bao. Long clone Bao 21/12 21:27 theo lenh Richard: generated/sh055-take001-dubbed.mp4 sha256 8b92b2788d4e2d7b8b2a69c610a6b67761ca591fdfdf705c7b5911632d9d5b4b, VieNeu v3 Turbo Colab T4 session ep038-bao (da stop, sessions trong), mau bao-voice-sh050-netflix.wav, take sh055-whole-h temp 0.8, onset nang luong goc 0,1s mieng toi ~5,1s, clone dat numpy dem silence bat dau 0,05s thoai ~0,1-4,4s duoi file 4,85s, mute han tieng goc, leak corr L/R -0,013/-0,013, corr final-vs-mix 0,994, LUFS -13,76 khop sh010 native -13,38, whisper khop nguyen van. Cho tai Richard phan giong. Richard duyet ban long Bao 21/12 21:53.'
+  flow_image_asset_id: cb11d3f2-d837-4e70-8ff1-cc858ac004d2
 - shot_id: sh060
-  approved_for_generation: false
-  dialogue: "Thức khuya làm việc là chăm chỉ thật hay đang tự hủy lấy thành tích?"
+  approved_for_generation: true
+  dialogue: Thức khuya làm việc là chăm chỉ thật hay đang tự hủy lấy thành tích?
   image_prompt:
     path: input/prompts/sh060-image.txt
-    sha256: e0c95d0cc54e15335b26462d433a43f1cd5bbe2d0edb407303c69219749a3b38
+    sha256: 69b7064c61662c20fe8f4ba0fb17e8567008585c12a0cbc9c65e70b6def6cbcb
   motion_prompt:
     path: input/prompts/sh060-motion.txt
-    sha256: c4a39ad6eccfca08cb299e7d780ed376a152c106cdd551d7527bda72fa4b4a24
+    sha256: 0c0045d92e51e8e7737f92369524da6e2a0b46037760a8abe9aace60d7ecbf8b
   image_sources:
   - path: input/references/thao-my-face-front-v002.png
     sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
@@ -140,7 +236,17 @@ shots:
     sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
   - path: input/references/aodai-van-linh-xoa-v3.jpg
     sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
-  first_frame: null
-  frame_status: missing_local
-  takes: []
-  flow_image_asset_id: null
+  first_frame:
+    path: input/frames/sh060-frame-v2.png
+    sha256: 9d2286b8a7cb6a5c84451f9754721c5f4f5452c04f50cb28871c23a5577b2b46
+  frame_status: approved
+  takes:
+  - take_id: take001
+    clip_id: 8e6562b4-a78d-4791-80ee-dcf35b32bc2e
+    status: approved
+    voice: native
+    file:
+      path: generated/sh060-take001.mp4
+      sha256: 65328cf0072dd517367a6a029c9bc55f388eebbaba3aa918a8982b6b2f77295f
+    note: 'Gen 21/12 toi tren milo.lemur@gmail.com sau refresh 19:13, project https://flow.google.com/project/52d6e659-c770-4bd2-b497-b98151ef29ac, Frames-direct tu frame duyet (verify asset ID trong URL), Agent OFF Veo 3.1 Lite 9:16 8s 1 output 10cr 1 attempt, panel milo 50cr truoc dot, tai 720p 720x1280/24fps/8,0s (1080p khoa Upgrade). Frame dau asset dcd068c9. QC Bee: aHash 0/256; thoai whisper khop kich ban 0-4,56s, cho tai Richard phan giong native; mat tu kiem nhat quan ao dai xanh nhat khoanh tay, Bao nam canh tren sofa ra cho ro, khong chu gia/prop nhan doi; duoi khuếch dai x6 khong outro la. Hop cau hoi hien tu dau cau cuoi giu qua freeze luc dung. Richard duyet 21/12 21:27.'
+  flow_image_asset_id: dcd068c9-7076-4b82-8d2c-6801002e6766

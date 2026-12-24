@@ -1,0 +1,146 @@
+schema_version: 2
+episode_id: ep043
+revision: 1
+title: Giấy Vay Công Chứng
+editorial_status: script_approved
+script_revision: r03
+script_note: "23/12/2026 (r03): Richard lenh san xuat sau review 06:30 23/12; wardrobe ao dai Van Linh xanh nhat giong ep038/ep039 thay so mi trang r02, affiliate trong; khong them shot Bao, 6 shot; thoai chot sh010/sh030/sh040 theo review, sh020 tien le quyt no, sh050 dat ong de lai lam tin, tong 92 tu, target dung 36-38s; caption het spoil; title pill 2s dau + bia; hop cau hoi hien tu dau cau cuoi giu qua freeze; SFX tieng giay sh030, laugh track sau cau dat sh050; ke hoach frame 1 frame duy nhat goc doi dien thang camera dung chung ca 6 shot (Richard chot 23/12), mat ban + hai tay trong khung, giay xuat hien bang motion sh030 khong de san tren ban; dung Nano Banana 0cr tren milo project moi, khong dung project CNTM EP043 cu cua Cuop Dep Trai, trinh duyet 1 frame duyet mat truoc khi gen clip; panel milo 0cr refresh 19:13 23/12; slot du kien 19:00 25/12 sau ep040."
+flow_project: https://flow.google.com/project/f943034d-0fed-4418-9c43-6e791472aec9
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: '9:16'
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 37
+shots:
+- shot_id: sh010
+  approved_for_generation: false
+  dialogue: "Họp họ hàng cả buổi, hoá ra chỉ chờ tôi đóng hai trăm triệu."
+  image_prompt:
+    path: input/prompts/sh010-image.txt
+    sha256: 3658c0758c6b2f7562d2632f7c1942c5545f3e6b775173d397b404dce80a6e5c
+  motion_prompt:
+    path: input/prompts/sh010-motion.txt
+    sha256: 0bb75adf8670166e74cb03e59fe6e453f7fe536d8006de1de95f53492e2521e8
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  first_frame: input/frames/ep043-frame-hero-v3.png
+  frame_status: approved
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh020
+  approved_for_generation: false
+  dialogue: "Năm ngoái chú vay mẹ tôi năm mươi triệu, đến nay chưa thấy một đồng."
+  image_prompt:
+    path: input/prompts/sh020-image.txt
+    sha256: 3658c0758c6b2f7562d2632f7c1942c5545f3e6b775173d397b404dce80a6e5c
+  motion_prompt:
+    path: input/prompts/sh020-motion.txt
+    sha256: dc7986709d678c9d68cd3cea6b281538c8439553e8152b7d57629fe0544b98ef
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  first_frame: input/frames/ep043-frame-hero-v3.png
+  frame_status: approved
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh030
+  approved_for_generation: false
+  dialogue: "Tôi đoán trước cả, đồng ý luôn rồi trải tờ giấy gập tư lên bàn."
+  image_prompt:
+    path: input/prompts/sh030-image.txt
+    sha256: 3658c0758c6b2f7562d2632f7c1942c5545f3e6b775173d397b404dce80a6e5c
+  motion_prompt:
+    path: input/prompts/sh030-motion.txt
+    sha256: 16b87e326c26dc09c43175d86cf6a80b249f133270c6345d549f5bba68bfdeeb
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  first_frame: input/frames/ep043-frame-hero-v3.png
+  frame_status: approved
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh040
+  approved_for_generation: false
+  dialogue: "Giấy vay hai trăm triệu, lãi ba phần trăm, mai ra công chứng ký."
+  image_prompt:
+    path: input/prompts/sh040-image.txt
+    sha256: 3658c0758c6b2f7562d2632f7c1942c5545f3e6b775173d397b404dce80a6e5c
+  motion_prompt:
+    path: input/prompts/sh040-motion.txt
+    sha256: 02e3d586550da7bafdbb8a581a46bf827115298a9ee826b8973cc76b66814ff3
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  first_frame: input/frames/ep043-frame-hero-v3.png
+  frame_status: approved
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh050
+  approved_for_generation: false
+  dialogue: "Chú kêu máu mủ, tôi trấn: trễ một năm, đất ông để lại làm tin thuộc về tôi."
+  image_prompt:
+    path: input/prompts/sh050-image.txt
+    sha256: 3658c0758c6b2f7562d2632f7c1942c5545f3e6b775173d397b404dce80a6e5c
+  motion_prompt:
+    path: input/prompts/sh050-motion.txt
+    sha256: 77129957c5d6c6f4952aa142a42d0e15c897a0f3460aaf524bfc63aa6e8d1db7
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  first_frame: input/frames/ep043-frame-hero-v3.png
+  frame_status: approved
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh060
+  approved_for_generation: false
+  dialogue: "Người nhà xin tiền — cho không giữ tình, hay công chứng giữ cả đất lẫn tình?"
+  image_prompt:
+    path: input/prompts/sh060-image.txt
+    sha256: 3658c0758c6b2f7562d2632f7c1942c5545f3e6b775173d397b404dce80a6e5c
+  motion_prompt:
+    path: input/prompts/sh060-motion.txt
+    sha256: d9bf4b99a2b0d4e8f1ea64ef314ebb7d0ac04bac050d68cbf2969facf2eb0b16
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  first_frame: input/frames/ep043-frame-hero-v3.png
+  frame_status: approved
+  takes: []
+  flow_image_asset_id: null

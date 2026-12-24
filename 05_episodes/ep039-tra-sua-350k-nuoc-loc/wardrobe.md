@@ -1,6 +1,6 @@
 # ep039 — Trà Sữa 350k, Nước Lọc 2k — Wardrobe & Tham chiếu
 
-Trạng thái: **Chốt trang phục dùng lại từ `ep037` (21/12/2026)** — kèm lệnh Richard ngày 21/12/2026: **ưu tiên dùng lại frame cũ từ các tập trước** vì tập này My nói chính.
+Trạng thái: **Chốt trang phục dùng lại từ `ep037` (21/12/2026)**; frame theo chốt 22/12: tổng 3 frame My — 1 frame hero dựng mới dùng chung sh010/sh020/sh030/sh060 + 2 frame ep038 chưa lên sóng tái sử dụng (sh040 ← ep038 sh020 v1, sh050 ← ep038 sh050 v3), trình Richard duyệt mặt trước khi gen.
 
 ## Thảo My
 
@@ -18,4 +18,4 @@ Trạng thái: **Chốt trang phục dùng lại từ `ep037` (21/12/2026)** —
 
 ## Affiliate
 
-- Không gắn affiliate trong tập này (board 17/12: chưa qua mốc gắn affiliate).
+- Affiliate: chờ Richard chốt (áo dài Vân Linh không có link; không tự chọn món/link).
