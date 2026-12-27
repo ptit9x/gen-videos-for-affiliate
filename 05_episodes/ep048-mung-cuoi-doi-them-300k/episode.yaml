@@ -1,0 +1,146 @@
+schema_version: 2
+episode_id: ep048
+revision: 1
+title: Mừng Cưới 500k, Bị Nhắn Đòi Thêm 300k
+editorial_status: script_approved
+script_revision: r01
+script_note: "27/12/2026 (r01): Richard duyệt kịch bản; My solo phòng khách tối, váy SANJOLI đen (đề xuất chờ duyệt cùng 1 frame đối diện); 6 shot 92 từ, target 32-34s; overlay tin nhắn Zalo sh020/sh040; 1 SFX sh040 + laugh track sh050; chờ dựng & trình duyệt 1 frame trước khi gen clip."
+flow_project: null
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: '9:16'
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 33
+shots:
+- shot_id: sh010
+  approved_for_generation: false
+  dialogue: "Đi đám cưới mừng năm trăm nghìn, sáng hôm sau cô dâu nhắn đòi thêm ba trăm."
+  image_prompt:
+    path: input/prompts/sh010-image.txt
+    sha256: b1359713273bd140f71984d3514ffbca3eeb5b0faa5ecadb0e47aa5ef6a11753
+  motion_prompt:
+    path: input/prompts/sh010-motion.txt
+    sha256: d8e209c8bea21c3943ae61c3a3f2f62204846c1f915a817f9ee880b0a608f268
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/sanjoli-maxi-dress-black-reference.png
+    sha256: c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0
+  first_frame: null
+  frame_status: pending
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh020
+  approved_for_generation: false
+  dialogue: "Nó bảo đặt nhà hàng tám triệu một bàn, tôi đi năm trăm là nó lỗ."
+  image_prompt:
+    path: input/prompts/sh020-image.txt
+    sha256: b1359713273bd140f71984d3514ffbca3eeb5b0faa5ecadb0e47aa5ef6a11753
+  motion_prompt:
+    path: input/prompts/sh020-motion.txt
+    sha256: 35228357daaab35e064f1c10f3811b1d0f03441be1d9962a26cceee05a16ae6a
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/sanjoli-maxi-dress-black-reference.png
+    sha256: c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0
+  first_frame: null
+  frame_status: pending
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh030
+  approved_for_generation: false
+  dialogue: "Tôi lịch sự chuyển ngay ba trăm, không quên ghi chú: tiền phụ thu âm thanh."
+  image_prompt:
+    path: input/prompts/sh030-image.txt
+    sha256: b1359713273bd140f71984d3514ffbca3eeb5b0faa5ecadb0e47aa5ef6a11753
+  motion_prompt:
+    path: input/prompts/sh030-motion.txt
+    sha256: 9542161700d35429ad423f651289dd123f2a09c8948c406f228578e5100fb287
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/sanjoli-maxi-dress-black-reference.png
+    sha256: c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0
+  first_frame: null
+  frame_status: pending
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh040
+  approved_for_generation: false
+  dialogue: "Xong tôi gửi thêm ảnh chụp màn hình: năm ngoái cưới chị tôi, nó mừng hai trăm."
+  image_prompt:
+    path: input/prompts/sh040-image.txt
+    sha256: b1359713273bd140f71984d3514ffbca3eeb5b0faa5ecadb0e47aa5ef6a11753
+  motion_prompt:
+    path: input/prompts/sh040-motion.txt
+    sha256: 0e737b4b08b7e6bdba14634c4846a12248ab839e650e3e1e0ff16ddcc06221ee
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/sanjoli-maxi-dress-black-reference.png
+    sha256: c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0
+  first_frame: null
+  frame_status: pending
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh050
+  approved_for_generation: false
+  dialogue: "Chưa đầy một phút sau, tiền ba trăm được chuyển hoàn, kèm dòng chữ: tớ nhầm."
+  image_prompt:
+    path: input/prompts/sh050-image.txt
+    sha256: b1359713273bd140f71984d3514ffbca3eeb5b0faa5ecadb0e47aa5ef6a11753
+  motion_prompt:
+    path: input/prompts/sh050-motion.txt
+    sha256: 23e059b12d958c23da7fc31c9fa03fef435be7a809005b7f12e7d3665528e410
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/sanjoli-maxi-dress-black-reference.png
+    sha256: c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0
+  first_frame: null
+  frame_status: pending
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh060
+  approved_for_generation: false
+  dialogue: "Bị đòi bù tiền cỗ — bạn chuyển cho êm hay lôi sổ cũ ra?"
+  image_prompt:
+    path: input/prompts/sh060-image.txt
+    sha256: b1359713273bd140f71984d3514ffbca3eeb5b0faa5ecadb0e47aa5ef6a11753
+  motion_prompt:
+    path: input/prompts/sh060-motion.txt
+    sha256: f0b91e8387b784878f6e2b63e0f3384c8c686a607b8bfecf3ef88d9a19c0b12c
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/sanjoli-maxi-dress-black-reference.png
+    sha256: c65c647d80f9f0a649c7b1375bf4098f873a540be25497ee8ca4949bd6158dc0
+  first_frame: null
+  frame_status: pending
+  takes: []
+  flow_image_asset_id: null

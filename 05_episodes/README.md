@@ -210,3 +210,7 @@ Cập nhật thứ tự 21/12/2026: đẩy Kỷ Lục Thức Khuya (`ep038`) và
 | [ep045-ban-than-khi-chong](./ep045-ban-than-khi-chong/script.md) | Bạn Thân Kể Xấu Chồng Sắp Cưới (`r02`) | Nháp | Giữ nguyên |
 | [ep046-no-may-giat-89k](./ep046-no-may-giat-89k/script.md) | Mượn Máy Giặt Đòi 89 Nghìn (`r02`) | Nháp | Giữ nguyên |
 | [ep047-tang-lai-thuong-200k](./ep047-tang-lai-thuong-200k/script.md) | Tặng Lại Thưởng Tết 200 Nghìn (`r02`) | Nháp | Phụ thuộc ep036 lên sóng trước |
+| [ep048-mung-cuoi-doi-them-300k](./ep048-mung-cuoi-doi-them-300k/script.md) | Mừng Cưới 500k, Đòi Thêm 300k (`r01`) | `script_approved` (27/12) | Đủ hồ sơ/prompt/manifest; chờ duyệt váy đen + 1 frame |
+| [ep049-tra-phong-tru-coc-3-trieu](./ep049-tra-phong-tru-coc-3-trieu/script.md) | Trả Phòng Trọ Trừ Cọc 3 Triệu (`r01`) | `script_approved` (27/12) | Đủ hồ sơ/prompt/manifest; chờ duyệt áo dài Vân Linh + 1 frame |
+| [ep050-nho-viec-5-phut-400k](./ep050-nho-viec-5-phut-400k/script.md) | Nhờ Việc 5 Phút, Hóa Đơn 400k (`r01`) | `script_approved` (27/12) | Đủ hồ sơ/prompt/manifest; chờ duyệt váy đen + 1 frame |
+| [ep051-trong-chau-3-ngay](./ep051-trong-chau-3-ngay/script.md) | Trông Cháu 3 Ngày Bị Trách Vô Tâm (`r01`) | `script_approved` (27/12) | Đủ hồ sơ/prompt/manifest; chờ duyệt áo dài Vân Linh + 1 frame |

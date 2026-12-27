@@ -1,0 +1,146 @@
+schema_version: 2
+episode_id: ep051
+revision: 1
+title: Chị Họ Gửi Con 3 Ngày Không Hộp Sữa, Về Còn Trách Trầy Đầu Gối
+editorial_status: script_approved
+script_revision: r01
+script_note: "27/12/2026 (r01): Richard duyệt kịch bản; My solo phòng khách ban ngày, áo dài Vân Linh xanh nhạt (đề xuất chờ duyệt cùng 1 frame đối diện); 6 shot 97 từ, target 32-34s; overlay hóa đơn 800k/tin nhắn nếu cần; 1 SFX sh050 + laugh track sh050; chờ dựng & trình duyệt 1 frame trước khi gen clip."
+flow_project: null
+generation:
+  mode: frames
+  agent: false
+  model: Veo 3.1 Lite
+  duration_seconds: 8
+  aspect_ratio: '9:16'
+  outputs: 1
+  last_frame: null
+expected_source:
+  width: 720
+  height: 1280
+  fps: 24
+export:
+  width: 1080
+  height: 1920
+  fps: 30
+target_duration_seconds: 34
+shots:
+- shot_id: sh010
+  approved_for_generation: false
+  dialogue: "Trông cháu hộ ba ngày không lấy một đồng, lúc về chị họ trách tôi vô tâm."
+  image_prompt:
+    path: input/prompts/sh010-image.txt
+    sha256: b3d9565e5af2fbe4aa6437ce2186c89bcb6c3acde6671c5d21c7260cbfd0171c
+  motion_prompt:
+    path: input/prompts/sh010-motion.txt
+    sha256: e031cdd671f2086c4d0cf077785bfe7a223dc7087011aba13c9b6a4a740ea989
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  first_frame: null
+  frame_status: pending
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh020
+  approved_for_generation: false
+  dialogue: "Chị gửi con sang tay không, tôi tự bỏ tám trăm nghìn mua sữa với quần áo."
+  image_prompt:
+    path: input/prompts/sh020-image.txt
+    sha256: b3d9565e5af2fbe4aa6437ce2186c89bcb6c3acde6671c5d21c7260cbfd0171c
+  motion_prompt:
+    path: input/prompts/sh020-motion.txt
+    sha256: 8e3e03f9beafadaa9bfaade977fab00b8fb546c7dbdd0e2ef000794da132e0f1
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  first_frame: null
+  frame_status: pending
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh030
+  approved_for_generation: false
+  dialogue: "Thằng bé chạy vấp thảm xước đầu gối bằng hạt đậu, chị liền giật lại bảo tôi ẩu."
+  image_prompt:
+    path: input/prompts/sh030-image.txt
+    sha256: b3d9565e5af2fbe4aa6437ce2186c89bcb6c3acde6671c5d21c7260cbfd0171c
+  motion_prompt:
+    path: input/prompts/sh030-motion.txt
+    sha256: 56c10188f5654bc8ecf89f7189580a3207d99389dbab522cd6e791b39ad08077
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  first_frame: null
+  frame_status: pending
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh040
+  approved_for_generation: false
+  dialogue: "Tôi không xin lỗi, xách luôn túi đồ mới mua đưa tận tay chị trước cửa."
+  image_prompt:
+    path: input/prompts/sh040-image.txt
+    sha256: b3d9565e5af2fbe4aa6437ce2186c89bcb6c3acde6671c5d21c7260cbfd0171c
+  motion_prompt:
+    path: input/prompts/sh040-motion.txt
+    sha256: c3c5970b5ad9f5d1739d6728c766eacdd75cc087e117d9cc1c92974090ca0eac
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  first_frame: null
+  frame_status: pending
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh050
+  approved_for_generation: false
+  dialogue: "Tôi bảo: lần sau chị thuê bảo mẫu triệu một ngày, chỗ em miễn phí chỉ thế thôi."
+  image_prompt:
+    path: input/prompts/sh050-image.txt
+    sha256: b3d9565e5af2fbe4aa6437ce2186c89bcb6c3acde6671c5d21c7260cbfd0171c
+  motion_prompt:
+    path: input/prompts/sh050-motion.txt
+    sha256: c1bcc4eaeffe2fde7fe5e75abf14b0d4fb09477485e87b78d4cfe1296fd86ba8
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  first_frame: null
+  frame_status: pending
+  takes: []
+  flow_image_asset_id: null
+- shot_id: sh060
+  approved_for_generation: false
+  dialogue: "Trông cháu miễn phí còn bị trách — nhịn cho êm hay chốt luôn lần sau khỏi gửi?"
+  image_prompt:
+    path: input/prompts/sh060-image.txt
+    sha256: b3d9565e5af2fbe4aa6437ce2186c89bcb6c3acde6671c5d21c7260cbfd0171c
+  motion_prompt:
+    path: input/prompts/sh060-motion.txt
+    sha256: 65e38ead93b0c2d4ac519a2dde7fa03046f429e90ae209fece72698e3e696d81
+  image_sources:
+  - path: input/references/thao-my-face-front-v002.png
+    sha256: 8793c0cea8dbb8a2aef02597d76be943a847450263a8a97229c9e2904ed94ed4
+  - path: input/references/thao-my-body-front-v003-face-v002-review.png
+    sha256: 50195e873d72cb9eddb59b7fe0b99d7a40caded605b7fb02c0b198435bf6c684
+  - path: input/references/aodai-van-linh-xoa-v3.jpg
+    sha256: 2f71722d20cf96e61242959197f25a99a8928f0143e06d2412f89024c98f3bb8
+  first_frame: null
+  frame_status: pending
+  takes: []
+  flow_image_asset_id: null

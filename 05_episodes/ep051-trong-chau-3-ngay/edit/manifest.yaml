@@ -1,0 +1,19 @@
+schema_version: 2
+episode_id: ep051
+revision: 1
+locked_duration_seconds: null
+planned_source_duration_seconds: 48
+selected_takes: []
+build_commands: []
+audio_plan:
+  mute_veo_native: false
+  engine: Colab-TTS-clone
+  voice_preset: ThaoMy
+  voice_status: locked_by_user_2026_11_18
+  policy: 'Thảo My (sh010–sh060): giữ tiếng gốc Veo khi đúng giọng nữ miền Bắc; lệch giọng thì tắt tiếng gốc và lồng clone ThaoMy.'
+  note: "1080x1920/30fps, crop sạch icon Veo/sao AI trước lớp chữ, title pill vàng #FFD400 Giữ cháu 3 ngày, bị trách vô tâm 2s đầu + bìa, BasicCaptions boxed + .srt rời, hộp câu hỏi hiện từ đầu câu cuối sh060 giữ qua freeze, caption: Chị họ gửi con 3 ngày không mang sữa bỉm, lúc đón về thấy xước đầu gối liền trách tôi vô tâm. 🐶"
+  lip_sync_qc: pending
+transition_plan: hard_cuts_only
+qc:
+  status: pending
+  report_file: null

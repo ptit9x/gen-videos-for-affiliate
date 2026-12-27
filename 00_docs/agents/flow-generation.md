@@ -6,7 +6,8 @@ Quy trình UI dưới đây chạy thành công ngày 2026-11-14 theo báo cáo 
 
 ## Phân công
 
-- **Muse lái giao diện Flow web chính chủ trong Chrome của người dùng** (không dùng gflow CLI hay công cụ reverse-engineered) để dựng ảnh cảnh và gen clip theo từng gói shot được duyệt. Người dùng duyệt hướng/kịch bản và QC bản cuối; đăng bài chỉ khi người dùng yêu cầu rõ.
+- **Quy tắc sinh video — chốt 2026-12-27:** Sinh video bằng **chính Muse** trước; nếu Muse lỗi mới fallback sang gen bằng **Google Flow** (ưu tiên tài khoản `tinphim2016@gmail.com` trước). Vẫn tuân thủ **luật 2026-11-26**: trình frame cho Richard duyệt trước khi gen video mọi clip.
+- **Muse lái giao diện Flow web chính chủ trong Chrome của người dùng** (không dùng gflow CLI hay công cụ reverse-engineered) để dựng ảnh cảnh và gen clip khi fallback sang Flow theo từng gói shot được duyệt. Người dùng duyệt hướng/kịch bản và QC bản cuối; đăng bài chỉ khi người dùng yêu cầu rõ.
 - Đơn vị sản xuất một shot = **1 ảnh tĩnh cảnh (frame đầu) + 1 prompt chuyển động ngắn**. Scene/prop/camera lock thuộc khâu dựng ẢNH TĨNH, không viết thành prompt video dài.
 - Chỉ gen shot đã được yêu cầu; không lưu cookie, mật khẩu, session.
 
